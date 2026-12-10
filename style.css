@@ -88,7 +88,7 @@ a:hover {
 
 h1, h2 {
   font-size: 18px;
-  line-height: 16px;
+  line-height: 20px;
   font-weight: 400;
   margin: 0 0 16px;
 }
@@ -377,6 +377,24 @@ body.darkmode .brand-logo {
   margin-top: 20px;
 }
 
+.page-panel ul {
+  padding-left: 20px;
+}
+
+/* The screenshot of the report above the Intro text, linking to the report */
+.intro-image {
+  display: block;
+  margin: 20px 0;
+}
+
+.intro-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+
 /* The last element adds no margin, so the bottom gap equals the top gap */
 .page-panel > :last-child {
   margin-bottom: 0;
@@ -396,7 +414,7 @@ body.darkmode .brand-logo {
 
 /* Report: a narrower sidebar than on Intro, so the map or table gets more room */
 #contentArea {
-  --sidebar-width: 486px;
+  --sidebar-width: 520px;
 }
 
 /* Footer: the licence of the report, on every page */
@@ -1072,11 +1090,11 @@ select:focus {
   color: #fff;
 }
 
-/* A smaller button link inside a line of text (Intro: Report, Updates), sized so that it does not open up the line */
+/* A button link inside a line of text (Intro: Report, Updates) */
 .btn-link.btn-inline {
-  gap: 4px;
-  padding: 0 7px;
-  font-size: 14px;
+  gap: 6px;
+  padding: 3px 12px;
+  font-size: 16px;
   line-height: 1.5;
   vertical-align: baseline;
 }
