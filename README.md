@@ -30,14 +30,14 @@ Third-party files keep their own licences: d3, topojson-client and the world map
 
 The report is updated continuously. If you use it or its data, please cite it with the date you retrieved it:
 
-> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://research.openparliament.tv
+> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://research.openparliament.tv/report
 
 ```bibtex
 @misc{optv_feasibility_report,
   author = {{Open Parliament TV}},
   title  = {Integration Feasibility Report},
   year   = {2026},
-  url    = {https://research.openparliament.tv},
+  url    = {https://research.openparliament.tv/report},
   note   = {Accessed: {date}}
 }
 ```
