@@ -571,7 +571,11 @@ function truncate(str, len) {
 
 // ─── Section 6: Map View ───
 
-let mapSvg, mapG, mapProjection, mapPath, mapZoom;
+// mapProjection shows the whole world (zoom 1); mapViewProjection is the same projection at the current zoom, which
+// mapPath draws the countries with. The map is redrawn at every zoom step instead of scaling an SVG group: while a
+// group's scale keeps changing, a browser may show it as a blurred bitmap and draw it sharp only some time after.
+let mapSvg, mapG, mapProjection, mapViewProjection, mapPath, mapZoom;
+const MAP_CLIP_MARGIN = 8; // countries are cut off this many pixels outside the map, so the cut edges stay unseen
 const MAP_ZOOM_STEP = 2;
 // The deepest zoom sets the two closest pins this many screen pixels apart (center to center), so that
 // every pin can be hovered and tapped on its own, e.g. the Bundestag and the Berlin Abgeordnetenhaus
@@ -646,26 +650,17 @@ function initMap() {
   mapProjection = d3.geoNaturalEarth1()
     .scale(width / 5.5)
     .translate([width / 2, height / 2]);
+  mapViewProjection = d3.geoNaturalEarth1();
+  setMapView(d3.zoomIdentity, width, height);
 
-  mapPath = d3.geoPath().projection(mapProjection);
+  mapPath = d3.geoPath().projection(mapViewProjection);
 
   mapZoom = d3.zoom()
     .scaleExtent([1, mapMaxZoom()])
     .on('zoom', (event) => {
-      mapG.attr('transform', event.transform);
-      // Scale pins inversely to keep constant visual size
-      mapG.selectAll('.map-pin')
-        .attr('r', d => (d.type === 'Regional' ? 4 : 5) / event.transform.k)
-        .attr('stroke-width', 1.5 / event.transform.k);
-      mapG.selectAll('.map-pin-diamond')
-        .attr('transform', d => {
-          const coords = PARLIAMENT_COORDS[d.shortcode];
-          if (!coords) return '';
-          const [x, y] = mapProjection([coords[1], coords[0]]);
-          const s = 6 / event.transform.k;
-          return `translate(${x},${y}) rotate(45) scale(${s / 6})`;
-        })
-        .attr('stroke-width', 1.5 / event.transform.k);
+      setMapView(event.transform);
+      mapG.selectAll('.country-path').attr('d', mapPath);
+      positionMapPins(event.transform);
       updateMapControls(event.transform);
     });
 
@@ -693,7 +688,7 @@ function initMap() {
     if (d) selectParliament(d);
   });
 
-  // Draw countries; their borders keep the same thin width on screen at every zoom
+  // Draw countries
   const countries = topojson.feature(state.worldTopo, state.worldTopo.objects.countries);
 
   mapG.append('g')
@@ -706,13 +701,44 @@ function initMap() {
     .attr('fill', 'var(--map-land)')
     .attr('stroke', 'var(--map-land-stroke)')
     .attr('stroke-width', 0.5)
-    .attr('vector-effect', 'non-scaling-stroke')
     .attr('class', 'country-path');
 
   // Pins group
   mapG.append('g').attr('class', 'pins');
 
   state.mapInitialized = true;
+}
+
+// Set mapViewProjection to the zoom t; given the map's width and height, also cut the countries off outside it
+function setMapView(t, width, height) {
+  const [tx, ty] = mapProjection.translate();
+  mapViewProjection
+    .scale(mapProjection.scale() * t.k)
+    .translate([tx * t.k + t.x, ty * t.k + t.y]);
+  if (width !== undefined) {
+    mapViewProjection.clipExtent([
+      [-MAP_CLIP_MARGIN, -MAP_CLIP_MARGIN],
+      [width + MAP_CLIP_MARGIN, height + MAP_CLIP_MARGIN],
+    ]);
+  }
+}
+
+// A pin's position on screen at the zoom t
+function pinPoint(d, t) {
+  const [lat, lng] = PARLIAMENT_COORDS[d.shortcode];
+  return t.apply(mapProjection([lng, lat]));
+}
+
+// Move the pins to their places at the zoom t; they keep their size at every zoom
+function positionMapPins(t) {
+  mapG.selectAll('.map-pin')
+    .attr('cx', d => pinPoint(d, t)[0])
+    .attr('cy', d => pinPoint(d, t)[1]);
+  mapG.selectAll('.map-pin-diamond')
+    .attr('transform', d => {
+      const [x, y] = pinPoint(d, t);
+      return `translate(${x},${y}) rotate(45)`;
+    });
 }
 
 // Disable the buttons that would do nothing at the current zoom
@@ -739,10 +765,6 @@ function updateMapPins() {
   const circles = state.filteredData.filter(p => p.type !== 'Supranational' && PARLIAMENT_COORDS[p.shortcode]);
   const diamonds = state.filteredData.filter(p => p.type === 'Supranational' && PARLIAMENT_COORDS[p.shortcode]);
 
-  // Get current zoom transform for proper sizing
-  const currentTransform = d3.zoomTransform(mapSvg.node());
-  const k = currentTransform.k;
-
   // Circles
   const circSel = pinsG.selectAll('.map-pin').data(circles, d => d.shortcode);
 
@@ -752,18 +774,10 @@ function updateMapPins() {
     .append('circle')
     .attr('class', 'map-pin')
     .merge(circSel)
-    .attr('cx', d => {
-      const c = PARLIAMENT_COORDS[d.shortcode];
-      return mapProjection([c[1], c[0]])[0];
-    })
-    .attr('cy', d => {
-      const c = PARLIAMENT_COORDS[d.shortcode];
-      return mapProjection([c[1], c[0]])[1];
-    })
-    .attr('r', d => (d.type === 'Regional' ? 4 : 5) / k)
+    .attr('r', d => (d.type === 'Regional' ? 4 : 5))
     .attr('fill', d => scoreColorHex(d.feasibility.total, d.feasibility.max))
     .attr('stroke', '#fff')
-    .attr('stroke-width', 1.5 / k)
+    .attr('stroke-width', 1.5)
     .style('cursor', 'pointer')
     .call(bindPinTooltip, tooltip);
 
@@ -778,17 +792,13 @@ function updateMapPins() {
     .attr('width', 8.5)
     .attr('height', 8.5)
     .merge(diamSel)
-    .attr('transform', d => {
-      const c = PARLIAMENT_COORDS[d.shortcode];
-      const [x, y] = mapProjection([c[1], c[0]]);
-      const s = 6 / k;
-      return `translate(${x},${y}) rotate(45) scale(${s / 6})`;
-    })
     .attr('fill', d => scoreColorHex(d.feasibility.total, d.feasibility.max))
     .attr('stroke', '#fff')
-    .attr('stroke-width', 1.5 / k)
+    .attr('stroke-width', 1.5)
     .style('cursor', 'pointer')
     .call(bindPinTooltip, tooltip);
+
+  positionMapPins(d3.zoomTransform(mapSvg.node()));
 }
 
 // Hover tooltip for a mouse only: on a touch screen it would stay open, and the selected parliament shows in the sidebar
@@ -806,8 +816,7 @@ function nearestPin(event, reach) {
   let best = null;
   let bestDist = reach;
   mapG.selectAll('.map-pin, .map-pin-diamond').each(d => {
-    const c = PARLIAMENT_COORDS[d.shortcode];
-    const [x, y] = t.apply(mapProjection([c[1], c[0]]));
+    const [x, y] = pinPoint(d, t);
     const dist = Math.hypot(x - mx, y - my);
     if (dist <= bestDist) {
       best = d;
@@ -878,11 +887,10 @@ function resizeMap() {
   mapProjection
     .scale(width / 5.5)
     .translate([width / 2, height / 2]);
-
-  mapG.selectAll('.country-path').attr('d', mapPath);
+  setMapView(d3.zoomIdentity, width, height);
   mapZoom.scaleExtent([1, mapMaxZoom()]);
 
-  // Reset zoom
+  // Reset zoom; this redraws the countries and pins
   mapSvg.call(mapZoom.transform, d3.zoomIdentity);
   updateMapPins();
   updateCountryHighlights();
