@@ -22,7 +22,7 @@ window.OPTV = (() => {
 })();
 
 // Visitor statistics with the Matomo of Open Parliament TV (stats.openparliament.tv, site 3), without cookies, as the data policy of openparliament.tv describes; the footer links to its opt-out. Only on the published site, so a local copy counts no visits
-if (location.hostname === 'report.openparliament.tv') {
+if (location.hostname === 'research.openparliament.tv') {
   const _paq = window._paq = window._paq || [];
   const u = 'https://stats.openparliament.tv/';
   _paq.push(['disableCookies']);

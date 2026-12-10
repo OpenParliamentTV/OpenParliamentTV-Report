@@ -1,6 +1,6 @@
 # Open Parliament TV: Integration Feasibility Report
 
-This repository holds the published site of the Integration Feasibility Report, <https://report.openparliament.tv>: profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
+This repository holds the published site of the Integration Feasibility Report, <https://research.openparliament.tv>: profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
 
 Every file here is generated. A change made in this repository is overwritten by the next update of the report.
 
@@ -28,14 +28,14 @@ Third-party files keep their own licences: d3, topojson-client and the world map
 
 The report is updated continuously. If you use it or its data, please cite it with the date you retrieved it:
 
-> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://report.openparliament.tv
+> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://research.openparliament.tv
 
 ```bibtex
 @misc{optv_feasibility_report,
   author = {{Open Parliament TV}},
   title  = {Integration Feasibility Report},
   year   = {2026},
-  url    = {https://report.openparliament.tv},
+  url    = {https://research.openparliament.tv},
   note   = {Accessed: {date}}
 }
 ```

@@ -1400,7 +1400,7 @@ function renderProfileMarkdown(md, p) {
   return html;
 }
 
-// A profile has its own address, /explore/#CODE: it can be linked, the browser's back button
+// A profile has its own address, /report/#CODE: it can be linked, the browser's back button
 // (or back gesture) closes it, and closing returns to the place the profile was opened from.
 
 function profileFromHash() {
@@ -1689,7 +1689,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   renderCurrentView();
   renderSidebarStats();
 
-  // A link to a profile (/explore/#CODE) opens it; closing it stays on the Explore page
+  // A link to a profile (/report/#CODE) opens it; closing it stays on the Report page
   const linked = profileFromHash();
   if (linked) {
     history.replaceState({ profile: linked.shortcode, linked: true }, '', location.href);

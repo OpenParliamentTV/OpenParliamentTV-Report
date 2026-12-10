@@ -1,6 +1,6 @@
 /* ================================================================
    The scoring scheme — criteria.js
-   The 14 criteria, their levels and tiers, and the colour of a score, as the Explore page shows them (scoring rubric: 23 points in three tiers). Loaded before app.js.
+   The 14 criteria, their levels and tiers, and the colour of a score, as the Report page shows them (scoring rubric: 23 points in three tiers). Loaded before app.js.
    ================================================================ */
 
 function scoreColor(score, max) {

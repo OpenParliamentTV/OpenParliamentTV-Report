@@ -233,7 +233,7 @@
     context.hidden = !p;
     if (p) {
       context.innerHTML = `<span>Updates concerning <strong>${escapeHtml(p.name)}</strong> (${escapeHtml(p.country)}).</span>`
-        + `<a class="btn-link" href="${root}explore/#${encodeURIComponent(f.code)}"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
+        + `<a class="btn-link" href="${root}report/#${encodeURIComponent(f.code)}"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
     }
   }
 
