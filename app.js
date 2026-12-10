@@ -1023,7 +1023,7 @@ function renderSidebarDetail(p) {
     <h4>Feasibility Score</h4>
     <div class="score-cell" style="margin-bottom:8px">
       <div class="score-bar" style="flex:1"><div class="score-bar-fill" style="width:${(f.total / f.max * 100).toFixed(0)}%;background:${sc}"></div></div>
-      <span class="score-text" style="font-size:14px;font-weight:600">${f.total} / ${f.max}</span>
+      <span class="score-text" style="font-size:15px;font-weight:500">${f.total} / ${f.max}</span>
     </div>
 
     ${renderTierLine(tiers)}
@@ -1187,7 +1187,7 @@ function colorCodeScore(text, max) {
   const num = parseInt(stripped, 10);
   if (isNaN(num)) return text;
   const color = scoreColor(num, max);
-  return `<span style="color:${color};font-weight:600">${text}</span>`;
+  return `<span style="color:${color};font-weight:500">${text}</span>`;
 }
 
 function renderMarkdownTable(tableLines) {
@@ -1367,7 +1367,7 @@ function renderProfileSummary(p) {
       <h4>Feasibility Score</h4>
       <div class="score-cell" style="margin-bottom:8px">
         <div class="score-bar" style="flex:1"><div class="score-bar-fill" style="width:${(f.total / f.max * 100).toFixed(0)}%;background:${sc}"></div></div>
-        <span class="score-text" style="font-size:14px;font-weight:600">${f.total} / ${f.max}</span>
+        <span class="score-text" style="font-size:15px;font-weight:500">${f.total} / ${f.max}</span>
       </div>
 
       ${renderTierLine(tiers)}

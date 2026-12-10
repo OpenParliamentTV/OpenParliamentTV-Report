@@ -18,7 +18,7 @@
       <a class="header-brand" href="./">
         <img class="brand-logo" src="img/optv-mark-compact.png" alt="">
         <span class="brand-text">
-          <span class="brand-name">Open <b>Parliament TV</b></span>
+          <span class="brand-name"><b>Open Parliament TV</b></span>
           <span class="brand-sep">&middot;</span>
           <span class="brand-subtitle">Integration Feasibility Report</span>
         </span>
@@ -53,10 +53,24 @@
     <div class="content-area">
       <section class="panel page-panel">
         <h1>Welcome!</h1>
-        <p>Libero quo non officiis sequi non nisi. Debitis sed maxime possimus delectus asperiores. Totam voluptas itaque velit. Magnam nisi in et et totam qui qui. Voluptas ut amet adipisci. </p>
-        <p>Ea ut aut repellat. Eum omnis explicabo voluptas dolorem numquam. Magnam labore numquam magni. Nesciunt voluptatem est neque. Autem unde aliquam labore blanditiis fugiat quo cumque consequuntur. Iure quisquam at dolore ea sequi. Sunt et culpa illo quod quisquam. Et voluptatibus ea quae doloribus.</p>
-        <h3>That's great! <b>But is that actually feasible?</b> </h3>
-        <p>Lorem Ipsum Dolor Sit Amet. </p>
+        <p>This is gonna be a mix of an introduction and a personal note. <p>
+        <p>My dream with <b>Open Parliament TV</b> is to make political debates transparently accessible beyond parliamentary boundaries and languages, and across all levels of government. I want to be able to search, cite and cross-link political discourse all the way from city councils to national parliaments to the EU parliament (see our <a href="https://openparliament.tv/vision-mission-strategy/" target="_blank">Vision, Mission and Strategy</a>).</p>
+        <p>While working to make this dream a reality for the last 6 years, we keep hearing the same thing again: </p>
+        <h3>That's a great idea! But is that actually feasible?</h3>
+        <p>That's what we've been asking ourselves too. After 6 years we were still at the point where we implemented our world-wide vision for open and inter-connected parliaments for ... 1 parliament. While our platform with German Bundestag data (<a href="https://de.openparliament.tv" target="_blank">https://de.openparliament.tv</a>) has been an important milestone, this year we set out to move on from there. </p>
+        <p>Our entire <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank">architecture</a> was designed from the start to be transferable to any parliament that publishes video recordings and text proceedings of the sessions. We spent almost the entire first year designing data models and researching how <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/DATA-STRUCTURES.md" target="_blank">parliamentary data structures</a> work. At the end of 2025 we started to work on test implementations for additional parliaments, but quickly realized we have to take a step back. The complexity of the data, the endless creativity of parliaments to publish documents in yet another self-invented format, and a whole list of open data projects that decided to discontinue their valuable work for exactly those reasons, made us doubt all this for a second. The groundbreaking changes that simultaneous developments of "AI" technology brought into our workflows, tools and architectural choices wasn't exactly encouraging either. Our platform is now regularly bombarded with hundreds of thousands of requests on a single day, all from scraping bots sent to us by people too lazy to find out we have an <a href="https://de.openparliament.tv/api/" target="_blank">Open Data API</a> and all our source data can be downloaded on Github. Was all this work for nothing, or for a different time? </p>
+        <p>In a state of confusion and curiosity I tried to set up AI-supported workflows, data validators and testing infrastructure, which would help us evaluate all those different data formats and structures to see if we can find a common format for <b>Open Parliament TV</b>. To decide if we continue with our plans, we needed to know much more broadly if our idea is actually feasible and scalable. And if yes HOW feasible and HOW scalable? Turns out large language models (LLMs) are pretty good at ... language and models. </p>
+        <p>Over the course of 8 months we created </p>
+        <ul>
+          <li>detailed <b>research profiles</b> on data availability, document standards, workflows and video infrastructure of <b>216 parliaments</b> (195 National, 20 Regional, 1 Supranational), </li>   
+          <li>an <b>Integration Feasibility Score</b> (see <a href="report/" target="_blank">report</a>), which allowed us to measure how feasible it is to integrate a given parliament into the <b>Open Parliament TV</b> platform </li> 
+          <li>and exemplary <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments" target="_blank">implementations of import workflows for 22 parliaments, </a></li>
+        </ul>
+        <p>Until a few weeks ago, none of this work was communicated to the outside world. The reason for that is quite simply that I was unsure how to deal with the fact that a lot of this work was facilitated by AI. In the case of the per parliament implementations of 22 examplary import workflows it was almost exclusively code generated by AI. After numerous rounds of evaluations I can say that the end result is very solid. But that's not so much the point. The point is that I felt like we couldn't make this part of the work public, because of the way it was made (and personally also because of the huge amounts of resources I used for that). So in a way I decided to stop working in the open - something I always cherished and cultivated in my 15 years of working on open source and open data projects - because I was ashamed of using AI. I don't know what the solution to this is, but this is certainly not it. </p>
+        <h3>Back to working in the open</h3>
+        <p>We are working with public money and donations by people who value transparency. Working behind closed doors and not sharing our data, code and research is not an option. We will set up a transparent AI policy for <b>Open Parliament TV</b> and also adjust our Code of Conduct and contributor guidelines soon. But for now we will simply go back to working in the open, and share everything we do. Publishing our research in a continuous and open format is a first step in that direction. We will update and extend this report weekly with new findings, corrections, learnings and <a href="updates/">updates from the parliaments we are monitoring</a>. </p>
+        <p>The <b>importance of video content for shaping political opinion</b> is increasing every day. We need <b>easily accessible, re-usable and credible public sources</b> more than ever. So this is not the moment to pause our efforts. This is the moment to scale up and amplify our work on <b>Open Parliament TV</b>.</p>
+        <p>Joscha Jäger (Co-Director)</p>
       </section>
 
       <aside class="panel sidebar">
@@ -100,7 +114,7 @@
         <hr>
         <section class="sidebar-section">
           <h3>Note on the use of AI</h3>
-          <p class="sidebar-desc">Libero quo non officiis sequi non nisi. Debitis sed maxime possimus delectus asperiores.</p>
+          <p class="sidebar-desc">When researching the parliament profiles, we used different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a href="report/">report</a>), as well as the summaries of parliament <a href="updates/">updates</a> are generated by AI. </p>
         </section>
       </aside>
     </div>

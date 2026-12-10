@@ -59,7 +59,7 @@ html, body {
   height: 100%;
   margin: 0;
   padding: 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 body {
@@ -68,7 +68,7 @@ body {
   color: var(--primary-fg-color);
   background: var(--secondary-bg-color);
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   transition: background-color 0.4s, color 0.4s;
 }
@@ -89,13 +89,13 @@ a:hover {
 h1, h2 {
   font-size: 18px;
   line-height: 16px;
-  font-weight: 300;
+  font-weight: 400;
   margin: 0 0 16px;
 }
 
 h3 {
   font-size: 16px;
-  font-weight: 300;
+  font-weight: 400;
   margin: 0px 0 15px;
 }
 
@@ -258,7 +258,7 @@ body.darkmode .brand-logo {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
@@ -292,7 +292,7 @@ body.darkmode .brand-logo {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
@@ -373,6 +373,10 @@ body.darkmode .brand-logo {
   min-height: calc(100vh - var(--header-height) - 32px);
 }
 
+.page-panel h3 {
+  margin-top: 20px;
+}
+
 /* The last element adds no margin, so the bottom gap equals the top gap */
 .page-panel > :last-child {
   margin-bottom: 0;
@@ -395,7 +399,7 @@ body.darkmode .brand-logo {
   max-width: 1500px;
   margin: 0 auto;
   padding: 0 16px 16px;
-  font-size: 14px;
+  font-size: 15px;
   text-align: center;
 }
 
@@ -432,7 +436,7 @@ body.darkmode .brand-logo {
   background: none;
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   text-align: left;
@@ -514,7 +518,7 @@ body.darkmode .brand-logo {
   background: none;
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   border-bottom: 2px solid transparent;
@@ -529,7 +533,7 @@ body.darkmode .brand-logo {
 }
 
 .criteria-tab.active {
-  font-weight: 600;
+  font-weight: 500;
   border-bottom-color: var(--primary-fg-color);
 }
 
@@ -544,7 +548,7 @@ body.darkmode .brand-logo {
   background: var(--primary-fg-color);
   color: var(--primary-bg-color);
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   text-align: center;
   vertical-align: middle;
 }
@@ -589,8 +593,8 @@ body.darkmode .brand-logo {
 }
 
 .criteria-filter-name {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
 }
 
 .criteria-tier-tag {
@@ -609,7 +613,7 @@ select {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   cursor: pointer;
   transition: border-color 0.2s;
@@ -632,12 +636,12 @@ select:focus {
 }
 
 .criteria-level {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 
 .criteria-level strong {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 @media (max-width: 1200px) {
@@ -669,8 +673,8 @@ select:focus {
 
 /* Score slider */
 .score-slider-label {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
   color: var(--primary-fg-color);
   display: flex;
   align-items: center;
@@ -736,7 +740,7 @@ select:focus {
 
 .filter-summary {
   margin-left: auto;
-  font-size: 14px;
+  font-size: 15px;
   white-space: nowrap;
   padding-right: 10px;
 }
@@ -775,7 +779,7 @@ select:focus {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   white-space: nowrap;
@@ -812,7 +816,7 @@ select:focus {
 .data-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .data-table th {
@@ -942,7 +946,7 @@ select:focus {
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
   padding: 8px 12px;
-  font-size: 14px;
+  font-size: 15px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.15);
   z-index: 10;
   opacity: 0;
@@ -955,7 +959,7 @@ select:focus {
 }
 
 .map-tooltip .tt-name {
-  font-weight: 600;
+  font-weight: 500;
   margin-bottom: 2px;
 }
 
@@ -1051,7 +1055,7 @@ select:focus {
   border-radius: var(--radius);
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   text-decoration: none;
   transition: background-color 0.2s, color 0.2s;
@@ -1108,7 +1112,7 @@ select:focus {
 
 .cite-text {
   margin: 0;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
@@ -1124,8 +1128,8 @@ select:focus {
 
 /* Report sidebar only: the Intro sidebar keeps the generic h3 */
 #sidebarContent h3 {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
   margin: 0 0 12px 0;
 }
 
@@ -1135,7 +1139,7 @@ select:focus {
 }
 
 .sidebar .name-native {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.4;
   margin: -8px 0 12px 0;
 }
@@ -1158,7 +1162,7 @@ select:focus {
   justify-content: space-between;
   align-items: center;
   padding: 3px 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .stat-row .stat-label {
@@ -1173,7 +1177,7 @@ select:focus {
 
 /* Sidebar description */
 .sidebar-desc {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
   margin: 0 0 10px;
 }
@@ -1181,7 +1185,7 @@ select:focus {
 /* Sidebar table */
 .sidebar-table {
   width: 100%;
-  font-size: 14px;
+  font-size: 15px;
   border-collapse: collapse;
   margin: 0 0 6px;
 }
@@ -1194,7 +1198,7 @@ select:focus {
 }
 
 .sidebar-table th {
-  font-weight: 600;
+  font-weight: 500;
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.3px;
@@ -1216,7 +1220,7 @@ select:focus {
   list-style: none;
   cursor: pointer;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.3px;
 }
@@ -1252,7 +1256,7 @@ select:focus {
   display: flex;
   align-items: baseline;
   gap: 8px;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.4;
 }
 
@@ -1264,7 +1268,7 @@ select:focus {
   border-radius: 3px;
   color: #fff;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   text-align: center;
 }
 
@@ -1280,7 +1284,7 @@ select:focus {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
 }
@@ -1336,7 +1340,7 @@ select:focus {
   display: flex;
   justify-content: space-between;
   padding: 3px 0;
-  font-size: 14px;
+  font-size: 15px;
   gap: 8px;
 }
 
@@ -1441,7 +1445,7 @@ select:focus {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
 }
@@ -1512,7 +1516,7 @@ select:focus {
 
 .profile-overlay-body .profile-verified {
   margin: -10px 0 16px 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .profile-overlay-body .name-native {
@@ -1524,7 +1528,7 @@ select:focus {
 .profile-overlay-body h2 {
   font-size: 16px;
   line-height: normal;
-  font-weight: 600;
+  font-weight: 500;
   margin: 24px 0 12px 0;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--border-color);
@@ -1535,20 +1539,20 @@ select:focus {
 }
 
 .profile-overlay-body h3 {
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
   margin: 16px 0 8px 0;
 }
 
 .profile-overlay-body p {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.6;
   margin: 6px 0 12px;
 }
 
 .profile-overlay-body table {
   width: 100%;
-  font-size: 14px;
+  font-size: 15px;
   border-collapse: collapse;
   margin: 8px 0 16px;
 }
@@ -1571,7 +1575,7 @@ select:focus {
 }
 
 .profile-overlay-body th {
-  font-weight: 600;
+  font-weight: 500;
   font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.3px;
@@ -1584,7 +1588,7 @@ select:focus {
 }
 
 .profile-overlay-body li {
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.6;
   margin-bottom: 2px;
 }
@@ -1652,7 +1656,7 @@ select:focus {
 .tier-line {
   display: flex;
   align-items: center;
-  font-size: 14px;
+  font-size: 15px;
   gap: 0;
 }
 
@@ -1671,7 +1675,7 @@ select:focus {
 
 /* Profile summary card (sidebar in profile overlay) */
 .profile-summary-card {
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .profile-summary-card .detail-summary {
@@ -1680,7 +1684,7 @@ select:focus {
 
 .profile-summary-card h4 {
   margin: 0 0 6px 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 /* Verified tick in front of a profile's Verified date (sidebar detail and
@@ -1808,7 +1812,7 @@ select:focus {
   }
 
   .brand-name {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .brand-subtitle {
@@ -1948,7 +1952,7 @@ select:focus {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   transition: border-color 0.2s;
 }
@@ -2058,7 +2062,7 @@ body.darkmode .text-input {
 .combo-empty {
   padding: 5px 8px;
   border-radius: var(--radius);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.35;
 }
 
@@ -2072,7 +2076,7 @@ body.darkmode .text-input {
 }
 
 .combo-option[aria-selected="true"] {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .type-chips {
@@ -2091,7 +2095,7 @@ body.darkmode .text-input {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 400;
   cursor: pointer;
   transition: background-color 0.2s, color 0.2s;
@@ -2164,8 +2168,8 @@ button.chip-remove {
   margin: 16px 0 0;
   padding-bottom: 6px;
   border-bottom: 1px solid var(--border-color);
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
   line-height: 1.3;
 }
 
@@ -2203,8 +2207,8 @@ button.chip-remove {
 
 .updates-sidebar h3 {
   margin-bottom: 8px;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 15px;
+  font-weight: 500;
 }
 
 .facet-row {
@@ -2219,7 +2223,7 @@ button.chip-remove {
   background: none;
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   text-align: left;
   cursor: pointer;
@@ -2286,12 +2290,12 @@ button.chip-remove {
 /* What the updates come from, above the types */
 .updates-about {
   margin: 0;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 
 .updates-about strong {
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .updates-about + .updates-about {
@@ -2435,7 +2439,7 @@ a.profile-btn {
 
 .latest-updates .update-title {
   margin: 0;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 /* Narrower than the sidebar needs: the text on what the updates come from stands above the cards; the types move to the filters as buttons */
