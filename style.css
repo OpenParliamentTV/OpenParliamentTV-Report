@@ -88,7 +88,7 @@ a:hover {
 
 h1, h2 {
   font-size: 18px;
-  line-height: 20px;
+  line-height: 24px;
   font-weight: 400;
   margin: 0 0 16px;
 }
@@ -189,7 +189,11 @@ body.darkmode .brand-logo {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  /* Letters run through the score palette, from red to green */
+}
+
+/* The report's name in the header and the Intro heading: letters run through the score palette, from red to green */
+.brand-subtitle,
+.intro-report-name {
   background: linear-gradient(to right,
     var(--score-verylow), var(--score-low), var(--score-medium), var(--score-good), var(--score-high));
   -webkit-background-clip: text;
