@@ -113,19 +113,30 @@
       <div id="listSentinel" hidden></div>
     </section>
 
-    <!-- Wide screens: the categories with the number of updates each would show, filled in by updates.js. Choosing one sets the filter -->
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="Categories">
+    <!-- Wide screens: what the updates come from, and the types with the number of updates each would show, filled in by updates.js. Choosing a type sets the filter -->
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+      <section class="sidebar-section">
+        <p class="updates-about" id="updatesAbout"></p>
+        <p class="updates-about">We check and verify the source of every new update. The summaries are AI-generated. </p>
+      </section>
+      <hr>
       <section class="sidebar-section">
         <h3>Types</h3>
         <div class="facet" id="facetTypes"></div>
       </section>
-      <section class="sidebar-section">
-        <h3>Years</h3>
-        <div class="facet" id="facetYears"></div>
-      </section>
     </aside>
     </div>
   </main>
+
+  <footer class="app-footer">
+    <p><i>Integration Feasibility Report</i> by Open Parliament TV is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span></p>
+    <!-- Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
+    <nav class="app-footer-links" aria-label="Legal">
+      <a href="https://openparliament.tv/imprint/">Imprint</a>
+      <a href="https://openparliament.tv/data-policy/">Data Policy</a>
+      <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>
+    </nav>
+  </footer>
 
   <script src="../updates.js"></script>
 </body>

@@ -1,6 +1,6 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode and the responsive main menu for every page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
    ================================================================ */
 
 // What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once.
@@ -20,6 +20,21 @@ window.OPTV = (() => {
     },
   };
 })();
+
+// Visitor statistics with the Matomo of Open Parliament TV (stats.openparliament.tv, site 3), without cookies, as the data policy of openparliament.tv describes; the footer links to its opt-out. Only on the published site, so a local copy counts no visits
+if (location.hostname === 'report.openparliament.tv') {
+  const _paq = window._paq = window._paq || [];
+  const u = 'https://stats.openparliament.tv/';
+  _paq.push(['disableCookies']);
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  _paq.push(['setTrackerUrl', `${u}matomo.php`]);
+  _paq.push(['setSiteId', '3']);
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = `${u}matomo.js`;
+  document.head.append(script);
+}
 
 (() => {
   const DARKMODE_KEY = 'optv-darkmode';
@@ -98,7 +113,7 @@ window.OPTV = (() => {
     });
   }
 
-  // Latest updates (Intro): the newest entries of the Updates page, each with the start of its text and linked to its place there
+  // Latest updates (Intro): the newest entries of the Updates page by title, each linked to its place there
   async function initLatestUpdates() {
     const list = document.getElementById('latestUpdates');
     if (!list) return;
@@ -126,8 +141,6 @@ window.OPTV = (() => {
             <span class="update-codes">${about}</span>
           </div>
           <a class="latest-title" href="${href}">${escapeHtml(entry.title)}</a>
-          <p class="latest-teaser">${escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>')}</p>
-          <a class="latest-more" href="${href}" aria-label="Read more: ${escapeHtml(entry.title)}">Read more</a>
         </li>`;
       }).join('');
     } catch (err) {

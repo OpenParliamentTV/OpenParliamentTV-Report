@@ -1,6 +1,6 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. On wide screens a sidebar lists the categories (types, years) with the number of updates each would show; choosing one sets the filter. The filters are part of the address (/updates/?code=DE-BY&type=New,Changed&q=api&from=2024&to=2025), so a filtered list can be linked, and #ID points to one entry.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. On wide screens a sidebar says what the news scans monitor (the figures of db/news.json) and lists the types with the number of updates each would show; choosing one sets the filter. The filters are part of the address (/updates/?code=DE-BY&type=New,Changed&q=api&from=2024&to=2025), so a filtered list can be linked, and #ID points to one entry.
    ================================================================ */
 
 (() => {
@@ -24,8 +24,7 @@
     types: [],
     filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' },
     filtered: [],
-    counts: { types: {}, years: {} },
-    years: [],
+    counts: { types: {} },
     rendered: 0,
     lastGroup: null,
   };
@@ -100,14 +99,11 @@
     history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
   }
 
-  // The year a from and to date span exactly, '' if they span something else
-  const yearOf = (from, to) => (from.endsWith('-01-01') && to === `${from.slice(0, 4)}-12-31` ? from.slice(0, 4) : '');
-
-  // One pass over all entries: those that pass every filter, and for the sidebar the number of entries per type and year that pass all the other filters, so each number says what choosing that category would show
+  // One pass over all entries: those that pass every filter, and for the sidebar the number of entries per type that pass all the other filters, so each number says what choosing that type would show
   function applyFilters() {
     const f = state.filters;
     const terms = fold(f.q).split(/\s+/).filter(Boolean);
-    const counts = { types: {}, years: {} };
+    const counts = { types: {} };
     const add = (bucket, key) => { bucket[key] = (bucket[key] || 0) + 1; };
     const result = [];
     for (const entry of state.entries) {
@@ -120,7 +116,6 @@
         date = !(f.from && end < f.from) && !(f.to && start > f.to);
       }
       if (code && date) add(counts.types, entry.type);
-      if (type && code) add(counts.years, entry.date.slice(0, 4));
       if (type && code && date) result.push(entry);
     }
     state.counts = counts;
@@ -169,9 +164,10 @@
 
   function entryHtml(entry) {
     const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
+    // One source per line below the label, each with the icon of an external page
     const sources = entry.sources
-      .map(s => `<a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a>`)
-      .join(', ');
+      .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
+      .join('');
     return `<article class="update" id="${escapeHtml(entry.id)}">
       <div class="update-meta">
         <time datetime="${entry.date}">${entry.date}</time>
@@ -180,7 +176,7 @@
       </div>
       <h3 class="update-title"><a href="#${escapeHtml(entry.id)}">${escapeHtml(entry.title)}</a></h3>
       <p class="update-text">${text}</p>
-      <p class="update-sources">${entry.sources.length > 1 ? 'Sources' : 'Source'}: ${sources}</p>
+      <p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p>
     </article>`;
   }
 
@@ -255,17 +251,23 @@
     const f = state.filters, c = state.counts;
     const maxOf = bucket => Math.max(0, ...Object.values(bucket));
 
-    let max = maxOf(c.types);
+    const max = maxOf(c.types);
     el('facetTypes').innerHTML = state.types.map(type => facetRow({
       facet: 'type', value: type, note: TYPE_NOTES[type], count: c.types[type] || 0, max, on: f.types.has(type),
       label: `<span class="update-type update-type-${type.toLowerCase()}">${type}</span>`,
     })).join('');
+  }
 
-    max = maxOf(c.years);
-    const year = yearOf(f.from, f.to);
-    el('facetYears').innerHTML = state.years.map(y => facetRow({
-      facet: 'year', value: y, count: c.years[y] || 0, max, on: year === y, label: y,
-    })).join('');
+  // What the updates come from: the figures of the news scan registry (built by scripts/build_report.py) and the year of the oldest update
+  function renderAbout(m) {
+    const about = el('updatesAbout');
+    if (!m) {
+      about.hidden = true;
+      return;
+    }
+    const n = value => `<strong>${value.toLocaleString('en-GB')}</strong>`;
+    const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
+    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about videos, live streams, transcripts, proceedings and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries since <strong>${oldest}</strong>.`;
   }
 
   function renderControls() {
@@ -415,7 +417,6 @@
 
     const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
     const newest = state.entries[0].date.slice(0, 4);
-    for (let y = Number(newest); y >= Number(oldest); y--) state.years.push(String(y));
     for (const input of [el('fromInput'), el('toInput')]) {
       input.min = `${oldest}-01-01`;
       input.max = `${newest}-12-31`;
@@ -451,18 +452,12 @@
       update();
     });
 
-    // Sidebar: choosing a category sets its filter, choosing the chosen one removes it
+    // Sidebar: choosing a type sets its filter, choosing the chosen one removes it
     el('updatesSidebar').addEventListener('click', e => {
       const row = e.target.closest('.facet-row');
       if (!row) return;
       const { facet, value } = row.dataset;
-      if (facet === 'type') {
-        if (!f.types.delete(value)) f.types.add(value);
-      } else {
-        const on = yearOf(f.from, f.to) === value;
-        f.from = on ? '' : `${value}-01-01`;
-        f.to = on ? '' : `${value}-12-31`;
-      }
+      if (!f.types.delete(value)) f.types.add(value);
       update();
       // The rows were drawn anew: give the keyboard focus back to the chosen one
       const again = [...el('updatesSidebar').querySelectorAll('.facet-row')].find(r => r.dataset.facet === facet && r.dataset.value === value);
@@ -527,6 +522,7 @@
       state.entries = data.entries;
       state.parliaments = data.parliaments;
       state.types = data.types;
+      state.monitoring = data.monitoring;
     } catch (err) {
       console.error('Failed to load the updates:', err);
       el('loading').textContent = 'Failed to load the updates. Please reload the page.';
@@ -534,6 +530,7 @@
     }
     el('loading').hidden = true;
     buildControls();
+    renderAbout(state.monitoring);
     bindControls();
     readAddress();
     update();

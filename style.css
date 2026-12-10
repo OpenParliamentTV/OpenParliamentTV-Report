@@ -379,6 +379,45 @@ body.darkmode .brand-logo {
   gap: 16px;
 }
 
+/* Footer: the licence of the report, on every page */
+.app-footer {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 16px 16px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+.app-footer a {
+  color: inherit;
+}
+
+.app-footer a[rel~="license"] {
+  font-weight: 400;
+}
+
+.app-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 16px;
+  margin-top: 4px;
+}
+
+.app-footer-icons {
+  margin-left: 4px;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.app-footer-icons [class^="icon-"]::before {
+  margin: 0 1px;
+}
+
 /* ===== Filter Bar ===== */
 .filter-toggle {
   display: none;
@@ -1953,7 +1992,7 @@ body.darkmode .text-input {
 .combo-empty {
   padding: 5px 8px;
   border-radius: var(--radius);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.35;
 }
 
@@ -2107,7 +2146,7 @@ button.chip-remove {
   background: none;
   color: var(--primary-fg-color);
   font-family: inherit;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 300;
   text-align: left;
   cursor: pointer;
@@ -2168,15 +2207,22 @@ button.chip-remove {
 
 .facet-note {
   grid-column: 1 / -1;
-  font-size: 12px;
   line-height: 1.35;
 }
 
-/* The years fit the rows of a compact list */
-#facetYears .facet-row {
-  grid-template-columns: 40px minmax(0, 1fr) 38px;
-  padding-top: 3px;
-  padding-bottom: 3px;
+/* What the updates come from, above the types */
+.updates-about {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.updates-about strong {
+  font-weight: 600;
+}
+
+.updates-about + .updates-about {
+  margin-top: 10px;
 }
 
 .update-meta {
@@ -2185,7 +2231,7 @@ button.chip-remove {
   align-items: center;
   gap: 6px 12px;
   margin-bottom: 6px;
-  font-size: 13px;
+  font-size: 12px;
 }
 
 .update-meta time {
@@ -2267,13 +2313,27 @@ a.update-code:hover {
 .update-sources {
   margin: auto 0 0;
   padding-top: 4px;
-  font-size: 13px;
+  font-size: 12px;
 }
 
-.update-sources a,
-.latest-updates .latest-more {
+/* A word breaks only where it does not fit, as a long URL */
+.update-sources a {
   color: inherit;
-  line-break: anywhere;
+  overflow-wrap: anywhere;
+}
+
+/* "Source" on its own line, below it one line per source with the icon of an external page; a long link wraps next to its icon */
+.update-sources-label {
+  display: block;
+}
+
+.update-source {
+  display: flex;
+  align-items: baseline;
+}
+
+.update-source > [class^="icon-"]::before {
+  margin: 0 4px 0 0;
 }
 
 /* A title is a link without the underline, until the pointer is on it */
@@ -2324,32 +2384,12 @@ a.profile-btn {
 
 .latest-updates .latest-title {
   display: block;
-  margin-bottom: 4px;
   font-size: 15px;
   font-weight: 400;
   line-height: 1.35;
 }
 
-/* The start of the entry's text: three lines, the rest is on the Updates page */
-.latest-teaser {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
-  line-clamp: 3;
-  overflow: hidden;
-  margin: 0 0 4px;
-  line-height: 1.5;
-}
-
-.latest-teaser code {
-  font-size: 12px;
-}
-
-.latest-updates .latest-more {
-  font-size: 13px;
-}
-
-/* Narrower than the sidebar needs: the types move to the filters as buttons, the other categories are the Parliament list and the dates there */
+/* Narrower than the sidebar needs: the types move to the filters as buttons; the text on what the updates come from is not shown */
 @media (max-width: 1023px) {
   .updates-layout {
     grid-template-columns: minmax(0, 1fr);

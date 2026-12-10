@@ -12,7 +12,7 @@ The site reads its data from the folder [`db/`](db/). The files are plain JSON a
 |------|---------|
 | `db/parliaments.json` | One record per parliament: names, type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, and the number of its updates |
 | `db/profiles/{CODE}.md` | The profile of a parliament as Markdown: video and proceedings sources, example speech, resource URLs, existing corpora, integration assessment, terms of use |
-| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources |
+| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources; and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |
 | `db/stats-history.json` | One dated snapshot of the overall counts for each update that changed them |
 

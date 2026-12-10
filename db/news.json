@@ -1,6 +1,7 @@
 {
 "count":2163,
 "types":["New","Changed","Planned","Discontinued","Event"],
+"monitoring":{"parliaments":216,"countries":195,"feeds":1011,"pages":2326,"searches":4621,"languages":116},
 "parliaments":{
 "AD":{"name":"General Council of Andorra","country":"Andorra"},
 "AE":{"name":"Federal National Council of the United Arab Emirates","country":"United Arab Emirates"},
