@@ -1,14 +1,12 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. On wide screens a sidebar says what the news scans monitor (the figures of db/news.json) and lists the types with the number of updates each would show; choosing one sets the filter. The filters are part of the address (/updates/?code=DE-BY&type=New,Changed&q=api&from=2024&to=2025), so a filtered list can be linked, and #ID points to one entry.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter. The filters are part of the address (/updates/?code=DE-BY&type=New,Changed&q=api&from=2024&to=2025), so a filtered list can be linked, and #ID points to one entry.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, root } = OPTV;
+  const { loadJSON, escapeHtml, updateCard, root, GLOBAL } = OPTV;
 
   const BATCH = 50;              // entries added to the page at a time
-  const MAX_CODES = 6;           // parliaments shown on an entry before "+N more"
-  const GLOBAL = 'Global';       // value of the parliament filter for entries without a parliament
   const TYPE_NOTES = {
     New: 'A service, tool, corpus or archive became available',
     Changed: 'A relaunch, a move, or a change of format, access, licence or vendor',
@@ -135,51 +133,6 @@
     return p ? `${p.name} (${code})` : code;
   }
 
-  // A parliament's name, with its country where the name does not say it ("People's Majlis, Maldives")
-  function nameWithCountry(p) {
-    return p.name.includes(p.country) ? p.name : `${p.name}, ${p.country}`;
-  }
-
-  // The parliaments of an entry as code badges; choosing one filters the list by it
-  function codesHtml(entry) {
-    const chip = code => {
-      const p = state.parliaments[code];
-      const title = code === GLOBAL ? 'Show only the updates that concern no single parliament' : `Show only the updates concerning ${p ? nameWithCountry(p) : code}`;
-      return `<a class="type-badge update-code" href="?code=${encodeURIComponent(code)}" data-code="${escapeHtml(code)}" title="${escapeHtml(title)}">${escapeHtml(code)}</a>`;
-    };
-    if (!entry.codes.length) return chip(GLOBAL);
-    if (entry.codes.length === 1) {
-      const p = state.parliaments[entry.codes[0]];
-      return chip(entry.codes[0]) + (p ? `<span class="update-parliament">${escapeHtml(nameWithCountry(p))}</span>` : '');
-    }
-    if (entry.codes.length <= MAX_CODES) return entry.codes.map(chip).join('');
-    // The selected parliament is always among the ones shown
-    const selected = state.filters.code;
-    const codes = entry.codes.includes(selected) ? [selected, ...entry.codes.filter(code => code !== selected)] : entry.codes;
-    const shown = codes.slice(0, MAX_CODES - 1).map(chip).join('');
-    const rest = codes.slice(MAX_CODES - 1);
-    return `${shown}<button type="button" class="type-badge update-more" aria-expanded="false">+${rest.length} more</button>`
-      + `<span class="update-codes-rest" hidden>${rest.map(chip).join('')}</span>`;
-  }
-
-  function entryHtml(entry) {
-    const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
-    // One source per line below the label, each with the icon of an external page
-    const sources = entry.sources
-      .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
-      .join('');
-    return `<article class="update" id="${escapeHtml(entry.id)}">
-      <div class="update-meta">
-        <time datetime="${entry.date}">${entry.date}</time>
-        <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
-        <span class="update-codes">${codesHtml(entry)}</span>
-      </div>
-      <h3 class="update-title"><a href="#${escapeHtml(entry.id)}">${escapeHtml(entry.title)}</a></h3>
-      <p class="update-text">${text}</p>
-      <p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p>
-    </article>`;
-  }
-
   // Add the next entries to the list, with a heading where a new month (or a year without months) starts
   function renderMore(upTo = state.rendered + BATCH) {
     const end = Math.min(upTo, state.filtered.length);
@@ -191,7 +144,7 @@
         html += `<h2 class="updates-group">${monthHeading(group)}</h2>`;
         state.lastGroup = group;
       }
-      html += entryHtml(entry);
+      html += updateCard(entry, state.parliaments, { selected: state.filters.code });
     }
     el('updatesList').insertAdjacentHTML('beforeend', html);
     state.rendered = end;
@@ -464,34 +417,29 @@
       if (again) again.focus({ preventScroll: true });
     });
 
-    // "+N more" on an entry that concerns many parliaments
+    // A code badge on a card filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more"
     el('updatesList').addEventListener('click', e => {
-      // A code badge filters by its parliament; with a modifier key it opens as a link
       const badge = e.target.closest('a.update-code');
-      if (badge && !(e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) {
-        e.preventDefault();
-        f.code = badge.dataset.code;
-        update();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-        return;
-      }
-      const more = e.target.closest('.update-more');
-      if (!more) return;
-      more.nextElementSibling.hidden = false;
-      more.remove();
+      if (!badge || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      f.code = badge.dataset.code;
+      update();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
-    // Phones: the filters fold behind the Filters button
-    const toggle = el('filterToggle'), content = el('filterContent');
-    toggle.addEventListener('click', () => {
-      const open = content.classList.toggle('open');
-      toggle.classList.toggle('open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-    });
-    PHONE_LAYOUT.addEventListener('change', () => {
-      content.classList.remove('open');
-      toggle.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
+    // Phones: the filters fold behind the Filters button, the text on what the updates come from behind the About button
+    [['filterToggle', 'filterContent'], ['aboutToggle', 'aboutContent']].forEach(([toggleId, contentId]) => {
+      const toggle = el(toggleId), content = el(contentId);
+      toggle.addEventListener('click', () => {
+        const open = content.classList.toggle('open');
+        toggle.classList.toggle('open', open);
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+      PHONE_LAYOUT.addEventListener('change', () => {
+        content.classList.remove('open');
+        toggle.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
     });
 
     // The list grows as its end comes into view

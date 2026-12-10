@@ -104,6 +104,29 @@
     </section>
 
     <div class="updates-layout">
+    <!-- What the updates come from, the RSS feed (which the footer links on every screen) and the accounts, and the types with the number of updates each would show, filled in by updates.js. Choosing a type sets the filter. Before the cards, so that it comes before the growing list in the reading and tab order: wide screens place it on the right; narrower screens show the text above the cards without the types, which are in the filters, and phones fold it behind the About button -->
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+      <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
+        About the updates
+        <span class="icon-down-open" aria-hidden="true"></span>
+      </button>
+      <section class="sidebar-section about-content" id="aboutContent">
+        <p class="updates-about" id="updatesAbout"></p>
+        <p class="updates-about">We check and verify the source of every new update. The summaries are AI-generated. </p>
+        <p class="updates-about">When an update contradicts any information in a parliament profile, the profile is flagged for re-validation and the <a href="../report/">Feasibility Scores in the report</a> are re-calculated.</p>
+        <!-- The feed, and the accounts on which new updates are posted: icons without a label, named by title and aria-label -->
+        <p class="updates-about">
+          <a class="btn-link" href="../feeds/updates.xml" type="application/rss+xml"><span class="icon-rss" aria-hidden="true"></span>RSS feed of new updates</a>
+          <a class="btn-link" href="https://mstdn.social/@OpenParlTV" target="_blank" rel="me noopener" title="Open Parliament TV on Mastodon" aria-label="Open Parliament TV on Mastodon"><span class="icon-logo-mastodon" aria-hidden="true"></span></a>
+          <a class="btn-link" href="https://bsky.app/profile/openparliament.tv" target="_blank" rel="me noopener" title="Open Parliament TV on Bluesky" aria-label="Open Parliament TV on Bluesky"><span class="icon-bluesky" aria-hidden="true"></span></a>
+        </p>
+      </section>
+      <hr class="updates-types-rule">
+      <section class="sidebar-section updates-types">
+        <h3>Types</h3>
+        <div class="facet" id="facetTypes"></div>
+      </section>
+    </aside>
     <section class="updates-panel">
       <p class="updates-context" id="updatesContext" hidden></p>
       <!-- Phones: the number of updates found, which the folded filters hide -->
@@ -113,25 +136,6 @@
       <div class="updates-list" id="updatesList"></div>
       <div id="listSentinel" hidden></div>
     </section>
-
-    <!-- Wide screens: what the updates come from, the RSS feed (which the footer links on every screen), and the types with the number of updates each would show, filled in by updates.js. Choosing a type sets the filter -->
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
-      <section class="sidebar-section">
-        <p class="updates-about" id="updatesAbout"></p>
-        <p class="updates-about">We check and verify the source of every new update. The summaries are AI-generated. </p>
-        <!-- The feed, and the accounts on which new updates are posted: icons without a label, named by title and aria-label -->
-        <p class="updates-about">
-          <a class="btn-link" href="../feeds/updates.xml" type="application/rss+xml"><span class="icon-rss" aria-hidden="true"></span>RSS feed of new updates</a>
-          <a class="btn-link" href="https://mstdn.social/@OpenParlTV" target="_blank" rel="me noopener" title="Open Parliament TV on Mastodon" aria-label="Open Parliament TV on Mastodon"><span class="icon-logo-mastodon" aria-hidden="true"></span></a>
-          <a class="btn-link" href="https://bsky.app/profile/openparliament.tv" target="_blank" rel="me noopener" title="Open Parliament TV on Bluesky" aria-label="Open Parliament TV on Bluesky"><span class="icon-bluesky" aria-hidden="true"></span></a>
-        </p>
-      </section>
-      <hr>
-      <section class="sidebar-section">
-        <h3>Types</h3>
-        <div class="facet" id="facetTypes"></div>
-      </section>
-    </aside>
     </div>
   </main>
 

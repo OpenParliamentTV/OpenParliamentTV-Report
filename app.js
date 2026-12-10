@@ -882,11 +882,11 @@ function renderSidebarStats() {
     <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers by Stage 2 importance. The score measures how feasible it is to programmatically generate <a href="${STAGE2_FORMAT_URL}" target="_blank" rel="noopener">Stage 2 format</a> data for live/recent debates.</p>
 
     <table class="sidebar-table">
-      <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th><th>Criteria</th></tr></thead>
+      <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th></tr></thead>
       <tbody>
-        <tr><td><strong>Data</strong></td><td>12</td><td>Stage 2 readiness: can you produce the required + core-value fields?</td><td>Video available (A1), per-speech granularity (A2), programmatic access (A3), per-speech text (B2), speaker metadata (B3), text-video integration (C1), session metadata (C3)</td></tr>
-        <tr><td><strong>Engineering</strong></td><td>8</td><td>Adapter complexity: how much engineering to build it?</td><td>Format directness (A4), proceedings quality (B1), API completeness (C2), documentation (C4), incremental updates (D3)</td></tr>
-        <tr><td><strong>Operations</strong></td><td>3</td><td>Platform context: external factors affecting deployment</td><td>Existing tooling (D1), language simplicity (D2)</td></tr>
+        <tr><td><strong>Data</strong></td><td>12</td><td>Stage 2 readiness: can you produce the required + core-value fields?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Video available (A1), per-speech granularity (A2), programmatic access (A3), per-speech text (B2), speaker metadata (B3), text-video integration (C1), session metadata (C3)</details></td></tr>
+        <tr><td><strong>Engineering</strong></td><td>8</td><td>Adapter complexity: how much engineering to build it?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Format directness (A4), proceedings quality (B1), API completeness (C2), documentation (C4), incremental updates (D3)</details></td></tr>
+        <tr><td><strong>Operations</strong></td><td>3</td><td>Platform context: external factors affecting deployment<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Existing tooling (D1), language simplicity (D2)</details></td></tr>
       </tbody>
     </table>
 

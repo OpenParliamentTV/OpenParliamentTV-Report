@@ -385,6 +385,11 @@ body.darkmode .brand-logo {
   gap: 16px;
 }
 
+/* Report: a narrower sidebar than on Intro, so the map or table gets more room */
+#contentArea {
+  --sidebar-width: 486px;
+}
+
 /* Footer: the licence of the report, on every page */
 .app-footer {
   max-width: 1500px;
@@ -417,7 +422,9 @@ body.darkmode .brand-logo {
 }
 
 /* ===== Filter Bar ===== */
-.filter-toggle {
+/* Phones: the Filters button, and the About button of the Updates page, fold what follows them */
+.filter-toggle,
+.about-toggle {
   display: none;
   width: 100%;
   padding: 10px 14px;
@@ -431,14 +438,16 @@ body.darkmode .brand-logo {
   text-align: left;
 }
 
-.filter-toggle [class^="icon-"] {
+.filter-toggle [class^="icon-"],
+.about-toggle [class^="icon-"] {
   display: inline-block;
   margin-left: 4px;
   font-size: 12px;
   transition: transform 0.2s;
 }
 
-.filter-toggle.open [class^="icon-"] {
+.filter-toggle.open [class^="icon-"],
+.about-toggle.open [class^="icon-"] {
   transform: rotate(180deg);
 }
 
@@ -1131,7 +1140,8 @@ select:focus {
   margin: -8px 0 12px 0;
 }
 
-.sidebar h4 {
+/* Report sidebar only: the update cards of the Intro sidebar have h4 titles */
+#sidebarContent h4 {
   font-size: 12px;
   font-weight: 400;
   text-transform: uppercase;
@@ -1139,7 +1149,7 @@ select:focus {
   margin: 16px 0 8px 0;
 }
 
-.sidebar h4:first-of-type {
+#sidebarContent h4:first-of-type {
   margin-top: 0;
 }
 
@@ -1193,6 +1203,41 @@ select:focus {
 .sidebar-table td:nth-child(2) {
   text-align: center;
   white-space: nowrap;
+}
+
+/* Criteria of a tier, closed until clicked */
+.sidebar-criteria {
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.sidebar-criteria summary {
+  display: inline-block;
+  list-style: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.sidebar-criteria summary::-webkit-details-marker {
+  display: none;
+}
+
+.sidebar-criteria summary [class^="icon-"] {
+  display: inline-block;
+  margin-left: 2px;
+  font-size: 11px;
+  transition: transform 0.2s;
+}
+
+.sidebar-criteria[open] summary [class^="icon-"] {
+  transform: rotate(180deg);
+}
+
+.sidebar-criteria[open] summary {
+  margin-bottom: 2px;
 }
 
 /* Score legend */
@@ -1303,6 +1348,15 @@ select:focus {
   text-align: right;
   font-weight: 400;
   word-break: break-word;
+}
+
+/* Criteria: a long name wraps, its score (2/2) stays on one line */
+.criteria-category .detail-field .field-label {
+  white-space: normal;
+}
+
+.criteria-category .detail-field .field-value {
+  white-space: nowrap;
 }
 
 /* Values of a field in the text colour (the colours belong to the score); No and Unknown are muted */
@@ -1798,6 +1852,17 @@ select:focus {
   .menu-toggle-label {
     display: none;
   }
+
+  /* Code, Status and Score fit side by side: narrower cell padding and a shorter score bar */
+  .data-table th,
+  .data-table td {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+
+  .col-score .score-bar {
+    width: 36px;
+  }
 }
 
 @media (max-width: 767px) {
@@ -1837,8 +1902,13 @@ select:focus {
     white-space: normal;
   }
 
-  .col-rank, .col-country, .col-status, .col-tier {
+  /* Code (with the country below it), Status and Score; the status may take two lines */
+  .col-rank, .col-country, .col-tier {
     display: none;
+  }
+
+  .col-status {
+    white-space: normal;
   }
 
   .code-country {
@@ -1853,8 +1923,14 @@ select:focus {
     /* hide label text on mobile, keep icon */
   }
 
+  /* The map as high as the world needs at this width (app.js scales it to the width), and no room kept below it */
   #mapSvg {
-    height: 350px;
+    height: auto;
+    aspect-ratio: 8 / 5;
+  }
+
+  .main-content {
+    min-height: 0;
   }
 }
 
@@ -2042,12 +2118,17 @@ button.chip-remove {
   pointer-events: none;
 }
 
-/* Layout: the cards, and on wide screens the categories next to them */
+/* Layout: the cards, and on wide screens the sidebar next to them. The sidebar comes first in the page, so that it is read before the growing list, and is placed on the right */
 .updates-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 340px;
   gap: 16px;
   align-items: start;
+}
+
+.updates-panel {
+  grid-row: 1;
+  grid-column: 1;
 }
 
 .updates-context {
@@ -2109,8 +2190,10 @@ button.chip-remove {
   box-shadow: inset 3px 0 0 var(--primary-fg-color);
 }
 
-/* Sidebar: categories with the number of updates each would show */
+/* Sidebar: what the updates come from, and the categories with the number of updates each would show */
 .updates-sidebar {
+  grid-row: 1;
+  grid-column: 2;
   position: sticky;
   top: calc(var(--header-height) + 16px);
   max-height: calc(100vh - var(--header-height) - 32px);
@@ -2326,16 +2409,6 @@ a.update-code:hover {
   margin: 0 4px 0 0;
 }
 
-/* A title is a link without the underline, until the pointer is on it */
-.latest-updates .latest-title {
-  color: inherit;
-  text-decoration: none;
-}
-
-.latest-updates .latest-title:hover {
-  text-decoration: underline;
-}
-
 /* The profile's link to the updates of its parliament (sidebar and profile page) */
 a.profile-btn {
   text-decoration: none;
@@ -2351,41 +2424,40 @@ a.profile-btn {
   line-break: auto;
 }
 
-/* Latest updates on the Intro page */
+/* Latest updates on the Intro page: the cards of the Updates page (.updates-list) in the sidebar, smaller and by title only */
 .latest-updates {
   margin: 0 0 12px;
-  padding: 0;
-  list-style: none;
 }
 
-.latest-updates li {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border-color);
+.latest-updates .update {
+  padding: 7px 10px;
 }
 
-.latest-updates li:first-child {
-  padding-top: 0;
+.latest-updates .update-title {
+  margin: 0;
+  font-size: 14px;
 }
 
-.latest-updates .update-meta {
-  margin-bottom: 2px;
-  font-size: 12px;
-}
-
-.latest-updates .latest-title {
-  display: block;
-  font-size: 15px;
-  font-weight: 400;
-  line-height: 1.35;
-}
-
-/* Narrower than the sidebar needs: the types move to the filters as buttons; the text on what the updates come from is not shown */
+/* Narrower than the sidebar needs: the text on what the updates come from stands above the cards; the types move to the filters as buttons */
 @media (max-width: 1023px) {
   .updates-layout {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  .updates-panel,
   .updates-sidebar {
+    grid-row: auto;
+    grid-column: 1;
+  }
+
+  .updates-sidebar {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .updates-types-rule,
+  .updates-types {
     display: none;
   }
 }
@@ -2399,6 +2471,25 @@ a.profile-btn {
 @media (max-width: 767px) {
   .updates-search {
     flex-basis: 100%;
+  }
+
+  /* The text on what the updates come from folds behind the About button, like the filters */
+  .updates-sidebar {
+    padding: 0;
+  }
+
+  .about-toggle {
+    display: flex;
+    align-items: center;
+  }
+
+  .about-content {
+    display: none;
+    padding: 0 14px 12px;
+  }
+
+  .about-content.open {
+    display: block;
   }
 
   /* Each filter takes a line of its own; the parliament picker and the date fields share it with their labels */
