@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Verkhovna Rada of Ukraine |
-| **Native Name** | Верховна Рада України |
+| **Native Name** | Верховна Рада |
 | **Parliament Shortcode** | `UA` |
 | **Type** | National |
 | **Country** | Ukraine |

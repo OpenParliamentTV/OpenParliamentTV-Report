@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Belarus |
-| **Native Name** | Нацыянальны сход Рэспублікі Беларусь / Национальное собрание Республики Беларусь |
+| **Native Name** | Нацыянальны сход / Национальное собрание |
 | **Parliament Shortcode** | `BY` |
 | **Type** | National |
 | **Country** | Belarus |

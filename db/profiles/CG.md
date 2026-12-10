@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of the Republic of the Congo |
-| **Native Name** | Parlement de la République du Congo |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `CG` |
 | **Type** | National |
 | **Country** | Republic of the Congo |

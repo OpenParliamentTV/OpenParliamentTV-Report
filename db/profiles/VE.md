@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Venezuela |
-| **Native Name** | Asamblea Nacional de la República Bolivariana de Venezuela |
+| **Native Name** | Asamblea Nacional |
 | **Parliament Shortcode** | `VE` |
 | **Type** | National |
 | **Country** | Venezuela |

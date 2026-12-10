@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Poland |
-| **Native Name** | Parlament Rzeczypospolitej Polskiej |
+| **Native Name** | Parlament |
 | **Parliament Shortcode** | `PL` |
 | **Type** | National |
 | **Country** | Poland |

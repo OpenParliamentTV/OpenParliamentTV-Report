@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Legislative Assembly of El Salvador |
-| **Native Name** | Asamblea Legislativa de la República de El Salvador |
+| **Native Name** | Asamblea Legislativa |
 | **Parliament Shortcode** | `SV` |
 | **Type** | National |
 | **Country** | El Salvador |

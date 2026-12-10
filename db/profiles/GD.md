@@ -10,7 +10,7 @@
 | **Type** | National |
 | **Country** | Grenada |
 | **Chamber Type** | Horseshoe |
-| **Chambers** | Bicameral: Senate, House of Representatives |
+| **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 8/23 (Data:5/12, Engineering:1/8, Operations:2/3) |
@@ -155,13 +155,13 @@ Recording and Hansard are matched per sitting by chamber and date, which the vid
 
 ## Chambers
 
-### Senate
-
-Same as parliament-level assessment. The Senate recordings are on the same YouTube channel, and the Senate Hansards are in the same archive and format.
-
 ### House of Representatives
 
 Same as parliament-level assessment.
+
+### Senate
+
+Same as parliament-level assessment. The Senate recordings are on the same YouTube channel, and the Senate Hansards are in the same archive and format.
 
 ## Notes
 

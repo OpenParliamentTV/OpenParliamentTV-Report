@@ -1,10 +1,10 @@
-# Supreme Assembly of Tajikistan (TJ)
+# Supreme Council of Tajikistan (TJ)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Supreme Assembly of Tajikistan |
+| **Parliament** | Supreme Council of Tajikistan |
 | **Native Name** | Маҷлиси Олӣ |
 | **Parliament Shortcode** | `TJ` |
 | **Type** | National |

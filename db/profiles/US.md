@@ -8,7 +8,7 @@
 | **Native Name** | — |
 | **Parliament Shortcode** | `US` |
 | **Type** | National |
-| **Country** | United States of America |
+| **Country** | United States |
 | **Chamber Type** | Semicircle (both chambers) |
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |

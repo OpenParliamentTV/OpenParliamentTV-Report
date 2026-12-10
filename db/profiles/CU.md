@@ -1,10 +1,10 @@
-# National Assembly of People's Power of Cuba (CU)
+# National Assembly of the People's Power of Cuba (CU)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | National Assembly of People's Power of Cuba |
+| **Parliament** | National Assembly of the People's Power of Cuba |
 | **Native Name** | Asamblea Nacional del Poder Popular |
 | **Parliament Shortcode** | `CU` |
 | **Type** | National |

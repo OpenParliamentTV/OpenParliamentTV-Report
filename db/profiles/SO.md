@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Federal Parliament of Somalia |
-| **Native Name** | Baarlamaanka Federaalka Soomaaliya |
+| **Native Name** | Baarlamaanka Federaalka |
 | **Parliament Shortcode** | `SO` |
 | **Type** | National |
 | **Country** | Somalia |

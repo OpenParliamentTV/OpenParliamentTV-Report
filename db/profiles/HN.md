@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Congress of Honduras |
-| **Native Name** | Congreso Nacional de Honduras |
+| **Native Name** | Congreso Nacional |
 | **Parliament Shortcode** | `HN` |
 | **Type** | National |
 | **Country** | Honduras |

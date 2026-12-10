@@ -1,10 +1,10 @@
-# National Council of the Slovak Republic (SK)
+# National Council of Slovakia (SK)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | National Council of the Slovak Republic |
+| **Parliament** | National Council of Slovakia |
 | **Native Name** | Národná rada Slovenskej republiky |
 | **Parliament Shortcode** | `SK` |
 | **Type** | National |

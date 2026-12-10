@@ -1,16 +1,16 @@
-# National Assembly of the Federal Republic of Nigeria (NG)
+# National Assembly of Nigeria (NG)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | National Assembly of the Federal Republic of Nigeria |
+| **Parliament** | National Assembly of Nigeria |
 | **Native Name** | — |
 | **Parliament Shortcode** | `NG` |
 | **Type** | National |
 | **Country** | Nigeria |
 | **Chamber Type** | Semicircle (both chambers) |
-| **Chambers** | Bicameral: Senate, House of Representatives |
+| **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
@@ -180,13 +180,13 @@ There is no text to join. A recording is assigned to a sitting by the date in it
 
 ## Chambers
 
-### Senate
-
-NASS TV streams the Senate sittings on its National Assembly channel, which nass.gov.ng links; the recordings run from 2015-10 to present, and their titles name the date from 2016-06. The recordings have the same form as the House recordings, so the values and the score are the same. nass.gov.ng has no Senate Order Papers after 2020-03 and no Votes and Proceedings after 2021-12; PLAC publishes both for current sittings, and also the prepared texts of some lead debates on bills by the Senate Leader, which are not a record of the sittings.
-
 ### House of Representatives
 
 The parliament-level values and the score describe the House of Representatives. It is the only chamber with current Order Papers on nass.gov.ng.
+
+### Senate
+
+NASS TV streams the Senate sittings on its National Assembly channel, which nass.gov.ng links; the recordings run from 2015-10 to present, and their titles name the date from 2016-06. The recordings have the same form as the House recordings, so the values and the score are the same. nass.gov.ng has no Senate Order Papers after 2020-03 and no Votes and Proceedings after 2021-12; PLAC publishes both for current sittings, and also the prepared texts of some lead debates on bills by the Senate Leader, which are not a record of the sittings.
 
 ## Notes
 

@@ -1,10 +1,10 @@
-# Nitijela of the Republic of the Marshall Islands (MH)
+# Nitijela of the Marshall Islands (MH)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Nitijela of the Republic of the Marshall Islands |
+| **Parliament** | Nitijela of the Marshall Islands |
 | **Native Name** | Nitijela |
 | **Parliament Shortcode** | `MH` |
 | **Type** | National |

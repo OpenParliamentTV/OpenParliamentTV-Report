@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of the Czech Republic |
-| **Native Name** | Parlament České republiky |
+| **Native Name** | Parlament |
 | **Parliament Shortcode** | `CZ` |
 | **Type** | National |
 | **Country** | Czech Republic |

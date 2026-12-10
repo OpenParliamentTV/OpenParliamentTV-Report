@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Cameroon |
-| **Native Name** | Parlement du Cameroun |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `CM` |
 | **Type** | National |
 | **Country** | Cameroon |

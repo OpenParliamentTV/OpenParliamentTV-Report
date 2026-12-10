@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Montenegro |
-| **Native Name** | Skupština Crne Gore |
+| **Native Name** | Skupština |
 | **Parliament Shortcode** | `ME` |
 | **Type** | National |
 | **Country** | Montenegro |

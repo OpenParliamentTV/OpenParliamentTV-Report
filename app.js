@@ -495,8 +495,10 @@ function sortData(data) {
       va = STATUS_ORDER.indexOf(a.optv_status);
       vb = STATUS_ORDER.indexOf(b.optv_status);
     } else {
-      va = (a[col] || '').toString().toLowerCase();
-      vb = (b[col] || '').toString().toLowerCase();
+      // Text columns in alphabetical order, accented letters beside their base letters (Türkiye before Tuvalu)
+      const order = (a[col] || '').toString().localeCompare((b[col] || '').toString(), 'en', { sensitivity: 'base' });
+      if (order) return order * dir;
+      return a.shortcode < b.shortcode ? -1 : 1;
     }
 
     if (va < vb) return -1 * dir;
@@ -521,8 +523,8 @@ function renderTable() {
 
     return `<tr data-shortcode="${p.shortcode}" class="${selected}">
       <td class="col-rank">${i + 1}</td>
-      <td class="col-code"><span class="type-badge">${p.shortcode}</span><span class="code-country">${escapeHtml(p.country)}</span></td>
-      <td class="col-country">${p.country}</td>
+      <td class="col-code"><span class="type-badge">${escapeHtml(p.shortcode)}</span><span class="code-country">${escapeHtml(p.country)}</span></td>
+      <td class="col-country">${escapeHtml(p.country)}</td>
       <td class="col-status">${statusHtml(p)}</td>
       <td class="col-score">
         <div class="score-cell">
@@ -570,8 +572,24 @@ function truncate(str, len) {
 // ─── Section 6: Map View ───
 
 let mapSvg, mapG, mapProjection, mapPath, mapZoom;
-const MAP_SCALE_EXTENT = [1, 12];
-const MAP_ZOOM_STEP = 1.5;
+const MAP_ZOOM_STEP = 2;
+// The deepest zoom sets the two closest pins this many screen pixels apart (center to center), so that
+// every pin can be hovered and tapped on its own, e.g. the Bundestag and the Berlin Abgeordnetenhaus
+const MAP_PIN_GAP = 16;
+const MAP_ZOOM_LIMITS = [12, 1000]; // the deepest zoom is never below or above these
+
+// The deepest zoom for the current projection; it grows as the map narrows
+function mapMaxZoom() {
+  const pts = Object.values(PARLIAMENT_COORDS).map(([lat, lng]) => mapProjection([lng, lat]));
+  let minDist = Infinity;
+  for (let i = 0; i < pts.length; i++) {
+    for (let j = i + 1; j < pts.length; j++) {
+      const d = Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]);
+      if (d > 0 && d < minDist) minDist = d;
+    }
+  }
+  return Math.min(MAP_ZOOM_LIMITS[1], Math.max(MAP_ZOOM_LIMITS[0], MAP_PIN_GAP / minDist));
+}
 
 // ISO 3166-1 numeric ID → alpha-2 code (partial, for countries in our dataset)
 const NUMERIC_TO_ALPHA2 = {
@@ -632,7 +650,7 @@ function initMap() {
   mapPath = d3.geoPath().projection(mapProjection);
 
   mapZoom = d3.zoom()
-    .scaleExtent(MAP_SCALE_EXTENT)
+    .scaleExtent([1, mapMaxZoom()])
     .on('zoom', (event) => {
       mapG.attr('transform', event.transform);
       // Scale pins inversely to keep constant visual size
@@ -675,7 +693,7 @@ function initMap() {
     if (d) selectParliament(d);
   });
 
-  // Draw countries
+  // Draw countries; their borders keep the same thin width on screen at every zoom
   const countries = topojson.feature(state.worldTopo, state.worldTopo.objects.countries);
 
   mapG.append('g')
@@ -688,6 +706,7 @@ function initMap() {
     .attr('fill', 'var(--map-land)')
     .attr('stroke', 'var(--map-land-stroke)')
     .attr('stroke-width', 0.5)
+    .attr('vector-effect', 'non-scaling-stroke')
     .attr('class', 'country-path');
 
   // Pins group
@@ -699,8 +718,9 @@ function initMap() {
 // Disable the buttons that would do nothing at the current zoom
 function updateMapControls(t) {
   const atIdentity = Math.abs(t.k - 1) < 1e-3 && Math.abs(t.x) < 0.5 && Math.abs(t.y) < 0.5;
-  document.getElementById('mapZoomIn').disabled = t.k >= MAP_SCALE_EXTENT[1] - 1e-3;
-  document.getElementById('mapZoomOut').disabled = t.k <= MAP_SCALE_EXTENT[0] + 1e-3;
+  const [minK, maxK] = mapZoom.scaleExtent();
+  document.getElementById('mapZoomIn').disabled = t.k >= maxK * (1 - 1e-6);
+  document.getElementById('mapZoomOut').disabled = t.k <= minK + 1e-3;
   document.getElementById('mapZoomReset').disabled = atIdentity;
 }
 
@@ -816,7 +836,7 @@ function showTooltip(event, d, tooltip) {
 
   tooltip.innerHTML = `
     <div class="tt-name">${escapeHtml(d.parliament)}</div>
-    <div class="tt-meta">${d.shortcode} &middot; ${d.country} &middot; ${d.type}</div>
+    <div class="tt-meta">${escapeHtml(d.shortcode)} &middot; ${escapeHtml(d.country)} &middot; ${escapeHtml(d.type)}</div>
     <div class="tt-score">
       <div class="score-bar" style="width:50px"><div class="score-bar-fill" style="width:${(f.total / f.max * 100).toFixed(0)}%;background:${sc}"></div></div>
       <span>${f.total}/${f.max}</span>
@@ -860,6 +880,7 @@ function resizeMap() {
     .translate([width / 2, height / 2]);
 
   mapG.selectAll('.country-path').attr('d', mapPath);
+  mapZoom.scaleExtent([1, mapMaxZoom()]);
 
   // Reset zoom
   mapSvg.call(mapZoom.transform, d3.zoomIdentity);
@@ -977,14 +998,14 @@ function renderSidebarDetail(p) {
     <div class="detail-summary">
       <div class="detail-summary-col">
         <div class="detail-field"><span class="field-label">Status</span>${statusHtml(p)}</div>
-        <div class="detail-field"><span class="field-label">Code</span><span class="field-value"><span class="type-badge">${p.shortcode}</span></span></div>
-        <div class="detail-field"><span class="field-label">Country</span><span class="field-value">${p.country}</span></div>
-        <div class="detail-field"><span class="field-label">Type</span><span class="field-value"><span class="type-badge">${p.type}</span></span></div>
+        <div class="detail-field"><span class="field-label">Code</span><span class="field-value"><span class="type-badge">${escapeHtml(p.shortcode)}</span></span></div>
+        <div class="detail-field"><span class="field-label">Country</span><span class="field-value">${escapeHtml(p.country)}</span></div>
+        <div class="detail-field"><span class="field-label">Type</span><span class="field-value"><span class="type-badge">${escapeHtml(p.type)}</span></span></div>
       </div>
       <div class="detail-summary-sep"></div>
       <div class="detail-summary-col">
-        <div class="detail-field"><span class="field-label">Languages</span><span class="field-value">${(p.languages || []).join(', ') || '—'}</span></div>
-        <div class="detail-field"><span class="field-label">Chamber</span><span class="field-value">${p.chambers?.structure || '—'}${p.chambers?.names?.length ? ' (' + p.chambers.names.join(', ') + ')' : ''}</span></div>
+        <div class="detail-field"><span class="field-label">Languages</span><span class="field-value">${escapeHtml((p.languages || []).join(', ') || '—')}</span></div>
+        <div class="detail-field"><span class="field-label">Chambers</span><span class="field-value">${escapeHtml(chambersText(p))}</span></div>
         <div class="detail-field"><span class="field-label">Verified</span><span class="field-value">${verifiedTick(p)}${escapeHtml(p.verified || '—')}</span></div>
       </div>
     </div>
@@ -1074,6 +1095,13 @@ function addOptvLinks(md, p) {
     `- Implementation: [OpenParliamentTV-Tools/optv/parliaments/${p.shortcode}](${links.implementation})`,
     `- Data repository: [OpenParliamentTV-Data-${p.shortcode}](${links.data})`);
   return lines.join('\n');
+}
+
+// The Summary's Chambers value as the profile writes it: "Unicameral" or "Bicameral: {chamber}, {chamber}"
+function chambersText(p) {
+  const chambers = p.chambers;
+  if (!chambers?.structure) return '—';
+  return chambers.names?.length ? `${chambers.structure}: ${chambers.names.join(', ')}` : chambers.structure;
 }
 
 // Native name below the parliament's English name (Summary row Native Name); each " / " version
@@ -1309,9 +1337,6 @@ function renderProfileSummary(p) {
   const sc = scoreColor(f.total, f.max);
   const tiers = f.tiers || {};
 
-  const chamberStr = p.chambers?.structure || '—';
-  const chamberNames = p.chambers?.names?.length ? ' (' + p.chambers.names.join(', ') + ')' : '';
-
   return `<h2>Summary</h2>
     <div class="profile-summary-card">
       <div class="detail-summary">
@@ -1320,7 +1345,7 @@ function renderProfileSummary(p) {
           <div class="detail-field"><span class="field-label">Code</span><span class="field-value"><span class="type-badge">${escapeHtml(p.shortcode)}</span></span></div>
           <div class="detail-field"><span class="field-label">Country</span><span class="field-value">${escapeHtml(p.country)}</span></div>
           <div class="detail-field"><span class="field-label">Type</span><span class="field-value"><span class="type-badge">${escapeHtml(p.type)}</span></span></div>
-          <div class="detail-field"><span class="field-label">Chamber</span><span class="field-value">${escapeHtml(chamberStr)}${escapeHtml(chamberNames)}</span></div>
+          <div class="detail-field"><span class="field-label">Chambers</span><span class="field-value">${escapeHtml(chambersText(p))}</span></div>
         </div>
         <div class="detail-summary-sep"></div>
         <div class="detail-summary-col">

@@ -1,11 +1,11 @@
-# Saeima of the Republic of Latvia (LV)
+# Saeima of Latvia (LV)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Saeima of the Republic of Latvia |
-| **Native Name** | Latvijas Republikas Saeima |
+| **Parliament** | Saeima of Latvia |
+| **Native Name** | Saeima |
 | **Parliament Shortcode** | `LV` |
 | **Type** | National |
 | **Country** | Latvia |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Bulgarian National Assembly |
-| **Native Name** | Народно събрание на Република България |
+| **Native Name** | Народно събрание |
 | **Parliament Shortcode** | `BG` |
 | **Type** | National |
 | **Country** | Bulgaria |

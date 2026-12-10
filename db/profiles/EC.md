@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Ecuador |
-| **Native Name** | Asamblea Nacional del Ecuador |
+| **Native Name** | Asamblea Nacional |
 | **Parliament Shortcode** | `EC` |
 | **Type** | National |
 | **Country** | Ecuador |

@@ -10,7 +10,7 @@
 | **Type** | National |
 | **Country** | Mexico |
 | **Chamber Type** | Semicircle (both chambers) |
-| **Chambers** | Bicameral: Chamber of Deputies, Senate of the Republic |
+| **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 12/23 (Data:7/12, Engineering:2/8, Operations:3/3) |
@@ -178,7 +178,7 @@ For sittings after 2025-11-26, no proceedings text is reachable from outside Mex
 
 Same as parliament-level assessment; all values and the score describe the Chamber of Deputies.
 
-### Senate of the Republic
+### Senate
 
 The Senate's YouTube channel (Senado de México) posts the recordings of its plenary sittings ("Sesión de la Cámara de Senadores, del 21 de octubre de 2026") and clips of senators' speeches with the senator's surname and group in the title. The Canal del Congreso VOD platform holds the Senate's sitting recordings as MP4 from 2026-02. The Senate website, with its stenographic versions and Diario de los Debates, opens only from Mexico.
 

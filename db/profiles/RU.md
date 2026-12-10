@@ -1,16 +1,16 @@
-# Federal Assembly of the Russian Federation (RU)
+# Federal Assembly of Russia (RU)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Federal Assembly of the Russian Federation |
-| **Native Name** | Федеральное Собрание Российской Федерации |
+| **Parliament** | Federal Assembly of Russia |
+| **Native Name** | Федеральное Собрание |
 | **Parliament Shortcode** | `RU` |
 | **Type** | National |
-| **Country** | Russian Federation |
+| **Country** | Russia |
 | **Chamber Type** | Classroom |
-| **Chambers** | Bicameral: State Duma, Federation Council |
+| **Chambers** | Bicameral: State Duma, Council of the Federation |
 | **Languages** | Russian |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 10/23 (Data:5/12, Engineering:3/8, Operations:2/3) |
@@ -96,8 +96,8 @@
 | API documentation | `http://api.duma.gov.ru/pages/dokumentatsiya` | Docs |
 | API user agreement | `http://api.duma.gov.ru/pages/usloviya-predostavleniya-uslug` | Docs |
 | Terms of use of duma.gov.ru | `http://duma.gov.ru/about/info/` | Docs |
-| Federation Council sittings | `http://council.gov.ru/activity/meetings/` | Web |
-| Federation Council Rutube channel | `https://rutube.ru/channel/23489764/` | Web |
+| Council of the Federation sittings | `http://council.gov.ru/activity/meetings/` | Web |
+| Council of the Federation Rutube channel | `https://rutube.ru/channel/23489764/` | Web |
 | rulaw-net (.NET client for the API) | `https://github.com/prokhor-ozornin/rulaw-net` | Tool |
 | Russian State Duma Transcripts, 2000–2025 | `https://doi.org/10.7910/DVN/M4FUWK` | Corpus |
 | Russian state institutions full-text datasets | `https://doi.org/10.20375/0000-0013-BE18-B` | Corpus |
@@ -160,8 +160,8 @@ Video and stenogram are joined by the sitting date, which both the MP4 path and 
 
 ## Copyright / Terms of Use
 
-- **Video Recordings:** http://duma.gov.ru/about/info/ allows reproduction of all site materials without restriction, on the condition of a link to the source. Federation Council: CC BY 4.0, stated in the footer of http://council.gov.ru/.
-- **Proceedings Text:** The duma.gov.ru terms above; transcript.duma.gov.ru has no terms of its own. The API is provided "as is" under its user agreement (http://api.duma.gov.ru/pages/usloviya-predostavleniya-uslug). Federation Council: CC BY 4.0.
+- **Video Recordings:** http://duma.gov.ru/about/info/ allows reproduction of all site materials without restriction, on the condition of a link to the source. Council of the Federation: CC BY 4.0, stated in the footer of http://council.gov.ru/.
+- **Proceedings Text:** The duma.gov.ru terms above; transcript.duma.gov.ru has no terms of its own. The API is provided "as is" under its user agreement (http://api.duma.gov.ru/pages/usloviya-predostavleniya-uslug). Council of the Federation: CC BY 4.0.
 
 ## Chambers
 
@@ -169,7 +169,7 @@ Video and stenogram are joined by the sitting date, which both the MP4 path and 
 
 The parliament-level assessment describes the State Duma.
 
-### Federation Council
+### Council of the Federation
 
 For each sitting, council.gov.ru publishes the agenda, vote results and the full stenogram as HTML and PDF; the stenogram names speakers by initials and surname, without IDs or party, and gives clock times only for votes. Full recordings of the sittings are on the Council's Rutube channel (HLS, downloadable with yt-dlp), and the site's video section has clips of selected speeches. The site's menu has no API or open data section.
 

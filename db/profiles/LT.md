@@ -1,11 +1,11 @@
-# Seimas of the Republic of Lithuania (LT)
+# Seimas of Lithuania (LT)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Seimas of the Republic of Lithuania |
-| **Native Name** | Lietuvos Respublikos Seimas |
+| **Parliament** | Seimas of Lithuania |
+| **Native Name** | Seimas |
 | **Parliament Shortcode** | `LT` |
 | **Type** | National |
 | **Country** | Lithuania |

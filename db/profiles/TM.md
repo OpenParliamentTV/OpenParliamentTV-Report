@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Mejlis of Turkmenistan |
-| **Native Name** | Türkmenistanyň Mejlisi |
+| **Native Name** | Mejlis |
 | **Parliament Shortcode** | `TM` |
 | **Type** | National |
 | **Country** | Turkmenistan |

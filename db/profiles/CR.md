@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Legislative Assembly of Costa Rica |
-| **Native Name** | Asamblea Legislativa de la República de Costa Rica |
+| **Native Name** | Asamblea Legislativa |
 | **Parliament Shortcode** | `CR` |
 | **Type** | National |
 | **Country** | Costa Rica |

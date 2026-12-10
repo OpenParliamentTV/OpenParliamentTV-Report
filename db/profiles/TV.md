@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Tuvalu |
-| **Native Name** | Palamene o Tuvalu |
+| **Native Name** | Palamene |
 | **Parliament Shortcode** | `TV` |
 | **Type** | National |
 | **Country** | Tuvalu |

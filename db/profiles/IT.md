@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Italian Parliament |
-| **Native Name** | Parlamento italiano |
+| **Native Name** | Parlamento |
 | **Parliament Shortcode** | `IT` |
 | **Type** | National |
 | **Country** | Italy |

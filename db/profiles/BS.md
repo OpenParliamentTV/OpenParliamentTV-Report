@@ -8,7 +8,7 @@
 | **Native Name** | — |
 | **Parliament Shortcode** | `BS` |
 | **Type** | National |
-| **Country** | The Bahamas |
+| **Country** | Bahamas |
 | **Chamber Type** | Opposing benches |
 | **Chambers** | Bicameral: House of Assembly, Senate |
 | **Languages** | English |

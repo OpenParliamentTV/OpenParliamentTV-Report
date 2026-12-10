@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Nicaragua |
-| **Native Name** | Asamblea Nacional de Nicaragua |
+| **Native Name** | Asamblea Nacional |
 | **Parliament Shortcode** | `NI` |
 | **Type** | National |
 | **Country** | Nicaragua |

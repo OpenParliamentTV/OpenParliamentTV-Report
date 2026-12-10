@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Malaysia |
-| **Native Name** | Parlimen Malaysia |
+| **Native Name** | Parlimen |
 | **Parliament Shortcode** | `MY` |
 | **Type** | National |
 | **Country** | Malaysia |

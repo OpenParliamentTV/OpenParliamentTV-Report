@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of the Democratic Republic of the Congo |
-| **Native Name** | Parlement de la République démocratique du Congo |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `CD` |
 | **Type** | National |
 | **Country** | Democratic Republic of the Congo |

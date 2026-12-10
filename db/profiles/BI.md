@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Burundi |
-| **Native Name** | Parlement du Burundi |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `BI` |
 | **Type** | National |
 | **Country** | Burundi |

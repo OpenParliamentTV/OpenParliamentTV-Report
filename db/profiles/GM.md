@@ -8,7 +8,7 @@
 | **Native Name** | — |
 | **Parliament Shortcode** | `GM` |
 | **Type** | National |
-| **Country** | The Gambia |
+| **Country** | Gambia |
 | **Chamber Type** | Horseshoe |
 | **Chambers** | Unicameral |
 | **Languages** | English |

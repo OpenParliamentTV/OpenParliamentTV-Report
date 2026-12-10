@@ -1,14 +1,14 @@
-# Parliament of the Republic of Moldova (MD)
+# Parliament of Moldova (MD)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Parliament of the Republic of Moldova |
-| **Native Name** | Parlamentul Republicii Moldova |
+| **Parliament** | Parliament of Moldova |
+| **Native Name** | Parlamentul |
 | **Parliament Shortcode** | `MD` |
 | **Type** | National |
-| **Country** | Republic of Moldova |
+| **Country** | Moldova |
 | **Chamber Type** | Classroom |
 | **Chambers** | Unicameral |
 | **Languages** | Romanian, Russian |

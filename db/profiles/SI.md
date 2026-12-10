@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Slovenia |
-| **Native Name** | Državni zbor Republike Slovenije |
+| **Native Name** | Državni zbor |
 | **Parliament Shortcode** | `SI` |
 | **Type** | National |
 | **Country** | Slovenia |

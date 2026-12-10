@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Sri Lanka |
-| **Native Name** | ශ්‍රී ලංකා පාර්ලිමේන්තුව / இலங்கை பாராளுமன்றம் |
+| **Native Name** | පාර්ලිමේන්තුව / பாராளுமன்றம் |
 | **Parliament Shortcode** | `LK` |
 | **Type** | National |
 | **Country** | Sri Lanka |

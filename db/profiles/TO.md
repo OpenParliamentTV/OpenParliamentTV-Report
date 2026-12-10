@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Legislative Assembly of Tonga |
-| **Native Name** | Fale Alea ʻo Tonga |
+| **Native Name** | Fale Alea |
 | **Parliament Shortcode** | `TO` |
 | **Type** | National |
 | **Country** | Tonga |

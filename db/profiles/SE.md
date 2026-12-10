@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Swedish Riksdag |
-| **Native Name** | Sveriges riksdag |
+| **Native Name** | Riksdagen |
 | **Parliament Shortcode** | `SE` |
 | **Type** | National |
 | **Country** | Sweden |

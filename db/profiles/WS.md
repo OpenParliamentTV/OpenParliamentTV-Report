@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Legislative Assembly of Samoa |
-| **Native Name** | Fono Aoao Faitulafono a Samoa |
+| **Native Name** | Fono Aoao Faitulafono |
 | **Parliament Shortcode** | `WS` |
 | **Type** | National |
 | **Country** | Samoa |

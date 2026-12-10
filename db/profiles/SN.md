@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Senegal |
-| **Native Name** | Assemblée nationale du Sénégal |
+| **Native Name** | Assemblée nationale |
 | **Parliament Shortcode** | `SN` |
 | **Type** | National |
 | **Country** | Senegal |

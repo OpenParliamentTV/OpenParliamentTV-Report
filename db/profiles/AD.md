@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | General Council of Andorra |
-| **Native Name** | Consell General d'Andorra |
+| **Native Name** | Consell General |
 | **Parliament Shortcode** | `AD` |
 | **Type** | National |
 | **Country** | Andorra |

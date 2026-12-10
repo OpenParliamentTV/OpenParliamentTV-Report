@@ -1,11 +1,11 @@
-# Oliy Majlis of the Republic of Uzbekistan (UZ)
+# Oliy Majlis of Uzbekistan (UZ)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Oliy Majlis of the Republic of Uzbekistan |
-| **Native Name** | Oʻzbekiston Respublikasi Oliy Majlisi |
+| **Parliament** | Oliy Majlis of Uzbekistan |
+| **Native Name** | Oliy Majlis |
 | **Parliament Shortcode** | `UZ` |
 | **Type** | National |
 | **Country** | Uzbekistan |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Congress of the Republic of Peru |
-| **Native Name** | Congreso de la República del Perú |
+| **Native Name** | Congreso de la República |
 | **Parliament Shortcode** | `PE` |
 | **Type** | National |
 | **Country** | Peru |

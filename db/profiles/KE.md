@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Kenya |
-| **Native Name** | Bunge la Kenya |
+| **Native Name** | Bunge |
 | **Parliament Shortcode** | `KE` |
 | **Type** | National |
 | **Country** | Kenya |

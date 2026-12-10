@@ -1,14 +1,14 @@
-# Supreme People's Assembly of the Democratic People's Republic of Korea (KP)
+# Supreme People's Assembly of North Korea (KP)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Supreme People's Assembly of the Democratic People's Republic of Korea |
+| **Parliament** | Supreme People's Assembly of North Korea |
 | **Native Name** | 최고인민회의 |
 | **Parliament Shortcode** | `KP` |
 | **Type** | National |
-| **Country** | Democratic People's Republic of Korea |
+| **Country** | North Korea |
 | **Chamber Type** | Classroom |
 | **Chambers** | Unicameral |
 | **Languages** | Korean |

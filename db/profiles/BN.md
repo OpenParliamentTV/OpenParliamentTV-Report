@@ -1,14 +1,14 @@
-# Legislative Council of Brunei Darussalam (BN)
+# Legislative Council of Brunei (BN)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Legislative Council of Brunei Darussalam |
+| **Parliament** | Legislative Council of Brunei |
 | **Native Name** | Majlis Mesyuarat Negara |
 | **Parliament Shortcode** | `BN` |
 | **Type** | National |
-| **Country** | Brunei Darussalam |
+| **Country** | Brunei |
 | **Chamber Type** | Horseshoe |
 | **Chambers** | Unicameral |
 | **Languages** | Malay |

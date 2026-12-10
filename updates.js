@@ -65,7 +65,7 @@
     if (!entry.search) {
       const names = entry.codes.map(code => {
         const p = state.parliaments[code];
-        return p ? `${code} ${p.name} ${p.country}` : code;
+        return p ? `${code} ${p.parliament} ${p.native_name || ''} ${p.country}` : code;
       });
       entry.search = fold([entry.title, entry.text, entry.type, entry.date, ...names, ...entry.sources.map(s => s.label)].join(' '));
     }
@@ -130,7 +130,7 @@
   function parliamentLabel(code) {
     if (code === GLOBAL) return 'Global (no single parliament)';
     const p = state.parliaments[code];
-    return p ? `${p.name} (${code})` : code;
+    return p ? `${p.parliament} (${code})` : code;
   }
 
   // Add the next entries to the list, with a heading where a new month (or a year without months) starts
@@ -185,7 +185,7 @@
     const p = state.parliaments[f.code];
     context.hidden = !p;
     if (p) {
-      context.innerHTML = `<span>Updates concerning <strong>${escapeHtml(p.name)}</strong> (${escapeHtml(p.country)}).</span>`
+      context.innerHTML = `<span>Updates concerning <strong>${escapeHtml(p.label)}</strong>.</span>`
         + `<a class="btn-link" href="${root}report/#${encodeURIComponent(f.code)}"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
     }
   }
@@ -256,7 +256,7 @@
     if (!code) return '';
     if (code === GLOBAL) return 'Global (no single parliament)';
     const p = state.parliaments[code];
-    return p ? `${p.country} · ${p.name} (${code})` : code;
+    return p ? `${p.country} · ${p.parliament} (${code})` : code;
   }
 
   function renderPicker() {
@@ -360,7 +360,7 @@
       { value: GLOBAL, label: pickerLabel(GLOBAL), search: fold('global no single parliament') },
       ...codes.map(code => {
         const p = state.parliaments[code];
-        return { value: code, label: pickerLabel(code), search: fold(`${p.country} ${p.name} ${code}`) };
+        return { value: code, label: pickerLabel(code), search: fold(`${p.country} ${p.parliament} ${p.native_name || ''} ${code}`) };
       }),
     ];
 

@@ -1,11 +1,11 @@
-# National Assembly of the Republic of Serbia (RS)
+# National Assembly of Serbia (RS)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | National Assembly of the Republic of Serbia |
-| **Native Name** | Narodna skupština Republike Srbije |
+| **Parliament** | National Assembly of Serbia |
+| **Native Name** | Narodna skupština |
 | **Parliament Shortcode** | `RS` |
 | **Type** | National |
 | **Country** | Serbia |

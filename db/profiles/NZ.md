@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | New Zealand Parliament |
-| **Native Name** | Pāremata Aotearoa |
+| **Native Name** | Pāremata |
 | **Parliament Shortcode** | `NZ` |
 | **Type** | National |
 | **Country** | New Zealand |

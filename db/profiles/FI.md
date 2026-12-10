@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Finland |
-| **Native Name** | Eduskunta |
+| **Native Name** | Eduskunta / Riksdagen |
 | **Parliament Shortcode** | `FI` |
 | **Type** | National |
 | **Country** | Finland |

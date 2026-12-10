@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Albania |
-| **Native Name** | Kuvendi i Shqipërisë |
+| **Native Name** | Kuvendi |
 | **Parliament Shortcode** | `AL` |
 | **Type** | National |
 | **Country** | Albania |

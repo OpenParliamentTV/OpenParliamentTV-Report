@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Austrian Parliament |
-| **Native Name** | Österreichisches Parlament |
+| **Native Name** | Parlament |
 | **Parliament Shortcode** | `AT` |
 | **Type** | National |
 | **Country** | Austria |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Congress of the Republic of Guatemala |
-| **Native Name** | Congreso de la República de Guatemala |
+| **Native Name** | Congreso de la República |
 | **Parliament Shortcode** | `GT` |
 | **Type** | National |
 | **Country** | Guatemala |

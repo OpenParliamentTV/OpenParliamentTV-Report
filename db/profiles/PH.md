@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Congress of the Philippines |
-| **Native Name** | Kongreso ng Pilipinas |
+| **Native Name** | Kongreso |
 | **Parliament Shortcode** | `PH` |
 | **Type** | National |
 | **Country** | Philippines |

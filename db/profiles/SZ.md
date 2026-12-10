@@ -1,10 +1,10 @@
-# Parliament of the Kingdom of Eswatini (SZ)
+# Parliament of Eswatini (SZ)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Parliament of the Kingdom of Eswatini |
+| **Parliament** | Parliament of Eswatini |
 | **Native Name** | Libandla |
 | **Parliament Shortcode** | `SZ` |
 | **Type** | National |

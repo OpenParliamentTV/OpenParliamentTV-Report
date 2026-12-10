@@ -10,9 +10,9 @@ The site reads its data from the folder [`db/`](db/). The files are plain JSON a
 
 | File | Content |
 |------|---------|
-| `db/parliaments.json` | One record per parliament: names, type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, and the number of its updates |
+| `db/parliaments.json` | One record per parliament: code (`shortcode`), English name (`parliament`), name in its own languages (`native_name`), type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, and the number of its updates |
 | `db/profiles/{CODE}.md` | The profile of a parliament as Markdown: video and proceedings sources, example speech, resource URLs, existing corpora, integration assessment, terms of use |
-| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources; and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
+| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources; for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |
 | `db/stats-history.json` | One dated snapshot of the overall counts for each update that changed them |
 

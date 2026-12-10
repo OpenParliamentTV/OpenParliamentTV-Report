@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Algeria |
-| **Native Name** | البرلمان الجزائري / Parlement algérien |
+| **Native Name** | البرلمان / Parlement |
 | **Parliament Shortcode** | `DZ` |
 | **Type** | National |
 | **Country** | Algeria |

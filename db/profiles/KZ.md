@@ -1,11 +1,11 @@
-# Kuryltai of the Republic of Kazakhstan (KZ)
+# Kurultai of Kazakhstan (KZ)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Kuryltai of the Republic of Kazakhstan |
-| **Native Name** | Қазақстан Республикасының Құрылтайы |
+| **Parliament** | Kurultai of Kazakhstan |
+| **Native Name** | Құрылтай |
 | **Parliament Shortcode** | `KZ` |
 | **Type** | National |
 | **Country** | Kazakhstan |
@@ -19,7 +19,7 @@
 
 | Type | Link | Link Level | Notes |
 |------|------|------------|-------|
-| Video | https://www.youtube.com/watch?v=DDI6W1S2yrk | Speech | Ainagul Baltasheva, deputy request to the Minister of Education on the workload and pay of teacher assistants, 2026-10-21. Clip on the Kuryltai's YouTube channel; only selected deputy requests get a clip (see Video Sources). |
+| Video | https://www.youtube.com/watch?v=DDI6W1S2yrk | Speech | Ainagul Baltasheva, deputy request to the Minister of Education on the workload and pay of teacher assistants, 2026-10-21. Clip on the Kurultai's YouTube channel; only selected deputy requests get a clip (see Video Sources). |
 | Text | https://quryltai.kz/media/transcript/documents/None/2026-10-27/21-10-2026_%D0%97%D0%B0%D1%81%D0%B5%D0%B4.%D0%9A%D1%83%D1%80%D1%83%D0%BB%D1%82%D0%B0%D1%8F.pdf | Session | Ainagul Baltasheva, 2026-10-21, stenogram PDF pages 24–25. |
 
 ## Data Availability Overview
@@ -50,14 +50,14 @@
 
 ## Video Sources
 
-### Kuryltai Live and YouTube channel
+### Kurultai Live and YouTube channel
 
 - **URL:** https://quryltai.kz/ru/quryltai-live
 - **Coverage:** 2026-08-28 (first sitting) to present
 - **Granularity:** Per-session
 - **Format:** YouTube
 - **Access:** Direct download via yt-dlp
-- **Notes:** The Kuryltai Live page lists the recording of each plenary sitting and embeds it from the YouTube channel QURYLTAI, the former Mazhilis channel. The website's JSON (`https://quryltai.kz/api/majilis-live/live-videos/`) gives each sitting's record ID, title with the date and YouTube URL. During a sitting the page plays an HLS stream from live.nitec.kz with the floor audio and Kazakh and Russian interpretation tracks; the stream is not archived. The channel also publishes clips of some deputy requests (about three minutes each) and press briefings, but no clips of the debates on bills. robots.txt disallows `/api/`.
+- **Notes:** The Kurultai Live page lists the recording of each plenary sitting and embeds it from the YouTube channel QURYLTAI, the former Mazhilis channel. The website's JSON (`https://quryltai.kz/api/majilis-live/live-videos/`) gives each sitting's record ID, title with the date and YouTube URL. During a sitting the page plays an HLS stream from live.nitec.kz with the floor audio and Kazakh and Russian interpretation tracks; the stream is not archived. The channel also publishes clips of some deputy requests (about three minutes each) and press briefings, but no clips of the debates on bills. robots.txt disallows `/api/`.
 
 ### Former Mazhilis and Senate (archive)
 
@@ -66,11 +66,11 @@
 - **Granularity:** Per-session
 - **Format:** YouTube
 - **Access:** Direct download via yt-dlp
-- **Notes:** The archive websites of the two former chambers (see Notes) stay online. The Mazhilis archive lists its sitting recordings in the same JSON as the Kuryltai site (`https://mazhilis.parlam.kz/api/majilis-live/live-videos/`), together with joint sittings of both chambers, committee sittings and other events; the title names the type. The recordings are unlisted on the QURYLTAI channel but still play. The Senate's recordings are on its own YouTube channel.
+- **Notes:** The archive websites of the two former chambers (see Notes) stay online. The Mazhilis archive lists its sitting recordings in the same JSON as the Kurultai site (`https://mazhilis.parlam.kz/api/majilis-live/live-videos/`), together with joint sittings of both chambers, committee sittings and other events; the title names the type. The recordings are unlisted on the QURYLTAI channel but still play. The Senate's recordings are on its own YouTube channel.
 
 ## Proceedings Sources
 
-### Kuryltai stenograms (стенограммы)
+### Kurultai stenograms (стенограммы)
 
 - **URL:** https://quryltai.kz/ru/activity/transcripts
 - **Coverage:** 2026-09-10 to present (no stenogram of the opening sitting of 2026-08-28)
@@ -90,15 +90,15 @@
 - **Access:** Direct download
 - **Per-speech segmentation:** Extractable: speaker surname and initials in capitals
 - **Speaker metadata:** Surname and initials
-- **Notes:** The Mazhilis archive lists its stenograms, including those of joint sittings of both chambers, in the same JSON as the Kuryltai site (`https://mazhilis.parlam.kz/api/main/transcripts/`). The Senate archive (https://senate.parlam.kz/ru-RU/transcripts) has an HTML list of PDFs.
+- **Notes:** The Mazhilis archive lists its stenograms, including those of joint sittings of both chambers, in the same JSON as the Kurultai site (`https://mazhilis.parlam.kz/api/main/transcripts/`). The Senate archive (https://senate.parlam.kz/ru-RU/transcripts) has an HTML list of PDFs.
 
 ## Resource URLs
 
 | Resource | URL | Type |
 |----------|-----|------|
-| Kuryltai website | `https://quryltai.kz/en/home` | Web |
-| Kuryltai stenograms | `https://quryltai.kz/ru/activity/transcripts` | Web |
-| Kuryltai Live (sitting recordings) | `https://quryltai.kz/ru/quryltai-live` | Web |
+| Kurultai website | `https://quryltai.kz/en/home` | Web |
+| Kurultai stenograms | `https://quryltai.kz/ru/activity/transcripts` | Web |
+| Kurultai Live (sitting recordings) | `https://quryltai.kz/ru/quryltai-live` | Web |
 | Sitting recordings JSON (undocumented) | `https://quryltai.kz/api/majilis-live/live-videos/` | API |
 | Stenograms JSON (undocumented) | `https://quryltai.kz/api/main/transcripts/` | API |
 | Deputies JSON (undocumented) | `https://quryltai.kz/api/core/deputies/` | API |
@@ -179,4 +179,4 @@ Recording and stenogram are joined by the sitting date, which both lists give. W
 
 ## Notes
 
-- Under the constitution in force since 2026-07-01 (adopted by referendum on 2026-03-15), the unicameral Kuryltai replaced the bicameral Parliament of the Mazhilis and the Senate. The Kuryltai's first sitting was on 2026-08-28. The websites of the former chambers have been archives since 2026-07, with a notice pointing to quryltai.kz. quryltai.kz runs on the same platform as the former Mazhilis website, so the two have the same JSON endpoints.
+- Under the constitution in force since 2026-07-01 (adopted by referendum on 2026-03-15), the unicameral Kurultai replaced the bicameral Parliament of the Mazhilis and the Senate. The Kurultai's first sitting was on 2026-08-28. The websites of the former chambers have been archives since 2026-07, with a notice pointing to quryltai.kz. quryltai.kz runs on the same platform as the former Mazhilis website, so the two have the same JSON endpoints.

@@ -1,10 +1,10 @@
-# Parliament of the Republic of Fiji (FJ)
+# Parliament of Fiji (FJ)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Parliament of the Republic of Fiji |
+| **Parliament** | Parliament of Fiji |
 | **Native Name** | — |
 | **Parliament Shortcode** | `FJ` |
 | **Type** | National |

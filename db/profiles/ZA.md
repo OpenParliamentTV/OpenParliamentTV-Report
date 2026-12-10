@@ -1,10 +1,10 @@
-# Parliament of the Republic of South Africa (ZA)
+# Parliament of South Africa (ZA)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Parliament of the Republic of South Africa |
+| **Parliament** | Parliament of South Africa |
 | **Native Name** | — |
 | **Parliament Shortcode** | `ZA` |
 | **Type** | National |

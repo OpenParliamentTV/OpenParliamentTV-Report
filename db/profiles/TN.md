@@ -5,12 +5,12 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Tunisia |
-| **Native Name** | البرلمان التونسي |
+| **Native Name** | البرلمان |
 | **Parliament Shortcode** | `TN` |
 | **Type** | National |
 | **Country** | Tunisia |
 | **Chamber Type** | Semicircle |
-| **Chambers** | Bicameral: Assembly of the Representatives of the People, National Council of Regions and Districts |
+| **Chambers** | Bicameral: Assembly of People's Representatives, National Council of Regions and Districts |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 13/23 (Data:8/12, Engineering:3/8, Operations:2/3) |
@@ -186,7 +186,7 @@ The intervention record holds a deputy's speech text and its start in the record
 
 ## Chambers
 
-### Assembly of the Representatives of the People
+### Assembly of People's Representatives
 
 The parliament-level assessment describes this chamber.
 

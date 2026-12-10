@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Landtag of Liechtenstein |
-| **Native Name** | Landtag des Fürstentums Liechtenstein |
+| **Native Name** | Landtag |
 | **Parliament Shortcode** | `LI` |
 | **Type** | National |
 | **Country** | Liechtenstein |

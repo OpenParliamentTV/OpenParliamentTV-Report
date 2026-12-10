@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Yemen |
-| **Native Name** | البرلمان اليمني |
+| **Native Name** | البرلمان |
 | **Parliament Shortcode** | `YE` |
 | **Type** | National |
 | **Country** | Yemen |

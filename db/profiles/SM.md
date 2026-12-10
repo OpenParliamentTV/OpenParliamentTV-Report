@@ -1,10 +1,10 @@
-# Grand and General Council (SM)
+# Great and General Council (SM)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Grand and General Council |
+| **Parliament** | Great and General Council |
 | **Native Name** | Consiglio Grande e Generale |
 | **Parliament Shortcode** | `SM` |
 | **Type** | National |

@@ -49,12 +49,12 @@
 <description>&lt;p&gt;2026-11-18 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Morfagen published on Hugging Face the plenary journals (tutanak dergisi) of the Grand National Assembly from 1937 to 2024, and of the Senate of the Republic and the other legislative bodies of 1960 to 1983, converted from the PDFs of tbmm.gov.tr to Markdown (CC BY-NC 4.0) for language model training: 34,427 records from 9,628 PDFs, one per document. The PDFs are a separate dataset.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/morfagen/Morfagen_TBMM_Tutanak"&gt;Morfagen dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>United States Congress, United States of America: Congress.gov Public Forum 2026</title>
+<title>United States Congress: Congress.gov Public Forum 2026</title>
 <link>https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>Event</category>
-<description>&lt;p&gt;2026-09-24 · Event · United States Congress, United States of America&lt;/p&gt;&lt;p&gt;The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate's Capitol Bells floor signals to a Library API or database.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/"&gt;Library of Congress blog announcement&lt;/a&gt;, &lt;a href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/"&gt;Congressional Data Coalition report&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-24 · Event · United States Congress&lt;/p&gt;&lt;p&gt;The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate's Capitol Bells floor signals to a Library API or database.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/"&gt;Library of Congress blog announcement&lt;/a&gt;, &lt;a href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/"&gt;Congressional Data Coalition report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Congress of Brazil: Chamber's hacker lab LabHacker closes</title>
@@ -65,20 +65,20 @@
 <description>&lt;p&gt;2026-09-24 · Discontinued · National Congress of Brazil&lt;/p&gt;&lt;p&gt;The Chamber of Deputies' LabHacker, its unit since 2013 for collaborative projects of civic hackers, staff and members on legislative data transparency and public participation, took leave on its Facebook page as "the first innovation laboratory in a legislature in the world (2013-2026)".&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.facebook.com/LabHackerCD/"&gt;LabHacker Facebook post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>German Bundestag, Germany: GerParlDia-MM corpus of long-serving members' speeches</title>
+<title>German Bundestag: GerParlDia-MM corpus of long-serving members' speeches</title>
 <link>https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</guid>
 <pubDate>Mon, 16 Nov 2026 16:13:33 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-05 · New · German Bundestag, Germany&lt;/p&gt;&lt;p&gt;A paper at LREC 2026 presents GerParlDia-MM: 2,136 Bundestag speeches from 1949 to 2025 by 75 long-serving members, with the transcripts aligned to their audio or video recordings from the Mediathek and the Parliamentary Archives. The project website publishes each speech's transcript with its Mediathek video ID or archive signature and the link to the plenary protocol; the recordings are not redistributed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.lrec-1.498/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://mobile-dialog-systeme.github.io/GerParlDia-MM/"&gt;project website&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at LREC 2026 presents GerParlDia-MM: 2,136 Bundestag speeches from 1949 to 2025 by 75 long-serving members, with the transcripts aligned to their audio or video recordings from the Mediathek and the Parliamentary Archives. The project website publishes each speech's transcript with its Mediathek video ID or archive signature and the link to the plenary protocol; the recordings are not redistributed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.lrec-1.498/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://mobile-dialog-systeme.github.io/GerParlDia-MM/"&gt;project website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>UK Parliament, United Kingdom: Committee transcription services framework put out to tender</title>
+<title>UK Parliament: Committee transcription services framework put out to tender</title>
 <link>https://research.openparliament.tv/updates/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</guid>
 <pubDate>Mon, 16 Nov 2026 16:02:17 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-09-18 · Planned · UK Parliament, United Kingdom&lt;/p&gt;&lt;p&gt;The Corporate Officers of both Houses tendered a framework of up to four suppliers that transcribe Select Committee, Joint Committee and Private Bill Committee sittings for publication, as extra capacity for Parliament's own transcription teams, from 2027-04-19 to 2030-04-18. The notice names the risk that speech recognition does not reach the required accuracy without manual quality checks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.find-tender.service.gov.uk/Notice/088683-2026"&gt;Find a Tender tender notice&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-18 · Planned · UK Parliament&lt;/p&gt;&lt;p&gt;The Corporate Officers of both Houses tendered a framework of up to four suppliers that transcribe Select Committee, Joint Committee and Private Bill Committee sittings for publication, as extra capacity for Parliament's own transcription teams, from 2027-04-19 to 2030-04-18. The notice names the risk that speech recognition does not reach the required accuracy without manual quality checks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.find-tender.service.gov.uk/Notice/088683-2026"&gt;Find a Tender tender notice&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Australia: Speech-level Hansard corpus of both chambers released</title>
@@ -89,12 +89,12 @@
 <description>&lt;p&gt;2026-11-13 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The Australian Parliamentary Speech project (Patrick Leslie, Marija Taflaga, Kenneth Benoit, Rohan Alexander, Keith Dowding) published the Hansard of both chambers from 1901 to 2026 on Zenodo as one CSV file per sitting day (CC BY-NC-ND 4.0). Each row is a speech, question, answer, interjection or non-speech item with the speaker, the Parliamentary Handbook identifier where matched, and the debate. The input XML files built from ParlInfo are a separate record (2026-11-09).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/24082347"&gt;Zenodo record of the speech-level CSV&lt;/a&gt;, &lt;a href="https://zenodo.org/records/24077637"&gt;Zenodo record of the input XML&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>United States Congress, United States of America: Senate website update links live floor video</title>
+<title>United States Congress: Senate website update links live floor video</title>
 <link>https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</guid>
 <pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
 <category>Changed</category>
-<description>&lt;p&gt;2026-10-29 · Changed · United States Congress, United States of America&lt;/p&gt;&lt;p&gt;The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/"&gt;Congressional Data Coalition meeting recap&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-10-29 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/"&gt;Congressional Data Coalition meeting recap&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>People's Assembly of Syria: Assembly streams its sittings live on Facebook</title>
@@ -121,12 +121,12 @@
 <description>&lt;p&gt;2026-07-09 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The President assented to the Seychelles Broadcasting Corporation Act 2026, which repeals the Act of 2011. It requires the Seychelles Broadcasting Corporation (SBC) to provide adequate coverage of parliamentary proceedings at no cost to the State.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://statehouse.gov.sc/news/7111/president-herminie-assents-to-the-seychelles-broadcasting-corporation-act-2026"&gt;State House news&lt;/a&gt;, &lt;a href="https://www.sbc.sc/wp-content/uploads/2026/07/Seychelles-Broadcasting-Corporation-SBC-Act-2026.pdf"&gt;SBC Act 2026 on the SBC website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of Naoero, Naoero (Nauru): Own Parliament website planned for 2026</title>
+<title>Parliament of Naoero, Nauru: Own Parliament website planned for 2026</title>
 <link>https://research.openparliament.tv/updates/#2026-07-own-parliament-website-planned-for-2026</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-own-parliament-website-planned-for-2026</guid>
 <pubDate>Sat, 14 Nov 2026 19:52:33 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-07 · Planned · Parliament of Naoero, Naoero (Nauru)&lt;/p&gt;&lt;p&gt;The CPA Benchmarks report on the Parliament (self-assessment of 2026-01) states that the Parliament plans to launch its own website in 2026 and to publish bills and Acts there, and recommends searchable digital Hansard on it; the newest Hansard online is of 2007. Plenary sittings are carried live on television (Naoero Media News) and Radio Naoero, with updates on the Parliament's Facebook page; committee meetings are private and not streamed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cpahq.org/media/eqcddpn4/cpa-benchmarks-outcomes-report-naoero-august-2026_reduced.pdf"&gt;CPA Benchmarks report&lt;/a&gt;, &lt;a href="https://www.cpahq.org/news/2026_01-benchmarks-nauru/"&gt;CPA news item&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-07 · Planned · Parliament of Naoero, Nauru&lt;/p&gt;&lt;p&gt;The CPA Benchmarks report on the Parliament (self-assessment of 2026-01) states that the Parliament plans to launch its own website in 2026 and to publish bills and Acts there, and recommends searchable digital Hansard on it; the newest Hansard online is of 2007. Plenary sittings are carried live on television (Naoero Media News) and Radio Naoero, with updates on the Parliament's Facebook page; committee meetings are private and not streamed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cpahq.org/media/eqcddpn4/cpa-benchmarks-outcomes-report-naoero-august-2026_reduced.pdf"&gt;CPA Benchmarks report&lt;/a&gt;, &lt;a href="https://www.cpahq.org/news/2026_01-benchmarks-nauru/"&gt;CPA news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Parliament of Papua New Guinea: New website with JSON document lists</title>
@@ -177,28 +177,28 @@
 <description>&lt;p&gt;2026-10-28 · Planned · Federal Parliament of Somalia&lt;/p&gt;&lt;p&gt;The Speaker of the House of the People suspended its sittings for two weeks from 2026-10-31 to install an E-Parliament system. The system is to digitise the legislative workflow, attendance, electronic voting and access to information; the statement does not say what the House will publish.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.dawan.africa/news/somalia-parliament-suspends-sessions-for-two-weeks-to-install-e-parliament-system"&gt;Dawan Africa report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Assembly of the Federal Republic of Nigeria: Hansard reporters' conference on records and AI</title>
+<title>National Assembly of Nigeria: Hansard reporters' conference on records and AI</title>
 <link>https://research.openparliament.tv/updates/#2026-09-07-hansard-reporters-conference-on-records-and-ai</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-07-hansard-reporters-conference-on-records-and-ai</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Event</category>
-<description>&lt;p&gt;2026-09-07 · Event · National Assembly of the Federal Republic of Nigeria&lt;/p&gt;&lt;p&gt;The Association of Hansard/Verbatim Reporters of Nigeria held its annual delegates conference at the National Assembly Library from 2026-09-07 to 2026-09-09, on the theme "Preserving Legislative History: The Role of Hansard Reporters and Modern Technology (AI)".&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://naltf.gov.ng/event/2026-annual-delegates-conference-of-the-association-of-hansard-verbatim-reporters-of-nigeria-ahvrn/"&gt;NALTF event page&lt;/a&gt;, &lt;a href="https://nilds.gov.ng/nilds-dg-commends-hansard-reporters-reaffirms-support-for-capacity-building/"&gt;NILDS news item&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-07 · Event · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The Association of Hansard/Verbatim Reporters of Nigeria held its annual delegates conference at the National Assembly Library from 2026-09-07 to 2026-09-09, on the theme "Preserving Legislative History: The Role of Hansard Reporters and Modern Technology (AI)".&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://naltf.gov.ng/event/2026-annual-delegates-conference-of-the-association-of-hansard-verbatim-reporters-of-nigeria-ahvrn/"&gt;NALTF event page&lt;/a&gt;, &lt;a href="https://nilds.gov.ng/nilds-dg-commends-hansard-reporters-reaffirms-support-for-capacity-building/"&gt;NILDS news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Assembly of the Federal Republic of Nigeria: Library digitises 4,425 Votes and Proceedings</title>
+<title>National Assembly of Nigeria: Library digitises 4,425 Votes and Proceedings</title>
 <link>https://research.openparliament.tv/updates/#2026-07-14-library-digitises-4-425-votes-and-proceedings</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-14-library-digitises-4-425-votes-and-proceedings</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-07-14 · Planned · National Assembly of the Federal Republic of Nigeria&lt;/p&gt;&lt;p&gt;The National Assembly Library reported the digitisation of 8,584 legislative materials, among them 4,425 Votes and Proceedings. The report does not say that they are online; the library's mobile app, announced for the same week, offers a bill tracker and an e-library of research papers and publications.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://naltf.gov.ng/national-assembly-library-celebrates-two-years-of-impact-unveils-digital-expansion-at-nass-open-week/"&gt;NALTF news item&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-07-14 · Planned · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The National Assembly Library reported the digitisation of 8,584 legislative materials, among them 4,425 Votes and Proceedings. The report does not say that they are online; the library's mobile app, announced for the same week, offers a bill tracker and an e-library of research papers and publications.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://naltf.gov.ng/national-assembly-library-celebrates-two-years-of-impact-unveils-digital-expansion-at-nass-open-week/"&gt;NALTF news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Assembly of the Federal Republic of Nigeria: NTA Parliament free of charge on FreeTV</title>
+<title>National Assembly of Nigeria: NTA Parliament free of charge on FreeTV</title>
 <link>https://research.openparliament.tv/updates/#2026-06-17-nta-parliament-free-of-charge-on-freetv</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-17-nta-parliament-free-of-charge-on-freetv</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Changed</category>
-<description>&lt;p&gt;2026-06-17 · Changed · National Assembly of the Federal Republic of Nigeria&lt;/p&gt;&lt;p&gt;The federal government launched FreeTV, a digital television platform of the National Broadcasting Commission and NIGCOMSAT without a subscription fee. Its channel list includes NTA Parliament, the state broadcaster's channel with live coverage of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://fmino.gov.ng/fg-launches-free-tv-platform-projects-major-boost-for-jobs-content-industry-economy/"&gt;Ministry of Information press release&lt;/a&gt;, &lt;a href="https://gazettengr.com/full-list-of-freetv-channels-nigerians-can-watch-without-paying-subscription-fee/"&gt;People's Gazette article&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-06-17 · Changed · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The federal government launched FreeTV, a digital television platform of the National Broadcasting Commission and NIGCOMSAT without a subscription fee. Its channel list includes NTA Parliament, the state broadcaster's channel with live coverage of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://fmino.gov.ng/fg-launches-free-tv-platform-projects-major-boost-for-jobs-content-industry-economy/"&gt;Ministry of Information press release&lt;/a&gt;, &lt;a href="https://gazettengr.com/full-list-of-freetv-channels-nigerians-can-watch-without-paying-subscription-fee/"&gt;People's Gazette article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Namibia: National Assembly invites bids for livestreaming equipment</title>
@@ -345,28 +345,28 @@
 <description>&lt;p&gt;2026-08-06 · Changed · Islamic Parliament of Iran&lt;/p&gt;&lt;p&gt;The parliament held its plenary sittings as webinars during the war of 2026, without live broadcast. Its Presiding Board announced that the sittings of 2026-08-09 and 2026-08-10 would be aired in full from 12:00 on Radio Farhang and from 13:00 on IRIB's Khabar 2 channel. On 2026-09-03 a Board member said that the sittings are aired at set times, on Khabar 2 on the following day, and that ICANA publishes the full report of the debates in writing.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.icana.ir/news/422232/"&gt;ICANA report of the Presiding Board's announcement&lt;/a&gt;, &lt;a href="https://www.icana.ir/news/423799/"&gt;ICANA interview with a Presiding Board member&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of the Republic of Fiji: Mobile broadcasting system for committee hearings outside Suva</title>
+<title>Parliament of Fiji: Mobile broadcasting system for committee hearings outside Suva</title>
 <link>https://research.openparliament.tv/updates/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</guid>
 <pubDate>Thu, 12 Nov 2026 09:37:50 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-11-02 · New · Parliament of the Republic of Fiji&lt;/p&gt;&lt;p&gt;The parliament launched a mobile broadcasting system with which Parliament TV covers public consultations, committee hearings and site visits outside Suva. Gencom Technology supplied the kit after a UNDP tender, funded by Australia, Japan and New Zealand through the Fiji Parliament Support Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.fj/%f0%9d%90%8d%f0%9d%90%9e%f0%9d%90%b0-%f0%9d%90%8f%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9a%f0%9d%90%a6%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%ad%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%b2/"&gt;Parliament of Fiji news item&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-02 · New · Parliament of Fiji&lt;/p&gt;&lt;p&gt;The parliament launched a mobile broadcasting system with which Parliament TV covers public consultations, committee hearings and site visits outside Suva. Gencom Technology supplied the kit after a UNDP tender, funded by Australia, Japan and New Zealand through the Fiji Parliament Support Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.fj/%f0%9d%90%8d%f0%9d%90%9e%f0%9d%90%b0-%f0%9d%90%8f%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9a%f0%9d%90%a6%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%ad%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%b2/"&gt;Parliament of Fiji news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Kuryltai of the Republic of Kazakhstan: Rules of Procedure require stenograms and video online</title>
+<title>Kurultai of Kazakhstan: Rules of Procedure require stenograms and video online</title>
 <link>https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</guid>
 <pubDate>Sun, 08 Nov 2026 04:43:08 +0100</pubDate>
 <category>Changed</category>
-<description>&lt;p&gt;2026-09-10 · Changed · Kuryltai of the Republic of Kazakhstan&lt;/p&gt;&lt;p&gt;The Kuryltai adopted its Rules of Procedure, which provide for stenograms and video recordings of its sittings, hearings and government hours and for their publication on the Kuryltai website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://quryltai.kz/ru/multimedia-center/news/51"&gt;Kuryltai press release&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-10 · Changed · Kurultai of Kazakhstan&lt;/p&gt;&lt;p&gt;The Kuryltai adopted its Rules of Procedure, which provide for stenograms and video recordings of its sittings, hearings and government hours and for their publication on the Kuryltai website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://quryltai.kz/ru/multimedia-center/news/51"&gt;Kuryltai press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of the Republic of South Africa: Tender to edit backlog of unrevised Hansards</title>
+<title>Parliament of South Africa: Tender to edit backlog of unrevised Hansards</title>
 <link>https://research.openparliament.tv/updates/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</guid>
 <pubDate>Sat, 07 Nov 2026 20:05:24 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-10-29 · Planned · Parliament of the Republic of South Africa&lt;/p&gt;&lt;p&gt;Parliament requested quotations for the final editing of a backlog of unrevised Hansards, about 25,000 audio minutes in all official spoken languages, to publish them as the Revised Hansard on its website. The request closed on 2026-11-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.za/storage/app/media/BidDocuments/2026/10-october/29-10-2026/RFQ_1108-2026.pdf"&gt;Parliament request for quotation&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-10-29 · Planned · Parliament of South Africa&lt;/p&gt;&lt;p&gt;Parliament requested quotations for the final editing of a backlog of unrevised Hansards, about 25,000 audio minutes in all official spoken languages, to publish them as the Revised Hansard on its website. The request closed on 2026-11-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.za/storage/app/media/BidDocuments/2026/10-october/29-10-2026/RFQ_1108-2026.pdf"&gt;Parliament request for quotation&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Assembly of the Union of Myanmar: Pyithu Hluttaw publishes verbatim record of first session</title>

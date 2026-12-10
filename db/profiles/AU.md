@@ -10,7 +10,7 @@
 | **Type** | National |
 | **Country** | Australia |
 | **Chamber Type** | Horseshoe (both chambers) |
-| **Chambers** | Bicameral: Senate, House of Representatives |
+| **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
@@ -167,13 +167,13 @@ Text and video are separate systems without a shared ID. Recordings and Hansard 
 
 ## Chambers
 
-### Senate
-
-Same as parliament-level assessment. Senate Hansard is a separate XML file per sitting day (dataset `hansards`).
-
 ### House of Representatives
 
 Same as parliament-level assessment. The Federation Chamber, the House's second debating chamber, has its own ParlView recordings; its Hansard is part of the House XML file.
+
+### Senate
+
+Same as parliament-level assessment. Senate Hansard is a separate XML file per sitting day (dataset `hansards`).
 
 ## Notes
 

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Egypt |
-| **Native Name** | البرلمان المصري |
+| **Native Name** | البرلمان |
 | **Parliament Shortcode** | `EG` |
 | **Type** | National |
 | **Country** | Egypt |

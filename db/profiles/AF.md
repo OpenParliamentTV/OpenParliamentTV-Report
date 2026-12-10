@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Afghanistan |
-| **Native Name** | شورای ملی افغانستان |
+| **Native Name** | شورای ملی |
 | **Parliament Shortcode** | `AF` |
 | **Type** | National |
 | **Country** | Afghanistan |

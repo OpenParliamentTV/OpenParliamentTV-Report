@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Madagascar |
-| **Native Name** | Parlement de Madagascar |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `MG` |
 | **Type** | National |
 | **Country** | Madagascar |

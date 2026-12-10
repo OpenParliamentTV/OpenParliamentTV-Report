@@ -8,7 +8,7 @@
 | **Native Name** | ສະພາແຫ່ງຊາດ |
 | **Parliament Shortcode** | `LA` |
 | **Type** | National |
-| **Country** | Lao People's Democratic Republic |
+| **Country** | Laos |
 | **Chamber Type** | Classroom |
 | **Chambers** | Unicameral |
 | **Languages** | Lao |

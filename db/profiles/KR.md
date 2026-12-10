@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of South Korea |
-| **Native Name** | 대한민국 국회 |
+| **Native Name** | 국회 |
 | **Parliament Shortcode** | `KR` |
 | **Type** | National |
 | **Country** | South Korea |

@@ -8,7 +8,7 @@
 | **Native Name** | — |
 | **Parliament Shortcode** | `NR` |
 | **Type** | National |
-| **Country** | Naoero (Nauru) |
+| **Country** | Nauru |
 | **Chamber Type** | Horseshoe |
 | **Chambers** | Unicameral |
 | **Languages** | Nauruan, English |

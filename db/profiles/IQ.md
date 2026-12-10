@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Council of Representatives of Iraq |
-| **Native Name** | مجلس النواب العراقي |
+| **Native Name** | مجلس النواب |
 | **Parliament Shortcode** | `IQ` |
 | **Type** | National |
 | **Country** | Iraq |

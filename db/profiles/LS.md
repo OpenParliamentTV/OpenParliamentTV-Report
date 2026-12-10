@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Lesotho |
-| **Native Name** | Paramente ea Lesotho |
+| **Native Name** | Paramente |
 | **Parliament Shortcode** | `LS` |
 | **Type** | National |
 | **Country** | Lesotho |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Canada |
-| **Native Name** | Parlement du Canada |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `CA` |
 | **Type** | National |
 | **Country** | Canada |

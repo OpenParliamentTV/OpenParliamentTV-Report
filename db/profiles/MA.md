@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Morocco |
-| **Native Name** | البرلمان / Parlement du Maroc |
+| **Native Name** | البرلمان / Parlement |
 | **Parliament Shortcode** | `MA` |
 | **Type** | National |
 | **Country** | Morocco |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Togo |
-| **Native Name** | Parlement du Togo |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `TG` |
 | **Type** | National |
 | **Country** | Togo |

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Assembly of Viet Nam |
-| **Native Name** | Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam |
+| **Native Name** | Quốc hội |
 | **Parliament Shortcode** | `VN` |
 | **Type** | National |
 | **Country** | Viet Nam |

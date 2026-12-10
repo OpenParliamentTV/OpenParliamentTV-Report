@@ -12,20 +12,18 @@ window.OPTV = (() => {
 
   const escapeHtml = text => String(text ?? '').replace(/[&<>"']/g, c => ESCAPES[c]);
 
-  // A parliament's name, with its country where the name does not say it ("People's Majlis, Maldives")
-  const nameWithCountry = p => (p.name.includes(p.country) ? p.name : `${p.name}, ${p.country}`);
-
-  // The parliaments of an update as code badges, each linked to the updates concerning it; a single one with its name
+  // The parliaments of an update as code badges, each linked to the updates concerning it; a single one with its label:
+  // the name, followed by the country where the name does not say it ("People's Majlis, Maldives"), as the build writes it
   function codesHtml(entry, parliaments, page, selected) {
     const chip = (code) => {
       const p = parliaments[code];
-      const title = code === GLOBAL ? 'Show only the updates that concern no single parliament' : `Show only the updates concerning ${p ? nameWithCountry(p) : code}`;
+      const title = code === GLOBAL ? 'Show only the updates that concern no single parliament' : `Show only the updates concerning ${p ? p.label : code}`;
       return `<a class="type-badge update-code" href="${page}?code=${encodeURIComponent(code)}" data-code="${escapeHtml(code)}" title="${escapeHtml(title)}">${escapeHtml(code)}</a>`;
     };
     if (!entry.codes.length) return chip(GLOBAL);
     if (entry.codes.length === 1) {
       const p = parliaments[entry.codes[0]];
-      return chip(entry.codes[0]) + (p ? `<span class="update-parliament">${escapeHtml(nameWithCountry(p))}</span>` : '');
+      return chip(entry.codes[0]) + (p ? `<span class="update-parliament">${escapeHtml(p.label)}</span>` : '');
     }
     if (entry.codes.length <= MAX_CODES) return entry.codes.map(chip).join('');
     // The selected parliament is always among the ones shown

@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of France |
-| **Native Name** | Parlement français |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `FR` |
 | **Type** | National |
 | **Country** | France |

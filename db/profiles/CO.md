@@ -1,11 +1,11 @@
-# Congress of the Republic of Colombia (CO)
+# Congress of Colombia (CO)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | Congress of the Republic of Colombia |
-| **Native Name** | Congreso de la República de Colombia |
+| **Parliament** | Congress of Colombia |
+| **Native Name** | Congreso |
 | **Parliament Shortcode** | `CO` |
 | **Type** | National |
 | **Country** | Colombia |

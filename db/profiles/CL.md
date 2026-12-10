@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | National Congress of Chile |
-| **Native Name** | Congreso Nacional de Chile |
+| **Native Name** | Congreso Nacional |
 | **Parliament Shortcode** | `CL` |
 | **Type** | National |
 | **Country** | Chile |

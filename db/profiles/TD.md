@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Chad |
-| **Native Name** | Parlement du Tchad |
+| **Native Name** | Parlement |
 | **Parliament Shortcode** | `TD` |
 | **Type** | National |
 | **Country** | Chad |

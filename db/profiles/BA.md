@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliamentary Assembly of Bosnia and Herzegovina |
-| **Native Name** | Parlamentarna skupština Bosne i Hercegovine |
+| **Native Name** | Parlamentarna skupština |
 | **Parliament Shortcode** | `BA` |
 | **Type** | National |
 | **Country** | Bosnia and Herzegovina |

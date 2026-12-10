@@ -5,12 +5,12 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | General Assembly of Uruguay |
-| **Native Name** | Asamblea General del Uruguay |
+| **Native Name** | Asamblea General |
 | **Parliament Shortcode** | `UY` |
 | **Type** | National |
 | **Country** | Uruguay |
 | **Chamber Type** | Semicircle |
-| **Chambers** | Bicameral: Chamber of Representatives, Senate |
+| **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
 | **Integration Feasibility** | 11/23 (Data:7/12, Engineering:2/8, Operations:2/3) |
@@ -19,7 +19,7 @@
 
 | Type | Link | Link Level | Notes |
 |------|------|------------|-------|
-| Video | https://www.youtube.com/watch?v=0M-pDwipZQY&t=1857s | Speech | Carlos Rodríguez Gálvez (Frente Amplio), 2026-08-19, 33rd sitting (special) of the Chamber of Representatives, Rendición de Cuentas 2025, section of the Ministry of Defence. The link starts part 1 of the sitting's recording at his chapter. |
+| Video | https://www.youtube.com/watch?v=0M-pDwipZQY&t=1857s | Speech | Carlos Rodríguez Gálvez (Frente Amplio), 2026-08-19, 33rd sitting (special) of the House of Representatives, Rendición de Cuentas 2025, section of the Ministry of Defence. The link starts part 1 of the sitting's recording at his chapter. |
 | Text | http://www.diputados.gub.uy/wp-content/uploads/2026/10/d4642.pdf#page=15 | Session | Same speech in the sitting's Diario de Sesiones (No. 4642), from PDF page 15. One PDF per sitting. |
 
 ## Data Availability Overview
@@ -50,7 +50,7 @@
 
 ## Video Sources
 
-### Chamber of Representatives YouTube channel
+### House of Representatives YouTube channel
 
 - **URL:** https://www.youtube.com/@diputados_uy
 - **Coverage:** 2016-05 to present
@@ -87,16 +87,16 @@
 |----------|-----|------|
 | Parliament website (403) | `https://parlamento.gub.uy/` | Web |
 | Diarios de Sesiones browser, both chambers (403) | `https://parlamento.gub.uy/documentosyleyes/documentos/diarios-de-sesion` | Web |
-| Chamber of Representatives website | `http://www.diputados.gub.uy/` | Web |
-| Chamber of Representatives YouTube channel | `https://www.youtube.com/@diputados_uy` | Web |
-| Chamber of Representatives channel RSS feed | `https://www.youtube.com/feeds/videos.xml?channel_id=UCUxioxgZ7obrP3wVJApAK1w` | API |
+| House of Representatives website | `http://www.diputados.gub.uy/` | Web |
+| House of Representatives YouTube channel | `https://www.youtube.com/@diputados_uy` | Web |
+| House of Representatives channel RSS feed | `https://www.youtube.com/feeds/videos.xml?channel_id=UCUxioxgZ7obrP3wVJApAK1w` | API |
 | Senate YouTube channel | `https://www.youtube.com/@SenadoUY` | Web |
 | Audio archive (AudioCRR) | `https://audio.diputados.gub.uy/AudioCRR/` | Web |
 | Open data catalog: Parliament | `https://catalogodatos.gub.uy/organization/parlamento-uruguayo` | Data portal |
-| Open data: Diarios de Sesiones of the Chamber of Representatives | `https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-crr-diario_de_sesiones` | Data portal |
+| Open data: Diarios de Sesiones of the House of Representatives | `https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-crr-diario_de_sesiones` | Data portal |
 | Diarios de Sesiones list (JSON) | `https://documentos.diputados.gub.uy/docs/DAdiarioSesiones.json` | Data portal |
 | Diarios de Sesiones list, field descriptions | `https://documentos.diputados.gub.uy/docs/DAdiarioSesiones_metadatos.csv` | Docs |
-| Open data: member roster of the Chamber of Representatives | `https://catalogodatos.gub.uy/dataset/crr-nominarepresentanteslegactual2` | Data portal |
+| Open data: member roster of the House of Representatives | `https://catalogodatos.gub.uy/dataset/crr-nominarepresentanteslegactual2` | Data portal |
 | ParlaIbero-UY (Harvard Dataverse) | `https://doi.org/10.7910/DVN/KI1AOC` | Corpus |
 | ParlaIbero tools (corpus pipeline) | `https://github.com/rodrodr/parlaibero-tools` | Tool |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
@@ -111,8 +111,8 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| ParlaIbero-UY | 1985-02-14 to 2025-12-17, 2,813 plenary sittings of the Chamber of Representatives, one row per intervention with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/KI1AOC |
-| WorldSpeech (Uruguay) | About 894 hours of Chamber of Representatives and Senate recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| ParlaIbero-UY | 1985-02-14 to 2025-12-17, 2,813 plenary sittings of the House of Representatives, one row per intervention with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/KI1AOC |
+| WorldSpeech (Uruguay) | About 894 hours of House of Representatives and Senate recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### ParlaIbero-UY
 
@@ -177,9 +177,9 @@ Sittings are joined by date and sitting type: the open data list gives both for 
 
 ## Chambers
 
-### Chamber of Representatives
+### House of Representatives
 
-Same as parliament-level assessment; all values and the score describe the Chamber of Representatives.
+Same as parliament-level assessment; all values and the score describe the House of Representatives.
 
 ### Senate
 
@@ -187,5 +187,5 @@ The Senate streams its sittings on its own YouTube channel (2016-08 to present),
 
 ## Notes
 
-- All pages on parlamento.gub.uy, including the diary browser, the video pages of both chambers and the terms of use, return a CloudFront 403, to automated clients and in an ordinary browser. The diary PDFs and the open data list of the Chamber of Representatives are hosted elsewhere and are reachable.
+- All pages on parlamento.gub.uy, including the diary browser, the video pages of both chambers and the terms of use, return a CloudFront 403, to automated clients and in an ordinary browser. The diary PDFs and the open data list of the House of Representatives are hosted elsewhere and are reachable.
 - The R package speech builds one row per intervention from the diary PDFs of both chambers on parlamento.gub.uy. The ParlaIbero pipeline that built ParlaIbero-UY holds no Uruguay configuration with the speaker marker patterns.

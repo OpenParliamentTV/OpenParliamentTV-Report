@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Vanuatu |
-| **Native Name** | Palamen blong Vanuatu / Parlement du Vanuatu |
+| **Native Name** | Palamen / Parlement |
 | **Parliament Shortcode** | `VU` |
 | **Type** | National |
 | **Country** | Vanuatu |

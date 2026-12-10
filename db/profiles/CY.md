@@ -1,10 +1,10 @@
-# House of Representatives of the Republic of Cyprus (CY)
+# House of Representatives of Cyprus (CY)
 
 ## Summary
 
 | Field | Value |
 |-------|-------|
-| **Parliament** | House of Representatives of the Republic of Cyprus |
+| **Parliament** | House of Representatives of Cyprus |
 | **Native Name** | Βουλή των Αντιπροσώπων |
 | **Parliament Shortcode** | `CY` |
 | **Type** | National |

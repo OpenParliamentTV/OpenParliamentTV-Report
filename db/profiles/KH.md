@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Parliament of Cambodia |
-| **Native Name** | សភានៃព្រះរាជាណាចក្រកម្ពុជា |
+| **Native Name** | សភា |
 | **Parliament Shortcode** | `KH` |
 | **Type** | National |
 | **Country** | Cambodia |

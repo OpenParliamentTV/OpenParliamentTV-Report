@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Assembly of the Republic of North Macedonia |
-| **Native Name** | Собрание на Република Северна Македонија |
+| **Native Name** | Собрание |
 | **Parliament Shortcode** | `MK` |
 | **Type** | National |
 | **Country** | North Macedonia |

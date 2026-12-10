@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Parliament** | Argentine National Congress |
-| **Native Name** | Congreso de la Nación Argentina |
+| **Native Name** | Congreso de la Nación |
 | **Parliament Shortcode** | `AR` |
 | **Type** | National |
 | **Country** | Argentina |
