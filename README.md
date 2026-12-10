@@ -16,6 +16,8 @@ The site reads its data from the folder [`db/`](db/). The files are plain JSON a
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |
 | `db/stats-history.json` | One dated snapshot of the overall counts for each update that changed them |
 
+The updates are also an RSS feed, [`feeds/updates.xml`](feeds/updates.xml) (<https://research.openparliament.tv/feeds/updates.xml>): the 50 updates that were added last, each dated by the day it was added. An update that was more than half a year old by then is on the Updates page, but not in the feed.
+
 A parliament's code is its ISO 3166-1 code (`FI`), or its ISO 3166-2 code for a regional parliament (`DE-BY`); the European Parliament is `EU`. A profile describes its sources as of the `verified` date of its record.
 
 ## Licence

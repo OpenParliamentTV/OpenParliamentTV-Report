@@ -8,6 +8,7 @@
   --shadow-color: #CFCFCF;
   --tooltip-bg-color: #D8D3AD;
   --active-bg-color: #535263; /* Active and hovered buttons */
+  --link-color: #1f62c9; /* Links in text: a deeper blue than the score's, which belongs to the score alone */
 
   --score-high: #2d9e6d;
   --score-good: #5b8def;
@@ -37,6 +38,7 @@ body.darkmode {
   --border-color: #676970;
   --shadow-color: #1E1E1E;
   --active-bg-color: #838293;
+  --link-color: #9cc2ff;
 
   --map-land: #4a4b54;
   --map-land-stroke: #5a5b64;
@@ -71,8 +73,11 @@ body {
   transition: background-color 0.4s, color 0.4s;
 }
 
-/* Links in text are the text colour, underlined; the underline darkens under the pointer */
+/* Links in text are blue, bolder than their text and underlined; the underline darkens under the pointer.
+   Links that look like buttons, badges, titles or values keep their own colour and weight */
 a {
+  color: var(--link-color);
+  font-weight: bolder;
   text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
   text-underline-offset: 2px;
 }
@@ -140,6 +145,7 @@ hr {
   gap: 6px;
   min-width: 0;
   color: var(--primary-fg-color);
+  font-weight: inherit;
   text-decoration: none;
 }
 
@@ -390,14 +396,6 @@ body.darkmode .brand-logo {
 
 .app-footer p {
   margin: 0;
-}
-
-.app-footer a {
-  color: inherit;
-}
-
-.app-footer a[rel~="license"] {
-  font-weight: 400;
 }
 
 .app-footer-links {
@@ -1106,10 +1104,6 @@ select:focus {
   overflow-wrap: anywhere;
 }
 
-.cite-text a {
-  color: inherit;
-}
-
 /* BibTeX lines do not wrap; on narrow screens the box scrolls sideways */
 .cite-bibtex {
   margin: 0;
@@ -1172,10 +1166,6 @@ select:focus {
   font-size: 14px;
   line-height: 1.5;
   margin: 0 0 10px;
-}
-
-.sidebar-desc a {
-  color: inherit;
 }
 
 /* Sidebar table */
@@ -1322,6 +1312,7 @@ select:focus {
 /* Status linked to the OPTV implementation: keeps the colour of its value */
 .field-value a.status-link {
   color: inherit;
+  font-weight: inherit;
   text-decoration: none;
 }
 
@@ -1553,7 +1544,6 @@ select:focus {
 }
 
 .profile-overlay-body a {
-  color: inherit;
   line-break: anywhere;
 }
 
@@ -2289,6 +2279,7 @@ a.update-code:hover {
 
 .update-title a {
   color: inherit;
+  font-weight: inherit;
   text-decoration: none;
 }
 
@@ -2318,7 +2309,6 @@ a.update-code:hover {
 
 /* A word breaks only where it does not fit, as a long URL */
 .update-sources a {
-  color: inherit;
   overflow-wrap: anywhere;
 }
 
