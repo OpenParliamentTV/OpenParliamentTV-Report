@@ -382,6 +382,11 @@ body.darkmode .brand-logo {
   margin-bottom: 0;
 }
 
+/* The signature that ends the Intro text, with a large space below it */
+.intro-signature {
+  padding-bottom: 30px;
+}
+
 .content-area {
   display: grid;
   /* minmax(0, …): a table wider than its column scrolls in its panel instead of pushing the sidebar out */
@@ -1065,6 +1070,15 @@ select:focus {
   background: var(--active-bg-color);
   border-color: var(--active-bg-color);
   color: #fff;
+}
+
+/* A smaller button link inside a line of text (Intro: Report, Updates), sized so that it does not open up the line */
+.btn-link.btn-inline {
+  gap: 4px;
+  padding: 0 7px;
+  font-size: 14px;
+  line-height: 1.5;
+  vertical-align: baseline;
 }
 
 /* How to cite (Intro sidebar): citation and BibTeX, each with a Copy button */
