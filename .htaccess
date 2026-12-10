@@ -1,0 +1,16 @@
+# Apache settings of the report site. Where nginx serves the static files itself, the same settings belong in the domain's nginx directives.
+
+Options -Indexes
+AddDefaultCharset utf-8
+AddType text/markdown .md
+
+# The data changes with every update of the report: browsers ask each time whether a file has changed
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css|json|md)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/markdown application/javascript application/json image/svg+xml
+</IfModule>

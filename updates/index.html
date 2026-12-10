@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Updates · Integration Feasibility Report — Open Parliament TV</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
+  <link rel="stylesheet" href="../css/open-sans.css">
+  <link rel="stylesheet" href="../css/frametrail-webfont.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <script src="../site.js"></script>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="header-brand" href="../">
+        <img class="brand-logo" src="../img/optv-mark-compact.png" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Open <b>Parliament TV</b></span>
+          <span class="brand-sep">&middot;</span>
+          <span class="brand-subtitle">Integration Feasibility Report</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <a class="nav-link" href="../">
+          <span class="icon-info-circled" aria-hidden="true"></span>
+          Intro
+        </a>
+        <a class="nav-link" href="../explore/">
+          <span class="icon-chart-bar" aria-hidden="true"></span>
+          Explore
+        </a>
+        <a class="nav-link active" href="../updates/" aria-current="page">
+          <span class="icon-clock-3" aria-hidden="true"></span>
+          Updates
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="icon-menu-1" aria-hidden="true"></span>
+        </button>
+        <button class="darkmode-btn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span class="icon-adjust" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main app-layout">
+    <!-- The filters are filled in and kept in step with the address by updates.js -->
+    <section class="panel filter-bar" id="filterBar" aria-label="Filters">
+      <div class="filter-bar-top">
+        <button class="filter-toggle" id="filterToggle" type="button" aria-controls="filterContent" aria-expanded="false">
+          Filters <span class="filter-count" id="filterCount"></span>
+          <span class="icon-down-open" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="filter-content" id="filterContent">
+        <div class="filter-row updates-filters">
+          <div class="filter-group updates-search">
+            <label class="score-slider-label" for="searchInput">Search</label>
+            <input class="text-input" id="searchInput" type="search" placeholder="Keywords, e.g. API transcripts" autocomplete="off">
+          </div>
+          <div class="filter-group">
+            <label class="score-slider-label" for="parliamentInput">Parliament</label>
+            <!-- A searchable list of the parliaments, run by updates.js -->
+            <div class="combo" id="parliamentCombo">
+              <input class="text-input combo-input" id="parliamentInput" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="parliamentList" placeholder="All parliaments" autocomplete="off" spellcheck="false">
+              <button class="combo-clear" id="parliamentClear" type="button" aria-label="Show all parliaments" hidden>&times;</button>
+              <span class="combo-arrow icon-down-open" aria-hidden="true"></span>
+              <ul class="combo-list" id="parliamentList" role="listbox" aria-label="Parliaments" hidden></ul>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label class="score-slider-label" for="fromInput">From</label>
+            <input class="text-input" id="fromInput" type="date">
+            <label class="score-slider-label" for="toInput">to</label>
+            <input class="text-input" id="toInput" type="date">
+          </div>
+          <div class="filter-group">
+            <label class="score-slider-label" for="sortSelect">Order</label>
+            <select id="sortSelect">
+              <option value="new">Newest first</option>
+              <option value="old">Oldest first</option>
+            </select>
+          </div>
+        </div>
+        <!-- Narrow screens: the types as buttons. On wide screens the sidebar lists them -->
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
+            <span class="score-slider-label" id="typeLabel">Type</span>
+            <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row filter-actions-row">
+          <div class="active-chips" id="activeChips"></div>
+          <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
+          <button class="btn-reset" id="resetFilters" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="updates-layout">
+    <section class="updates-panel">
+      <p class="updates-context" id="updatesContext" hidden></p>
+      <!-- Phones: the number of updates found, which the folded filters hide -->
+      <p class="updates-count" id="updatesCount"></p>
+      <div class="loading" id="loading">Loading updates&hellip;</div>
+      <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
+      <div class="updates-list" id="updatesList"></div>
+      <div id="listSentinel" hidden></div>
+    </section>
+
+    <!-- Wide screens: the categories with the number of updates each would show, filled in by updates.js. Choosing one sets the filter -->
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="Categories">
+      <section class="sidebar-section">
+        <h3>Types</h3>
+        <div class="facet" id="facetTypes"></div>
+      </section>
+      <section class="sidebar-section">
+        <h3>Years</h3>
+        <div class="facet" id="facetYears"></div>
+      </section>
+    </aside>
+    </div>
+  </main>
+
+  <script src="../updates.js"></script>
+</body>
+</html>
