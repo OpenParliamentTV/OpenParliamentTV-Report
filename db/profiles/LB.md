@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feeds; yt-dlp lists the channels' live recordings. |
 | **Official Video API** | No | The parliament publishes no video. |
 | **Machine-Readable Proceedings Access** | No | |
-| **Proceedings Format** | N/A | No proceedings published after 2025-01-09. |
+| **Proceedings Format** | None | No proceedings published after 2025-01-09. |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The parliament's session archive ends in 2017, apart from the minutes of one sitting of 2025-01-09, and the Lebanese University database ends in 2015; neither has new data in the last 12 months, and LAPOLeb has no speech text (see Proceedings Sources). This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -143,10 +143,10 @@ There is no current proceedings text to join. A recording is assigned to its sit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | TV channels' YouTube recordings of selected sittings |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feeds and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feeds and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings after 2025-01-09 |
+| B1 | Proceedings format | 0 | No proceedings after 2025-01-09 |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No current source attributes speeches to speakers |
 | | **C: Integration Complexity** | | |
@@ -158,7 +158,7 @@ There is no current proceedings text to join. A recording is assigned to its sit
 | D1 | Existing tooling | 0 | No scraper or parser for the session archive or the recordings |
 | D2 | Language simplicity | 2 | Arabic only |
 | D3 | Incremental update feasibility | 1 | New recordings appear in the channels' YouTube feeds, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Shura Council, State Council |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:6/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 8/23 (Data:5/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; `yt-dlp --flat-playlist` lists the channel. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | The minutes are not published; the session pages are HTML without debate text. |
-| **Proceedings Format** | N/A | No minutes or transcripts online. |
+| **Proceedings Format** | None | No minutes or transcripts online. |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | |
 | **Per-Speech Identifier** | Yes | YouTube video ID of each intervention clip. |
@@ -116,10 +116,10 @@ There is no text to join. A clip can be assigned to its sitting by the date in i
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube intervention clips |
 | A2 | Per-speech video granularity | 2 | One clip per member's intervention in the debates on ministers' statements. Against: closed sittings have no video |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings text online |
+| B1 | Proceedings format | 0 | No proceedings text online |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 1 | Speaker name in the clip titles; no parties |
 | | **C: Integration Complexity** | | |
@@ -131,7 +131,7 @@ There is no text to join. A clip can be assigned to its sitting by the date in i
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or the channel |
 | D2 | Language simplicity | 2 | Arabic only |
 | D3 | Incremental update feasibility | 1 | New clips appear in the YouTube feed, by title and date only |
-| | **Total** | **9/23** | |
+| | **Total** | **8/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Romanian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:8/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 13/23 (Data:7/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -125,10 +125,10 @@ The video archive links each sitting's MP4 to its stenogram summary, and each co
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting MP4 on cdep.ro |
 | A2 | Per-speech video granularity | 1 | Per-speech positions in the stenogram HTML; session MP4 only |
-| A3 | Programmatic video access | 2 | MP4 links on the video year pages, file names from the date; direct download |
+| A3 | Programmatic video access | 1 | MP4 links on the video year pages, file names from the date; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Stenograms as HTML only |
+| B1 | Proceedings format | 2 | Stenograms as HTML only |
 | B2 | Per-speech text | 1 | Contributions extractable from the HTML stenogram |
 | B3 | Speaker metadata quality | 1 | Name extractable from the stenogram, party only from the deputy's page |
 | | **C: Integration Complexity** | | |

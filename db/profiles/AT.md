@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Council, Federal Council |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 21/23 (Data:12/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 21/23 (Data:11/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -125,10 +125,10 @@ The Mediathek JSON and the session JSON share the speech ID (`std_id` = `st_obje
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Session, agenda-item and speech video |
 | A2 | Per-speech video granularity | 2 | Per-speech MP4 and HLS from the resolver |
-| A3 | Programmatic video access | 2 | Mediathek JSON and resolver give the URLs; direct MP4 download |
+| A3 | Programmatic video access | 1 | Mediathek JSON and resolver give the URLs; direct MP4 download |
 | A4 | Video format directness | 1 | Direct per-speech MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented Open Data JSON API with per-speech protocol links |
+| B1 | Proceedings format | 3 | Documented Open Data JSON API with per-speech protocol links |
 | B2 | Per-speech text | 2 | One HTML document per speech, linked with its metadata from the session JSON |
 | B3 | Speaker metadata quality | 2 | Speaker name and club abbreviation per speech in the session JSON |
 | | **C: Integration Complexity** | | |

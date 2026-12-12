@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, National Council |
 | **Languages** | Slovenian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:7/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:6/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -150,10 +150,10 @@ Sessions are joined by session name and date: RTV titles name the session ("29. 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | TV SLO 3 session recordings on RTV 365 |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech timestamps |
-| A3 | Programmatic video access | 2 | yt-dlp lists recordings and HLS URLs from RTV's API and downloads the HLS |
+| A3 | Programmatic video access | 1 | yt-dlp lists recordings and HLS URLs from RTV's API and downloads the HLS |
 | A4 | Video format directness | 0 | Encrypted HLS only; conversion needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Parlameter JSON (third-party, own schema); official text is HTML |
+| B1 | Proceedings format | 3 | Parlameter JSON (third-party, own schema); official text is HTML |
 | B2 | Per-speech text | 2 | One Parlameter record per speech |
 | B3 | Speaker metadata quality | 2 | Name and deputy group per speech in Parlameter |
 | | **C: Integration Complexity** | | |
@@ -165,7 +165,7 @@ Sessions are joined by session name and date: RTV titles name the session ("29. 
 | D1 | Existing tooling | 1 | Parlameter's scraper sl-parser reads the DZ transcripts; yt-dlp's RTVSLO extractor works with RTV 365 |
 | D2 | Language simplicity | 2 | Slovenian only. Against: the Italian community's deputy gave whole speeches in Italian at three sittings from 2024-11 to 2025-03; since then Italian and Hungarian only in greetings |
 | D3 | Incremental update feasibility | 2 | SDZ.XML, updated daily, lists new sessions with term, number and transcript URL |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

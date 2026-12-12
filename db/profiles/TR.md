@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Turkish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:5/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -177,10 +177,10 @@ The sitting transcript is matched to its recording by legislative year, sitting 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Third-party YouTube recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | HTML and DOCX per sitting; no API or standard |
+| B1 | Proceedings format | 2 | HTML and DOCX per sitting; no API or standard |
 | B2 | Per-speech text | 1 | Speaker markers in the sitting HTML; per-speech HTML pages in an HTML index |
 | B3 | Speaker metadata quality | 1 | Name and party only extractable (transcript markers, speech index) |
 | | **C: Integration Complexity** | | |

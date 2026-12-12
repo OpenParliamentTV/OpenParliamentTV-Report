@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Peoples' Representatives, House of the Federation |
 | **Languages** | Amharic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -120,10 +120,10 @@ There is no text to join. Text could only come from an automatic transcription o
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | The House's YouTube recordings of its sittings, newest 2026-02-03 |
 | A2 | Per-speech video granularity | 0 | Session video, no speech positions |
-| A3 | Programmatic video access | 2 | Channel listing with yt-dlp and RSS feed; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel listing with yt-dlp and RSS feed; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates |
+| B1 | Proceedings format | 0 | No record of the debates |
 | B2 | Per-speech text | 0 | No text |
 | B3 | Speaker metadata quality | 0 | No source names the speakers |
 | | **C: Integration Complexity** | | |
@@ -135,7 +135,7 @@ There is no text to join. Text could only come from an automatic transcription o
 | D1 | Existing tooling | 0 | No tool for the sittings, proceedings or video |
 | D2 | Language simplicity | 2 | Amharic only |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel listing and feed (generic title, date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

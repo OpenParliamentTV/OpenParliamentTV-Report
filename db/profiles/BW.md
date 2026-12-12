@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, Setswana |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:5/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 6/23 (Data:4/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ Text and video are joined per sitting day by date; the meeting, session and Parl
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting day |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel listing and download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel listing and download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker markers in the Hansard PDF |
 | B3 | Speaker metadata quality | 1 | Name and party both Extractable; party from the front matter |
 | | **C: Integration Complexity** | | |

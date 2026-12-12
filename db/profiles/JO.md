@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -119,10 +119,10 @@ There is no reachable text to join. If the House's minutes become reachable, eac
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting day |
 | A2 | Per-speech video granularity | 0 | No speech times |
-| A3 | Programmatic video access | 2 | Channel feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No reachable proceedings |
+| B1 | Proceedings format | 0 | No reachable proceedings |
 | B2 | Per-speech text | 0 | No reachable proceedings |
 | B3 | Speaker metadata quality | 0 | No reachable source names the speakers |
 | | **C: Integration Complexity** | | |
@@ -134,7 +134,7 @@ There is no reachable text to join. If the House's minutes become reachable, eac
 | D1 | Existing tooling | 0 | No tool for the House's sittings, proceedings or video on GitHub or Codeberg |
 | D2 | Language simplicity | 2 | Single language (Arabic) |
 | D3 | Incremental update feasibility | 1 | YouTube channel feed; polling |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

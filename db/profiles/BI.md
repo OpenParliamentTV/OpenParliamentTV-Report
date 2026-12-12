@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | Kirundi, French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:4/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 4/23 (Data:3/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online; press reports only (see Proceedings Sources) |
-| **Proceedings Format** | HTML | Press reports of the sittings, delivered as HTML in the website's JSON |
+| **Proceedings Format** | None | Press reports of the sittings, delivered as HTML in the website's JSON |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The press reports summarise each sitting in the third person, with a few quotes |
 | **Per-Speech Identifier** | No | |
@@ -121,10 +121,10 @@ There is no record of the debates to join. Recordings and press reports map to s
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube plenary recordings to 2025-12-24, within the last 12 months |
 | A2 | Per-speech video granularity | 0 | Sitting recordings without speech times |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates; press reports in HTML |
+| B1 | Proceedings format | 0 | No record of the debates; press reports in HTML |
 | B2 | Per-speech text | 0 | Press summaries only |
 | B3 | Speaker metadata quality | 1 | Names of the main speakers Extractable from the press reports; no party |
 | | **C: Integration Complexity** | | |
@@ -136,7 +136,7 @@ There is no record of the debates to join. Recordings and press reports map to s
 | D1 | Existing tooling | 0 | No scraper or parser of the sittings found |
 | D2 | Language simplicity | 0 | Kirundi and French; Kirundi has limited NLP support |
 | D3 | Incremental update feasibility | 1 | Channel RSS feed and the website's RSS feed list new recordings and reports by title and date |
-| | **Total** | **5/23** | |
+| | **Total** | **4/23** | |
 
 ## Copyright / Terms of Use
 

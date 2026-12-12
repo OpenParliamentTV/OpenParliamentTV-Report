@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Hungarian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 19/23 (Data:12/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:11/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -147,10 +147,10 @@ No joining is needed: one Parlamonitor record per speech holds the text, the spe
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Day recordings from 1990-05 |
 | A2 | Per-speech video granularity | 2 | Server cuts the recording to each speech's range |
-| A3 | Programmatic video access | 2 | HLS URL from the player page or Parlamonitor JSON; segments download by plain HTTP |
+| A3 | Programmatic video access | 1 | HLS URL from the player page or Parlamonitor JSON; segments download by plain HTTP |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Parlamonitor JSON documented only by endpoints and parameters; portal JSON undocumented; Web API needs registration for a personal access code |
+| B1 | Proceedings format | 3 | Parlamonitor JSON documented only by endpoints and parameters; portal JSON undocumented; Web API needs registration for a personal access code |
 | B2 | Per-speech text | 2 | One JSON record per speech with its sentences (third-party) |
 | B3 | Speaker metadata quality | 2 | Name and faction per speech in JSON |
 | | **C: Integration Complexity** | | |
@@ -162,7 +162,7 @@ No joining is needed: one Parlamonitor record per speech holds the text, the spe
 | D1 | Existing tooling | 1 | Parlamonitor scraper (k-monitor/parlament) reads the current portal JSON |
 | D2 | Language simplicity | 2 | Hungarian only. Against: nationality advocates open or close some speeches with passages in eight nationality languages (see Notes) |
 | D3 | Incremental update feasibility | 2 | Parlamonitor lists sittings per electoral period with IDs and dates |
-| | **Total** | **19/23** | |
+| | **Total** | **20/23** | |
 
 ## Copyright / Terms of Use
 

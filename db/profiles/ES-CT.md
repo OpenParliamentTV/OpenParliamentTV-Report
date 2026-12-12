@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Catalan, Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:7/12, Engineering:2/8, Operations:1/3) |
+| **Integration Feasibility** | 10/23 (Data:6/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -132,10 +132,10 @@ Video agenda items and Diari sections share the agenda item's file number. Withi
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary recordings on Canal Parlament. |
 | A2 | Per-speech video granularity | 1 | Intervention offsets in the video page; no per-speech file. |
-| A3 | Programmatic video access | 2 | Video URLs in plain page HTML; MP4 download without authentication. |
+| A3 | Programmatic video access | 1 | Video URLs in plain page HTML; MP4 download without authentication. |
 | A4 | Video format directness | 1 | Direct MP4 per recording part. |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Diari de Sessions as PDF only. |
+| B1 | Proceedings format | 1 | Diari de Sessions as PDF only. |
 | B2 | Per-speech text | 1 | Speaker lines in the Diari PDF. |
 | B3 | Speaker metadata quality | 1 | Name and group only Extractable. |
 | | **C: Integration Complexity** | | |

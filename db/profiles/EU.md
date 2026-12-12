@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 18/23 (Data:12/12, Engineering:5/8, Operations:1/3) |
+| **Integration Feasibility** | 18/23 (Data:11/11, Engineering:6/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -149,10 +149,10 @@ The API's speech times are video times, so each speech is placed in the recordin
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recording per sitting on the Multimedia Centre |
 | A2 | Per-speech video granularity | 2 | Server-side cut of the sitting's HLS per speech |
-| A3 | Programmatic video access | 2 | HLS URL from the player page JSON; playlists and segments by plain HTTP |
+| A3 | Programmatic video access | 1 | HLS URL from the player page JSON; playlists and segments by plain HTTP |
 | A4 | Video format directness | 0 | HLS only; MP4 only by e-mail order |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented Open Data API with JSON-LD and XML |
+| B1 | Proceedings format | 3 | Documented Open Data API with JSON-LD and XML |
 | B2 | Per-speech text | 2 | One API record per speech with XML text |
 | B3 | Speaker metadata quality | 2 | Name and political group per MEP speech in the API |
 | | **C: Integration Complexity** | | |

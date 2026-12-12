@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, Fijian (iTaukei), Fiji Hindi |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:5/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 7/23 (Data:4/11, Engineering:3/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -131,10 +131,10 @@ The recordings are assigned to a sitting by the scheduled start in the JW Player
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | JW Player recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Recordings per sitting day or part, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Media IDs in the portal list, MP4 URLs in the JW Player media JSON |
+| A3 | Programmatic video access | 1 | Media IDs in the portal list, MP4 URLs in the JW Player media JSON |
 | A4 | Video format directness | 1 | Direct MP4 renditions |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Hansard as PDF only |
+| B1 | Proceedings format | 1 | Hansard as PDF only |
 | B2 | Per-speech text | 1 | Contributions split at the speaker prefixes in the PDF |
 | B3 | Speaker metadata quality | 1 | Name extractable from the PDF, party in no parliament source |
 | | **C: Integration Complexity** | | |

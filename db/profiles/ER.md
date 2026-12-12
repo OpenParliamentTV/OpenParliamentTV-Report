@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Tigrinya, Arabic, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 0/23 (Data:0/12, Engineering:0/8, Operations:0/3) |
+| **Integration Feasibility** | 0/23 (Data:0/11, Engineering:0/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates is online (see Proceedings Sources). This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -97,7 +97,7 @@ There is neither text nor video to join.
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 0 | No speaker data |
 | | **C: Integration Complexity** | | |

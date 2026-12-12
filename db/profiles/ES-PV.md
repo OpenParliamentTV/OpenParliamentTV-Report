@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Basque, Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:3/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 4/23 (Data:2/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ Irekia titles give the sitting type and date, which join a recording to the sess
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | One MP4 per sitting on Irekia |
 | A2 | Per-speech video granularity | 0 | Session video, no per-speech timestamps |
-| A3 | Programmatic video access | 2 | MP4 URL in static HTML and direct download |
+| A3 | Programmatic video access | 1 | MP4 URL in static HTML and direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No reachable proceedings source |
+| B1 | Proceedings format | 0 | No reachable proceedings source |
 | B2 | Per-speech text | 0 | Session diaries did not open. The text corpora end in 2022 |
 | B3 | Speaker metadata quality | 0 | No reachable proceedings source |
 | | **C: Integration Complexity** | | |
@@ -152,7 +152,7 @@ Irekia titles give the sitting type and date, which join a recording to the sess
 | D1 | Existing tooling | 0 | The only maintained scraper reads parliamentary initiatives, not sittings |
 | D2 | Language simplicity | 0 | Basque has limited NLP support (no trained spaCy pipeline) |
 | D3 | Incremental update feasibility | 1 | Date-ordered Irekia listing, polled by scraping |
-| | **Total** | **5/23** | |
+| | **Total** | **4/23** | |
 
 ## Copyright / Terms of Use
 

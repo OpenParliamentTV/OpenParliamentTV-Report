@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, Solomon Islands Pijin |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:4/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 5/23 (Data:3/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -142,10 +142,10 @@ Recordings and minutes are matched by the sitting date in the title (or the stre
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 0 | The minutes do not record the speeches; Hansard only to 2023-08-04 |
 | B3 | Speaker metadata quality | 1 | Names extractable from the minutes' speaker lists; no party |
 | | **C: Integration Complexity** | | |

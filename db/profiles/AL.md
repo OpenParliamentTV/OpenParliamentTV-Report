@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Albanian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -126,10 +126,10 @@ Recordings, minutes and meeting records are matched by the sitting date and star
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and backend JSON; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and backend JSON; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Text only in PDF |
+| B1 | Proceedings format | 1 | Text only in PDF |
 | B2 | Per-speech text | 1 | Speaker markers in the PDF minutes |
 | B3 | Speaker metadata quality | 1 | Name from the minutes, party only from the member records; both Extractable |
 | | **C: Integration Complexity** | | |

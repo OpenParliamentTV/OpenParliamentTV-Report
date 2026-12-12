@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Sinhala, Tamil, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:8/12, Engineering:2/8, Operations:1/3) |
+| **Integration Feasibility** | 11/23 (Data:7/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -129,10 +129,10 @@ Both sources are organised by sitting date. Within a sitting, each debate speech
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting recordings |
 | A2 | Per-speech video granularity | 2 | One MP4 per debate speech since 2024-12 |
-| A3 | Programmatic video access | 2 | MP4 URLs in the segment pages; direct download |
+| A3 | Programmatic video access | 1 | MP4 URLs in the segment pages; direct download |
 | A4 | Video format directness | 1 | Native MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speeches extractable from the PDF by speaker heading |
 | B3 | Speaker metadata quality | 1 | Name extractable; no party in the Hansard |
 | | **C: Integration Complexity** | | |

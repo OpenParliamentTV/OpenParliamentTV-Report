@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -123,10 +123,10 @@ There is no text to join. In the recordings, the clerk reads out each member's c
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | House sitting recordings on the Speaker's YouTube channel |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No text |
 | B3 | Speaker metadata quality | 0 | No speaker data |
 | | **C: Integration Complexity** | | |
@@ -138,7 +138,7 @@ There is no text to join. In the recordings, the clerk reads out each member's c
 | D1 | Existing tooling | 0 | No scraper or parser for the Legislature's sources |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel RSS feed (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

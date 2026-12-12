@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Icelandic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 20/23 (Data:11/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:10/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ No matching is needed. Each record of the speech list holds the speech's text li
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recordings on vod.althingi.is |
 | A2 | Per-speech video granularity | 2 | Server-side HLS clip per speech |
-| A3 | Programmatic video access | 2 | Offsets in the speech list XML; MP4 and HLS by URL |
+| A3 | Programmatic video access | 1 | Offsets in the speech list XML; MP4 and HLS by URL |
 | A4 | Video format directness | 1 | Direct MP4 per recording. Against: per-speech clips only as HLS |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | XML service with endpoint documentation. Against: fields undocumented, schema host offline |
+| B1 | Proceedings format | 3 | XML service with endpoint documentation. Against: fields undocumented, schema host offline |
 | B2 | Per-speech text | 2 | One XML text per speech, linked from the speech list |
 | B3 | Speaker metadata quality | 1 | Name and member ID per speech; party only by join or from HTML |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Mandarin Chinese |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 19/23 (Data:11/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:10/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -162,10 +162,10 @@ Clip, official transcript and open data record share the IVOD ID, so text and vi
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | IVOD full sitting videos |
 | A2 | Per-speech video granularity | 2 | One clip per speaking slot of a legislator |
-| A3 | Programmatic video access | 2 | HLS URLs from the player pages or ly.govapi.tw; download by plain HTTP |
+| A3 | Programmatic video access | 1 | HLS URLs from the player pages or ly.govapi.tw; download by plain HTTP |
 | A4 | Video format directness | 0 | HLS only, conversion to MP4 needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented open data API (JSON, XML) with a transcript URL per clip |
+| B1 | Proceedings format | 3 | Documented open data API (JSON, XML) with a transcript URL per clip |
 | B2 | Per-speech text | 2 | One transcript per clip |
 | B3 | Speaker metadata quality | 1 | Name per clip; party only from the legislator roster |
 | | **C: Integration Complexity** | | |

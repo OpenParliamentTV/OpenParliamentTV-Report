@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 17/23 (Data:9/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -162,10 +162,10 @@ Sittings are joined by date and meeting number, which the Videos Abiertos title,
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Videos Abiertos recording per sitting |
 | A2 | Per-speech video granularity | 2 | One MP4 per intervention |
-| A3 | Programmatic video access | 2 | Clip URLs in static HTML; MP4 download |
+| A3 | Programmatic video access | 1 | Clip URLs in static HTML; MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 download per clip |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented third-party API (Data CP) with JSON and CSV per intervention. Against: requested per member, not per sitting; official text PDF only |
+| B1 | Proceedings format | 3 | Documented third-party API (Data CP) with JSON and CSV per intervention. Against: requested per member, not per sitting; official text PDF only |
 | B2 | Per-speech text | 2 | One Data CP row per intervention with its text |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; bloc per member and year |
 | | **C: Integration Complexity** | | |

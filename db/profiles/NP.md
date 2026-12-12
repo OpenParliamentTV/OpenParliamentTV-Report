@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, National Assembly |
 | **Languages** | Nepali |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:6/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 10/23 (Data:5/11, Engineering:2/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -143,10 +143,10 @@ There is no text to join. Each portal record already combines the clip with spea
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Live recording of each sitting on YouTube |
 | A2 | Per-speech video granularity | 2 | One MP4 per contribution in the Digital Parliament records |
-| A3 | Programmatic video access | 2 | Clip URLs in static pages listed in the sitemap; direct MP4 download |
+| A3 | Programmatic video access | 1 | Clip URLs in static pages listed in the sitemap; direct MP4 download |
 | A4 | Video format directness | 1 | MP4 from the parliament's server, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No transcripts |
+| B1 | Proceedings format | 0 | No transcripts |
 | B2 | Per-speech text | 0 | No transcripts |
 | B3 | Speaker metadata quality | 1 | Name and party per record, both Extractable (JSON in the page) |
 | | **C: Integration Complexity** | | |
@@ -158,7 +158,7 @@ There is no text to join. Each portal record already combines the clip with spea
 | D1 | Existing tooling | 1 | parliament-pulse downloads the archive clips |
 | D2 | Language simplicity | 2 | Nepali only |
 | D3 | Incremental update feasibility | 1 | New sittings in the portal listing, sitemap and YouTube feed; no API |
-| | **Total** | **11/23** | |
+| | **Total** | **10/23** | |
 
 ## Copyright / Terms of Use
 

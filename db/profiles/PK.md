@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | Urdu, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:8/12, Engineering:1/8, Operations:1/3) |
+| **Integration Feasibility** | 10/23 (Data:7/11, Engineering:2/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -141,10 +141,10 @@ Clips and debate PDFs share only the sitting date and the speaker. Within a sitt
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Per-speech clips on the National Assembly's channel; PTV sitting recordings |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per contribution. Against: joint clips for some items, split long speeches |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Debates only as PDF |
+| B1 | Proceedings format | 1 | Debates only as PDF |
 | B2 | Per-speech text | 1 | Speaker labels in the sitting PDFs |
 | B3 | Speaker metadata quality | 1 | Name in clip titles and PDF labels; party only via the members page |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 3/23 (Data:0/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feeds |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No minutes online after 2022-03-07; the earlier minutes are PDF |
-| **Proceedings Format** | PDF | Minutes to 2022-03-07 only |
+| **Proceedings Format** | None | Minutes to 2022-03-07 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest minutes online are of 2022-03-07 (see Proceedings Sources). Against: these PDFs mark each contribution with the speaker. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -158,7 +158,7 @@ There is no current text or sitting recording to join (see Data Availability Ove
 | A3 | Programmatic video access | 0 | A1 = 0. Channel RSS feeds list the recordings and yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No minutes after 2022-03-07; earlier minutes PDF only |
+| B1 | Proceedings format | 0 | No minutes after 2022-03-07; earlier minutes PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |

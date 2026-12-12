@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 3/23 (Data:0/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Journal des débats in PDF only, newest sitting 2023-12-07 |
-| **Proceedings Format** | PDF | |
+| **Proceedings Format** | None | Journal des débats PDFs without a sitting of the last 12 months |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest sitting in the Journal des débats is of 2023-12-07, so it does not count, although the Council put the issues online on 2026-09-06 (see Proceedings Sources). Against: each contribution in it starts with the speaker's name. This applies to the speaker fields below |
 | **Per-Speech Identifier** | No | |
@@ -129,7 +129,7 @@ The Journal des débats and the recordings cover different sittings: the Journal
 | A3 | Programmatic video access | 0 | A1 = 0. The channel RSS feed lists the opening recordings and yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Journal des débats in PDF only |
+| B1 | Proceedings format | 0 | Journal des débats in PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text; the Journal ends with the sitting of 2023-12-07 |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source; no parliamentary groups |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 14/23 (Data:8/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ Separate silos. Within a sitting, the clips of an agenda item are matched to the
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube clips; SR session recordings of about half of the sittings |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per speech |
-| A3 | Programmatic video access | 2 | Channel RSS feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube via yt-dlp. Against: the SR session MP4 is direct, but only for some sittings and without speech times |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speeches extractable from the PDF by speaker line |
 | B3 | Speaker metadata quality | 2 | Name and party in each clip title in the feed. Against: hand-typed titles; in the protocol both are only Extractable |
 | | **C: Integration Complexity** | | |

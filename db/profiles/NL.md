@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Dutch |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 20/23 (Data:11/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:10/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -139,10 +139,10 @@ Debat Direct and the report XML share IDs: the Debat Direct debate ID is the rep
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Debat Direct plenary video |
 | A2 | Per-speech video granularity | 2 | The server cuts the day recording to a speech's range |
-| A3 | Programmatic video access | 2 | HLS URL per debate from the JSON API; segments downloadable |
+| A3 | Programmatic video access | 1 | HLS URL per debate from the JSON API; segments downloadable |
 | A4 | Video format directness | 1 | MP4 per range from the site's fragment service |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented OData API with report XML |
+| B1 | Proceedings format | 3 | Documented OData API with report XML |
 | B2 | Per-speech text | 2 | One XML element per speech |
 | B3 | Speaker metadata quality | 2 | Name and party per speech in the XML |
 | | **C: Integration Complexity** | | |

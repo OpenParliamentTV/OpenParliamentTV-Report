@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -131,10 +131,10 @@ The recording parts are assigned to a sitting by their stream start time (Video 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Verbatim text in HTML pages; scraping required |
+| B1 | Proceedings format | 2 | Verbatim text in HTML pages; scraping required |
 | B2 | Per-speech text | 1 | Contributions split at the bold speaker markers in the HTML |
 | B3 | Speaker metadata quality | 1 | Name extractable from the Debates, party only from the member pages |
 | | **C: Integration Complexity** | | |

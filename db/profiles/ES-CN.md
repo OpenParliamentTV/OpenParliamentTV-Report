@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:8/12, Engineering:5/8, Operations:2/3) |
+| **Integration Feasibility** | 15/23 (Data:7/11, Engineering:6/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -142,10 +142,10 @@ Text and video are separate systems. A Diario de Sesiones and the recordings of 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Session recordings from 2018 |
 | A2 | Per-speech video granularity | 1 | Session video with a clock time per speaker turn in the player data |
-| A3 | Programmatic video access | 2 | MP4 URL in the recording page HTML; direct download |
+| A3 | Programmatic video access | 1 | MP4 URL in the recording page HTML; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Open data JSON with the full text, published with its URL on the open data portal. Against: fields undocumented |
+| B1 | Proceedings format | 3 | Open data JSON with the full text, published with its URL on the open data portal. Against: fields undocumented |
 | B2 | Per-speech text | 1 | Paragraph records, split into speeches at the speaker prefix |
 | B3 | Speaker metadata quality | 1 | Name in the JSON, party only in HTML |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Gilbertese (Kiribati) |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
 | **Official Video API** | No | YouTube only |
 | **Machine-Readable Proceedings Access** | No | PDF only |
-| **Proceedings Format** | PDF | |
+| **Proceedings Format** | None | Hansard PDFs without a sitting of the last 12 months |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest sitting in the Hansard is of 2025-04-14, so it does not count, although the volume was published on 2026-04-20 (see Proceedings Sources). Against: each contribution starts with the speaker and a colon ("Hon.Booti Nauan :", "Tibiika :"). This applies to the speaker fields below |
 | **Per-Speech Identifier** | No | |
@@ -122,10 +122,10 @@ The recording parts are assigned to a sitting by their stream start time and ord
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 0 | PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text; the newest volume (published 2026-04-20) covers sittings to 2025-04-14 |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -137,7 +137,7 @@ The recording parts are assigned to a sitting by their stream start time and ord
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings, Hansard or video; the EveryPolitician scrapers (last commit 2018-10) read members only |
 | D2 | Language simplicity | 2 | Gilbertese only (rule 12) |
 | D3 | Incremental update feasibility | 1 | New recordings in the YouTube channel feed (title and date only); new Hansard volumes in the category RSS feed (meeting and month only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

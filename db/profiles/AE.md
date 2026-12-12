@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 3/23 (Data:0/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Records PDF only (see Proceedings Sources). |
-| **Proceedings Format** | PDF | Archive of 2019-11 to 2021-06 only |
+| **Proceedings Format** | None | Archive of 2019-11 to 2021-06 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of a sitting from the last 12 months is accessible: the FNC website does not respond, and the archive ends 2021-06. Against: the archive records mark each contribution with a speaker heading. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -125,7 +125,7 @@ There is no video and no current text to join. For the archive period, a clip's 
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Records PDF only, archive to 2021-06 |
+| B1 | Proceedings format | 0 | Records PDF only, archive to 2021-06 |
 | B2 | Per-speech text | 0 | No record from the last 12 months accessible |
 | B3 | Speaker metadata quality | 0 | No current records |
 | | **C: Integration Complexity** | | |

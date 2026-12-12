@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | English, Swahili |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:7/12, Engineering:4/8, Operations:2/3) |
+| **Integration Feasibility** | 14/23 (Data:6/11, Engineering:6/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -184,10 +184,10 @@ Text and video are joined per sitting: through the DSpace item from 2024-03, oth
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube session videos for both chambers |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech timestamps in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and DSpace give video URLs; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and DSpace give video URLs; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Third-party Bunge Hub JSON in its own schema, undocumented; official text is PDF |
+| B1 | Proceedings format | 3 | Third-party Bunge Hub JSON in its own schema, undocumented; official text is PDF |
 | B2 | Per-speech text | 2 | One Bunge Hub JSON object per contribution (third-party) |
 | B3 | Speaker metadata quality | 2 | Name and party per contribution in Bunge Hub JSON (third-party) |
 | | **C: Integration Complexity** | | |
@@ -199,7 +199,7 @@ Text and video are joined per sitting: through the DSpace item from 2024-03, oth
 | D1 | Existing tooling | 1 | odnelazm scrapes the Mzalendo Hansard and parses the official PDFs |
 | D2 | Language simplicity | 1 | English and Swahili; Swahili rated as supported, as in the TZ profile |
 | D3 | Incremental update feasibility | 2 | DSpace REST API returns sittings sorted by date with structured metadata; mzalendo.com RSS lists new sittings |
-| | **Total** | **13/23** | |
+| | **Total** | **14/23** | |
 
 ## Copyright / Terms of Use
 

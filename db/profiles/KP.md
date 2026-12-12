@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Korean |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:1/12, Engineering:1/8, Operations:3/3) |
+| **Integration Feasibility** | 5/23 (Data:1/11, Engineering:1/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates; KCNA news articles in HTML only |
-| **Proceedings Format** | HTML | KCNA news articles: sitting reports, summaries, full text of the leader's speech |
+| **Proceedings Format** | None | KCNA news articles: sitting reports, summaries, full text of the leader's speech |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | Full text only of the leader's speech; the other speeches are summarised in the third person |
 | **Per-Speech Identifier** | No | KCNA article IDs only |
@@ -133,7 +133,7 @@ There is no record of the debates to join. A KCTV report and the KCNA reports of
 | A3 | Programmatic video access | 0 | A1 = 0. The reports are listed in the channel RSS feed and downloadable with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates; news articles in HTML |
+| B1 | Proceedings format | 0 | No record of the debates; news articles in HTML |
 | B2 | Per-speech text | 0 | Full text only of the leader's speech |
 | B3 | Speaker metadata quality | 1 | Name Extractable from the KCNA reports; no party |
 | | **C: Integration Complexity** | | |

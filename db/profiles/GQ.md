@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 2/23 (Data:0/12, Engineering:0/8, Operations:2/3) |
+| **Integration Feasibility** | 2/23 (Data:0/11, Engineering:0/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online (see Proceedings Sources) |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates online. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -119,7 +119,7 @@ There is no text to join. The titles of the naWETIN copies give the chamber and 
 | A3 | Programmatic video access | 0 | No current video |
 | A4 | Video format directness | 0 | No current video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 0 | No speaker data |
 | | **C: Integration Complexity** | | |

@@ -1,8 +1,8 @@
 # Open Parliament TV: Integration Feasibility Report
 
-This repository holds the published site of the Integration Feasibility Report, <https://research.openparliament.tv>: profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
+This repository holds the published site of the Integration Feasibility Report, <https://research.openparliament.tv>: profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), a page of findings that hold across all of them, and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
 
-Every file here is generated. A change made in this repository is overwritten by the next update of the report.
+Every file here is generated or copied from the repository in which the report is written. A change made in this repository is overwritten by the next update of the report.
 
 ## Data
 
@@ -10,7 +10,7 @@ The site reads its data from the folder [`db/`](db/). The files are plain JSON a
 
 | File | Content |
 |------|---------|
-| `db/parliaments.json` | One record per parliament: code (`shortcode`), English name (`parliament`), name in its own languages (`native_name`), type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, and the number of its updates |
+| `db/parliaments.json` | One record per parliament: code (`shortcode`), English name (`parliament`), name in its own languages (`native_name`), type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, the number of its updates, and the corpora its profile lists (`corpora`: each with its `name`, the `family` of corpora it belongs to, if any, and its `alignment`, which is `text` for a corpus without time alignment and otherwise the level at which text and audio are aligned) |
 | `db/profiles/{CODE}.md` | The profile of a parliament as Markdown: video and proceedings sources, example speech, resource URLs, existing corpora, integration assessment, terms of use |
 | `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources; for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |

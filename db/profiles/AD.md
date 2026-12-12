@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Catalan |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:6/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:5/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -132,10 +132,10 @@ Video pages and Actes are joined by sitting date (and the agenda, for days with 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting MP4s on consellgeneral.ad |
 | A2 | Per-speech video granularity | 1 | Session MP4 with per-speech clock times in the Acta |
-| A3 | Programmatic video access | 2 | MP4 URL in static HTML pages; direct download |
+| A3 | Programmatic video access | 1 | MP4 URL in static HTML pages; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 0 | Actes without speech text; Diari Oficial ended 2023-01 |
 | B3 | Speaker metadata quality | 1 | Name and group only Extractable from the Acta |
 | | **C: Integration Complexity** | | |

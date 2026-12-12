@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Tuvaluan, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 0/23 (Data:0/12, Engineering:0/8, Operations:0/3) |
+| **Integration Feasibility** | 0/23 (Data:0/11, Engineering:0/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | The page's video list requires a login. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Not published online. |
-| **Proceedings Format** | Paper | Printed official report (Lipoti Fono Palamene). |
+| **Proceedings Format** | None | Printed official report (Lipoti Fono Palamene). |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No digital proceedings; this applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -119,7 +119,7 @@ There is no digital text to join; the official report exists only in print.
 | A3 | Programmatic video access | 0 | Facebook only: no machine-readable access, no download |
 | A4 | Video format directness | 0 | Facebook-hosted, no MP4 URL |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Official report printed only |
+| B1 | Proceedings format | 0 | Official report printed only |
 | B2 | Per-speech text | 0 | No digital proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a digital source |
 | | **C: Integration Complexity** | | |

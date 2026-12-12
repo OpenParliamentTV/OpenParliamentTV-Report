@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of the People, Council of States |
 | **Languages** | Hindi, English, Assamese, Bengali, Bodo, Dogri, Gujarati, Kannada, Kashmiri, Konkani, Maithili, Malayalam, Manipuri, Marathi, Nepali, Odia, Punjabi, Sanskrit, Santali, Sindhi, Tamil, Telugu, Urdu |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:4/8, Operations:1/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:6/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -147,10 +147,10 @@ Separate silos joined by member code. For each sitting, the debate API gives the
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Video Library and Sansad TV |
 | A2 | Per-speech video granularity | 2 | One Sansad TV clip per debate speech |
-| A3 | Programmatic video access | 2 | Video Library JSON and channel listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Video Library JSON and channel listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube clips; Video Library HLS |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON, parliament-specific, text as HTML |
+| B1 | Proceedings format | 3 | Undocumented JSON, parliament-specific, text as HTML |
 | B2 | Per-speech text | 1 | Speeches marked by bold names inside each business item's HTML |
 | B3 | Speaker metadata quality | 1 | Names and member codes; party only via the member API |
 | | **C: Integration Complexity** | | |
@@ -162,7 +162,7 @@ Separate silos joined by member code. For each sitting, the debate API gives the
 | D1 | Existing tooling | 1 | lok-sabha-debates-explorer (elibrary) and sansadsaar-proceedings-data (debate API) |
 | D2 | Language simplicity | 0 | 22 languages of the Eighth Schedule plus English; several (Bodo, Santali, Dogri) with limited NLP support |
 | D3 | Incremental update feasibility | 2 | Sitting dates API; debate API and Video Library search list the newest records with Lok Sabha and session number |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Finnish, Swedish |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 19/23 (Data:11/12, Engineering:6/8, Operations:2/3) |
+| **Integration Feasibility** | 19/23 (Data:10/11, Engineering:7/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -153,10 +153,10 @@ The API speech records and the speech list of the session JSON carry the same pe
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary videos from 2008 |
 | A2 | Per-speech video granularity | 2 | MP4 per speech from the download endpoint |
-| A3 | Programmatic video access | 2 | Session JSON gives HLS URL and offsets; direct MP4 download |
+| A3 | Programmatic video access | 1 | Session JSON gives HLS URL and offsets; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API (OpenAPI) with JSON and XML |
+| B1 | Proceedings format | 3 | Documented REST API (OpenAPI) with JSON and XML |
 | B2 | Per-speech text | 2 | One record per speech |
 | B3 | Speaker metadata quality | 2 | Name and party per speech |
 | | **C: Integration Complexity** | | |

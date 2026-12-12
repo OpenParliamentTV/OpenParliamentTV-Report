@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Japanese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 18/23 (Data:10/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 18/23 (Data:9/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -143,10 +143,10 @@ A sitting is found on all sides by date, house and meeting name (Kokkai `issueID
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video |
 | A2 | Per-speech video granularity | 1 | Session HLS; speech times from GRIPS and the video page |
-| A3 | Programmatic video access | 2 | HLS URL in the page HTML; playlists and segments open |
+| A3 | Programmatic video access | 1 | HLS URL in the page HTML; playlists and segments open |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API, XML and JSON |
+| B1 | Proceedings format | 3 | Documented REST API, XML and JSON |
 | B2 | Per-speech text | 2 | One speech record per utterance |
 | B3 | Speaker metadata quality | 2 | Name and parliamentary group in each speech record |
 | | **C: Integration Complexity** | | |

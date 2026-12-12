@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, House of Councillors |
 | **Languages** | Arabic, Amazigh |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:5/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 6/23 (Data:4/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -134,10 +134,10 @@ Recordings and minutes are matched by the date in the YouTube title and in the s
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube sitting recordings |
 | A2 | Per-speech video granularity | 0 | Session video, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker markers in the sitting's PDF |
 | B3 | Speaker metadata quality | 1 | Name from the markers, group from the chair's announcements; both Extractable |
 | | **C: Integration Complexity** | | |

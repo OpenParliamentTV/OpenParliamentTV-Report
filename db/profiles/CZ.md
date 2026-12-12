@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Czech |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 16/23 (Data:8/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:7/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -156,10 +156,10 @@ By clock time: the speech's start from the agenda item page and the sitting day 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Half-day recordings |
 | A2 | Per-speech video granularity | 1 | Session-level files; per-speech clock times in the page source |
-| A3 | Programmatic video access | 2 | MP4 file list from the JSON endpoints; direct MP4 download |
+| A3 | Programmatic video access | 1 | MP4 file list from the JSON endpoints; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Documented open data indexes the speeches; the text needs HTML parsing |
+| B1 | Proceedings format | 3 | Documented open data indexes the speeches; the text needs HTML parsing |
 | B2 | Per-speech text | 1 | Speech blocks in the turn pages |
 | B3 | Speaker metadata quality | 1 | Name and club only Extractable |
 | | **C: Integration Complexity** | | |
@@ -171,7 +171,7 @@ By clock time: the speech's start from the agenda item page and the sitting day 
 | D1 | Existing tooling | 1 | ParCzech pipeline (ÚFAL) downloads and aligns psp.cz records, commits in 2025 |
 | D2 | Language simplicity | 2 | Czech only |
 | D3 | Incremental update feasibility | 2 | Daily open data dump with sittings, dates and turns; event list in the video archive JSON. Against: full dumps, no change feed |
-| | **Total** | **16/23** | |
+| | **Total** | **17/23** | |
 
 ## Copyright / Terms of Use
 

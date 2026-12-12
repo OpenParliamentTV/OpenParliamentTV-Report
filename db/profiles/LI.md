@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:5/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 12/23 (Data:4/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -145,10 +145,10 @@ Video and protocol share the date and the agenda item number, which the video ti
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Vimeo Pro video per sitting |
 | A2 | Per-speech video granularity | 0 | Recording blocks without speech positions |
-| A3 | Programmatic video access | 2 | Video URLs from static HTML pages and direct MP4 download |
+| A3 | Programmatic video access | 1 | Video URLs from static HTML pages and direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 from the Vimeo Pro download page. Against: Vimeo-hosted, links expire after minutes |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Server-rendered HTML per agenda item; PDF per sitting day |
+| B1 | Proceedings format | 2 | Server-rendered HTML per agenda item; PDF per sitting day |
 | B2 | Per-speech text | 1 | Contributions split by the speaker line in HTML or PDF |
 | B3 | Speaker metadata quality | 1 | Name in the speaker line, party only from the member directory |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 19/23 (Data:10/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:9/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -152,10 +152,10 @@ Text and offsets come from the same transcript XML, so no matching of speech seq
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Session video on the video portal |
 | A2 | Per-speech video granularity | 1 | Session video with per-speech offsets in the transcript XML |
-| A3 | Programmatic video access | 2 | HLS and MP4 URLs in server-rendered pages; MP4 by direct URL |
+| A3 | Programmatic video access | 1 | HLS and MP4 URLs in server-rendered pages; MP4 by direct URL |
 | A4 | Video format directness | 1 | Session MP4 downloadable without conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Official XML per sitting, documented on the open data portal; against it: the schema documentation (2016) does not describe the offsets |
+| B1 | Proceedings format | 3 | Official XML per sitting, documented on the open data portal; against it: the schema documentation (2016) does not describe the offsets |
 | B2 | Per-speech text | 2 | One XML element per intervention |
 | B3 | Speaker metadata quality | 1 | Name and ID in the transcript; group only from the member data |
 | | **C: Integration Complexity** | | |

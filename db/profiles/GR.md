@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Greek |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:5/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 11/23 (Data:4/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -145,10 +145,10 @@ Sittings are joined by date and sitting number, which both lists give; each row 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MP4 archive |
 | A2 | Per-speech video granularity | 0 | Sitting parts only; no speech timestamps |
-| A3 | Programmatic video access | 2 | MP4 path from the player JSON; direct download |
+| A3 | Programmatic video access | 1 | MP4 path from the player JSON; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | DOCX per sitting, no standard |
+| B1 | Proceedings format | 2 | DOCX per sitting, no standard |
 | B2 | Per-speech text | 1 | Speaker markers in the DOCX |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable |
 | | **C: Integration Complexity** | | |

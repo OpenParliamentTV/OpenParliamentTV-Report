@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Romanian, Russian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:6/12, Engineering:2/8, Operations:1/3) |
+| **Integration Feasibility** | 9/23 (Data:5/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -140,10 +140,10 @@ Each sitting record links its YouTube recording and its stenogram, so text and v
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session recordings, no speech times |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Stenogram as PDF only |
+| B1 | Proceedings format | 1 | Stenogram as PDF only |
 | B2 | Per-speech text | 1 | Contributions marked by speaker name in the PDF |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party from the vote annex or the attendance list |
 | | **C: Integration Complexity** | | |

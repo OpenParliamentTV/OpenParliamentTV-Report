@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | YouTube only |
 | **Machine-Readable Proceedings Access** | No | No record of the debates after 2016; Order Papers and Votes and Proceedings are PDF |
-| **Proceedings Format** | PDF | Hansard archive to 2016; Order Papers; Votes and Proceedings as scans |
+| **Proceedings Format** | None | Hansard archive to 2016; Order Papers; Votes and Proceedings as scans |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No Hansard online after 2016 (see Proceedings Sources); this applies to all text fields below. Against: the archive marks each contribution with the speaker's name, and PLAC posts the prepared texts of some Senate lead debates |
 | **Per-Speech Identifier** | No | |
@@ -156,10 +156,10 @@ There is no text to join. A recording is assigned to a sitting by the date in it
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | NASS TV YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates after 2016; Hansard archive PDF only |
+| B1 | Proceedings format | 0 | No record of the debates after 2016; Hansard archive PDF only |
 | B2 | Per-speech text | 0 | No current text of the debates |
 | B3 | Speaker metadata quality | 0 | No speaker attribution in any current source |
 | | **C: Integration Complexity** | | |
@@ -171,7 +171,7 @@ There is no text to join. A recording is assigned to a sitting by the date in it
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video; ParliamentTracker reads only members and bills |
 | D2 | Language simplicity | 2 | English (Constitution s. 55 allows Hausa, Igbo and Yoruba once arrangements are made) |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel feed (date in title or description); the JSON list of Order Papers gives chamber, assembly and session. Against 2: no sitting number, its date is partly the upload date, and many sittings are missing |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:5/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 11/23 (Data:4/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -146,10 +146,10 @@ A sitting's row in the SIL+ list is matched to its recording by sitting type, nu
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Acta DOCX per sitting, no standard; sitting list as JSON in the SIL+. Against: the text itself is not in XML or JSON |
+| B1 | Proceedings format | 2 | Acta DOCX per sitting, no standard; sitting list as JSON in the SIL+. Against: the text itself is not in XML or JSON |
 | B2 | Per-speech text | 1 | Contributions split by speaker lines in the acta DOCX |
 | B3 | Speaker metadata quality | 1 | Full names in the acta; party only from delfino.cr's attendance list |
 | | **C: Integration Complexity** | | |

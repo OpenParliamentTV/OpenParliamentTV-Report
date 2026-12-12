@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 16/23 (Data:9/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -157,10 +157,10 @@ Text and video are separate systems joined by date. Within a day, each Record gr
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | HouseLive recording per legislative day |
 | A2 | Per-speech video granularity | 1 | Session video; speech times extractable from C-SPAN (third-party) |
-| A3 | Programmatic video access | 2 | HouseLive API returns the stream URLs; HLS downloadable by plain HTTP |
+| A3 | Programmatic video access | 1 | HouseLive API returns the stream URLs; HLS downloadable by plain HTTP |
 | A4 | Video format directness | 0 | HLS and DASH only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Documented GovInfo API with JSON and MODS XML, but the text is preformatted HTML; against it: the API serves the text rendition itself |
+| B1 | Proceedings format | 3 | Documented GovInfo API with JSON and MODS XML, but the text is preformatted HTML; against it: the API serves the text rendition itself |
 | B2 | Per-speech text | 1 | Speeches split from agenda-item granules at speaker markers |
 | B3 | Speaker metadata quality | 2 | Name and party per speaking member in MODS |
 | | **C: Integration Complexity** | | |
@@ -172,7 +172,7 @@ Text and video are separate systems joined by date. Within a day, each Record gr
 | D1 | Existing tooling | 1 | unitedstates/congressional-record parser |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 2 | GovInfo collections endpoint by modification time; Clerk RSS feed |
-| | **Total** | **16/23** | |
+| | **Total** | **17/23** | |
 
 ## Copyright / Terms of Use
 

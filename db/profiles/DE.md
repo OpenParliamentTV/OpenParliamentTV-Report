@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Bundestag, Bundesrat |
 | **Languages** | German |
 | **OPTV Status** | Operational |
-| **Integration Feasibility** | 22/23 (Data:11/12, Engineering:8/8, Operations:3/3) |
+| **Integration Feasibility** | 22/23 (Data:10/11, Engineering:9/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -160,10 +160,10 @@ Text and video are separate systems without a shared speech ID. The OPTV merger 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Session, agenda-item and speech videos |
 | A2 | Per-speech video granularity | 2 | One MP4 per speech in the RSS feed |
-| A3 | Programmatic video access | 2 | RSS feed lists MP4 URLs; direct download |
+| A3 | Programmatic video access | 1 | RSS feed lists MP4 URLs; direct download |
 | A4 | Video format directness | 1 | Direct MP4 enclosures, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Protocol XML with published DTD; documented DIP API returns the XML URL per protocol |
+| B1 | Proceedings format | 3 | Protocol XML with published DTD; documented DIP API returns the XML URL per protocol |
 | B2 | Per-speech text | 2 | `<rede>` elements in the protocol XML (periods 18–21) |
 | B3 | Speaker metadata quality | 2 | Name and faction per speech in the XML |
 | | **C: Integration Complexity** | | |

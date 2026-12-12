@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Shura Council |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 2/23 (Data:0/12, Engineering:0/8, Operations:2/3) |
+| **Integration Feasibility** | 2/23 (Data:0/11, Engineering:0/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Summary minutes as PDF only |
-| **Proceedings Format** | PDF | Summary minutes of the Sana'a House, newest of 2023-03-11 |
+| **Proceedings Format** | None | Summary minutes of the Sana'a House, newest of 2023-03-11 |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The minutes record the agenda and the decisions, not the speeches, and end in 2023-03. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -143,7 +143,7 @@ There is no record of the debates to join. The summary minutes (to 2023-03) and 
 | A3 | Programmatic video access | 0 | Archive recordings only in the Telegram app |
 | A4 | Video format directness | 0 | No direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Summary minutes as PDF, to 2023-03 |
+| B1 | Proceedings format | 0 | Summary minutes as PDF, to 2023-03 |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 0 | No proceedings name the speakers; party only in the members directory |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Armenian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:6/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 12/23 (Data:5/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -172,10 +172,10 @@ Text and video are joined per sitting day, through the keys of the stenogram req
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting day |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech times in any source |
-| A3 | Programmatic video access | 2 | Video archive JSON and channel feed list the URLs; yt-dlp download |
+| A3 | Programmatic video access | 1 | Video archive JSON and channel feed list the URLs; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON API, text as HTML |
+| B1 | Proceedings format | 3 | Undocumented JSON API, text as HTML |
 | B2 | Per-speech text | 1 | Extractable from the speaker markers in the HTML |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party only from the member directory |
 | | **C: Integration Complexity** | | |
@@ -187,7 +187,7 @@ Text and video are joined per sitting day, through the keys of the stenogram req
 | D1 | Existing tooling | 0 | No scraper or parser for the current website |
 | D2 | Language simplicity | 2 | Armenian only |
 | D3 | Incremental update feasibility | 2 | Video archive JSON lists new sittings by date with their agenda ID; the stenogram JSON gives the stenogram number. Against: internal endpoints of the web application |
-| | **Total** | **11/23** | |
+| | **Total** | **12/23** | |
 
 ## Copyright / Terms of Use
 

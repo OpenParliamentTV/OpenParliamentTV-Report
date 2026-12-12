@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Lithuanian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:8/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:7/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -145,10 +145,10 @@ Sittings are joined by sitting number: the sittings XML gives number, type and s
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | One YouTube recording per sitting |
 | A2 | Per-speech video granularity | 1 | Speech times in the open data XML; session video only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Stenogram per sitting as HTML and DOCX, no standard. Judgement (user decision): e-seimas counted as reachable. Against: its Cloudflare challenge refuses plain HTTP clients and an automated browser |
+| B1 | Proceedings format | 2 | Stenogram per sitting as HTML and DOCX, no standard. Judgement (user decision): e-seimas counted as reachable. Against: its Cloudflare challenge refuses plain HTTP clients and an automated browser |
 | B2 | Per-speech text | 1 | Speaker lines in the stenograms |
 | B3 | Speaker metadata quality | 1 | Name in the XML, faction only in the stenogram |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Legislative Chamber, Senate |
 | **Languages** | Uzbek |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:4/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 8/23 (Data:3/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | The website's JSON lists each sitting with its MP4 URL |
 | **Official Video API** | No | The JSON endpoint is undocumented |
 | **Machine-Readable Proceedings Access** | No | No verbatim record online; press summaries only |
-| **Proceedings Format** | HTML | Press summaries, delivered as HTML in the website's JSON |
+| **Proceedings Format** | None | Press summaries, delivered as HTML in the website's JSON |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The press summaries quote a few deputies in a few sentences each |
 | **Per-Speech Identifier** | No | |
@@ -132,10 +132,10 @@ There is no speech text to join. A press summary can be assigned to its recordin
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MP4 recording of each sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech times in any source |
-| A3 | Programmatic video access | 2 | MP4 URLs in the website's JSON; direct download |
+| A3 | Programmatic video access | 1 | MP4 URLs in the website's JSON; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings published; press summaries only |
+| B1 | Proceedings format | 0 | No proceedings published; press summaries only |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 1 | Name and faction both Extractable, for the quoted deputies only |
 | | **C: Integration Complexity** | | |
@@ -147,7 +147,7 @@ There is no speech text to join. A press summary can be assigned to its recordin
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings, summaries or video on GitHub or Codeberg |
 | D2 | Language simplicity | 2 | Uzbek only (Reglament, Art. 77) |
 | D3 | Incremental update feasibility | 2 | The website's JSON lists new sittings with ID, start time and MP4 URL. Against: undocumented, no sitting number, only the 14 most recent sittings |
-| | **Total** | **9/23** | |
+| | **Total** | **8/23** | |
 
 ## Copyright / Terms of Use
 

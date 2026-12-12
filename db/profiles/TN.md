@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Assembly of People's Representatives, National Council of Regions and Districts |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:8/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 13/23 (Data:7/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -162,10 +162,10 @@ The intervention record holds a deputy's speech text and its start in the record
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | SharePoint MP4 per sitting |
 | A2 | Per-speech video granularity | 1 | Start per deputy intervention in the records (Per-Speech Timestamps = Extractable); session-level video |
-| A3 | Programmatic video access | 2 | Sharing links in server-rendered sitting pages; MP4 download without login |
+| A3 | Programmatic video access | 1 | Sharing links in server-rendered sitting pages; MP4 download without login |
 | A4 | Video format directness | 1 | Original MP4 file behind the sharing link. Against: reachable only with the guest cookie the link sets |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Per-speech text in HTML fragments from the site's JSON-RPC route; bulletins PDF only |
+| B1 | Proceedings format | 2 | Per-speech text in HTML fragments from the site's JSON-RPC route; bulletins PDF only |
 | B2 | Per-speech text | 1 | One HTML text per intervention record, listed only in HTML (Extractable) |
 | B3 | Speaker metadata quality | 1 | Name and bloc only Extractable |
 | | **C: Integration Complexity** | | |

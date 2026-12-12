@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Congress of Deputies, Senate |
 | **Languages** | Spanish, Catalan, Galician, Basque |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 19/23 (Data:11/12, Engineering:7/8, Operations:1/3) |
+| **Integration Feasibility** | 20/23 (Data:10/11, Engineering:9/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -146,10 +146,10 @@ The open data record of each intervention gives its MP4, speaker, clock times an
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video |
 | A2 | Per-speech video granularity | 2 | One MP4 per intervention |
-| A3 | Programmatic video access | 2 | MP4 URLs in the open data; direct download |
+| A3 | Programmatic video access | 1 | MP4 URLs in the open data; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Open data index without text; text needs HTML or PDF parsing |
+| B1 | Proceedings format | 3 | Open data index without text; text needs HTML or PDF parsing |
 | B2 | Per-speech text | 1 | Speaker markers in the Diario of each sitting |
 | B3 | Speaker metadata quality | 2 | Name and group per intervention in the open data |
 | | **C: Integration Complexity** | | |
@@ -161,7 +161,7 @@ The open data record of each intervention gives its MP4, speaker, clock times an
 | D1 | Existing tooling | 1 | OPTV adapter |
 | D2 | Language simplicity | 0 | Galician and Basque have no trained spaCy pipeline |
 | D3 | Incremental update feasibility | 2 | Daily open data files with date and legislature per record |
-| | **Total** | **19/23** | |
+| | **Total** | **20/23** | |
 
 ## Copyright / Terms of Use
 

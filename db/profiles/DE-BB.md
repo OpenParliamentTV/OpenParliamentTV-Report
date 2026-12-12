@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Research |
-| **Integration Feasibility** | 15/23 (Data:7/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:6/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -163,10 +163,10 @@ Sittings are joined by number and date, which both the XML and the recording tit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Mediathek recording per sitting day |
 | A2 | Per-speech video granularity | 0 | No speech times; chapters per agenda item only |
-| A3 | Programmatic video access | 2 | Player JSON gives the MP4 URLs; direct download |
+| A3 | Programmatic video access | 1 | Player JSON gives the MP4 URLs; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | DOCX per sitting, no standard; metadata in the XML export |
+| B1 | Proceedings format | 2 | DOCX per sitting, no standard; metadata in the XML export |
 | B2 | Per-speech text | 1 | One PDF per speech, linked only from the HTML sitting page; speaker lines in the DOCX |
 | B3 | Speaker metadata quality | 2 | Name and faction of each debate speaker in the open data XML (judgement, see Speaker Name) |
 | | **C: Integration Complexity** | | |

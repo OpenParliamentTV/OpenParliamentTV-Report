@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Swahili, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -138,10 +138,10 @@ Text and video are joined per sitting by date, which both the YouTube title and 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech times in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Full proceedings only as PDF. Against: HTML contribution pages for some debates up to 2026-05 |
+| B1 | Proceedings format | 1 | Full proceedings only as PDF. Against: HTML contribution pages for some debates up to 2026-05 |
 | B2 | Per-speech text | 1 | Extractable from the speaker markers in the PDF |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party from POLIS pages, not from the Hansard |
 | | **C: Integration Complexity** | | |

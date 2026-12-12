@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Transitional National Legislative Assembly, Council of States |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 2/23 (Data:0/12, Engineering:0/8, Operations:2/3) |
+| **Integration Feasibility** | 2/23 (Data:0/11, Engineering:0/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | No channel lists sitting recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online (see Proceedings Sources). This applies to all text fields below |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | |
 | **Per-Speech Identifier** | No | |
@@ -120,7 +120,7 @@ There is no text to join: no record of the debates is online, and no source list
 | A3 | Programmatic video access | 0 | No sitting recording to list or download |
 | A4 | Video format directness | 0 | No downloadable sitting video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |

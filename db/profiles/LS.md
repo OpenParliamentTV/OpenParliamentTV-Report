@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | Sesotho, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:2/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:3/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -133,7 +133,7 @@ There is no video to join. With recordings, a sitting's Hansard would match its 
 | A3 | Programmatic video access | 0 | No feed or download of recordings |
 | A4 | Video format directness | 0 | No downloadable video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Hansard text only in PDF. Against: occasional DOCX |
+| B1 | Proceedings format | 1 | Hansard text only in PDF. Against: occasional DOCX |
 | B2 | Per-speech text | 1 | Speaker labels in the PDF |
 | B3 | Speaker metadata quality | 1 | Name extractable, no party |
 | | **C: Integration Complexity** | | |
@@ -145,7 +145,7 @@ There is no video to join. With recordings, a sitting's Hansard would match its 
 | D1 | Existing tooling | 0 | No adapter or tool for the Hansard or video |
 | D2 | Language simplicity | 0 | Sesotho and English; Sesotho has no speech recognition model in Whisper or Meta MMS |
 | D3 | Incremental update feasibility | 2 | WordPress REST API lists new Hansard posts and order papers with ID and date, filterable by date. Against: undocumented, no sitting number, Hansard months late |
-| | **Total** | **4/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

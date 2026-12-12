@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -136,10 +136,10 @@ The session page is the join: each slot entry holds the player ID and the transc
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Clips of the 9th electoral period |
 | A2 | Per-speech video granularity | 2 | One MP4 per speaking slot |
-| A3 | Programmatic video access | 2 | MP4 URLs from the player endpoint by plain HTTP; direct download |
+| A3 | Programmatic video access | 1 | MP4 URLs from the player endpoint by plain HTTP; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Text in HTML pages and PDF; scraping required |
+| B1 | Proceedings format | 2 | Text in HTML pages and PDF; scraping required |
 | B2 | Per-speech text | 1 | Transcript page per slot, linked only from the session HTML. Against: the text is already split per slot |
 | B3 | Speaker metadata quality | 1 | Name and party only in HTML headings and speaker lines |
 | | **C: Integration Complexity** | | |

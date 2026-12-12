@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Montenegrin |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -154,10 +154,10 @@ For the sittings in the chronology, text and video need no joining: each speech 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting day |
 | A2 | Per-speech video granularity | 1 | Speech offsets in the chronology JSON; sitting video only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and YouTube IDs in the API; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and YouTube IDs in the API; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON API, parliament-specific |
+| B1 | Proceedings format | 3 | Undocumented JSON API, parliament-specific |
 | B2 | Per-speech text | 2 | One JSON object per speech with its text |
 | B3 | Speaker metadata quality | 1 | Name per speech; party only from the members list by name |
 | | **C: Integration Complexity** | | |
@@ -169,7 +169,7 @@ For the sittings in the chronology, text and video need no joining: each speech 
 | D1 | Existing tooling | 0 | No third-party scraper or library found |
 | D2 | Language simplicity | 2 | Montenegrin only |
 | D3 | Incremental update feasibility | 2 | Record list sorted by date with record and sitting IDs; channel RSS feed |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

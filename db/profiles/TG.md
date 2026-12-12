@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -117,10 +117,10 @@ There is no record of the debates to join. The few speech PDFs can be matched to
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | The Assembly's YouTube recordings of selected sittings. Against: no full recordings of sittings on bills or questions |
 | A2 | Per-speech video granularity | 0 | Session video, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates |
+| B1 | Proceedings format | 0 | No record of the debates |
 | B2 | Per-speech text | 0 | Only PDFs of a few official speeches |
 | B3 | Speaker metadata quality | 0 | No source names the speakers of a sitting |
 | | **C: Integration Complexity** | | |
@@ -132,7 +132,7 @@ There is no record of the debates to join. The few speech PDFs can be matched to
 | D1 | Existing tooling | 0 | No tool for the sittings, proceedings or video |
 | D2 | Language simplicity | 2 | French only |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel RSS feed (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

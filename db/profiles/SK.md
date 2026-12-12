@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Slovak |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:7/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 11/23 (Data:6/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ No join is needed: each speech page holds the speech's text, speaker and positio
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Half-day recordings |
 | A2 | Per-speech video granularity | 1 | Half-day recordings with speech offsets in the speech pages |
-| A3 | Programmatic video access | 1 | HLS by plain HTTP; playlist URL only from pages behind the challenge |
+| A3 | Programmatic video access | 0 | HLS by plain HTTP; playlist URL only from pages behind the challenge |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | HTML pages, scraped with a browser |
+| B1 | Proceedings format | 2 | HTML pages, scraped with a browser |
 | B2 | Per-speech text | 1 | One HTML text page per speech, listed only in HTML |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party from the member page |
 | | **C: Integration Complexity** | | |

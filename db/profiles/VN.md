@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Vietnamese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No transcript of the last 12 months found |
-| **Proceedings Format** | PDF | Hall transcriptions in the NA Library, to 2024-11-30 in its catalogue |
+| **Proceedings Format** | None | Hall transcriptions in the NA Library, to 2024-11-30 in its catalogue |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The catalogue lists transcriptions only to 2024-11-30, and the library repository does not open from Germany (see Proceedings Sources) |
 | **Per-Speech Identifier** | No | |
@@ -126,10 +126,10 @@ There is no current text to join. If transcriptions of recent sittings become ac
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recordings of selected sittings |
 | A2 | Per-speech video granularity | 0 | Session recordings without speech times |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only; the ETV MP4s are news reports |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No transcript of the last 12 months found; library transcriptions are PDF |
+| B1 | Proceedings format | 0 | No transcript of the last 12 months found; library transcriptions are PDF |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No current proceedings text |
 | | **C: Integration Complexity** | | |
@@ -141,7 +141,7 @@ There is no current text to join. If transcriptions of recent sittings become ac
 | D1 | Existing tooling | 0 | No scraper for the sittings, proceedings or video |
 | D2 | Language simplicity | 2 | Vietnamese only |
 | D3 | Incremental update feasibility | 1 | New recordings appear in the YouTube channel feed (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

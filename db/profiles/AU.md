@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 16/23 (Data:8/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -143,10 +143,10 @@ Text and video are separate systems without a shared ID. Recordings and Hansard 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ParlView recording per chamber and sitting day |
 | A2 | Per-speech video granularity | 1 | Session video; per-speech start times in the Hansard XML |
-| A3 | Programmatic video access | 2 | HLS URLs from the ParlView JSON API; HLS downloadable by plain HTTP |
+| A3 | Programmatic video access | 1 | HLS URLs from the ParlView JSON API; HLS downloadable by plain HTTP |
 | A4 | Video format directness | 0 | HLS only; MP4 requires conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | XML per sitting day, parliament-specific schema, no documented API |
+| B1 | Proceedings format | 3 | XML per sitting day, parliament-specific schema, no documented API |
 | B2 | Per-speech text | 2 | `speech` elements in the XML |
 | B3 | Speaker metadata quality | 2 | Name and party per speaker in the XML |
 | | **C: Integration Complexity** | | |
@@ -158,7 +158,7 @@ Text and video are separate systems without a shared ID. Recordings and Hansard 
 | D1 | Existing tooling | 1 | openaustralia-parser parses the Hansard XML |
 | D2 | Language simplicity | 2 | English only. Against: rare passages in Aboriginal languages such as Wiradjuri (limited NLP support), with the speaker's own translation (see Notes) |
 | D3 | Incremental update feasibility | 2 | ParlView search API lists new recordings with ID, chamber and start time |
-| | **Total** | **15/23** | |
+| | **Total** | **16/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No proceedings online after 2022-10-11; the earlier verbatim records are PDF. |
-| **Proceedings Format** | PDF | Verbatim records up to 2022-10-11 only. |
+| **Proceedings Format** | None | Verbatim records up to 2022-10-11 only. |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The verbatim record of a sitting is made available to the deputies; the newest one online is of 2022-10-11 (see Proceedings Sources). Against: the older PDFs mark each contribution with the speaker's name. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -112,10 +112,10 @@ There is no text to join for sittings after 2022-10-11. For the sittings of 2022
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online after 2022-10-11; earlier ones PDF only |
+| B1 | Proceedings format | 0 | No proceedings online after 2022-10-11; earlier ones PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -127,7 +127,7 @@ There is no text to join for sittings after 2022-10-11. For the sittings of 2022
 | D1 | Existing tooling | 0 | No scraper or parser for the websites or the channel |
 | D2 | Language simplicity | 2 | French only |
 | D3 | Incremental update feasibility | 1 | New sittings appear in the YouTube feed, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

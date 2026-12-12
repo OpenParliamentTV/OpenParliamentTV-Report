@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, Malay, Mandarin, Tamil |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:4/8, Operations:2/3) |
+| **Integration Feasibility** | 16/23 (Data:8/11, Engineering:6/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -144,10 +144,10 @@ Sittings are joined by date: the Official Report is requested by date, the CNA c
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MDDI YouTube recording per sitting and CNA clips |
 | A2 | Per-speech video granularity | 2 | One CNA clip per speech |
-| A3 | Programmatic video access | 2 | CNA video sitemap with MP4 URLs; direct MP4 download |
+| A3 | Programmatic video access | 1 | CNA video sitemap with MP4 URLs; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 URLs in the CNA video sitemap. Against: older clips only through the player data (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON, parliament-specific, text as HTML |
+| B1 | Proceedings format | 3 | Undocumented JSON, parliament-specific, text as HTML |
 | B2 | Per-speech text | 1 | Speeches extractable from each agenda item's HTML |
 | B3 | Speaker metadata quality | 1 | Name per record in Open Hansard; party only from its person records |
 | | **C: Integration Complexity** | | |
@@ -159,7 +159,7 @@ Sittings are joined by date: the Official Report is requested by date, the CNA c
 | D1 | Existing tooling | 1 | hansardscraper and hansard-scraper fetch the SPRS reports |
 | D2 | Language simplicity | 1 | English, Malay, Mandarin and Tamil |
 | D3 | Incremental update feasibility | 2 | SPRS search lists the newest reports with date, parliament and sitting number |
-| | **Total** | **15/23** | |
+| | **Total** | **16/23** | |
 
 ## Copyright / Terms of Use
 

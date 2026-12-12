@@ -41,6 +41,10 @@
           <span class="icon-chart-bar" aria-hidden="true"></span>
           Report
         </a>
+        <a class="nav-link" href="../findings/">
+          <span class="icon-lightbulb" aria-hidden="true"></span>
+          Findings
+        </a>
         <a class="nav-link" href="../updates/">
           <span class="icon-clock-3" aria-hidden="true"></span>
           Updates
@@ -91,6 +95,12 @@
               <option value="National">National</option>
               <option value="Regional">Regional</option>
               <option value="Supranational">Supranational</option>
+            </select>
+          </div>
+          <div class="filter-group" id="regionFilter">
+            <label class="score-slider-label" for="regionSelect">Region</label>
+            <select id="regionSelect" data-filter="region">
+              <option value="">Any</option>
             </select>
           </div>
           <div class="filter-group filter-score-group">
@@ -172,6 +182,7 @@
   <script src="../vendor/d3-7.9.0.min.js"></script>
   <script src="../vendor/topojson-client-3.1.0.min.js"></script>
   <script src="../criteria.js"></script>
+  <script src="../filters.js"></script>
   <script src="../app.js"></script>
 </body>
 </html>

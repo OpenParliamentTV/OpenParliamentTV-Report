@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Italian |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 21/23 (Data:12/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 21/23 (Data:11/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -163,10 +163,10 @@ The WebTV sitting page gives each intervention the ID of its text in the stenogr
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | WebTV recording per sitting |
 | A2 | Per-speech video granularity | 2 | The cutter returns an MP4 of each intervention's range; against: sometimes under maintenance |
-| A3 | Programmatic video access | 2 | Archive service XML and MP4 URLs in the sitting page; MP4 download without login |
+| A3 | Programmatic video access | 1 | Archive service XML and MP4 URLs in the sitting page; MP4 download without login |
 | A4 | Video format directness | 1 | Direct MP4 download per sitting and per intervention |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented third-party JSON API (ParliamentRAG) with per-speech text; against: the official record XML is undocumented, and ParliamentRAG covers only the XIX legislature |
+| B1 | Proceedings format | 3 | Documented third-party JSON API (ParliamentRAG) with per-speech text; against: the official record XML is undocumented, and ParliamentRAG covers only the XIX legislature |
 | B2 | Per-speech text | 2 | One element per intervention in the record XML |
 | B3 | Speaker metadata quality | 2 | Name and group per entry in the chronology XML |
 | | **C: Integration Complexity** | | |

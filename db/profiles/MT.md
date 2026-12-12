@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Maltese, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:6/12, Engineering:3/8, Operations:1/3) |
+| **Integration Feasibility** | 9/23 (Data:5/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | MP4 URL in the player page source, plain HTTP |
 | **Official Video API** | No | Neither the parliament nor ConnectedViews documents the player data |
 | **Machine-Readable Proceedings Access** | No | Transcripts as PDF, DOCX or DOC only |
-| **Proceedings Format** | PDF, DOCX, DOC | |
+| **Proceedings Format** | None | Transcripts (PDF, DOCX, DOC) without a sitting of the last 12 months |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest transcript is of the sitting of 2024-02-19, so the transcripts do not count, although they were uploaded during 2026 (see Proceedings Sources). Against: each contribution starts with the speaker's name in capitals |
 | **Per-Speech Identifier** | Yes | Marker ID of each speaker turn in the player data; the transcripts have none |
@@ -129,10 +129,10 @@ Sittings are joined by legislature and sitting number: the parlament.mt media li
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting MP4 archive |
 | A2 | Per-speech video granularity | 1 | Speaker offsets in the player JSON; session-level video only |
-| A3 | Programmatic video access | 2 | MP4 URL in the player page; direct download |
+| A3 | Programmatic video access | 1 | MP4 URL in the player page; direct download |
 | A4 | Video format directness | 1 | Direct MP4 on Amazon S3 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Transcripts as PDF, DOCX or DOC only |
+| B1 | Proceedings format | 0 | Transcripts as PDF, DOCX or DOC only |
 | B2 | Per-speech text | 0 | No current proceedings text; transcripts only to the sitting of 2024-02-19 |
 | B3 | Speaker metadata quality | 1 | Names in the player JSON; party only from the sitting pages |
 | | **C: Integration Complexity** | | |
@@ -144,7 +144,7 @@ Sittings are joined by legislature and sitting number: the parlament.mt media li
 | D1 | Existing tooling | 1 | EuroSpeech Malta scraper reads the sittings' transcript and audio links from parlament.mt (commit 2025-05-16). Against: a one-off corpus pipeline with a manual step, reading audio, not video |
 | D2 | Language simplicity | 0 | Maltese and English; Maltese has limited NLP support |
 | D3 | Incremental update feasibility | 2 | Sittings JSON lists new sittings with number, date and agenda. Against: undocumented; the recording ID comes from the HTML media list |
-| | **Total** | **10/23** | |
+| | **Total** | **9/23** | |
 
 ## Copyright / Terms of Use
 

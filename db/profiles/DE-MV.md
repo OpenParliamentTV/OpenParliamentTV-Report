@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 14/23 (Data:8/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -129,10 +129,10 @@ The ParlDok record joins protocol and video per sitting, so no matching by date 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube video per sitting day |
 | A2 | Per-speech video granularity | 1 | Speech ranges in the ParlDok JSON; session video only |
-| A3 | Programmatic video access | 2 | Channel feed and ParlDok JSON name the videos; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel feed and ParlDok JSON name the videos; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker lines in the PDF |
 | B3 | Speaker metadata quality | 2 | Name and faction per speech in the ParlDok JSON. Against: one string with name, faction and role |
 | | **C: Integration Complexity** | | |

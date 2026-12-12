@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | yt-dlp lists the channel's live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | N/A | No proceedings published |
+| **Proceedings Format** | None | No proceedings published |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates online. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -108,10 +108,10 @@ There is no text to join: no record of the debates is online. Text for the recor
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ABS YouTube live recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech positions in any source |
-| A3 | Programmatic video access | 2 | yt-dlp lists the live recordings and downloads them |
+| A3 | Programmatic video access | 1 | yt-dlp lists the live recordings and downloads them |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No proceedings text online |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |
@@ -123,7 +123,7 @@ There is no text to join: no record of the debates is online. Text for the recor
 | D1 | Existing tooling | 0 | No scraper or parser for sittings, proceedings or video |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 1 | New sittings appear on the YouTube channel, with the chamber and date in the title only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Danish |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 20/23 (Data:11/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:10/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -169,10 +169,10 @@ Meetings match by session and meeting number, which the XML file name, the webTV
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video on webTV |
 | A2 | Per-speech video granularity | 1 | Session video with speech clock times in the XML |
-| A3 | Programmatic video access | 2 | Feed and Kaltura API give the video entry by plain HTTP; MP4 download |
+| A3 | Programmatic video access | 1 | Feed and Kaltura API give the video entry by plain HTTP; MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 from the Kaltura CDN |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented XML files with XSD (LexDania 2.1) on the open data FTP server |
+| B1 | Proceedings format | 3 | Documented XML files with XSD (LexDania 2.1) on the open data FTP server |
 | B2 | Per-speech text | 2 | `Tale` element per speech |
 | B3 | Speaker metadata quality | 2 | Name and party per speech in the XML |
 | | **C: Integration Complexity** | | |

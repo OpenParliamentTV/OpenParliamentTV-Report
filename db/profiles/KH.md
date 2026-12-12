@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | Khmer |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:4/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:3/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feeds; yt-dlp lists the videos |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | HTML | News posts on the sittings |
+| **Proceedings Format** | None | News posts on the sittings |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The news posts summarise each sitting in the third person, with a few quotes |
 | **Per-Speech Identifier** | No | |
@@ -143,10 +143,10 @@ There is no record of the debates to join. A recording is assigned to its sittin
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Broadcasters' YouTube recordings of selected sittings, newest 2025-11-28. Against: no full sitting of 2026 |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feeds and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feeds and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | News summaries only |
 | B3 | Speaker metadata quality | 1 | Names of the main speakers Extractable from the news posts; no party |
 | | **C: Integration Complexity** | | |
@@ -158,7 +158,7 @@ There is no record of the debates to join. A recording is assigned to its sittin
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 2 | Khmer only |
 | D3 | Incremental update feasibility | 1 | YouTube channel RSS feeds, titles with date only |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

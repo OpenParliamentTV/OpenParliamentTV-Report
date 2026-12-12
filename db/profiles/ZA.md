@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, National Council of Provinces |
 | **Languages** | English, isiZulu, Afrikaans, isiXhosa, Setswana, Sesotho, Sepedi, Xitsonga |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:4/8, Operations:0/3) |
+| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:6/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -166,10 +166,10 @@ Text and video are joined per sitting through the YouTube link in the PMG record
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech times in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and PMG links; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and PMG links; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | PMG JSON API with the sitting's text as HTML; no standard |
+| B1 | Proceedings format | 3 | PMG JSON API with the sitting's text as HTML; no standard |
 | B2 | Per-speech text | 1 | Extractable from the speaker markers in the sitting's text |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party mostly from the member list |
 | | **C: Integration Complexity** | | |
@@ -181,7 +181,7 @@ Text and video are joined per sitting through the YouTube link in the PMG record
 | D1 | Existing tooling | 0 | No maintained tool reads the sittings; za-hansard last changed in 2019 |
 | D2 | Language simplicity | 0 | Seven languages besides English in regular use, several with limited NLP support (e.g. Xitsonga, Sepedi). Against: Tshivenda, isiNdebele and siSwati occur only in rare passages |
 | D3 | Incremental update feasibility | 2 | PMG API lists sittings newest first with date and house, with documented filters |
-| | **Total** | **9/23** | |
+| | **Total** | **10/23** | |
 
 ## Copyright / Terms of Use
 

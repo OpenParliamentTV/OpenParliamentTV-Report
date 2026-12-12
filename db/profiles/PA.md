@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:5/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 12/23 (Data:4/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -136,10 +136,10 @@ The acta of a sitting is matched to its recording by date, from the API record a
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON API with the text layer of each acta |
+| B1 | Proceedings format | 3 | Undocumented JSON API with the text layer of each acta |
 | B2 | Per-speech text | 1 | Contributions split by speaker lines in the acta text |
 | B3 | Speaker metadata quality | 1 | Full names in the acta; party only from the member list |
 | | **C: Integration Complexity** | | |
@@ -151,7 +151,7 @@ The acta of a sitting is matched to its recording by date, from the API record a
 | D1 | Existing tooling | 1 | agente-panama reads each plenary sitting's Orden del Día with its agenda items. Against: no actas or video; the ParlaIbero tools hold no Panama parser |
 | D2 | Language simplicity | 2 | Spanish only |
 | D3 | Incremental update feasibility | 2 | LEGISPAN API lists plenary actas newest first by date, with date filters. Against: undocumented, actas two to three weeks after the sitting; YouTube feed gives title and date only |
-| | **Total** | **11/23** | |
+| | **Total** | **12/23** | |
 
 ## Copyright / Terms of Use
 

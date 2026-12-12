@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Filipino, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:5/12, Engineering:1/8, Operations:1/3) |
+| **Integration Feasibility** | 7/23 (Data:4/11, Engineering:2/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -120,10 +120,10 @@ The recording titles and the Congressional Record share the session number and t
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | House YouTube recording per sitting day |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | YouTube channel feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | YouTube channel feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker headings in the verbatim record PDF |
 | B3 | Speaker metadata quality | 1 | Name Extractable from the PDF, no party |
 | | **C: Integration Complexity** | | |

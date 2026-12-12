@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 14/23 (Data:8/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -148,10 +148,10 @@ OPAL's speech list gives each file its speaker, party and protocol pages, which 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Session recordings on the video platform |
 | A2 | Per-speech video granularity | 2 | One MP4 per speech (Per-Speech Video = Yes) |
-| A3 | Programmatic video access | 2 | MP4 URLs from the file name pattern, direct download |
+| A3 | Programmatic video access | 1 | MP4 URLs from the file name pattern, direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only; XML export ended 2025-01-27 |
+| B1 | Proceedings format | 1 | PDF only; XML export ended 2025-01-27 |
 | B2 | Per-speech text | 1 | Speaker lines in the PDF (Extractable) |
 | B3 | Speaker metadata quality | 1 | Name and party only in the PDF speaker line |
 | | **C: Integration Complexity** | | |

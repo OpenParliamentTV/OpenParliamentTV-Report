@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Turkmen |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 3/23 (Data:0/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | The channel feed lists no sitting recording |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Sitting reports in HTML news pages only |
-| **Proceedings Format** | HTML | Sitting reports in the Mejlis news |
+| **Proceedings Format** | None | Sitting reports in the Mejlis news |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The reports summarise the agenda in the third person |
 | **Per-Speech Identifier** | No | News article IDs only |
@@ -121,7 +121,7 @@ There is no record of the debates to join. A sitting report on the Mejlis websit
 | A3 | Programmatic video access | 0 | No sitting recording to list or download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates; news reports in HTML |
+| B1 | Proceedings format | 0 | No record of the debates; news reports in HTML |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 0 | The reports name no speaker |
 | | **C: Integration Complexity** | | |

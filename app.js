@@ -249,9 +249,6 @@ const STATUS_ORDER = ['Not started', 'Research', 'In development', 'Operational'
 const NARROW_LAYOUT = window.matchMedia('(max-width: 1023px)'); // one column: the sidebar below the map or table
 const PHONE_LAYOUT = window.matchMedia('(max-width: 767px)');   // filters folded behind the Filters button
 
-// Criteria excluded from the filter UI (still scored, just not filterable)
-const CRITERIA_FILTER_EXCLUDE = new Set(['A1', 'C4']);
-
 const TABLE_COLUMNS = [
   { key: 'rank', label: '#', sortable: false, cls: 'col-rank' },
   { key: 'shortcode', label: 'Code', sortable: true, cls: 'col-code' },
@@ -273,6 +270,8 @@ const state = {
   data: [],
   filteredData: [],
   worldTopo: null,
+  filters: { type: '', min: 0, values: {} }, // values: filter id → the values that pass (filters.js)
+  addressQuery: '', // the query string the state was last read from or written to
   activeView: 'map',
   sortColumn: 'score',
   sortDirection: 'desc',
@@ -302,6 +301,7 @@ async function loadData() {
       fetch(OPTV.root + 'vendor/world-atlas-2.0.2-countries-110m.json'),
     ]);
     state.worldTopo = await topoResp.json();
+    setReportRegions(json.regions || []);
     state.data = prepareData(json.parliaments || []);
     state.filteredData = [...state.data];
     return true;
@@ -313,80 +313,67 @@ async function loadData() {
 }
 
 // ─── Section 4: Filter Engine ───
+// The filters are held in state.filters; the controls show them, and the address of the page
+// carries them together with the view and the sort order, so that every state can be linked
+// (filters.js defines the filters and reads and writes the query string).
 
-function getFilterState() {
-  const typeValue = document.getElementById('typeSelect').value;
-
-  const criteriaReqs = {};
-  // For virtual levels: maps resolved criterion id → { source: select's criterion id, originalValue: select value }
-  const criteriaSource = {};
-  const hiddenCriteria = new Set(); // implied constraints that shouldn't show as chips
-  document.querySelectorAll('.criteria-select').forEach(sel => {
-    if (sel.value === '') return;
-    const info = CRITERIA_INFO[sel.dataset.criterion];
-    const virt = info?.virtualLevels?.[sel.value];
-    if (virt) {
-      criteriaReqs[virt.criterion] = virt.value;
-      criteriaSource[virt.criterion] = { source: sel.dataset.criterion, originalValue: sel.value };
-    } else {
-      criteriaReqs[sel.dataset.criterion] = parseInt(sel.value, 10);
-      const implied = info?.impliedCriteria?.[sel.value];
-      if (implied) {
-        for (const [eid, eVal] of Object.entries(implied)) {
-          criteriaReqs[eid] = eVal;
-          hiddenCriteria.add(eid);
-        }
-      }
-    }
-  });
-
-  const minScore = parseInt(document.getElementById('minScoreSlider').value, 10) || 0;
-
-  return { typeValue, criteriaReqs, criteriaSource, hiddenCriteria, minScore };
+function reportState() {
+  return { ...state.filters, view: state.activeView, sort: state.sortColumn, dir: state.sortDirection };
 }
 
-function applyFilters(data, filters) {
-  return data.filter(p => {
-    // Type
-    if (filters.typeValue && p.type !== filters.typeValue) return false;
-    // Minimum feasibility score
-    if (filters.minScore > 0 && (p.feasibility?.total ?? 0) < filters.minScore) return false;
-    // Criteria requirements (minimum score per criterion)
-    const criteria = p.feasibility?.criteria || {};
-    for (const [id, minVal] of Object.entries(filters.criteriaReqs)) {
-      if ((criteria[id] ?? 0) !== minVal) return false;
-    }
-    return true;
-  });
+function writeAddress() {
+  const query = reportQuery(reportState());
+  state.addressQuery = query;
+  if (query !== location.search) history.replaceState(history.state, '', location.pathname + query + location.hash);
+}
+
+function readAddress() {
+  const read = parseReportQuery(location.search);
+  state.filters = { type: read.type, min: read.min, values: read.values };
+  state.activeView = read.view;
+  state.sortColumn = read.sort;
+  state.sortDirection = read.dir || defaultSortDir(read.sort);
+  state.addressQuery = location.search;
 }
 
 function countActiveFilters() {
-  const f = getFilterState();
-  let count = 0;
-  if (f.typeValue) count++;
-  if (Object.keys(f.criteriaReqs).length > 0) count += Object.keys(f.criteriaReqs).length;
-  if (f.minScore > 0) count++;
-  return count;
+  const f = state.filters;
+  return (f.type ? 1 : 0) + (f.min > 0 ? 1 : 0) + Object.keys(f.values).length;
 }
 
 function resetFilters() {
-  document.getElementById('typeSelect').value = '';
-  document.querySelectorAll('.criteria-select').forEach(sel => sel.value = '');
-  const slider = document.getElementById('minScoreSlider');
-  slider.value = 0;
-  document.getElementById('minScoreValue').textContent = '0';
+  state.filters = { type: '', min: 0, values: {} };
+  syncFilterControls();
   onFilterChange();
 }
 
+// Shows state.filters in the controls
+function syncFilterControls() {
+  document.getElementById('typeSelect').value = state.filters.type;
+  document.getElementById('minScoreSlider').value = state.filters.min;
+  document.getElementById('minScoreValue').textContent = state.filters.min;
+  document.querySelectorAll('select[data-filter]').forEach(sel => {
+    sel.querySelector('option[data-several]')?.remove();
+    const values = state.filters.values[sel.dataset.filter] || [];
+    if (values.length > 1) {
+      // Several values of one filter come only from a link; the select shows them as one extra option
+      const option = new Option(reportValueLabel(REPORT_FILTER_BY_ID[sel.dataset.filter], values), values.join(','));
+      option.dataset.several = '';
+      sel.add(option);
+    }
+    sel.value = values.join(',');
+  });
+}
+
 function onFilterChange() {
-  const filters = getFilterState();
-  state.filteredData = applyFilters(state.data, filters);
+  state.filteredData = state.data.filter(p => matchesReportFilters(p, state.filters));
   state.selectedParliament = null;
+  writeAddress();
 
   // Update UI
   updateFilterCount();
   updateFilterSummary();
-  updateActiveChips(filters);
+  updateActiveChips();
   updateCriteriaTabBadges();
   renderCurrentView();
   renderSidebarStats();
@@ -410,39 +397,28 @@ function updateFilterSummary() {
     `<strong>${filtered.length}</strong> / ${total} parliaments (${parts.join(', ')})`;
 }
 
-function updateActiveChips(filters) {
+function updateActiveChips() {
   const container = document.getElementById('activeChips');
+  const f = state.filters;
   const chips = [];
 
-  if (filters.typeValue) {
-    chips.push({ label: `Type: ${filters.typeValue}`, reset: () => { document.getElementById('typeSelect').value = ''; onFilterChange(); } });
-  }
-  if (filters.minScore > 0) {
-    chips.push({ label: `Score ≥ ${filters.minScore}`, reset: () => { document.getElementById('minScoreSlider').value = 0; document.getElementById('minScoreValue').textContent = '0'; onFilterChange(); } });
-  }
-  for (const [id, reqVal] of Object.entries(filters.criteriaReqs)) {
-    if (filters.hiddenCriteria?.has(id)) continue;
-    const virt = filters.criteriaSource?.[id];
-    const selectId = virt?.source || id;
-    const displayInfo = CRITERIA_INFO[selectId];
-    const displayVal = virt?.originalValue ?? String(reqVal);
-    const levelDesc = displayInfo?.levels?.[displayVal];
-    if (displayInfo) {
-      chips.push({
-        label: levelDesc ? `${displayInfo.name}: ${levelDesc}` : `${displayInfo.name} = ${displayVal}`,
-        reset: () => { const sel = document.querySelector(`.criteria-select[data-criterion="${selectId}"]`); if (sel) sel.value = ''; onFilterChange(); }
-      });
-    }
+  if (f.type) chips.push({ label: `Type: ${f.type}`, reset: () => { f.type = ''; } });
+  for (const filter of REPORT_FILTERS) {
+    const values = f.values[filter.id];
+    if (values) chips.push({ label: `${filter.name}: ${reportValueLabel(filter, values)}`, reset: () => { delete f.values[filter.id]; } });
+    if (filter === REGION_FILTER && f.min > 0) chips.push({ label: `Score ≥ ${f.min}`, reset: () => { f.min = 0; } });
   }
 
   container.innerHTML = chips.map((c, i) =>
-    `<span class="active-chip">${c.label} <span class="chip-remove" data-idx="${i}">&times;</span></span>`
+    `<span class="active-chip">${escapeHtml(c.label)} <span class="chip-remove" data-idx="${i}">&times;</span></span>`
   ).join('');
 
   container.querySelectorAll('.chip-remove').forEach((el, i) => {
     el.addEventListener('click', (e) => {
       e.stopPropagation();
       chips[i].reset();
+      syncFilterControls();
+      onFilterChange();
     });
   });
 }
@@ -466,8 +442,9 @@ function renderTableHead() {
         state.sortDirection = state.sortDirection === 'asc' ? 'desc' : 'asc';
       } else {
         state.sortColumn = key;
-        state.sortDirection = (key === 'score' || key === 'optv_status' || key.startsWith('tier_')) ? 'desc' : 'asc';
+        state.sortDirection = defaultSortDir(key);
       }
+      writeAddress();
       renderCurrentView();
     });
   });
@@ -913,9 +890,9 @@ function renderSidebarStats() {
     <table class="sidebar-table">
       <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th></tr></thead>
       <tbody>
-        <tr><td><strong>Data</strong></td><td>12</td><td>Stage 2 readiness: can you produce the required + core-value fields?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Video available (A1), per-speech granularity (A2), programmatic access (A3), per-speech text (B2), speaker metadata (B3), text-video integration (C1), session metadata (C3)</details></td></tr>
-        <tr><td><strong>Engineering</strong></td><td>8</td><td>Adapter complexity: how much engineering to build it?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Format directness (A4), proceedings quality (B1), API completeness (C2), documentation (C4), incremental updates (D3)</details></td></tr>
-        <tr><td><strong>Operations</strong></td><td>3</td><td>Platform context: external factors affecting deployment<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Existing tooling (D1), language simplicity (D2)</details></td></tr>
+        <tr><td><strong>Data</strong></td><td>${TIER_INFO.data.max}</td><td>Stage 2 readiness: can you produce the required + core-value fields?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Video available (A1), per-speech granularity (A2), programmatic access (A3), per-speech text (B2), speaker metadata (B3), text-video integration (C1), session metadata (C3)</details></td></tr>
+        <tr><td><strong>Engineering</strong></td><td>${TIER_INFO.engineering.max}</td><td>Adapter complexity: how much engineering to build it?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Format directness (A4), proceedings format (B1), API completeness (C2), documentation (C4), incremental updates (D3)</details></td></tr>
+        <tr><td><strong>Operations</strong></td><td>${TIER_INFO.operations.max}</td><td>Platform context: external factors affecting deployment<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Existing tooling (D1), language simplicity (D2)</details></td></tr>
       </tbody>
     </table>
 
@@ -1435,9 +1412,15 @@ function renderProfileMarkdown(md, p) {
 
 // A profile has its own address, /report/#CODE: it can be linked, the browser's back button
 // (or back gesture) closes it, and closing returns to the place the profile was opened from.
+// The filters stay in the query string before it: /report/?type=National&B1=1#DE.
 
 function profileFromHash() {
-  const code = decodeURIComponent(location.hash.slice(1));
+  let code;
+  try {
+    code = decodeURIComponent(location.hash.slice(1));
+  } catch (err) {
+    return null; // a hash that is not a valid encoding
+  }
   return state.data.find(p => p.shortcode === code) || null;
 }
 
@@ -1458,6 +1441,13 @@ function closeProfile() {
 }
 
 function onHistoryChange() {
+  // Another entry of the history can hold other filters
+  if (location.search !== state.addressQuery) {
+    readAddress();
+    syncFilterControls();
+    syncViewButtons();
+    onFilterChange();
+  }
   const p = profileFromHash();
   // A hash typed into the address bar: the report's entry is before it, so closing can go back to it
   if (p && !history.state) history.replaceState({ profile: p.shortcode }, '', location.href);
@@ -1521,46 +1511,30 @@ function hideProfileOverlay() {
 function renderCriteriaFilters() {
   const container = document.getElementById('criteriaFilters');
 
-  // Group filterable criteria by category
-  const cats = {};
-  for (const id of CRITERIA_ORDER) {
-    if (CRITERIA_FILTER_EXCLUDE.has(id)) continue;
-    const info = CRITERIA_INFO[id];
-    if (!cats[info.cat]) cats[info.cat] = [];
-    cats[info.cat].push({ id, ...info });
-  }
-
-  const catEntries = Object.entries(cats);
+  // One tab per category, with one card per filter: its name, the tier of the score it feeds, and a select with its answers
+  const cats = [...new Set(TAB_FILTERS.map(filter => filter.cat))].map(cat => ({ cat, filters: TAB_FILTERS.filter(filter => filter.cat === cat) }));
 
   // Build tab bar + panels
   container.innerHTML = `
     <div class="criteria-tabs">
-      ${catEntries.map(([cat], i) => `
+      ${cats.map(({ cat }, i) => `
         <button class="criteria-tab${i === 0 ? ' active' : ''}" data-tab="${i}">
-          ${cat}<span class="criteria-tab-badge" data-tab-badge="${i}"></span>
+          ${TAB_ICONS[cat] ? `<span class="${TAB_ICONS[cat]}" aria-hidden="true"></span>` : ''}<span>${escapeHtml(cat)}</span><span class="criteria-tab-badge" data-tab-badge="${i}"></span>
         </button>
       `).join('')}
     </div>
-    ${catEntries.map(([cat, items], i) => `
+    ${cats.map(({ filters }, i) => `
       <div class="criteria-tab-panel${i === 0 ? ' active' : ''}" data-panel="${i}">
         <div class="criteria-columns">
-          ${items.map(c => `
+          ${filters.map(filter => `
             <div class="criteria-card">
-              <div class="criteria-card-header">
-                <span class="criteria-filter-name">${c.name}</span>
-                <span class="criteria-tier-tag">${TIER_INFO[c.tier].label}</span>
+              <div class="criteria-card-header" title="${escapeHtml(filter.basis)}">
+                <span class="criteria-filter-name">${escapeHtml(filter.name)}</span>
+                ${filter.tier ? `<span class="criteria-tier-tag" title="Counts for the ${TIER_INFO[filter.tier].label} part of the score">${TIER_INFO[filter.tier].label}</span>` : ''}
               </div>
-              <select class="criteria-select" data-criterion="${c.id}">
-                <option value="">Any</option>
-                ${Object.entries(c.levels).sort((a,b) => a[0]-b[0]).map(([lv, desc]) => `
-                  <option value="${lv}">${lv}: ${desc}</option>
-                `).join('')}
+              <select class="criteria-select" data-filter="${filter.id}" aria-label="${escapeHtml(filter.name)}">
+                ${filterOptions(filter)}
               </select>
-              <div class="criteria-filter-levels">
-                ${Object.entries(c.levels).sort((a,b) => a[0]-b[0]).map(([lv, desc]) => `
-                  <span class="criteria-level"><strong>${lv}:</strong> ${desc}</span>
-                `).join('')}
-              </div>
             </div>
           `).join('')}
         </div>
@@ -1578,9 +1552,23 @@ function renderCriteriaFilters() {
     });
   });
 
-  // Bind change events
-  container.querySelectorAll('.criteria-select').forEach(sel => {
-    sel.addEventListener('change', onFilterChange);
+  container.querySelectorAll('.criteria-select').forEach(bindFilterSelect);
+}
+
+// The options of a filter's select: "Any", then its answers
+function filterOptions(filter) {
+  return `<option value="">Any</option>${Object.entries(filter.values).map(([value, label]) => `
+    <option value="${escapeHtml(value)}">${escapeHtml(label)}</option>`).join('')}`;
+}
+
+// A select with data-filter sets the values of that filter
+function bindFilterSelect(sel) {
+  sel.addEventListener('change', () => {
+    const values = sel.value ? sel.value.split(',') : [];
+    if (values.length) state.filters.values[sel.dataset.filter] = values;
+    else delete state.filters.values[sel.dataset.filter];
+    sel.querySelector('option[data-several]:not(:checked)')?.remove();
+    onFilterChange();
   });
 }
 
@@ -1604,12 +1592,22 @@ function renderFilterBar() {
   renderCriteriaFilters();
 
   // Type dropdown
-  document.getElementById('typeSelect').addEventListener('change', onFilterChange);
+  const typeSelect = document.getElementById('typeSelect');
+  typeSelect.addEventListener('change', () => {
+    state.filters.type = typeSelect.value;
+    onFilterChange();
+  });
+
+  // Region dropdown, next to the type: its values are the world regions of the data
+  const regionSelect = document.getElementById('regionSelect');
+  regionSelect.innerHTML = filterOptions(REGION_FILTER);
+  bindFilterSelect(regionSelect);
 
   // Score slider
   const minScoreSlider = document.getElementById('minScoreSlider');
   minScoreSlider.addEventListener('input', () => {
-    document.getElementById('minScoreValue').textContent = minScoreSlider.value;
+    state.filters.min = parseInt(minScoreSlider.value, 10) || 0;
+    document.getElementById('minScoreValue').textContent = state.filters.min;
     onFilterChange();
   });
 
@@ -1666,12 +1664,16 @@ function renderCurrentView() {
   }
 }
 
+function syncViewButtons() {
+  document.querySelectorAll('.view-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.view === state.activeView);
+  });
+}
+
 function switchView(view) {
   state.activeView = view;
-
-  document.querySelectorAll('.view-btn').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.view === view);
-  });
+  syncViewButtons();
+  writeAddress();
 
   renderCurrentView();
   renderSidebarStats();
@@ -1694,10 +1696,15 @@ function initDarkMode() {
 
 document.addEventListener('DOMContentLoaded', async () => {
   initDarkMode();
-  renderFilterBar();
 
   const ok = await loadData();
   if (!ok) return;
+
+  // The filter bar needs the world regions of the data; the address says which filters, view and sort order to start with
+  renderFilterBar();
+  readAddress();
+  syncFilterControls();
+  syncViewButtons();
 
   // View toggle
   document.querySelectorAll('.view-btn').forEach(btn => {
@@ -1718,9 +1725,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   window.addEventListener('popstate', onHistoryChange);
 
   // Initial render
-  updateFilterSummary();
-  renderCurrentView();
-  renderSidebarStats();
+  onFilterChange();
 
   // A link to a profile (/report/#CODE) opens it; closing it stays on the Report page
   const linked = profileFromHash();

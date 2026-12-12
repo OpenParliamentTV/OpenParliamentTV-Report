@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:8/12, Engineering:2/8, Operations:1/3) |
+| **Integration Feasibility** | 11/23 (Data:7/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -118,10 +118,10 @@ Events and Hansard PDFs are matched by date. Within a sitting, index entries and
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Parliament TV |
 | A2 | Per-speech video granularity | 2 | Server cuts the recording to a range set by the site's share function |
-| A3 | Programmatic video access | 2 | Event IDs from the feed, HLS URL from the player fragment, segments by plain HTTP |
+| A3 | Programmatic video access | 1 | Event IDs from the feed, HLS URL from the player fragment, segments by plain HTTP |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker markers in the sitting's PDF |
 | B3 | Speaker metadata quality | 1 | Name from the Hansard and the index, party from the index; both Extractable |
 | | **C: Integration Complexity** | | |

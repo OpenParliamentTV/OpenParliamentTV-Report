@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Georgian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:5/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 7/23 (Data:4/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -122,10 +122,10 @@ There is no reachable text to join. Sittings are identified by the date in the u
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube upload of each sitting |
 | A2 | Per-speech video granularity | 1 | Speech starts from the YouTube chapters of part of the sittings; sitting recordings only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings text reachable |
+| B1 | Proceedings format | 0 | No proceedings text reachable |
 | B2 | Per-speech text | 0 | No proceedings text reachable |
 | B3 | Speaker metadata quality | 1 | Name and role in the chapters; no party |
 | | **C: Integration Complexity** | | |
@@ -137,7 +137,7 @@ There is no reachable text to join. Sittings are identified by the date in the u
 | D1 | Existing tooling | 0 | No scraper or parser for the current sources |
 | D2 | Language simplicity | 2 | Georgian only |
 | D3 | Incremental update feasibility | 1 | Channel RSS feed gives title and date only |
-| | **Total** | **8/23** | |
+| | **Total** | **7/23** | |
 
 ## Copyright / Terms of Use
 

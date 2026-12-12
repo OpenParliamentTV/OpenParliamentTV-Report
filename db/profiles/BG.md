@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Bulgarian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:5/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 13/23 (Data:4/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -141,10 +141,10 @@ The stenogram record lists the video files of its sitting, so text and video are
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MP4 per sitting day |
 | A2 | Per-speech video granularity | 0 | Session video, no per-speech times |
-| A3 | Programmatic video access | 2 | JSON API lists the video files; direct MP4 download |
+| A3 | Programmatic video access | 1 | JSON API lists the video files; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON API; text as one HTML field |
+| B1 | Proceedings format | 3 | Undocumented JSON API; text as one HTML field |
 | B2 | Per-speech text | 1 | Contributions marked by speaker lines in the sitting's text |
 | B3 | Speaker metadata quality | 1 | Name and group only Extractable from the speaker lines |
 | | **C: Integration Complexity** | | |
@@ -156,7 +156,7 @@ The stenogram record lists the video files of its sitting, so text and video are
 | D1 | Existing tooling | 1 | parliament-civic-oversight downloads and parses stenograms from the JSON API |
 | D2 | Language simplicity | 2 | Bulgarian only |
 | D3 | Incremental update feasibility | 2 | JSON API lists stenograms and videos per month with ID and date |
-| | **Total** | **12/23** | |
+| | **Total** | **13/23** | |
 
 ## Copyright / Terms of Use
 

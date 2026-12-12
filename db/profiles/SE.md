@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Swedish |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 20/23 (Data:11/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:10/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -139,10 +139,10 @@ The speech records and the debate data share the protocol and the speech number.
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Debate videos in the Webb-TV archive |
 | A2 | Per-speech video granularity | 1 | Per-speech offsets in the API; video files per debate |
-| A3 | Programmatic video access | 2 | API gives the MP4 URLs; direct download |
+| A3 | Programmatic video access | 1 | API gives the MP4 URLs; direct download |
 | A4 | Video format directness | 1 | Direct MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API with XML and JSON |
+| B1 | Proceedings format | 3 | Documented REST API with XML and JSON |
 | B2 | Per-speech text | 2 | One record per speech |
 | B3 | Speaker metadata quality | 2 | Speaker name and party code per speech |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Portuguese |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 18/23 (Data:11/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:10/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -159,10 +159,10 @@ The av meeting JSON is the list of speeches. The text of each intervention has t
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recording per sitting on av.parlamento.pt and Canal Parlamento |
 | A2 | Per-speech video granularity | 2 | Server-side clip per intervention |
-| A3 | Programmatic video access | 2 | JSON offsets per sitting and MP4 by URL |
+| A3 | Programmatic video access | 1 | JSON offsets per sitting and MP4 by URL |
 | A4 | Video format directness | 1 | Direct MP4 per speech |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Open data XML and JSON files without field documentation; the text is page HTML |
+| B1 | Proceedings format | 3 | Open data XML and JSON files without field documentation; the text is page HTML |
 | B2 | Per-speech text | 1 | Speeches cut from the sitting's text by speaker markers |
 | B3 | Speaker metadata quality | 2 | Name and party per intervention in the av JSON |
 | | **C: Integration Complexity** | | |
@@ -174,7 +174,7 @@ The av meeting JSON is the list of speeches. The text of each intervention has t
 | D1 | Existing tooling | 1 | OPTV adapter (in development) |
 | D2 | Language simplicity | 2 | Portuguese only |
 | D3 | Incremental update feasibility | 1 | New sittings from the av HTML listing pages; no JSON list |
-| | **Total** | **18/23** | |
+| | **Total** | **19/23** | |
 
 ## Copyright / Terms of Use
 

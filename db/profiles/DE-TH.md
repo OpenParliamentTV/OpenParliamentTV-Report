@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 14/23 (Data:8/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -136,10 +136,10 @@ Both sides are per sitting day: the LandtagLive event data gives the sitting num
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | LandtagLive recordings |
 | A2 | Per-speech video granularity | 1 | Speaker change times on the day's recording; no per-speech file |
-| A3 | Programmatic video access | 2 | Event JSON by plain POST; playlists and segments download |
+| A3 | Programmatic video access | 1 | Event JSON by plain POST; playlists and segments download |
 | A4 | Video format directness | 0 | HLS only, conversion needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Contributions extractable from the PDF by speaker line |
 | B3 | Speaker metadata quality | 2 | Name and faction per speaker change in the LandtagLive JSON |
 | | **C: Integration Complexity** | | |

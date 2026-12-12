@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Commons, Senate |
 | **Languages** | English, French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 18/23 (Data:11/12, Engineering:5/8, Operations:2/3) |
+| **Integration Feasibility** | 18/23 (Data:10/11, Engineering:6/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -135,10 +135,10 @@ No record matching is needed. The publication search record of each intervention
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ParlVU recording per sitting |
 | A2 | Per-speech video granularity | 1 | Sitting recording with per-intervention clock times |
-| A3 | Programmatic video access | 2 | HLS URLs in the player page; playlists and segments download without login |
+| A3 | Programmatic video access | 1 | HLS URLs in the player page; playlists and segments download without login |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Hansard XML with URL pattern and fields documented on the open data page |
+| B1 | Proceedings format | 3 | Hansard XML with URL pattern and fields documented on the open data page |
 | B2 | Per-speech text | 2 | `Intervention` element per speech |
 | B3 | Speaker metadata quality | 2 | Name and caucus per intervention |
 | | **C: Integration Complexity** | | |

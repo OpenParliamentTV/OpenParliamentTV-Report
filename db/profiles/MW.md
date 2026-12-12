@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | PDF only; the document API lists only title and file URL |
-| **Proceedings Format** | PDF | |
+| **Proceedings Format** | None | Hansard PDFs without a sitting of the last 12 months |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest sitting with a Hansard is of 2025-04-11, so the Hansard does not count, although older Hansards are still being added (see Proceedings Sources). Against: each contribution starts with a speaker marker and a colon. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -128,10 +128,10 @@ Text and video are joined per sitting day by date; the session and meeting in th
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel feed and download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel feed and download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 0 | PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text; the newest Hansard is of 2025-04-11, although older Hansards are still being added |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -143,7 +143,7 @@ Text and video are joined per sitting day by date; the session and meeting in th
 | D1 | Existing tooling | 0 | No scraper or parser for the Hansard or the recordings |
 | D2 | Language simplicity | 2 | English only; against: the Hansard records occasional Chichewa phrases verbatim (see Notes) |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel feed (title and date); new Hansards at the top of the document list, without a date field |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

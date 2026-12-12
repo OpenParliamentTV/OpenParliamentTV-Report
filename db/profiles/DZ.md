@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National People's Assembly, Council of the Nation |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:5/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 7/23 (Data:4/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -136,10 +136,10 @@ No proceedings source could be reached, so the videos have no text to join with.
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | General debate in consecutive parts and oral question clips on YouTube |
 | A2 | Per-speech video granularity | 1 | Speech starts as YouTube chapters of the debate parts; own clips only for questions, group statements and government contributions |
-| A3 | Programmatic video access | 2 | Channel RSS feed lists the videos; yt-dlp downloads them |
+| A3 | Programmatic video access | 1 | Channel RSS feed lists the videos; yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No reachable proceedings source |
+| B1 | Proceedings format | 0 | No reachable proceedings source |
 | B2 | Per-speech text | 0 | Journal officiel des débats not reachable |
 | B3 | Speaker metadata quality | 1 | Speaker name in chapters and clip titles; group only for group statements |
 | | **C: Integration Complexity** | | |
@@ -151,7 +151,7 @@ No proceedings source could be reached, so the videos have no text to join with.
 | D1 | Existing tooling | 0 | No scraper or parser for the APN's sources |
 | D2 | Language simplicity | 2 | Arabic only |
 | D3 | Incremental update feasibility | 1 | YouTube channel RSS feed (title and date only) |
-| | **Total** | **8/23** | |
+| | **Total** | **7/23** | |
 
 ## Copyright / Terms of Use
 

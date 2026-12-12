@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | Malagasy, French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -140,10 +140,10 @@ There is no text to join. Text could only come from an automatic transcription o
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Third-party YouTube recordings of sittings |
 | A2 | Per-speech video granularity | 0 | No speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No debate text |
 | B3 | Speaker metadata quality | 0 | No source names the speakers |
 | | **C: Integration Complexity** | | |
@@ -155,7 +155,7 @@ There is no text to join. Text could only come from an automatic transcription o
 | D1 | Existing tooling | 0 | No tool reads the sittings, debates or video |
 | D2 | Language simplicity | 0 | Malagasy and French; Malagasy has limited NLP support (no spaCy support). Against: Malagasy is among Whisper's languages |
 | D3 | Incremental update feasibility | 1 | New recordings in JOURNAL 261's channel feed, by title and date only. Against: the Open Data API lists each new sitting with structured metadata, but without video |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

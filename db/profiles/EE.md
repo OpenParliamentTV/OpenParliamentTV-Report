@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Estonian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 17/23 (Data:9/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -144,10 +144,10 @@ For sittings with video links, no join is needed: each speech record of the sten
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 1 | Speech offsets in the sitting video; no per-speech file |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented JSON API with the stenogram texts |
+| B1 | Proceedings format | 3 | Documented JSON API with the stenogram texts |
 | B2 | Per-speech text | 2 | One event per speech in the API |
 | B3 | Speaker metadata quality | 1 | Name in the API; party only via the member API |
 | | **C: Integration Complexity** | | |

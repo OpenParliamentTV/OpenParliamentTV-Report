@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Council, Council of States |
 | **Languages** | German, French, Italian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 19/23 (Data:12/12, Engineering:5/8, Operations:2/3) |
+| **Integration Feasibility** | 20/23 (Data:11/11, Engineering:7/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -145,10 +145,10 @@ The transcript ID identifies both the text record and the video, so text and vid
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Per-speech video from 2006-12 |
 | A2 | Per-speech video granularity | 2 | One MP4 per speech |
-| A3 | Programmatic video access | 2 | MP4 URL built from the transcript ID; direct download |
+| A3 | Programmatic video access | 1 | MP4 URL built from the transcript ID; direct download |
 | A4 | Video format directness | 1 | Direct MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | OData JSON with an auto-generated schema, used by the parliament's own site, but not documented by the parliament and no recognised standard. Against: the documented OWS has the statements, but needs a registered API key and is not counted; the documented third-party API OpenParlData does not replace OData (draft and missing texts, see Proceedings Sources) |
+| B1 | Proceedings format | 3 | OData JSON with an auto-generated schema, used by the parliament's own site, but not documented by the parliament and no recognised standard. Against: the documented OWS has the statements, but needs a registered API key and is not counted; the documented third-party API OpenParlData does not replace OData (draft and missing texts, see Proceedings Sources) |
 | B2 | Per-speech text | 2 | One `Transcript` record per contribution |
 | B3 | Speaker metadata quality | 2 | Name and parliamentary group in each record |
 | | **C: Integration Complexity** | | |
@@ -160,7 +160,7 @@ The transcript ID identifies both the text record and the video, so text and vid
 | D1 | Existing tooling | 1 | swissparlpy, swissparl and the OpenParlData ETL (weekly releases) read the OData service |
 | D2 | Language simplicity | 1 | German, French and Italian, all with NLP support. Against: rare Romansh passages (limited NLP support) |
 | D3 | Incremental update feasibility | 2 | OData filters by sitting date and modification date |
-| | **Total** | **19/23** | |
+| | **Total** | **20/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:8/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 12/23 (Data:7/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -146,10 +146,10 @@ A sitting's clips, its Debates PDF and its SIL record share the sitting number a
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per speaker turn. Against: short interventions and the presiding officer's remarks have no clip |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Debates and actas only as PDF |
+| B1 | Proceedings format | 1 | Debates and actas only as PDF |
 | B2 | Per-speech text | 1 | Speaker labels in the Debates PDF |
 | B3 | Speaker metadata quality | 1 | Name in clip titles and PDF labels; party only via the SIL vote records or the actas' vote tables |
 | | **C: Integration Complexity** | | |

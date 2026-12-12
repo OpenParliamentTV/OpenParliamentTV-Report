@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, House of Nationalities |
 | **Languages** | Burmese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -155,10 +155,10 @@ Recordings, sitting pages, record books and Q&A entries are matched by the sitti
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting day |
 | A2 | Per-speech video granularity | 0 | Session video only, no timestamps |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Q&A text in HTML pages, scraping required; record book and summary records PDF |
+| B1 | Proceedings format | 2 | Q&A text in HTML pages, scraping required; record book and summary records PDF |
 | B2 | Per-speech text | 1 | Speaker-marked verbatim record in the record book PDF; per-question Q&A pages |
 | B3 | Speaker metadata quality | 1 | Names in the record book and on the Q&A pages, party only for questioners; both only Extractable |
 | | **C: Integration Complexity** | | |

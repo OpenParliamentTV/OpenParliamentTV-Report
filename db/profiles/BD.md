@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Bengali |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
 | **Official Video API** | No | YouTube only; the parliament's website links no video |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | Paper | Printed debates in the parliament library; online only the Orders of the Day, an agenda (scanned PDF) |
+| **Proceedings Format** | None | Printed debates in the parliament library; online only the Orders of the Day, an agenda (scanned PDF) |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No digital record of the debates; this applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -128,10 +128,10 @@ There is no text to join. The recording parts are assigned to a sitting by their
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | BTV YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No digital text |
 | B3 | Speaker metadata quality | 0 | No speaker attribution in any source |
 | | **C: Integration Complexity** | | |
@@ -143,7 +143,7 @@ There is no text to join. The recording parts are assigned to a sitting by their
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video; the EveryPolitician scraper (last commit 2019-02) reads members only |
 | D2 | Language simplicity | 2 | Bengali only |
 | D3 | Incremental update feasibility | 1 | New recordings in the BTV channel feed among all programmes (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

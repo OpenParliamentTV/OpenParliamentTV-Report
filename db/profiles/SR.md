@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Dutch, Sranan Tongo |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:3/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 4/23 (Data:2/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
 | **Official Video API** | No | YouTube only |
 | **Machine-Readable Proceedings Access** | No | No Handelingen online after 2020-08-05; the earlier ones are PDF, DOCX and DOC |
-| **Proceedings Format** | PDF, DOCX, DOC | Handelingen of five sittings of 2017 and 2020 only |
+| **Proceedings Format** | None | Handelingen of five sittings of 2017 and 2020 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest Handelingen online are of 2020-08-05 (see Proceedings Sources). Against: these files mark each contribution with the speaker's name and party. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -133,10 +133,10 @@ For sittings after 2020-08-05 there is no text to join; the recordings are the o
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No Handelingen after 2020-08-05; the earlier ones PDF, DOCX and DOC |
+| B1 | Proceedings format | 0 | No Handelingen after 2020-08-05; the earlier ones PDF, DOCX and DOC |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -148,7 +148,7 @@ For sittings after 2020-08-05 there is no text to join; the recordings are the o
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings, the Handelingen or the channel |
 | D2 | Language simplicity | 0 | Dutch, with routine switches to Sranan Tongo (limited NLP support). Against: most of the debate is in Dutch |
 | D3 | Incremental update feasibility | 2 | Agenda JSON lists the sittings of a date range with ID, number, start time and agenda items. Against: undocumented; new recordings only in the YouTube feed (title and date) |
-| | **Total** | **5/23** | |
+| | **Total** | **4/23** | |
 
 ## Copyright / Terms of Use
 

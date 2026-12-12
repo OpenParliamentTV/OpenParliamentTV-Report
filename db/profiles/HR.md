@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Croatian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 16/23 (Data:8/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -156,10 +156,10 @@ Speeches come from Parlametar in order, each with its agenda item. The agenda it
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | HLS recording per sitting day |
 | A2 | Per-speech video granularity | 0 | Session video; only debate offsets, no speech times |
-| A3 | Programmatic video access | 2 | The sabor.hr JSON gives each debate's HLS URL; segments download |
+| A3 | Programmatic video access | 1 | The sabor.hr JSON gives each debate's HLS URL; segments download |
 | A4 | Video format directness | 0 | HLS only; conversion needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Parlametar JSON (third-party, own schema); official text is HTML |
+| B1 | Proceedings format | 3 | Parlametar JSON (third-party, own schema); official text is HTML |
 | B2 | Per-speech text | 2 | One Parlametar record per speech |
 | B3 | Speaker metadata quality | 2 | Name and club per speech in Parlametar |
 | | **C: Integration Complexity** | | |
@@ -171,7 +171,7 @@ Speeches come from Parlametar in order, each with its agenda item. The agenda it
 | D1 | Existing tooling | 1 | Parlametar's parser keeps the API current; Parlameter code on GitHub. Against: the public Croatian parser was last changed 2019 |
 | D2 | Language simplicity | 2 | Croatian only |
 | D3 | Incremental update feasibility | 2 | Parlametar's sessions endpoint lists new sittings with number and term |
-| | **Total** | **15/23** | |
+| | **Total** | **16/23** | |
 
 ## Copyright / Terms of Use
 

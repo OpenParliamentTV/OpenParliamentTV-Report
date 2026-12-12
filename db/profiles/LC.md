@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Assembly, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:6/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 8/23 (Data:5/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp listing |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No official report (Hansard) online |
-| **Proceedings Format** | N/A | Only the Prime Minister's set-piece speeches are published as text (see Proceedings Sources) |
+| **Proceedings Format** | None | Only the Prime Minister's set-piece speeches are published as text (see Proceedings Sources) |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No proceedings text |
 | **Per-Speech Identifier** | Yes | YouTube video ID of each clip. Against: assigned by the platform, and only for clipped speeches |
@@ -124,10 +124,10 @@ There is no proceedings text to join. The clip title gives the speaker, the bill
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per House debate contribution |
-| A3 | Programmatic video access | 2 | Channel feed and yt-dlp listing; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel feed and yt-dlp listing; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings published |
+| B1 | Proceedings format | 0 | No proceedings published |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 1 | Speaker name in clip titles; no party |
 | | **C: Integration Complexity** | | |
@@ -139,7 +139,7 @@ There is no proceedings text to join. The clip title gives the speaker, the bill
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or their video |
 | D2 | Language simplicity | 2 | English. Against: members may give occasional explanations in Kwéyòl (see Notes) |
 | D3 | Incremental update feasibility | 1 | New recordings and clips appear in the YouTube feed, by title and date only |
-| | **Total** | **9/23** | |
+| | **Total** | **8/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Council of the Republic |
 | **Languages** | Russian, Belarusian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 1/23 (Data:0/12, Engineering:0/8, Operations:1/3) |
+| **Integration Feasibility** | 1/23 (Data:0/11, Engineering:0/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | House stenographic reports only on the House intranet (Rules of Procedure, Art. 108) |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates is public (see Proceedings Sources). This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -104,7 +104,7 @@ There is no text to join: the stenographic reports are not public (see Proceedin
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No public record of the debates |
+| B1 | Proceedings format | 0 | No public record of the debates |
 | B2 | Per-speech text | 0 | Stenographic reports not public |
 | B3 | Speaker metadata quality | 0 | No speaker data in any public source |
 | | **C: Integration Complexity** | | |

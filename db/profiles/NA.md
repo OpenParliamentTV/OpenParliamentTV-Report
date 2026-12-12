@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, National Council |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | The channel RSS feed lists the recordings with title and date |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Minutes PDF only |
-| **Proceedings Format** | PDF | |
+| **Proceedings Format** | None | The Minutes of Proceedings (PDF) record the business of a sitting, not the debates |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The minutes are a procedural summary and the Hansard is not online; this applies to all text fields below. Against: the parliament posts the prepared texts of a few statements |
 | **Per-Speech Identifier** | No | |
@@ -142,10 +142,10 @@ There is no speech text to join. The minutes of a sitting can be matched to its 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting day |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Minutes PDF only |
+| B1 | Proceedings format | 0 | Minutes PDF only |
 | B2 | Per-speech text | 0 | No record of the debates online |
 | B3 | Speaker metadata quality | 0 | Debate speakers not named in any source. Against: the minutes name movers and question askers, with party for questions |
 | | **C: Integration Complexity** | | |
@@ -157,7 +157,7 @@ There is no speech text to join. The minutes of a sitting can be matched to its 
 | D1 | Existing tooling | 0 | No scraper or parser for the minutes or the recordings |
 | D2 | Language simplicity | 2 | English only (Standing Rule 230) |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel feed and new minutes in the dated listing, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

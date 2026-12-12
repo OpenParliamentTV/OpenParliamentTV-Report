@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of the People, House of Elders |
 | **Languages** | Dari, Pashto |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 0/23 (Data:0/12, Engineering:0/8, Operations:0/3) |
+| **Integration Feasibility** | 0/23 (Data:0/11, Engineering:0/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No current record of the debates |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The Hansard reports end with the sitting of 2021-08-02 (see Proceedings Sources). This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -117,7 +117,7 @@ There is no current text or video. For the archived Wolesi Jirga sittings of 201
 | A3 | Programmatic video access | 0 | No current video |
 | A4 | Video format directness | 0 | No current video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No current proceedings; the archived Hansard reports are HTML |
+| B1 | Proceedings format | 0 | No current proceedings; the archived Hansard reports are HTML |
 | B2 | Per-speech text | 0 | No current speech text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |

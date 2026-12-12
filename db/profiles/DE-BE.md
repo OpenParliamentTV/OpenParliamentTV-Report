@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Research |
-| **Integration Feasibility** | 15/23 (Data:7/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:6/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -165,10 +165,10 @@ Text and video meet by sitting number and date, which the upload titles and the 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting recordings on YouTube |
 | A2 | Per-speech video granularity | 0 | No speech times |
-| A3 | Programmatic video access | 2 | Channel RSS feed and download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API (OpenAPI) with the protocol text in JSON or XML. Against: the text is the PDF text layer as one string with page headers; the API is in beta |
+| B1 | Proceedings format | 3 | Documented REST API (OpenAPI) with the protocol text in JSON or XML. Against: the text is the PDF text layer as one string with page headers; the API is in beta |
 | B2 | Per-speech text | 1 | Speaker labels in one protocol text per sitting |
 | B3 | Speaker metadata quality | 2 | Name and party or office of each debate speaker in the API and XML (judgement, see Speaker Name) |
 | | **C: Integration Complexity** | | |

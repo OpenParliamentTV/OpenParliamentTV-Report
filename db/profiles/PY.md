@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish, Guaraní |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:6/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 8/23 (Data:5/11, Engineering:3/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -156,10 +156,10 @@ Text and video are joined per sitting by date and time: the open data API and th
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | TV Cámara streams |
 | A2 | Per-speech video granularity | 0 | Session streams without speech positions. Against: track durations place the speeches of the speakers' lists |
-| A3 | Programmatic video access | 2 | Channel feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Diario as PDF only |
+| B1 | Proceedings format | 1 | Diario as PDF only |
 | B2 | Per-speech text | 1 | Speaker headings in the PDF |
 | B3 | Speaker metadata quality | 1 | Name in the PDF; party only through member records |
 | | **C: Integration Complexity** | | |

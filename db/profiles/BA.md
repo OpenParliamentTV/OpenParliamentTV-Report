@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, House of Peoples |
 | **Languages** | Bosnian, Croatian, Serbian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:7/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 13/23 (Data:6/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -153,10 +153,10 @@ Sittings are joined by house and sitting number: the YouTube titles name the sit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of each sitting on the House of Representatives channel |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech timestamps |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Parlametar JSON (third-party, own schema); official text is PDF |
+| B1 | Proceedings format | 3 | Parlametar JSON (third-party, own schema); official text is PDF |
 | B2 | Per-speech text | 2 | One Parlametar record per speech |
 | B3 | Speaker metadata quality | 2 | Name and caucus per speech in Parlametar |
 | | **C: Integration Complexity** | | |
@@ -168,7 +168,7 @@ Sittings are joined by house and sitting number: the YouTube titles name the sit
 | D1 | Existing tooling | 1 | Parlametar's bihparser parses the parlament.ba stenograms; last commit 2025-05, data to 2026-07 |
 | D2 | Language simplicity | 1 | Bosnian, Croatian and Serbian; EuroSpeech's speech recognition covers the sittings. Against: the three are mutually intelligible standards |
 | D3 | Incremental update feasibility | 2 | Parlametar's sessions endpoint lists new sittings with name, mandate and parlament.ba ID; the parlament.ba sitting JSON filters by date |
-| | **Total** | **12/23** | |
+| | **Total** | **13/23** | |
 
 ## Copyright / Terms of Use
 

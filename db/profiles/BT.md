@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, National Council |
 | **Languages** | Dzongkha |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -121,10 +121,10 @@ No proceedings are reachable, so there is no text to join. Recordings map to sit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube sitting recordings |
 | A2 | Per-speech video granularity | 0 | Session video, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Document server did not respond |
+| B1 | Proceedings format | 0 | Document server did not respond |
 | B2 | Per-speech text | 0 | No reachable proceedings |
 | B3 | Speaker metadata quality | 0 | No reachable proceedings; recordings name no speakers |
 | | **C: Integration Complexity** | | |
@@ -136,7 +136,7 @@ No proceedings are reachable, so there is no text to join. Recordings map to sit
 | D1 | Existing tooling | 0 | No scraper for the sittings, proceedings or video |
 | D2 | Language simplicity | 2 | Proceedings in Dzongkha (National Assembly Act, s. 67). Against: the resolutions are also published in English translation |
 | D3 | Incremental update feasibility | 1 | YouTube channel RSS feed (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

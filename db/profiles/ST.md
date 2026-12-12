@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Portuguese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:2/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:2/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -130,7 +130,7 @@ There is no accessible video to join. With session recordings, the Diário would
 | A3 | Programmatic video access | 0 | Facebook only: no machine-readable access, no download |
 | A4 | Video format directness | 0 | Facebook-hosted, no MP4 URL |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Diário in PDF only |
+| B1 | Proceedings format | 1 | Diário in PDF only |
 | B2 | Per-speech text | 1 | Speaker labels in the PDF |
 | B3 | Speaker metadata quality | 1 | Name and party extractable from the speaker labels |
 | | **C: Integration Complexity** | | |
@@ -142,7 +142,7 @@ There is no accessible video to join. With session recordings, the Diário would
 | D1 | Existing tooling | 0 | No adapter or tool for the Diário or the video |
 | D2 | Language simplicity | 2 | Portuguese only |
 | D3 | Incremental update feasibility | 1 | Diário listing per legislative session with DAN number and date. Against: no video without login; transcripts months late |
-| | **Total** | **5/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

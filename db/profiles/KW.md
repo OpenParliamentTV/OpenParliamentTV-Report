@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 2/23 (Data:0/12, Engineering:0/8, Operations:2/3) |
+| **Integration Feasibility** | 2/23 (Data:0/11, Engineering:0/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | The channel feed lists no sitting recording from the last 12 months. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Records of the debates are PDF only (see Proceedings Sources). |
-| **Proceedings Format** | PDF | Records up to the sitting of 2024-01-29 only |
+| **Proceedings Format** | None | Records up to the sitting of 2024-01-29 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest record is of 2024-01-29, and no sitting has been held since 2024-02-13. Against: the archive records mark each contribution with the speaker's name. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -141,7 +141,7 @@ There is no current text. For archive sittings, the sitting date in the video ti
 | A3 | Programmatic video access | 0 | No current recording to list or download |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Records of the debates PDF only |
+| B1 | Proceedings format | 0 | Records of the debates PDF only |
 | B2 | Per-speech text | 0 | No record from the last 12 months |
 | B3 | Speaker metadata quality | 0 | No current records |
 | | **C: Integration Complexity** | | |

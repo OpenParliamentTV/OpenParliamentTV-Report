@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Mandarin Chinese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 9/23 (Data:5/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -139,10 +139,10 @@ Text and video are joined per sitting: the titles of the video pages and the hea
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recording of each plenary sitting on v.npc.gov.cn, newest 2026-03-12 |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech times in any source |
-| A3 | Programmatic video access | 2 | Video ID in the page source, HLS URL from CCTV's JSON; unencrypted HLS download |
+| A3 | Programmatic video access | 1 | Video ID in the page source, HLS URL from CCTV's JSON; unencrypted HLS download |
 | A4 | Video format directness | 0 | HLS only; conversion to MP4 needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | HTML pages; no API, no standard |
+| B1 | Proceedings format | 2 | HTML pages; no API, no standard |
 | B2 | Per-speech text | 1 | One HTML page per report or speech, found by scraping (Extractable) |
 | B3 | Speaker metadata quality | 1 | Name Extractable from the page header; no party |
 | | **C: Integration Complexity** | | |

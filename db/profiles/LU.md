@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Luxembourgish, French, German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:8/12, Engineering:3/8, Operations:0/3) |
+| **Integration Feasibility** | 11/23 (Data:7/11, Engineering:4/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -140,10 +140,10 @@ The Chamberblietchen issue page links its sittings, which assigns each PDF to it
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting recordings |
 | A2 | Per-speech video granularity | 2 | Server-cut MP4 per speech sequence |
-| A3 | Programmatic video access | 2 | URLs from the static sitting page; MP4 download |
+| A3 | Programmatic video access | 1 | URLs from the static sitting page; MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 without conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Text in PDF only |
+| B1 | Proceedings format | 1 | Text in PDF only |
 | B2 | Per-speech text | 1 | Speaker markers in the PDF |
 | B3 | Speaker metadata quality | 1 | Name in the search JSON; party only in the PDF markers |
 | | **C: Integration Complexity** | | |

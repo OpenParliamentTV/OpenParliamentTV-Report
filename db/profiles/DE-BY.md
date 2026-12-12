@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -137,10 +137,10 @@ The video clips are the spine: each carries speaker, faction, member ID and agen
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenum Online |
 | A2 | Per-speech video granularity | 2 | One HLS clip per speech |
-| A3 | Programmatic video access | 2 | Playlist JSON and HLS by plain HTTP |
+| A3 | Programmatic video access | 1 | Playlist JSON and HLS by plain HTTP |
 | A4 | Video format directness | 1 | Per-speech MP4 on the CDN, no conversion; against: the URL comes from a form that requires accepting the terms of use |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker labels in the PDF |
 | B3 | Speaker metadata quality | 2 | Name and faction in the playlist JSON; against: government members have no faction |
 | | **C: Integration Complexity** | | |

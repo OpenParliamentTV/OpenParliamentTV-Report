@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Ukrainian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:7/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 11/23 (Data:6/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -146,10 +146,10 @@ Sitting days are joined by date: the video title carries the date, and the steno
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting day |
 | A2 | Per-speech video granularity | 1 | Speech clock times in the stenogram; session recording only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Stenograms as HTML pages; scraping required |
+| B1 | Proceedings format | 2 | Stenograms as HTML pages; scraping required |
 | B2 | Per-speech text | 1 | Contributions marked by speaker lines in the stenogram HTML |
 | B3 | Speaker metadata quality | 1 | Name and faction only Extractable |
 | | **C: Integration Complexity** | | |

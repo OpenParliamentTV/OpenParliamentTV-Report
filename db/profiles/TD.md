@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French, Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:3/12, Engineering:1/8, Operations:1/3) |
+| **Integration Feasibility** | 4/23 (Data:2/11, Engineering:1/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -110,10 +110,10 @@ There is no proceedings text to join. A recording is assigned to its sitting by 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ONAMA YouTube recordings of selected sittings |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings published |
+| B1 | Proceedings format | 0 | No proceedings published |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |
@@ -125,7 +125,7 @@ There is no proceedings text to join. A recording is assigned to its sitting by 
 | D1 | Existing tooling | 0 | No scraper or parser for the websites or the channel |
 | D2 | Language simplicity | 1 | French and Arabic, both heard in the sittings (Senate rules Art. 217: both are working languages, with interpretation) |
 | D3 | Incremental update feasibility | 1 | New recordings appear in the YouTube feed, by title and date only |
-| | **Total** | **5/23** | |
+| | **Total** | **4/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:7/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 11/23 (Data:6/11, Engineering:2/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the VOD JSON API lists the sitting recordings |
 | **Official Video API** | No | The VOD API is undocumented |
 | **Machine-Readable Proceedings Access** | No | The Versión Estenográfica and the Diario de los Debates open only from Mexico (see Proceedings Sources) |
-| **Proceedings Format** | HTML | Diario de los Debates, as described by ParlaIbero-MX |
+| **Proceedings Format** | Unknown | HTML Diario de los Debates, as described by ParlaIbero-MX; it opens only from Mexico |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No proceedings text reachable from outside Mexico; the corpora end in 2025. Against: the Diario marks each speech with a speaker line |
 | **Per-Speech Identifier** | Yes | YouTube video ID of each clip. Against: assigned by the platform |
@@ -150,10 +150,10 @@ For sittings after 2025-11-26, no proceedings text is reachable from outside Mex
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Live recording and MP4 per sitting |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per speech |
-| A3 | Programmatic video access | 2 | Channel RSS feed and VOD JSON API; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and VOD JSON API; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube via yt-dlp. Against: the Canal del Congreso MP4 per sitting is a direct download, but has no speech times |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings text reachable from outside Mexico |
+| B1 | Proceedings format | 0 | No proceedings text reachable from outside Mexico |
 | B2 | Per-speech text | 0 | No reachable text; ParlaIbero-MX ends 2025-11-26. Against: the Diario marks each speech with a speaker line |
 | B3 | Speaker metadata quality | 2 | Name and party in each clip title in the feed. Against: hand-typed titles |
 | | **C: Integration Complexity** | | |
@@ -165,7 +165,7 @@ For sittings after 2025-11-26, no proceedings text is reachable from outside Mex
 | D1 | Existing tooling | 1 | solaresig/Diario-de-los-debates downloads the Diario de los Debates. Against: a one-off notebook whose list of legislatures ends with the LXV Legislature, and the host opens only from Mexico |
 | D2 | Language simplicity | 2 | Members speak Spanish. Against: under the initiative "Las Lenguas Toman la Tribuna", an invited citizen opens about three in four sitting days with a message of 4 to 12 minutes in an indigenous language, a different one each time (Náhuatl, the most frequent, on about one sitting day in ten); the speakers are guests, not members, so the languages are not counted |
 | D3 | Incremental update feasibility | 2 | The VOD API lists new sitting recordings with ID, date, legislature and sitting type. Against: the API is undocumented and has no sitting numbers; the clip feed gives title and date only |
-| | **Total** | **12/23** | |
+| | **Total** | **11/23** | |
 
 ## Copyright / Terms of Use
 

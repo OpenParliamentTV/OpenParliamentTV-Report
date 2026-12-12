@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Kyrgyz, Russian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:4/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 7/23 (Data:3/11, Engineering:4/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -114,10 +114,10 @@ Protocol and recordings are joined by the sitting date, which both titles give; 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Recordings per sitting part only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel listing and download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel listing and download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Protocols as HTML in an undocumented JSON API |
+| B1 | Proceedings format | 3 | Protocols as HTML in an undocumented JSON API |
 | B2 | Per-speech text | 0 | The protocols do not record the speeches |
 | B3 | Speaker metadata quality | 1 | Names from the protocol's speaker lists, deputy group by joining the deputies JSON; both only Extractable |
 | | **C: Integration Complexity** | | |
@@ -129,7 +129,7 @@ Protocol and recordings are joined by the sitting date, which both titles give; 
 | D1 | Existing tooling | 0 | No tool reads the sittings, protocols or recordings; the GitHub scrapers read deputies only |
 | D2 | Language simplicity | 0 | Kyrgyz and Russian; Kyrgyz has limited NLP support (not among Whisper's languages). Against: Common Voice has a Kyrgyz dataset |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel listing, new protocols in the date-sorted protocol list; sitting number and date only in the title text |
-| | **Total** | **6/23** | |
+| | **Total** | **7/23** | |
 
 ## Copyright / Terms of Use
 

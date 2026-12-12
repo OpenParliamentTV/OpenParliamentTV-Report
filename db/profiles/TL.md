@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Portuguese, Tetum |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | yt-dlp lists the channel's live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Jornal do Parlamento Nacional only as PDF |
-| **Proceedings Format** | PDF | |
+| **Proceedings Format** | None | Jornal PDFs without a sitting of the last 12 months |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The Jornal has no sitting from the last 12 months, so it does not count, although editions of older sittings are still added (see Proceedings Sources). Against: a speaker marker with name and party precedes each contribution. This applies to the speaker fields below |
 | **Per-Speech Identifier** | No | |
@@ -113,10 +113,10 @@ By sitting date: the date of a Jornal edition matches the date in the recording 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | RTPN YouTube sitting recordings |
 | A2 | Per-speech video granularity | 0 | Session recordings only, no speech times |
-| A3 | Programmatic video access | 2 | yt-dlp channel listing and download |
+| A3 | Programmatic video access | 1 | yt-dlp channel listing and download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Jornal only as PDF |
+| B1 | Proceedings format | 0 | Jornal only as PDF |
 | B2 | Per-speech text | 0 | No current proceedings text; the Jornal has no sitting from the last 12 months |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -128,7 +128,7 @@ By sitting date: the date of a Jornal edition matches the date in the recording 
 | D1 | Existing tooling | 0 | No tool reads the sittings, the Jornal or the recordings |
 | D2 | Language simplicity | 0 | Tetum and Portuguese; Tetum has limited NLP support |
 | D3 | Incremental update feasibility | 1 | YouTube channel listing (title and date only) |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

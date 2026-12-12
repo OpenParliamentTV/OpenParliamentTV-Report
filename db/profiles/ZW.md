@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | English, Shona, Ndebele |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:5/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 7/23 (Data:4/11, Engineering:3/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -131,10 +131,10 @@ Text and video are joined per sitting day by date and house: the e-portal JSON g
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Third-party YouTube recordings of most sitting days |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Hansard text only as PDF |
+| B1 | Proceedings format | 1 | Hansard text only as PDF |
 | B2 | Per-speech text | 1 | Speaker markers in the Hansard PDF |
 | B3 | Speaker metadata quality | 1 | Name and party both Extractable; party from the member list |
 | | **C: Integration Complexity** | | |

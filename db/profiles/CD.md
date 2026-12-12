@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:4/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:3/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -130,10 +130,10 @@ There is no text to join. Talatala's speaking turns for a sitting date name the 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | RTNC recordings of selected sittings on YouTube |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | YouTube channel feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | YouTube channel feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No text |
 | B3 | Speaker metadata quality | 1 | Name and party both only Extractable, from Talatala (third-party HTML) |
 | | **C: Integration Complexity** | | |
@@ -145,7 +145,7 @@ There is no text to join. Talatala's speaking turns for a sitting date name the 
 | D1 | Existing tooling | 0 | No scraper or parser for the current sources |
 | D2 | Language simplicity | 2 | French only |
 | D3 | Incremental update feasibility | 1 | New recordings in the YouTube channel feeds; no structured sitting metadata |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

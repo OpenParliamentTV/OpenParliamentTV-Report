@@ -1,6 +1,6 @@
 /* ================================================================
    The scoring scheme — criteria.js
-   The 14 criteria, their levels and tiers, and the colour of a score, as the Report page shows them (scoring rubric: 23 points in three tiers). Loaded before app.js.
+   The 14 criteria, their levels and tiers, and the colour of a score, as the Report page shows them (scoring rubric: 23 points in three tiers). A level is the number of points. Loaded before filters.js and app.js.
    ================================================================ */
 
 function scoreColor(score, max) {
@@ -25,40 +25,35 @@ const CRITERIA_INFO = {
     name: 'Per-speech video granularity',
     max: 2, tier: 'data', cat: 'Video Access',
     levels: {
-      '-1': 'No video recordings available',
-      0: 'Session video only, no speech timestamps',
-      1: 'Speech timestamps available but session-level video only',
-      2: 'Individual per-speech video files available',
+      0: 'No speech times: session video at most',
+      1: 'Speech times available, but only session-level video',
+      2: 'A video per speech',
     },
-    // -1 is a virtual level: selecting it filters by A1=0 instead of A2=-1
-    virtualLevels: { '-1': { criterion: 'A1', value: 0 } },
-    // Real A2 levels (0/1/2) imply video exists; these are added as hidden filter constraints
-    impliedCriteria: { '0': { A1: 1 }, '1': { A1: 1 }, '2': { A1: 1 } },
   },
   A3: {
     name: 'Programmatic video access',
-    max: 2, tier: 'data', cat: 'Video Access',
+    max: 1, tier: 'data', cat: 'Video Access',
     levels: {
-      0: 'No machine-readable access or programmatic download',
-      1: 'Either machine-readable access or programmatic download',
-      2: 'Both machine-readable access and programmatic download',
+      0: 'Video cannot be listed or cannot be downloaded programmatically',
+      1: 'Video can be listed and downloaded programmatically',
     },
   },
   A4: {
     name: 'Video format directness',
     max: 1, tier: 'engineering', cat: 'Video Access',
     levels: {
-      0: 'Requires HLS-to-MP4 conversion or streaming-only',
+      0: 'No direct file: video on YouTube or Facebook, HLS stream to convert, or no video',
       1: 'Direct MP4/WebM download without conversion',
     },
   },
   B1: {
-    name: 'Proceedings quality',
-    max: 2, tier: 'engineering', cat: 'Text / Proceedings',
+    name: 'Proceedings format',
+    max: 3, tier: 'engineering', cat: 'Text / Proceedings',
     levels: {
-      0: 'PDF only or not available',
-      1: 'Machine-readable but HTML scraping or non-standard format required',
-      2: 'Structured API with XML/JSON and documented API or recognized standard',
+      0: 'No current record of the debates, or its source is unreachable',
+      1: 'Record only as PDF',
+      2: 'Text in HTML pages or Word files',
+      3: 'Text as data (XML, JSON, CSV)',
     },
   },
   B2: {
@@ -117,8 +112,8 @@ const CRITERIA_INFO = {
     name: 'Existing tooling',
     max: 1, tier: 'operations', cat: 'Ecosystem & Operations',
     levels: {
-      0: 'No existing adapter, scraper, or reusable library',
-      1: 'Existing OPTV adapter, third-party scraper, or reusable library exists',
+      0: 'No current tool that reads the sittings, proceedings or video',
+      1: 'OPTV adapter or a current third-party scraper or library for sittings, proceedings or video',
     },
   },
   D2: {
@@ -135,15 +130,15 @@ const CRITERIA_INFO = {
     max: 2, tier: 'engineering', cat: 'Ecosystem & Operations',
     levels: {
       0: 'No way to detect new sessions; full re-scrape required',
-      1: 'New sessions detectable via polling (RSS, date listing, sitemap)',
+      1: 'New sessions detectable by polling (YouTube channel feed, RSS, date listing, sitemap)',
       2: 'API or feed provides recent sessions with structured metadata',
     },
   },
 };
 
 const TIER_INFO = {
-  data: { label: 'Data', max: 12, desc: 'Stage 2 readiness: video, per-speech text, speaker metadata, text-video integration, session metadata' },
-  engineering: { label: 'Engineering', max: 8, desc: 'Adapter complexity: format directness, proceedings quality, API completeness, documentation, incremental updates' },
+  data: { label: 'Data', max: 11, desc: 'Stage 2 readiness: video, per-speech text, speaker metadata, text-video integration, session metadata' },
+  engineering: { label: 'Engineering', max: 9, desc: 'Adapter complexity: format directness, proceedings format, API completeness, documentation, incremental updates' },
   operations: { label: 'Operations', max: 3, desc: 'Platform context: existing tooling, language simplicity' },
 };
 

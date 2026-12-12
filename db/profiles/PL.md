@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Sejm, Senate |
 | **Languages** | Polish |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 20/23 (Data:10/12, Engineering:7/8, Operations:3/3) |
+| **Integration Feasibility** | 20/23 (Data:9/11, Engineering:8/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -155,10 +155,10 @@ Text and video come from the same API and are joined by clock time. For each sit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video per sitting day |
 | A2 | Per-speech video granularity | 2 | MP4 or HLS per speech by statement time range |
-| A3 | Programmatic video access | 2 | Stream URLs from the API; MP4 download over plain HTTP |
+| A3 | Programmatic video access | 1 | Stream URLs from the API; MP4 download over plain HTTP |
 | A4 | Video format directness | 1 | MP4 of any time range from the CDN, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API with JSON statement lists |
+| B1 | Proceedings format | 3 | Documented REST API with JSON statement lists |
 | B2 | Per-speech text | 2 | One record and text per statement |
 | B3 | Speaker metadata quality | 1 | Name per statement; club only as the current club of the MP record |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:1/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 4/23 (Data:1/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No minutes online; the Council's Open Data page requires registration (see Proceedings Sources). |
-| **Proceedings Format** | HTML | Third-party: SPA news reports on each sitting |
+| **Proceedings Format** | None | Third-party: SPA news reports on each sitting |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The reports summarise each sitting in the third person and paraphrase a few interventions in one sentence each. |
 | **Per-Speech Identifier** | No | |
@@ -118,7 +118,7 @@ There is no video to join. The sitting number and date in each SPA report and ch
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No minutes online; news reports in HTML |
+| B1 | Proceedings format | 0 | No minutes online; news reports in HTML |
 | B2 | Per-speech text | 0 | News summaries only |
 | B3 | Speaker metadata quality | 1 | Names of the presiding officer, committee chairs and some members Extractable from the SPA reports; no groups |
 | | **C: Integration Complexity** | | |

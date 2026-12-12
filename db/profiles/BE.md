@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Dutch, French, German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 16/23 (Data:10/12, Engineering:4/8, Operations:2/3) |
+| **Integration Feasibility** | 16/23 (Data:9/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -124,10 +124,10 @@ The video key (e.g. `56-019548-P102`) gives the legislature and meeting number, 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Meeting recordings |
 | A2 | Per-speech video granularity | 2 | Server-side cut of the meeting stream to each speech's range |
-| A3 | Programmatic video access | 2 | JSON API with stream URLs; MP4 download |
+| A3 | Programmatic video access | 1 | JSON API with stream URLs; MP4 download |
 | A4 | Video format directness | 1 | MP4 per meeting. Against: per-speech clips are HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | HTML records, scraping required |
+| B1 | Proceedings format | 2 | HTML records, scraping required |
 | B2 | Per-speech text | 1 | Contributions inside the meeting's HTML record |
 | B3 | Speaker metadata quality | 2 | Speaker and party per event in the video API |
 | | **C: Integration Complexity** | | |

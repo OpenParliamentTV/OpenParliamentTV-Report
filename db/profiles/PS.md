@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 2/23 (Data:0/12, Engineering:0/8, Operations:2/3) |
+| **Integration Feasibility** | 2/23 (Data:0/11, Engineering:0/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | No current video. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Summary minutes are PDF only (see Proceedings Sources). |
-| **Proceedings Format** | PDF | Summary minutes 1996-03 to 2007-04 only |
+| **Proceedings Format** | None | Summary minutes 1996-03 to 2007-04 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record from the last 12 months. Against: the archive's summary minutes summarise debates and addresses in a few sentences and name some speakers. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -120,7 +120,7 @@ There is neither current text nor current video. In the archive, only the sittin
 | A3 | Programmatic video access | 0 | No current video to list or download |
 | A4 | Video format directness | 0 | Archive clips on YouTube only, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Summary minutes PDF only, to 2007-04 |
+| B1 | Proceedings format | 0 | Summary minutes PDF only, to 2007-04 |
 | B2 | Per-speech text | 0 | No record from the last 12 months; no verbatim records online |
 | B3 | Speaker metadata quality | 0 | No current records |
 | | **C: Integration Complexity** | | |

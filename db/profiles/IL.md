@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Hebrew, Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:6/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 12/23 (Data:5/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -172,10 +172,10 @@ Sittings are joined by date: the knesset.tv title gives the sitting date, and KN
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | knesset.tv recording per sitting |
 | A2 | Per-speech video granularity | 0 | No speech times in any source |
-| A3 | Programmatic video access | 2 | Listing JSON with HLS URLs; HLS downloads |
+| A3 | Programmatic video access | 1 | Listing JSON with HLS URLs; HLS downloads |
 | A4 | Video format directness | 0 | HLS only; the progressive MP4 path refuses access |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Protocol text only as DOC files |
+| B1 | Proceedings format | 2 | Protocol text only as DOC files |
 | B2 | Per-speech text | 1 | Speaker line before each speech in the DOC protocol |
 | B3 | Speaker metadata quality | 1 | Name and faction only in the protocol's speaker lines |
 | | **C: Integration Complexity** | | |
@@ -187,7 +187,7 @@ Sittings are joined by date: the knesset.tv title gives the sitting date, and KN
 | D1 | Existing tooling | 1 | knesset-data-python parses plenary protocols; knesset-data-pipelines mirrors the OData tables daily |
 | D2 | Language simplicity | 1 | Hebrew and Arabic; Arabic passages in about half of the sittings |
 | D3 | Incremental update feasibility | 2 | KNS_PlenumSession lists new sittings with ID, number and date, filterable by date |
-| | **Total** | **11/23** | |
+| | **Total** | **12/23** | |
 
 ## Copyright / Terms of Use
 

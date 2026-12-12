@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Assembly, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No proceedings online; Hansard transcripts are sold on written request |
-| **Proceedings Format** | PDF | Single contributions of 2005 to 2023 only, no longer listed on the website |
+| **Proceedings Format** | None | Single contributions of 2005 to 2023 only, no longer listed on the website |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No transcript online. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -116,10 +116,10 @@ There is no text to join: no transcript is online. Text for the recordings would
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting part |
 | A2 | Per-speech video granularity | 0 | Session video only; no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No proceedings text online |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |
@@ -131,7 +131,7 @@ There is no text to join: no transcript is online. Text for the recordings would
 | D1 | Existing tooling | 0 | No scraper or parser for sittings, proceedings or video |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 1 | New sittings appear in the YouTube feed, by chamber and date in the title only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Galician |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:9/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 13/23 (Data:8/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -130,10 +130,10 @@ Text and video are separate systems. A Diario de Sesións and the recording part
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recordings from 2005 |
 | A2 | Per-speech video granularity | 1 | Session video with start and end per speech in the player data |
-| A3 | Programmatic video access | 2 | HLS URL in the watch page HTML; HLS downloadable |
+| A3 | Programmatic video access | 1 | HLS URL in the watch page HTML; HLS downloadable |
 | A4 | Video format directness | 0 | HLS only, no MP4 download |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker lines in the PDF |
 | B3 | Speaker metadata quality | 2 | Name and group per speech in the player data. Against: the text has the name only, the group only in the summary |
 | | **C: Integration Complexity** | | |

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Serbian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:5/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -155,10 +155,10 @@ Sitting days are joined by date: the archive titles and file names carry the dat
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MP4 archive |
 | A2 | Per-speech video granularity | 0 | Session parts only; no speech timestamps |
-| A3 | Programmatic video access | 2 | Archive page lists the MP4 URLs; direct download |
+| A3 | Programmatic video access | 1 | Archive page lists the MP4 URLs; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | DOCX per sitting day; third-party HTML |
+| B1 | Proceedings format | 2 | DOCX per sitting day; third-party HTML |
 | B2 | Per-speech text | 1 | Speaker markers in the DOCX; speech blocks in session-level HTML |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party only on Otvoreni Parlament |
 | | **C: Integration Complexity** | | |

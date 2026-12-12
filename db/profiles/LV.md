@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Latvian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:7/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 14/23 (Data:6/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -160,10 +160,10 @@ Sittings are joined by date: the stenogram page links the sitting's recordings a
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | MP4 per sitting part |
 | A2 | Per-speech video granularity | 0 | Sitting parts only; no speech timestamps |
-| A3 | Programmatic video access | 2 | MP4 from the server-rendered player pages; direct download |
+| A3 | Programmatic video access | 1 | MP4 from the server-rendered player pages; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Text only in HTML stenograms, no standard |
+| B1 | Proceedings format | 2 | Text only in HTML stenograms, no standard |
 | B2 | Per-speech text | 1 | Speaker paragraphs in the stenogram HTML |
 | B3 | Speaker metadata quality | 2 | Name and faction of rapporteurs and debate speakers in the open data XML (judgement, see Speaker Name) |
 | | **C: Integration Complexity** | | |

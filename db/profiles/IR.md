@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Persian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:3/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:2/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -132,10 +132,10 @@ There is no reachable text to join. If the verbatim record becomes reachable, ea
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ICANA recording per sitting on Aparat |
 | A2 | Per-speech video granularity | 0 | No speech times |
-| A3 | Programmatic video access | 2 | Aparat JSON video data; direct MP4 download |
+| A3 | Programmatic video access | 1 | Aparat JSON video data; direct MP4 download |
 | A4 | Video format directness | 1 | MP4 links in the Aparat video data, no conversion or yt-dlp. Against: Aparat is a video platform, and ICANA's own website has only two sittings |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No reachable proceedings |
+| B1 | Proceedings format | 0 | No reachable proceedings |
 | B2 | Per-speech text | 0 | No reachable proceedings |
 | B3 | Speaker metadata quality | 0 | No reachable source names the speakers |
 | | **C: Integration Complexity** | | |
@@ -147,7 +147,7 @@ There is no reachable text to join. If the verbatim record becomes reachable, ea
 | D1 | Existing tooling | 0 | No tool for the sittings, proceedings or video on GitHub or Codeberg; the parliran.ir exporters on GitHub read votes only |
 | D2 | Language simplicity | 2 | Single language (Persian) |
 | D3 | Incremental update feasibility | 1 | Aparat channel list; polling, titles with date |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

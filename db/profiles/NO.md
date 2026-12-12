@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Norwegian (Bokmål, Nynorsk) |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 19/23 (Data:10/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:9/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -147,10 +147,10 @@ The Referat XML is the spine. Each speech's clock time is read as Europe/Oslo ti
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Archive video |
 | A2 | Per-speech video granularity | 1 | Per-speech offsets; video per meeting part |
-| A3 | Programmatic video access | 2 | Video ID in the archive page, file URLs from the Qbrick JSON; direct MP4 download |
+| A3 | Programmatic video access | 1 | Video ID in the archive page, file URLs from the Qbrick JSON; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Referat XML from the documented open data API |
+| B1 | Proceedings format | 3 | Referat XML from the documented open data API |
 | B2 | Per-speech text | 2 | One XML element per speech |
 | B3 | Speaker metadata quality | 2 | Name and party in the speaker element of each speech |
 | | **C: Integration Complexity** | | |

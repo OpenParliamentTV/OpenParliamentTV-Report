@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Macedonian, Albanian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:7/12, Engineering:5/8, Operations:2/3) |
+| **Integration Feasibility** | 15/23 (Data:6/11, Engineering:7/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -165,10 +165,10 @@ Sittings are joined by sitting number and date: the recording titles give the nu
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Own archive and YouTube |
 | A2 | Per-speech video granularity | 0 | Session-level recordings, no speech times |
-| A3 | Programmatic video access | 2 | Recording list in JSON and direct MP4 download |
+| A3 | Programmatic video access | 1 | Recording list in JSON and direct MP4 download |
 | A4 | Video format directness | 1 | MP4 per recording from the download server |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Third-party JSONL in the repository's own schema; no API or standard |
+| B1 | Proceedings format | 3 | Third-party JSONL in the repository's own schema; no API or standard |
 | B2 | Per-speech text | 2 | One JSONL record per contribution (third-party) |
 | B3 | Speaker metadata quality | 1 | Name in the JSONL, party only from the member lists |
 | | **C: Integration Complexity** | | |
@@ -180,7 +180,7 @@ Sittings are joined by sitting number and date: the recording titles give the nu
 | D1 | Existing tooling | 1 | sobranie-stenografi crawls and parses the stenograms of the current site |
 | D2 | Language simplicity | 1 | Macedonian and Albanian, both with speech recognition models. Against: Albanian has no spaCy pipeline, as Galician and Basque in the ES profile |
 | D3 | Incremental update feasibility | 2 | Sitting list JSON with IDs, numbers, dates and a date filter; recording list newest first |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

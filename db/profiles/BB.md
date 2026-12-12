@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Assembly, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:8/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:7/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -148,10 +148,10 @@ Within a recording part no join is needed: the transcript is timed on the same M
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Parliament TV recordings |
 | A2 | Per-speech video granularity | 1 | MP4 per recording part with speaker turn times in the transcript |
-| A3 | Programmatic video access | 2 | Stream URL in the plain HTML video page; MP4 by plain HTTP |
+| A3 | Programmatic video access | 1 | Stream URL in the plain HTML video page; MP4 by plain HTTP |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | WebVTT transcript, no API |
+| B1 | Proceedings format | 3 | WebVTT transcript, no API |
 | B2 | Per-speech text | 1 | Transcript split at the speaker names |
 | B3 | Speaker metadata quality | 1 | Name in the transcript; no party |
 | | **C: Integration Complexity** | | |
@@ -163,7 +163,7 @@ Within a recording part no join is needed: the transcript is timed on the same M
 | D1 | Existing tooling | 1 | YuhHearDem3 transcribes the YouTube recordings and scrapes the order papers |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 1 | New recordings and sittings from the homepage, the sittings listing or the YouTube feed, by polling |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

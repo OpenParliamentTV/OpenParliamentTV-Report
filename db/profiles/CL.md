@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 16/23 (Data:7/12, Engineering:6/8, Operations:3/3) |
+| **Integration Feasibility** | 16/23 (Data:6/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -173,10 +173,10 @@ Sittings are joined by number and date, which the TV archive results, the YouTub
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Recording per sitting in the TV archive and on YouTube |
 | A2 | Per-speech video granularity | 0 | No per-speech times in any source |
-| A3 | Programmatic video access | 2 | File names in the TV archive search results; direct MP4 download |
+| A3 | Programmatic video access | 1 | File names in the TV archive search results; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 download from the TV archive |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | BCN Akoma Ntoso XML with documented SPARQL endpoint |
+| B1 | Proceedings format | 3 | BCN Akoma Ntoso XML with documented SPARQL endpoint |
 | B2 | Per-speech text | 2 | One section per intervention |
 | B3 | Speaker metadata quality | 1 | Name in the XML; party only in camara.cl HTML or the BCN person record |
 | | **C: Integration Complexity** | | |

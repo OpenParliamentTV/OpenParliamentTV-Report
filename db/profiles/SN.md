@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | French, Wolof, Pulaar, Serer, Diola, Mandinka, Soninke |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:6/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 6/23 (Data:5/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -104,10 +104,10 @@ There is no text to join. The clip title gives the speaker; the text of a speech
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per speech for most debates since 2026-06-29 |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 1 | Speaker name in clip titles; no party |
 | | **C: Integration Complexity** | | |
@@ -119,7 +119,7 @@ There is no text to join. The clip title gives the speaker; the text of a speech
 | D1 | Existing tooling | 0 | No scraper or parser for the website or the channel |
 | D2 | Language simplicity | 0 | French and six national languages with little NLP support. Against: French is the official language |
 | D3 | Incremental update feasibility | 1 | New recordings and clips appear in the YouTube feed, by title and date only |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

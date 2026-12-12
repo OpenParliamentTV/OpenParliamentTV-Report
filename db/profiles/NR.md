@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Nauruan, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 0/23 (Data:0/12, Engineering:0/8, Operations:0/3) |
+| **Integration Feasibility** | 0/23 (Data:0/11, Engineering:0/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No Hansard online after 2007-11; the earlier Hansard is PDF |
-| **Proceedings Format** | PDF | Hansard of 19 sittings, 1993 to 2007, only |
+| **Proceedings Format** | None | Hansard of 19 sittings, 1993 to 2007, only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest Hansard online is of 2007-11-08 (see Proceedings Sources). Against: RONLAW publishes the second reading speech of most bills. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -122,7 +122,7 @@ There is no video to join with text, and no record of the debates after 2007.
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No Hansard online after 2007; the earlier Hansard is PDF |
+| B1 | Proceedings format | 0 | No Hansard online after 2007; the earlier Hansard is PDF |
 | B2 | Per-speech text | 0 | No debate text after 2007; single second reading speeches do not count |
 | B3 | Speaker metadata quality | 0 | No speaker data after 2007 |
 | | **C: Integration Complexity** | | |

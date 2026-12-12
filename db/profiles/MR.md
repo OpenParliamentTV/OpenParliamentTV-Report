@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic, French, Pulaar, Soninke, Wolof |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:4/12, Engineering:2/8, Operations:0/3) |
+| **Integration Feasibility** | 7/23 (Data:3/11, Engineering:4/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -130,10 +130,10 @@ Text and video are joined per sitting by date. No sitting has both a recording a
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | TVM YouTube recordings of selected sittings, newest 2026-01-25. Against: other sittings only as news reports and clips |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Procès-verbaux as HTML in an undocumented JSON API |
+| B1 | Proceedings format | 3 | Procès-verbaux as HTML in an undocumented JSON API |
 | B2 | Per-speech text | 0 | Summaries of the interventions, not their text |
 | B3 | Speaker metadata quality | 1 | Name and group only in the HTML headings (Extractable) |
 | | **C: Integration Complexity** | | |
@@ -145,7 +145,7 @@ Text and video are joined per sitting by date. No sitting has both a recording a
 | D1 | Existing tooling | 0 | No scraper or parser for the website or the recordings |
 | D2 | Language simplicity | 0 | Arabic and French; Pulaar, Soninke and Wolof are interpreted into Arabic (Assembly statement of 2020), and a deputy's clip of 2026-07-21 is in a language that YouTube's automatic captions do not recognise. Against: the records are in Arabic and French only |
 | D3 | Incremental update feasibility | 1 | New recordings in the TVM feed, by title and date only; new records and agenda posts in the JSON API, sitting number only in the title text |
-| | **Total** | **6/23** | |
+| | **Total** | **7/23** | |
 
 ## Copyright / Terms of Use
 

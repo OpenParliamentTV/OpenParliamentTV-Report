@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Italian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:9/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -127,10 +127,10 @@ Video and text come from the same sitting record, so no join across systems is n
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Synedrio recording per sitting |
 | A2 | Per-speech video granularity | 1 | Speaker offsets in the sitting JSON; no per-speech files |
-| A3 | Programmatic video access | 2 | Recording list JSON with HLS URLs; HLS downloadable |
+| A3 | Programmatic video access | 1 | Recording list JSON with HLS URLs; HLS downloadable |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Transcript XML from an undocumented API, own schema |
+| B1 | Proceedings format | 3 | Transcript XML from an undocumented API, own schema |
 | B2 | Per-speech text | 1 | Transcript split at the speaker event times |
 | B3 | Speaker metadata quality | 2 | Name and group in each speaker event |
 | | **C: Integration Complexity** | | |
@@ -142,7 +142,7 @@ Video and text come from the same sitting record, so no join across systems is n
 | D1 | Existing tooling | 0 | No scraper or parser found |
 | D2 | Language simplicity | 2 | Italian only |
 | D3 | Incremental update feasibility | 2 | Recording list JSON gives new sittings with ID and date. Against: undocumented; the index follows weeks later |
-| | **Total** | **14/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

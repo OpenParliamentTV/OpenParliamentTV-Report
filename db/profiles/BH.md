@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Council of Representatives, Shura Council |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:5/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 8/23 (Data:4/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -128,10 +128,10 @@ Text and video are joined per sitting through the sessions page, whose entry lin
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube sitting recordings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Minutes are PDF only |
+| B1 | Proceedings format | 1 | Minutes are PDF only |
 | B2 | Per-speech text | 1 | Contributions in the minutes PDF start with the speaker's name |
 | B3 | Speaker metadata quality | 1 | Speaker name extractable from the minutes; no parliamentary groups |
 | | **C: Integration Complexity** | | |

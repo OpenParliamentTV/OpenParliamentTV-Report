@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Thai |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -180,10 +180,10 @@ ASRS already joins text and video: consecutive utterances of one speaker form a 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings; ASRS segments |
 | A2 | Per-speech video granularity | 1 | Session recordings; utterance times in the ASRS player data |
-| A3 | Programmatic video access | 2 | Channel RSS feed lists the recordings; yt-dlp downloads them |
+| A3 | Programmatic video access | 1 | Channel RSS feed lists the recordings; yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube; ASRS MP4 segments only to its page script |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | ASRS transcript as HTML through a browser; verbatim reports as PDF |
+| B1 | Proceedings format | 2 | ASRS transcript as HTML through a browser; verbatim reports as PDF |
 | B2 | Per-speech text | 1 | Speeches split at the speaker markers of the report or the ASRS transcript |
 | B3 | Speaker metadata quality | 2 | Name and party in the ASRS data |
 | | **C: Integration Complexity** | | |

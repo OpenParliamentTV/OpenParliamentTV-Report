@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Korean |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 16/23 (Data:9/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -130,10 +130,10 @@ Clips and minutes are assigned to the same sitting by Assembly, session and sitt
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video per sitting |
 | A2 | Per-speech video granularity | 1 | Clip offsets in the player data; one stream per sitting |
-| A3 | Programmatic video access | 2 | Open API lists the clips, player data gives the HLS URL; download by plain HTTP |
+| A3 | Programmatic video access | 1 | Open API lists the clips, player data gives the HLS URL; download by plain HTTP |
 | A4 | Video format directness | 0 | HLS only, conversion to MP4 needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Documented API gives metadata and the viewer URL; the text needs HTML parsing |
+| B1 | Proceedings format | 3 | Documented API gives metadata and the viewer URL; the text needs HTML parsing |
 | B2 | Per-speech text | 1 | Speech blocks with speaker attributes inside the sitting's HTML minutes; no record per speech |
 | B3 | Speaker metadata quality | 2 | Name per contribution in the minutes; name and party per clip in the video API |
 | | **C: Integration Complexity** | | |
@@ -145,7 +145,7 @@ Clips and minutes are assigned to the same sitting by Assembly, session and sitt
 | D1 | Existing tooling | 1 | kr-hearings-data crawler for the minutes viewer |
 | D2 | Language simplicity | 2 | Korean only |
 | D3 | Incremental update feasibility | 2 | Both Open API datasets filter by Assembly number and date |
-| | **Total** | **16/23** | |
+| | **Total** | **17/23** | |
 
 ## Copyright / Terms of Use
 

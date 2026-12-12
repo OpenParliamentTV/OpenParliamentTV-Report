@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:7/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 11/23 (Data:6/11, Engineering:2/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp listing |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No acta online after 2025-06-26; the datos API has intervention records without text |
-| **Proceedings Format** | PDF | Scanned actas with an OCR text layer, up to 2025-06-26 only |
+| **Proceedings Format** | None | Scanned actas with an OCR text layer, up to 2025-06-26 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest acta online is of 2025-06-26 (see Proceedings Sources). Against: the actas mark each contribution with the speaker's full name, and the third-party Asamblea Abierta publishes automatic transcripts of the clips (see Notes) |
 | **Per-Speech Identifier** | Yes | YouTube video ID of each clip. Against: assigned by the platform; the interventions JSON has no ID |
@@ -143,10 +143,10 @@ Each clip is matched to its record in the datos interventions JSON by sitting nu
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting |
 | A2 | Per-speech video granularity | 2 | One YouTube clip per intervention |
-| A3 | Programmatic video access | 2 | Channel feed and yt-dlp listing; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel feed and yt-dlp listing; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings text after 2025-06-26; earlier actas scanned PDF only |
+| B1 | Proceedings format | 0 | No proceedings text after 2025-06-26; earlier actas scanned PDF only |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 1 | Speaker name in the datos JSON; no party |
 | | **C: Integration Complexity** | | |
@@ -158,7 +158,7 @@ Each clip is matched to its record in the datos interventions JSON by sitting nu
 | D1 | Existing tooling | 1 | Asamblea Abierta downloads and transcribes the YouTube clips and recordings |
 | D2 | Language simplicity | 2 | Spanish only. Against: Kichwa greetings at the start or end of Spanish speeches in about one sitting in four (actas of 2025-06 to 2025-12), no whole speech in Kichwa |
 | D3 | Incremental update feasibility | 2 | datos agenda report lists the sittings of a date range with ID, number and state |
-| | **Total** | **12/23** | |
+| | **Total** | **11/23** | |
 
 ## Copyright / Terms of Use
 

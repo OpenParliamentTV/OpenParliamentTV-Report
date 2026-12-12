@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Portuguese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | One sitting record online, as PDF. |
-| **Proceedings Format** | PDF | Sitting of 2022-10-20 only. |
+| **Proceedings Format** | None | Sitting of 2022-10-20 only. |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The record of the plenary sittings (Diário, I Série) is online only for the sitting of 2022-10-20 (see Proceedings Sources). Against: that PDF marks each contribution with the speaker's name and party. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -115,10 +115,10 @@ There is no text to join for sittings after 2022-10-20. For that sitting, the PD
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | One PDF record, of 2022-10-20 |
+| B1 | Proceedings format | 0 | One PDF record, of 2022-10-20 |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -130,7 +130,7 @@ There is no text to join for sittings after 2022-10-20. For that sitting, the PD
 | D1 | Existing tooling | 0 | No scraper or parser for the website or the channel |
 | D2 | Language simplicity | 2 | Portuguese only |
 | D3 | Incremental update feasibility | 1 | New sittings appear in the YouTube feed, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

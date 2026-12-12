@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Kinyarwanda |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's videos and live recordings. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | |
-| **Proceedings Format** | N/A | No Hansard or minutes online (see Proceedings Sources). |
+| **Proceedings Format** | None | No Hansard or minutes online (see Proceedings Sources). |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No proceedings text. This applies to all text fields below. |
 | **Per-Speech Identifier** | No | |
@@ -110,10 +110,10 @@ There is no Chamber of Deputies text to join. A recording is assigned to its sit
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Official YouTube recording of the sitting of 2026-02-12; budget sittings only since 2023 |
 | A2 | Per-speech video granularity | 0 | Session video only, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp listing; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No Chamber of Deputies proceedings online |
+| B1 | Proceedings format | 0 | No Chamber of Deputies proceedings online |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |
@@ -125,7 +125,7 @@ There is no Chamber of Deputies text to join. A recording is assigned to its sit
 | D1 | Existing tooling | 0 | No scraper or parser for the recordings or the Hansards |
 | D2 | Language simplicity | 2 | Kinyarwanda; the Senate records use no other language, although members may speak any official language (Senate law of 2026, art. 203) |
 | D3 | Incremental update feasibility | 1 | New recordings appear in the channel's RSS feed, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

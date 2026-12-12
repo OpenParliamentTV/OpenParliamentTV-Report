@@ -24,9 +24,28 @@
   --map-land-highlight: #535263;
   --map-water: var(--secondary-bg-color);
 
+  /* Findings page: violet for video, magenta for the written record, petrol for what joins the two. Each has a lighter step, a track and a tint. Chosen away from the score colours and checked for colour-blind readers; -1 to -4 are the ordered steps of the violet */
+  --fx-video: #681eb2;
+  --fx-video-mid: #b093e5;
+  --fx-video-track: #e3daf7;
+  --fx-video-tint: #f2edff;
+  --fx-video-1: #681eb2;
+  --fx-video-2: #824aca;
+  --fx-video-3: #9e77dc;
+  --fx-video-4: #b99ee9;
+  --fx-record: #c547cb;
+  --fx-record-mid: #d58dd7;
+  --fx-record-track: #f2d5f2;
+  --fx-record-tint: #fbeafb;
+  --fx-link: #136b94;
+  --fx-link-mid: #79b4d2;
+  --fx-link-track: #cde4f0;
+  --fx-link-tint: #e4f3fc;
+
   --radius: 4px;
   --header-height: 50px;
   --profile-bar-height: 57px; /* sticky Back/close bar of the profile */
+  --findings-bar-height: 44px; /* sticky contents bar of the Findings page on narrow screens */
   --sidebar-width: 600px;
 }
 
@@ -44,6 +63,23 @@ body.darkmode {
   --map-land-stroke: #5a5b64;
   --map-land-highlight: #C3C2D3;
   --map-water: var(--secondary-bg-color);
+
+  --fx-video: #ba7afb;
+  --fx-video-mid: #8961b4;
+  --fx-video-track: #645775;
+  --fx-video-tint: #554a64;
+  --fx-video-1: #cdaef2;
+  --fx-video-2: #b98cea;
+  --fx-video-3: #a272d4;
+  --fx-video-4: #865eb1;
+  --fx-record: #f43d99;
+  --fx-record-mid: #b84b7c;
+  --fx-record-track: #794f5f;
+  --fx-record-tint: #664451;
+  --fx-link: #09b2c7;
+  --fx-link-mid: #278290;
+  --fx-link-track: #42646a;
+  --fx-link-tint: #39555a;
 
   --score-low: #e8756e;
   --score-verylow: #c75050;
@@ -540,6 +576,9 @@ body.darkmode .brand-logo {
 }
 
 .criteria-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 6px 14px;
   border: none;
   background: none;
@@ -570,7 +609,6 @@ body.darkmode .brand-logo {
   height: 16px;
   line-height: 16px;
   padding: 0 4px;
-  margin-left: 5px;
   border-radius: 8px;
   background: var(--primary-fg-color);
   color: var(--primary-bg-color);
@@ -617,6 +655,7 @@ body.darkmode .brand-logo {
   align-items: baseline;
   justify-content: space-between;
   gap: 6px;
+  min-height: 24px; /* a card without a tier tag is as high as one with it */
 }
 
 .criteria-filter-name {
@@ -655,22 +694,6 @@ select:focus {
   width: 100%;
 }
 
-.criteria-filter-levels {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  padding-left: 0;
-}
-
-.criteria-level {
-  font-size: 15px;
-  line-height: 1.5;
-}
-
-.criteria-level strong {
-  font-weight: 500;
-}
-
 @media (max-width: 1200px) {
   .criteria-columns {
     grid-template-columns: repeat(2, 1fr);
@@ -685,7 +708,6 @@ select:focus {
     flex-wrap: wrap;
   }
 }
-
 
 .filter-score-group {
   flex: 1;
@@ -781,11 +803,14 @@ select:focus {
   align-items: center;
   gap: 4px;
   padding: 3px 8px;
-  border-radius: 20px;
+  border-radius: 12px;
   background: var(--primary-fg-color);
   color: var(--primary-bg-color);
   font-size: 12px;
-  white-space: nowrap;
+  font-weight: 400;
+  /* A chip names its filter and answer in full, so a long one wraps */
+  max-width: 100%;
+  line-height: 1.35;
 }
 
 .active-chip .chip-remove {
@@ -1586,7 +1611,8 @@ select:focus {
   margin: 6px 0 12px;
 }
 
-.profile-overlay-body table {
+.profile-overlay-body table,
+.findings-body table {
   width: 100%;
   font-size: 15px;
   border-collapse: collapse;
@@ -1599,18 +1625,22 @@ select:focus {
   margin: 8px 0 16px;
 }
 
-.profile-overlay-body .table-scroll > table {
+.profile-overlay-body .table-scroll > table,
+.findings-body .table-scroll > table {
   margin: 0;
 }
 
 .profile-overlay-body th,
-.profile-overlay-body td {
+.profile-overlay-body td,
+.findings-body th,
+.findings-body td {
   padding: 6px 10px;
   text-align: left;
   border-bottom: 1px solid var(--border-color);
 }
 
-.profile-overlay-body th {
+.profile-overlay-body th,
+.findings-body th {
   font-weight: 500;
   font-size: 12px;
   text-transform: uppercase;
@@ -1629,7 +1659,8 @@ select:focus {
   margin-bottom: 2px;
 }
 
-.profile-overlay-body code {
+.profile-overlay-body code,
+.findings-body code {
   font-size: 12px;
   background: var(--secondary-bg-color);
   padding: 1px 5px;
@@ -2560,5 +2591,1145 @@ a.profile-btn {
 
   .updates-count {
     display: block;
+  }
+}
+
+/* ===== Findings page ===== */
+/* One long text with the contents list next to it. The list comes first in the page and is placed on the right; on narrow screens it is a bar under the header (below). The figures in the text and the charts are filled in by findings.js */
+.findings-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 16px;
+  align-items: start;
+}
+
+.findings-body {
+  /* Text keeps a readable line length; charts and tables may use the whole column. The charts lay themselves out by the width of this column, not of the window */
+  --findings-measure: 760px;
+  container-type: inline-size;
+  grid-row: 1;
+  grid-column: 1;
+  line-height: 1.65;
+}
+
+.findings-head,
+.findings-section > :not(.findings-figure) {
+  max-width: var(--findings-measure);
+}
+
+.findings-body h1 {
+  margin-bottom: 20px;
+}
+
+.findings-body p,
+.findings-body ul,
+.findings-body ol {
+  margin: 0 0 14px;
+}
+
+.findings-body li {
+  margin-bottom: 6px;
+}
+
+.findings-body b {
+  font-weight: 500;
+}
+
+/* The opening paragraph of the page and of each section: the finding in plain words */
+.findings-lead {
+  font-weight: 400;
+}
+
+.findings-note {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+.findings-error {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+  opacity: 1;
+}
+
+/* A figure in the text that findings.js keeps current */
+.findings-body .fig {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* An icon in a circle of its colour's tint: in front of a section's heading and each piece of advice */
+.findings-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--hue-tint);
+  color: var(--hue);
+  font-size: 15px;
+  line-height: 1;
+}
+
+/* A link to any place in the text leaves room for the fixed header */
+.findings-body [id] {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+/* Sections: a rule and space above, and room for the fixed header when a link jumps to one */
+.findings-section {
+  margin-top: 44px;
+  padding-top: 40px;
+  border-top: 1px solid var(--border-color);
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.findings-section > h2 {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.findings-num {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.5;
+}
+
+.findings-section > h2 .findings-icon {
+  margin-top: -1px;
+}
+
+.findings-body h3 {
+  font-weight: 500;
+}
+
+/* The technical part of a section: open on wide screens, folded on phones (findings.js) */
+.findings-detail {
+  margin-top: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.findings-detail > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.findings-detail > summary::-webkit-details-marker {
+  display: none;
+}
+
+.findings-detail > summary [class^="icon-"] {
+  transition: transform 0.2s;
+}
+
+.findings-detail[open] > summary {
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 14px;
+}
+
+.findings-detail[open] > summary [class^="icon-"] {
+  transform: rotate(180deg);
+}
+
+.findings-detail > :not(summary) {
+  margin-left: 16px;
+  margin-right: 16px;
+}
+
+.findings-detail table {
+  background: var(--primary-bg-color);
+}
+
+.findings-body .findings-advice {
+  padding-left: 0;
+  list-style: none;
+}
+
+.findings-advice li {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* Parliaments named in the text, as codes that link to their profiles */
+.findings-codes {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  vertical-align: baseline;
+}
+
+a.findings-chip {
+  color: inherit;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+  background: var(--primary-bg-color);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+a.findings-chip:hover {
+  background: var(--active-bg-color);
+  border-color: var(--active-bg-color);
+  color: #fff;
+}
+
+/* A number that is a link: it opens the Report page with the parliaments it counts. The number sits in a small outlined pill with the stack icon (icon-collapse-all), in the size and weight of the number it replaces; it fills on hover like the code chips. Its colours are those of the text and the page: no score colour and no colour of the graphics. Numbers without a pill are not counts the Report can show */
+a.fig-link {
+  padding: 0.05em 0.4em 0.05em 0.5em;
+  border: 1px solid color-mix(in srgb, var(--primary-fg-color) 40%, var(--primary-bg-color));
+  border-radius: 1em;
+  background: var(--primary-bg-color);
+  color: var(--primary-fg-color);
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+a.fig-link [class^="icon-"] {
+  margin-left: 0.35em;
+  font-size: 0.8em;
+  opacity: 0.85;
+}
+
+a.fig-link:hover,
+a.fig-link:focus-visible {
+  background: var(--active-bg-color);
+  border-color: var(--active-bg-color);
+  color: #fff;
+}
+
+/* A count that is set lighter than its heading keeps its pill at full strength */
+.fx-count:has(.fig-link) {
+  opacity: 1;
+}
+
+/* A stat tile whose figure the Report can show is a link as a whole: the link covers the tile, with the stack icon in its upper right corner */
+.fx-stat {
+  position: relative;
+}
+
+a.fx-stat-link {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  color: var(--primary-fg-color);
+  font-size: 14px;
+  text-decoration: none;
+  transition: box-shadow 0.15s;
+}
+
+a.fx-stat-link [class^="icon-"] {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  opacity: 0.7;
+  transition: opacity 0.15s;
+}
+
+a.fx-stat-link:hover,
+a.fx-stat-link:focus-visible {
+  box-shadow: inset 0 0 0 2px var(--hue);
+}
+
+a.fx-stat-link:hover [class^="icon-"],
+a.fx-stat-link:focus-visible [class^="icon-"] {
+  opacity: 1;
+}
+
+/* Figures: a chart, table or diagram with its caption */
+.findings-figure {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.findings-figure figcaption {
+  max-width: var(--findings-measure);
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.findings-figure .table-scroll {
+  margin: 0;
+}
+
+/* A table keeps a width at which its columns can be read; on a phone it scrolls in its box */
+.findings-body .table-scroll > table {
+  min-width: 560px;
+}
+
+.findings-fallback {
+  margin: 0;
+}
+
+/* A figure without a frame of its own (inside a box that has one) */
+.findings-figure-plain {
+  margin: 0 0 16px;
+  padding: 0;
+  border: 0;
+}
+
+/* Colours of the graphics (fx-). An element names its colour (fx-hue-*), and its parts take the full tone for what is there, the lighter step for what is there in part, and the track for what is missing. The score colours appear only where a score is shown */
+.fx-hue-video {
+  --hue: var(--fx-video);
+  --hue-mid: var(--fx-video-mid);
+  --hue-track: var(--fx-video-track);
+  --hue-tint: var(--fx-video-tint);
+}
+
+.fx-hue-record {
+  --hue: var(--fx-record);
+  --hue-mid: var(--fx-record-mid);
+  --hue-track: var(--fx-record-track);
+  --hue-tint: var(--fx-record-tint);
+}
+
+.fx-hue-link {
+  --hue: var(--fx-link);
+  --hue-mid: var(--fx-link-mid);
+  --hue-track: var(--fx-link-track);
+  --hue-tint: var(--fx-link-tint);
+}
+
+.fx-hue-slate {
+  --hue: var(--primary-fg-color);
+  --hue-mid: color-mix(in srgb, var(--primary-fg-color) 50%, var(--primary-bg-color));
+  --hue-track: var(--bar-track);
+  --hue-tint: var(--secondary-bg-color);
+}
+
+/* A share of the parliaments with a high score: the colour of that score */
+.fx-hue-score {
+  --hue: var(--score-high);
+  --hue-mid: color-mix(in srgb, var(--score-high) 50%, var(--primary-bg-color));
+  --hue-track: var(--bar-track);
+  --hue-tint: var(--secondary-bg-color);
+}
+
+.fx-tone-strong {
+  background: var(--hue);
+}
+
+.fx-tone-mid {
+  background: var(--hue-mid);
+}
+
+.fx-tone-none {
+  background: var(--hue-track);
+}
+
+/* The ordered steps of the violet: from a video per speech to recordings without speech times, and the track for no video */
+.fx-step-1 { background: var(--fx-video-1); }
+.fx-step-2 { background: var(--fx-video-2); }
+.fx-step-3 { background: var(--fx-video-3); }
+.fx-step-4 { background: var(--fx-video-4); }
+.fx-step-5 { background: var(--fx-video-track); }
+
+/* An icon or a drawing in one of the colours */
+.fx-ink-video { color: var(--fx-video); }
+.fx-ink-record { color: var(--fx-record); }
+.fx-ink-link { color: var(--fx-link); }
+
+/* A thin bar in parts, with a gap between them */
+.fx-stack {
+  display: flex;
+  gap: 2px;
+  height: 8px;
+}
+
+.fx-stack-tall {
+  height: 14px;
+  margin-bottom: 10px;
+}
+
+.fx-seg {
+  flex-basis: 0;
+  min-width: 3px;
+  border-radius: 4px;
+}
+
+/* A bar for one count */
+.fx-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--hue-track);
+  overflow: hidden;
+}
+
+.fx-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--hue);
+}
+
+.fx-key {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  border-radius: 3px;
+  vertical-align: -1px;
+}
+
+.fx-key + .fx-key {
+  margin-left: -3px;
+}
+
+/* Squares: one for each member of a small whole */
+.fx-squares {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.fx-square {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+/* A chart of its own that is made of squares: larger ones */
+.findings-figure-body > .fx-squares {
+  gap: 3px;
+}
+
+.findings-figure-body > .fx-squares > .fx-square {
+  width: 13px;
+  height: 13px;
+}
+
+/* A ring: one share of a large whole, with the share in its middle */
+.fx-ring {
+  display: block;
+  width: 68px;
+  height: 68px;
+}
+
+.fx-ring circle {
+  fill: none;
+  stroke-width: 9;
+}
+
+.fx-ring-track {
+  stroke: var(--hue-track);
+}
+
+.fx-ring-arc {
+  stroke: var(--hue);
+}
+
+.fx-ring text {
+  fill: currentColor;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* A count as a picture with its text: a ring or squares, the count, and what it counts */
+.findings-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+/* The picture on the left, the count above what it counts on the right */
+.fx-stat {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: 0 14px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--hue-tint);
+}
+
+.fx-stat-mark {
+  grid-row: 1 / 3;
+}
+
+.fx-stat-mark .fx-squares {
+  width: 70px;
+}
+
+.fx-stat-mark .fx-square {
+  width: 12px;
+  height: 12px;
+}
+
+.findings-body .fx-stat-value {
+  align-self: end;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.fx-stat-value b,
+.fx-stat-value span {
+  font-variant-numeric: normal;
+}
+
+.fx-stat-of {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.findings-body .fx-stat-label {
+  align-self: start;
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+/* The national parliaments by world region: a group of squares for each */
+.fx-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 22px;
+}
+
+.fx-group .fx-squares {
+  width: 118px;
+}
+
+.findings-body .fx-group p {
+  max-width: 130px;
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* The world regions as cards: the mean score as the Report page draws scores, and a square for each parliament */
+.fx-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+}
+
+.fx-card {
+  padding: 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+
+.findings-body .fx-card-score {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0 12px;
+  font-size: 13px;
+}
+
+.fx-card-score .score-bar {
+  flex: none;
+}
+
+.fx-card-score .score-bar-fill {
+  display: block;
+}
+
+/* The counts of a region, one per line */
+.findings-body .fx-card-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.findings-body .fx-card-list li {
+  margin: 0;
+  padding: 2px 0;
+}
+
+.findings-body .fx-legend,
+.findings-body .fx-cap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  margin: 0;
+  font-size: 13px;
+}
+
+.findings-body .fx-legend {
+  margin-bottom: 16px;
+}
+
+.findings-body .fx-legend-below {
+  margin: 12px 0 0;
+}
+
+.fx-legend-note {
+  opacity: 0.85;
+}
+
+.findings-body .fx-cap {
+  margin-top: 6px;
+}
+
+.fx-count {
+  margin-left: 4px;
+  font-weight: 300;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+.findings-body .fx-note {
+  margin: 0 0 10px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.findings-figure h3 {
+  margin: 0 0 2px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.findings-figure h4 {
+  margin: 0 0 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* Video and written record at three levels of a sitting */
+.fx-ladder {
+  display: grid;
+  grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1fr);
+  gap: 20px 28px;
+  align-items: start;
+}
+
+.fx-ladder-head {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-ladder-head [class^="icon-"] {
+  font-size: 14px;
+}
+
+.fx-ladder-level {
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.fx-cell-empty .fx-cap {
+  margin-top: 0;
+  opacity: 0.7;
+}
+
+/* Rows of a label, a bar and a count */
+.fx-rows {
+  display: grid;
+  gap: 10px;
+}
+
+.fx-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 250px) minmax(0, 1fr) 120px;
+  gap: 4px 14px;
+  align-items: center;
+}
+
+.fx-formats .fx-row {
+  grid-template-columns: minmax(140px, 250px) minmax(0, 1fr) 40px;
+}
+
+.fx-label .fx-key {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  vertical-align: 1px;
+}
+
+.fx-value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.fx-value small {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+/* Every parliament by the way its video can be addressed, in a column per region */
+.fx-pattern + .fx-pattern,
+.fx-corpus-group + .fx-corpus-group {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fx-regions {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fx-region-empty .fx-chips::before {
+  content: "–";
+  opacity: 0.5;
+}
+
+.fx-corpus {
+  margin-top: 14px;
+}
+
+.fx-corpus h4 {
+  margin-bottom: 2px;
+  font-size: 15px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* The three operations of joining text and video, side by side */
+.findings-ops {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 0;
+  border: 0;
+}
+
+.findings-op {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+
+.findings-op:has(.findings-op-open) {
+  border-style: dashed;
+  border-color: var(--fx-link);
+}
+
+.findings-op svg {
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.findings-op h3 {
+  margin-bottom: 6px;
+}
+
+.findings-body .findings-op p {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.findings-body .findings-op-state {
+  margin: auto 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* The pipeline as boxes with arrows between them: in a row where the column is wide enough, otherwise one below the other */
+.findings-flow,
+.findings-flow-steps {
+  --flow-gap: 26px;
+  display: flex;
+  align-items: stretch;
+  gap: var(--flow-gap);
+}
+
+.findings-flow > *,
+.findings-flow-steps > * {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.findings-flow > * + *::before,
+.findings-flow-steps > * + *::before {
+  content: "\2192";
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  width: var(--flow-gap);
+  text-align: center;
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
+.findings-flow-step {
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+}
+
+.findings-flow-step h3 {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.findings-flow-step h3 [class^="icon-"] {
+  color: var(--fx-link);
+}
+
+/* The steps of the pipeline in the colour of joining; what goes in and what comes out stays plain */
+.findings-flow-steps > .findings-flow-step {
+  border-color: var(--fx-link-track);
+  background: var(--fx-link-tint);
+}
+
+.findings-body .findings-flow-step p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* The file in the common format: what the per-parliament step ends in and the shared steps work on */
+.findings-flow-steps > .findings-flow-file {
+  border-color: var(--fx-link);
+  box-shadow: inset 0 0 0 1px var(--fx-link);
+  background: var(--primary-bg-color);
+}
+
+.findings-flow-source {
+  align-self: center;
+}
+
+.findings-flow-group {
+  flex: 7 1 0;
+  padding: 12px;
+  border: 1px dashed var(--fx-link-mid);
+  border-radius: var(--radius);
+}
+
+.findings-body .findings-flow-caption {
+  margin: 10px 0 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Contents list: on wide screens a sidebar that stays in view, with the current section marked and a line that shows how far the page has been read */
+.findings-toc {
+  grid-row: 1;
+  grid-column: 2;
+  position: sticky;
+  top: calc(var(--header-height) + 16px);
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - var(--header-height) - 32px);
+  overflow: hidden;
+}
+
+.findings-toc-toggle {
+  display: none;
+}
+
+.findings-progress {
+  flex: none;
+  height: 3px;
+  background: var(--bar-track);
+}
+
+.findings-progress > span {
+  display: block;
+  width: 0;
+  height: 100%;
+  background: var(--primary-fg-color);
+}
+
+.findings-toc-list {
+  position: relative;
+  padding: 12px 12px 14px 0;
+  overflow-y: auto;
+}
+
+.findings-toc-list ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.findings-toc-part {
+  margin: 14px 12px 4px 15px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  opacity: 0.75;
+}
+
+.findings-toc-link {
+  display: flex;
+  gap: 8px;
+  padding: 5px 8px 5px 12px;
+  border-left: 3px solid transparent;
+  border-radius: 0 var(--radius) var(--radius) 0;
+  color: inherit;
+  font-weight: 300;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.findings-toc-link:hover {
+  background: var(--secondary-bg-color);
+}
+
+.findings-toc-link.active {
+  border-left-color: var(--primary-fg-color);
+  background: var(--secondary-bg-color);
+  font-weight: 500;
+}
+
+.findings-toc-num {
+  flex: none;
+  width: 1.5em;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.7;
+}
+
+/* Charts by the width of the text column */
+@container (max-width: 900px) {
+  .findings-flow {
+    flex-direction: column;
+    --flow-gap: 24px;
+  }
+
+  .findings-flow > * + *::before {
+    content: "\2193";
+    top: auto;
+    right: 0;
+    bottom: 100%;
+    left: 0;
+    width: auto;
+    height: var(--flow-gap);
+    line-height: var(--flow-gap);
+    transform: none;
+  }
+
+  .findings-flow-source {
+    align-self: stretch;
+  }
+}
+
+@container (max-width: 640px) {
+  .findings-ops {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .findings-flow-steps {
+    flex-direction: column;
+    --flow-gap: 24px;
+  }
+
+  .findings-flow-steps > * + *::before {
+    content: "\2193";
+    top: auto;
+    right: 0;
+    bottom: 100%;
+    left: 0;
+    width: auto;
+    height: var(--flow-gap);
+    line-height: var(--flow-gap);
+    transform: none;
+  }
+
+  /* One level after the other, each with its video and its written record */
+  .fx-ladder {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .fx-ladder-head {
+    display: none;
+  }
+
+  .fx-ladder-level:not(:nth-child(4)) {
+    margin-top: 6px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .fx-cell::before {
+    content: attr(data-side);
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+  }
+
+  /* Label and count on one line, the bar below them */
+  .fx-row,
+  .fx-formats .fx-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .fx-row > .fx-stack,
+  .fx-row > .fx-bar {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  /* The regions one below the other; a region without a parliament is left out */
+  .fx-regions {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .fx-region-empty {
+    display: none;
+  }
+}
+
+/* Narrow screens: the contents list becomes a bar under the header that names the current section and opens the list */
+@media (max-width: 1023px) {
+  .findings-layout {
+    display: block;
+    margin-top: 0;
+  }
+
+  .findings-toc {
+    top: var(--header-height);
+    z-index: 20;
+    display: block;
+    max-height: none;
+    margin: 0 -16px;
+    border-width: 0 0 1px;
+    border-radius: 0;
+    overflow: visible;
+  }
+
+  .findings-toc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    height: var(--findings-bar-height);
+    padding: 0 16px;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: 400;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .findings-toc-current {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .findings-toc-toggle [class^="icon-"] {
+    transition: transform 0.2s;
+  }
+
+  .findings-toc.open .findings-toc-toggle [class^="icon-"] {
+    transform: rotate(180deg);
+  }
+
+  .findings-progress {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 2px;
+    background: none;
+  }
+
+  .findings-toc-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: 0;
+    max-height: calc(100vh - var(--header-height) - var(--findings-bar-height) - 24px);
+    padding-right: 0;
+    border-bottom: 1px solid var(--border-color);
+    background: var(--primary-bg-color);
+    box-shadow: 0 4px 4px -2px var(--shadow-color);
+  }
+
+  .findings-toc.open .findings-toc-list {
+    display: block;
+  }
+
+  .findings-toc-link {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+
+  .findings-body {
+    margin-top: 16px;
+  }
+
+  .findings-section,
+  .findings-body [id] {
+    scroll-margin-top: calc(var(--header-height) + var(--findings-bar-height) + 16px);
+  }
+}
+
+@media (max-width: 767px) {
+  .findings-section {
+    margin-top: 32px;
+    padding-top: 28px;
+  }
+
+  .findings-section > h2 {
+    gap: 10px;
+  }
+
+  .findings-figure {
+    padding: 14px;
+  }
+
+  .findings-ops {
+    padding: 0;
   }
 }

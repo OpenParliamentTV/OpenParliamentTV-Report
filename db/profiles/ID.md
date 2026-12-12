@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Indonesian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
 | **Official Video API** | No | YouTube only |
 | **Machine-Readable Proceedings Access** | No | Risalah only as PDF |
-| **Proceedings Format** | PDF | One risalah per sitting |
+| **Proceedings Format** | Unknown | One PDF risalah per sitting, on a host that does not open from Germany |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The risalah PDFs do not open from Germany, also not in a browser, so their content was not seen and they do not count; this applies to all text fields below. Against: a risalah is listed for each sitting, and Overheard RI publishes automatic transcripts of selected sittings without speaker labels (see Notes) |
 | **Per-Speech Identifier** | No | |
@@ -126,10 +126,10 @@ From Germany there is no text to join. With access to the risalah, recording and
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | TVR Parlemen YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Risalah only as PDF, which does not open from Germany |
+| B1 | Proceedings format | 0 | Risalah only as PDF, which does not open from Germany |
 | B2 | Per-speech text | 0 | Risalah PDFs not reachable, so they do not count |
 | B3 | Speaker metadata quality | 0 | No reachable speaker attribution |
 | | **C: Integration Complexity** | | |
@@ -141,7 +141,7 @@ From Germany there is no text to join. With access to the risalah, recording and
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings, risalah or recordings found. Against: Overheard RI transcribes selected recordings, but publishes only its pages, not its code |
 | D2 | Language simplicity | 2 | Indonesian only |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel feed among all programmes (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

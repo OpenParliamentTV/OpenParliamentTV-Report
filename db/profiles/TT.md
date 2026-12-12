@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:7/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:6/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -119,10 +119,10 @@ Sittings are joined through the sitting page (see Text-Video Cross-References). 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | ParlView YouTube recording per sitting |
 | A2 | Per-speech video granularity | 1 | Speech starts from the YouTube chapters; sitting recordings only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Hansard as PDF only |
+| B1 | Proceedings format | 1 | Hansard as PDF only |
 | B2 | Per-speech text | 1 | Speaker labels in the Hansard PDF |
 | B3 | Speaker metadata quality | 1 | Name in the chapters and the Hansard; party only from the member directory |
 | | **C: Integration Complexity** | | |

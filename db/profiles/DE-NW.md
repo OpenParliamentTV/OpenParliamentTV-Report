@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 12/23 (Data:7/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 12/23 (Data:6/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -126,10 +126,10 @@ The video page links the sitting's protocol, and both sides give the sitting num
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video from 2014-07 |
 | A2 | Per-speech video granularity | 1 | Per-speech offsets on the sitting's HLS recording, from 2024-06 |
-| A3 | Programmatic video access | 2 | Static HTML gives the playlist URLs; HLS downloads by plain HTTP |
+| A3 | Programmatic video access | 1 | Static HTML gives the playlist URLs; HLS downloads by plain HTTP |
 | A4 | Video format directness | 0 | HLS only, no MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Protocol as HTML per sitting; scraping required |
+| B1 | Proceedings format | 2 | Protocol as HTML per sitting; scraping required |
 | B2 | Per-speech text | 1 | Speeches split by the speaker-line paragraphs of the HTML protocol |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable (page HTML, protocol) |
 | | **C: Integration Complexity** | | |

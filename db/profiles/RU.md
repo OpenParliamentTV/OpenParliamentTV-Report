@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: State Duma, Council of the Federation |
 | **Languages** | Russian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:5/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -141,10 +141,10 @@ Video and stenogram are joined by the sitting date, which both the MP4 path and 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Sitting MP4 on duma.gov.ru |
 | A2 | Per-speech video granularity | 0 | Session video only, no per-speech times |
-| A3 | Programmatic video access | 2 | MP4 URL in the page source and built from the date; direct download |
+| A3 | Programmatic video access | 1 | MP4 URL in the page source and built from the date; direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Stenograms as HTML; the documented API needs a registered key and is not counted |
+| B1 | Proceedings format | 2 | Stenograms as HTML; the documented API needs a registered key and is not counted |
 | B2 | Per-speech text | 1 | Contributions extractable from the HTML stenogram or the deputy search |
 | B3 | Speaker metadata quality | 1 | Name and faction only extractable from HTML |
 | | **C: Integration Complexity** | | |

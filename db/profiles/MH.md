@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Marshallese, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -116,10 +116,10 @@ There is no text to join. A recording is assigned to a sitting day by the regula
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | NTA YouTube recordings of the sitting days |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No digital text |
 | B3 | Speaker metadata quality | 0 | No speaker attribution in any source |
 | | **C: Integration Complexity** | | |
@@ -131,7 +131,7 @@ There is no text to join. A recording is assigned to a sitting day by the regula
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 0 | Marshallese and English (the Constitution's two texts are equally authentic); the sittings are mainly in Marshallese, which has limited NLP support. Against: acts and bills are in English |
 | D3 | Incremental update feasibility | 1 | New recordings in the channel feed (title and date only) |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

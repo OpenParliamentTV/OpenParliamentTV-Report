@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, National Assembly |
 | **Languages** | Tajik |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:1/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 4/23 (Data:1/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online; press reports only |
-| **Proceedings Format** | HTML | Press reports of the sittings, delivered as HTML in the website's JSON |
+| **Proceedings Format** | None | Press reports of the sittings, delivered as HTML in the website's JSON |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The press reports list the agenda and who presented it, not what was said |
 | **Per-Speech Identifier** | No | |
@@ -113,7 +113,7 @@ There is no video and no record of the debates to join. A sitting's press report
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings published; press reports only |
+| B1 | Proceedings format | 0 | No proceedings published; press reports only |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 1 | Name and faction both Extractable, for the presenters of the agenda items only |
 | | **C: Integration Complexity** | | |

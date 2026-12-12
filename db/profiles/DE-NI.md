@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 18/23 (Data:10/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:9/11, Engineering:7/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -135,10 +135,10 @@ Video, agenda items and speakers come from one source: the API lists the speeche
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenar-TV from 2014 |
 | A2 | Per-speech video granularity | 2 | HLS clip per speech |
-| A3 | Programmatic video access | 2 | API gives stream and offsets; HLS and MP4 download |
+| A3 | Programmatic video access | 1 | API gives stream and offsets; HLS and MP4 download |
 | A4 | Video format directness | 1 | MP4 of the speech's range from the download service, no conversion; against: an asynchronous job, not a static file |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | WebVTT subtitles from the platform API, not published by the Landtag; protocol PDF only |
+| B1 | Proceedings format | 3 | WebVTT subtitles from the platform API, not published by the Landtag; protocol PDF only |
 | B2 | Per-speech text | 1 | Subtitles split by speech time windows, or PDF parsing |
 | B3 | Speaker metadata quality | 2 | Name and faction per speech record |
 | | **C: Integration Complexity** | | |
@@ -150,7 +150,7 @@ Video, agenda items and speakers come from one source: the API lists the speeche
 | D1 | Existing tooling | 1 | OPTV adapter in development |
 | D2 | Language simplicity | 2 | German only |
 | D3 | Incremental update feasibility | 2 | API lists sitting blocks by year and sittings with date and number |
-| | **Total** | **18/23** | |
+| | **Total** | **19/23** | |
 
 ## Copyright / Terms of Use
 

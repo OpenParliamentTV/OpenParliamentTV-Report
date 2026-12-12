@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Mongolian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:7/12, Engineering:3/8, Operations:2/3) |
+| **Integration Feasibility** | 13/23 (Data:6/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -140,10 +140,10 @@ Sittings are joined by date: the YouTube titles from 2025-12-31 contain the sitt
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube plenary recordings from 2025-12-18 |
 | A2 | Per-speech video granularity | 0 | Sitting recordings without per-speech times |
-| A3 | Programmatic video access | 2 | Channel RSS feed and website JSON list the recordings; yt-dlp downloads them |
+| A3 | Programmatic video access | 1 | Channel RSS feed and website JSON list the recordings; yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | JSON from an undocumented website API, own schema |
+| B1 | Proceedings format | 3 | JSON from an undocumented website API, own schema |
 | B2 | Per-speech text | 2 | One JSON record per contribution. Against: only 2026-03 to 2026-07, non-member contributions missing |
 | B3 | Speaker metadata quality | 2 | Name and party in each JSON record |
 | | **C: Integration Complexity** | | |
@@ -155,7 +155,7 @@ Sittings are joined by date: the YouTube titles from 2025-12-31 contain the sitt
 | D1 | Existing tooling | 0 | No third-party tool reads the sittings, proceedings or video |
 | D2 | Language simplicity | 2 | Mongolian only |
 | D3 | Incremental update feasibility | 2 | Website JSON lists new sittings with ID, date and agenda; YouTube RSS feed. Against: undocumented; transcripts follow weeks later |
-| | **Total** | **12/23** | |
+| | **Total** | **13/23** | |
 
 ## Copyright / Terms of Use
 

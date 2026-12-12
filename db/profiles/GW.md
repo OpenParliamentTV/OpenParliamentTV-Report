@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Portuguese, Guinea-Bissau Creole (Kriol) |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 0/23 (Data:0/12, Engineering:0/8, Operations:0/3) |
+| **Integration Feasibility** | 0/23 (Data:0/11, Engineering:0/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | No | No channel feed lists current sitting recordings. |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online; SAPL holds no sittings. This applies to all text fields below. |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | |
 | **Per-Speech Identifier** | No | |
@@ -135,7 +135,7 @@ There is no text to join. Text could only come from an automatic transcription o
 | A3 | Programmatic video access | 0 | No current recording to list or download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates |
+| B1 | Proceedings format | 0 | No record of the debates |
 | B2 | Per-speech text | 0 | No text |
 | B3 | Speaker metadata quality | 0 | No source names the speakers |
 | | **C: Integration Complexity** | | |

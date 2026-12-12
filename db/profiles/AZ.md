@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Azerbaijani |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:2/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:2/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -110,7 +110,7 @@ There is no video to join. With sitting recordings, the stenogram would match th
 | A3 | Programmatic video access | 0 | No video |
 | A4 | Video format directness | 0 | No video |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Stenograms in PDF only |
+| B1 | Proceedings format | 1 | Stenograms in PDF only |
 | B2 | Per-speech text | 1 | Speaker labels in the PDF verbatim record |
 | B3 | Speaker metadata quality | 1 | Name extractable from the speaker labels; party only via the deputy pages |
 | | **C: Integration Complexity** | | |
@@ -122,7 +122,7 @@ There is no video to join. With sitting recordings, the stenogram would match th
 | D1 | Existing tooling | 0 | No adapter or tool for the stenograms |
 | D2 | Language simplicity | 2 | Azerbaijani only |
 | D3 | Incremental update feasibility | 1 | Stenogram listing, newest first, with the sitting date in each title. Against: no video; stenograms weeks late |
-| | **Total** | **5/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

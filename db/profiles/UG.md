@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:7/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:6/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -121,10 +121,10 @@ The recording titles and the Hansard both give the session, meeting and sitting 
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recordings of the sittings |
 | A2 | Per-speech video granularity | 1 | Contribution clock times in the Hansard; session recording parts only |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Contributions parsed from the Hansard PDF |
 | B3 | Speaker metadata quality | 1 | Name and party only in the PDF text |
 | | **C: Integration Complexity** | | |

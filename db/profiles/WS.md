@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Samoan, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:5/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 6/23 (Data:4/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -158,10 +158,10 @@ Recordings and Hansard files are joined by date: the Talamua title or stream sta
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Talamua Media YouTube recordings of each sitting day |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF and Word only |
+| B1 | Proceedings format | 1 | PDF and Word only |
 | B2 | Per-speech text | 1 | Contributions split at the speaker markers in the Hansard |
 | B3 | Speaker metadata quality | 1 | Name extractable from the Hansard, party only from the parliament's member list |
 | | **C: Integration Complexity** | | |

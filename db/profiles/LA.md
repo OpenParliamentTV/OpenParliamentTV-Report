@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Lao |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:4/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:3/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feeds; yt-dlp lists LNTV's live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | HTML | Online only news posts: press summaries of the reports and the texts of the opening and closing addresses |
+| **Proceedings Format** | None | Online only news posts: press summaries of the reports and the texts of the opening and closing addresses |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | Full text only of the opening and closing addresses; the other posts summarise reports in the third person |
 | **Per-Speech Identifier** | No | |
@@ -125,10 +125,10 @@ There is no record of the debates to join. A recording is assigned to its sittin
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | LNTV YouTube recordings of selected sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No record of the debates; full text only of two addresses per session |
 | B3 | Speaker metadata quality | 1 | Name Extractable from clip titles and press summaries, for selected reports only; no party |
 | | **C: Integration Complexity** | | |
@@ -140,7 +140,7 @@ There is no record of the debates to join. A recording is assigned to its sittin
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 2 | Lao only |
 | D3 | Incremental update feasibility | 1 | YouTube channel RSS feed, titles with date only |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

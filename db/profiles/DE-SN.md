@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 13/23 (Data:8/12, Engineering:2/8, Operations:3/3) |
+| **Integration Feasibility** | 13/23 (Data:7/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -126,10 +126,10 @@ Video and protocol share no identifier. The Mediathek list gives each speech its
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Plenary video from 2019-10 to 2026-09-17 |
 | A2 | Per-speech video granularity | 1 | Per-speech positions on the day's recording |
-| A3 | Programmatic video access | 2 | Playlist URL and positions in static HTML; HLS segments download |
+| A3 | Programmatic video access | 1 | Playlist URL and positions in static HTML; HLS segments download |
 | A4 | Video format directness | 0 | HLS only, conversion needed |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speeches parsed from the PDF by speaker lines |
 | B3 | Speaker metadata quality | 1 | Name and faction only Extractable (Mediathek HTML, PDF) |
 | | **C: Integration Complexity** | | |

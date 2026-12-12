@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Chamber of Senators |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:5/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 8/23 (Data:4/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -132,10 +132,10 @@ A Redactor sitting is matched to its recordings by sitting number and date, whic
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Live recordings of the Chamber's sittings on YouTube |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | Redactor as PDF only |
+| B1 | Proceedings format | 1 | Redactor as PDF only |
 | B2 | Per-speech text | 1 | Speeches extractable from the monthly Redactor PDF by speaker markers |
 | B3 | Speaker metadata quality | 1 | Name in the speaker marker (Extractable), no party |
 | | **C: Integration Complexity** | | |

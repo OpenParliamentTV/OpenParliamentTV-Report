@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Dáil Éireann, Seanad Éireann |
 | **Languages** | English, Irish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:7/12, Engineering:6/8, Operations:1/3) |
+| **Integration Feasibility** | 14/23 (Data:6/11, Engineering:7/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -138,10 +138,10 @@ Sitting days are joined by house and date. Within a day, debate sections are ass
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Daily recordings and business-item MP4s |
 | A2 | Per-speech video granularity | 0 | Video per business item; no per-speech timestamps |
-| A3 | Programmatic video access | 2 | MP4 URLs in the video on demand page; direct MP4 download |
+| A3 | Programmatic video access | 1 | MP4 URLs in the video on demand page; direct MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 per business item |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API with Akoma Ntoso XML |
+| B1 | Proceedings format | 3 | Documented REST API with Akoma Ntoso XML |
 | B2 | Per-speech text | 2 | `<speech>` elements in the XML |
 | B3 | Speaker metadata quality | 1 | Name in the debate data; party only from the members endpoint |
 | | **C: Integration Complexity** | | |

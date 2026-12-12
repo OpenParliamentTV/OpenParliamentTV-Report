@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Federal Senate |
 | **Languages** | Portuguese |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 19/23 (Data:11/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 19/23 (Data:10/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -154,10 +154,10 @@ Sessions are joined by the event ID, which the session page URL uses and which t
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per session |
 | A2 | Per-speech video granularity | 2 | MP4 per speaker slot (Per-Speech Video = Yes) |
-| A3 | Programmatic video access | 2 | YouTube URL per session in the events API; download with yt-dlp |
+| A3 | Programmatic video access | 1 | YouTube URL per session in the events API; download with yt-dlp |
 | A4 | Video format directness | 0 | The usable video is on YouTube. Against: the per-speech clips are direct MP4, behind a bot check |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Documented REST API (OpenAPI) with JSON and XML |
+| B1 | Proceedings format | 3 | Documented REST API (OpenAPI) with JSON and XML |
 | B2 | Per-speech text | 2 | One JSON record per speech with its text |
 | B3 | Speaker metadata quality | 2 | Name and party per speech; party as a field in the legacy web services |
 | | **C: Integration Complexity** | | |

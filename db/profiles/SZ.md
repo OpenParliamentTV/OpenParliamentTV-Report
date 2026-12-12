@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Assembly, Senate |
 | **Languages** | English, siSwati |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -118,10 +118,10 @@ There is no reachable text to join. If the Hansard becomes reachable, each sitti
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording per sitting |
 | A2 | Per-speech video granularity | 0 | No speech times |
-| A3 | Programmatic video access | 2 | Channel feed; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No reachable proceedings |
+| B1 | Proceedings format | 0 | No reachable proceedings |
 | B2 | Per-speech text | 0 | No reachable proceedings |
 | B3 | Speaker metadata quality | 0 | No reachable source names the speakers; no formal parties |
 | | **C: Integration Complexity** | | |
@@ -133,7 +133,7 @@ There is no reachable text to join. If the Hansard becomes reachable, each sitti
 | D1 | Existing tooling | 0 | No tool for the parliament's sittings, proceedings or video on GitHub |
 | D2 | Language simplicity | 0 | English and siSwati; siSwati has no speech recognition model in Whisper or Meta MMS |
 | D3 | Incremental update feasibility | 1 | YouTube channel feed; polling |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Seychellois Creole, English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:5/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 6/23 (Data:4/11, Engineering:2/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -138,10 +138,10 @@ By sitting date: the YouTube titles and the PDF headers give the date. The "(BRE
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube sitting recordings |
 | A2 | Per-speech video granularity | 0 | Session video, no speech positions |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker headers in the verbatim PDF |
 | B3 | Speaker metadata quality | 1 | Name extractable, no party |
 | | **C: Integration Complexity** | | |

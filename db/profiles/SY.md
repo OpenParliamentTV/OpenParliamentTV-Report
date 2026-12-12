@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates is online (see Proceedings Sources). This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -118,10 +118,10 @@ There is no text to join: no record of the debates is online. In the recordings,
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Broadcasters' YouTube live recordings of selected sittings. Against: legislative sittings are streamed, if at all, only on Facebook (login) |
 | A2 | Per-speech video granularity | 0 | No speech positions in any source |
-| A3 | Programmatic video access | 2 | Channel RSS feed; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube, no direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in any source |
 | | **C: Integration Complexity** | | |
@@ -133,7 +133,7 @@ There is no text to join: no record of the debates is online. In the recordings,
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or recordings |
 | D2 | Language simplicity | 2 | Arabic only |
 | D3 | Incremental update feasibility | 1 | New recordings in the broadcasters' YouTube feeds, by title and date only |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

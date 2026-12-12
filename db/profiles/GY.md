@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Vimeo RSS feed of the newest uploads; the sitting pages embed the player URL |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No Hansard after the sitting of 2025-06-02; the earlier ones are PDF |
-| **Proceedings Format** | PDF | Hansard up to 2025-06-02 only |
+| **Proceedings Format** | None | Hansard up to 2025-06-02 only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The newest Hansard online is of 2025-06-02 (see Proceedings Sources). Against: these PDFs mark each contribution with the speaker's name. This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -129,10 +129,10 @@ For sittings after 2025-06-02 there is no text to join; the recordings are the o
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Vimeo recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | Vimeo RSS feed and yt-dlp download |
+| A3 | Programmatic video access | 1 | Vimeo RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | HLS only, converted with yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No Hansard after 2025-06-02; the earlier ones PDF |
+| B1 | Proceedings format | 0 | No Hansard after 2025-06-02; the earlier ones PDF |
 | B2 | Per-speech text | 0 | No current proceedings text |
 | B3 | Speaker metadata quality | 0 | No speaker data in a current source |
 | | **C: Integration Complexity** | | |
@@ -144,7 +144,7 @@ For sittings after 2025-06-02 there is no text to join; the recordings are the o
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings, the Hansard or the recordings |
 | D2 | Language simplicity | 2 | English only |
 | D3 | Incremental update feasibility | 1 | New recordings in the Vimeo and YouTube feeds (title and date only) |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

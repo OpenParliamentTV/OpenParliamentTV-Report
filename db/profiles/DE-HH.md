@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 17/23 (Data:10/12, Engineering:4/8, Operations:3/3) |
+| **Integration Feasibility** | 18/23 (Data:9/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -138,10 +138,10 @@ The Mediathek page gives agenda items, speakers and video together, so the speec
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Mediathek from 2017-07 |
 | A2 | Per-speech video granularity | 2 | Server-cut HLS clip and MP4 per speech |
-| A3 | Programmatic video access | 2 | Static page per sitting with clip URLs; HLS and MP4 download |
+| A3 | Programmatic video access | 1 | Static page per sitting with clip URLs; HLS and MP4 download |
 | A4 | Video format directness | 1 | MP4 of the speech's range from the download function, no conversion; against: an asynchronous job, not a static file |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | WebVTT subtitles in the HLS stream; the protocol is PDF only |
+| B1 | Proceedings format | 3 | WebVTT subtitles in the HLS stream; the protocol is PDF only |
 | B2 | Per-speech text | 1 | Subtitles split by speech offsets, or PDF parsing |
 | B3 | Speaker metadata quality | 2 | Name and party per speech in the Parlamentsdatenbank JSON; against: complete only once the protocol is processed |
 | | **C: Integration Complexity** | | |
@@ -153,7 +153,7 @@ The Mediathek page gives agenda items, speakers and video together, so the speec
 | D1 | Existing tooling | 1 | OPTV adapter in development |
 | D2 | Language simplicity | 2 | German only |
 | D3 | Incremental update feasibility | 2 | Parlamentsdatenbank JSON lists the protocol records of a period with number and date, also before the PDF; against: internal endpoint of the web application |
-| | **Total** | **17/23** | |
+| | **Total** | **18/23** | |
 
 ## Copyright / Terms of Use
 

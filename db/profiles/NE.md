@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 3/23 (Data:0/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,7 +37,7 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online |
-| **Proceedings Format** | N/A | |
+| **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | No record of the debates is online (see Proceedings Sources). This applies to all text fields below |
 | **Per-Speech Identifier** | No | |
@@ -106,7 +106,7 @@ There is no text to join. A recording can be assigned to a session only by its u
 | A3 | Programmatic video access | 0 | A1 = 0. The channel RSS feed lists the opening and closing recordings and yt-dlp downloads them |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No proceedings online |
+| B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No speech text |
 | B3 | Speaker metadata quality | 0 | No speaker data |
 | | **C: Integration Complexity** | | |

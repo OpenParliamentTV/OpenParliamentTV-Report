@@ -1,6 +1,6 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode, the responsive main menu and the visitor statistics for every page, the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
    ================================================================ */
 
 // What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page.

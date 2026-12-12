@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 11/23 (Data:8/12, Engineering:1/8, Operations:2/3) |
+| **Integration Feasibility** | 11/23 (Data:7/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -140,10 +140,10 @@ Sittings are joined by sitting number and date, which the playlist title and the
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube video per agenda item |
 | A2 | Per-speech video granularity | 1 | Speech starts from the YouTube chapters; agenda item videos only |
-| A3 | Programmatic video access | 2 | Playlists and RSS feed; download with yt-dlp |
+| A3 | Programmatic video access | 1 | Playlists and RSS feed; download with yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Speaker lines in the protocol PDF |
 | B3 | Speaker metadata quality | 2 | Name and faction or office in each chapter title |
 | | **C: Integration Complexity** | | |

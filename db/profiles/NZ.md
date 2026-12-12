@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | English, Māori |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:8/12, Engineering:3/8, Operations:1/3) |
+| **Integration Feasibility** | 13/23 (Data:7/11, Engineering:5/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -127,10 +127,10 @@ Sitting day by date: the Hansard Daily record and the video sitting share it. Ag
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Day and item HLS to 2026-09-23 |
 | A2 | Per-speech video granularity | 1 | Per-speech offsets in the speaker log, item and day video only |
-| A3 | Programmatic video access | 2 | Playlist URLs from the JSON API, static HLS |
+| A3 | Programmatic video access | 1 | Playlist URLs from the JSON API, static HLS |
 | A4 | Video format directness | 0 | HLS only since the 54th Parliament |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Undocumented JSON API, text as HTML |
+| B1 | Proceedings format | 3 | Undocumented JSON API, text as HTML |
 | B2 | Per-speech text | 1 | Text parsed from the day's HTML |
 | B3 | Speaker metadata quality | 2 | Name in the JSON, party and electorate in the speaker log. Against: ministers carry only their office |
 | | **C: Integration Complexity** | | |
@@ -142,7 +142,7 @@ Sitting day by date: the Hansard Daily record and the video sitting share it. Ag
 | D1 | Existing tooling | 1 | Third-party Hansard scrapers with commits in 2026 |
 | D2 | Language simplicity | 0 | English and Māori |
 | D3 | Incremental update feasibility | 2 | Both APIs return new sittings by date range with IDs |
-| | **Total** | **12/23** | |
+| | **Total** | **13/23** | |
 
 ## Copyright / Terms of Use
 

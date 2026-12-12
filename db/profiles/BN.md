@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Malay |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:2/12, Engineering:2/8, Operations:2/3) |
+| **Integration Feasibility** | 7/23 (Data:2/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -137,7 +137,7 @@ A report and a Hansard PDF match by date and sitting part (morning or afternoon)
 | A3 | Programmatic video access | 0 | A1 = 0. The RTBGo content API lists the reports and returns HLS manifests |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | Third-party HTML per sitting part; official text PDF only |
+| B1 | Proceedings format | 2 | Third-party HTML per sitting part; official text PDF only |
 | B2 | Per-speech text | 1 | Speaker markers in PDF and HTML |
 | B3 | Speaker metadata quality | 1 | Name extractable; no party |
 | | **C: Integration Complexity** | | |
@@ -149,7 +149,7 @@ A report and a Hansard PDF match by date and sitting part (morning or afternoon)
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 2 | Malay; English only as single terms in Malay speeches |
 | D3 | Incremental update feasibility | 1 | New Hansard PDFs with upload dates in the WordPress media API; new reports in the RTBGo API |
-| | **Total** | **6/23** | |
+| | **Total** | **7/23** | |
 
 ## Copyright / Terms of Use
 

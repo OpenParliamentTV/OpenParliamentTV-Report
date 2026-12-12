@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Kazakh, Russian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 8/23 (Data:5/12, Engineering:2/8, Operations:1/3) |
+| **Integration Feasibility** | 8/23 (Data:4/11, Engineering:3/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -155,10 +155,10 @@ Recording and stenogram are joined by the sitting date, which both lists give. W
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recording of each sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech times in any source |
-| A3 | Programmatic video access | 2 | YouTube URLs in the website's JSON and the channel feed; download via yt-dlp |
+| A3 | Programmatic video access | 1 | YouTube URLs in the website's JSON and the channel feed; download via yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | PDF only |
+| B1 | Proceedings format | 1 | PDF only |
 | B2 | Per-speech text | 1 | Contributions marked by speaker name in the PDF (Extractable) |
 | B3 | Speaker metadata quality | 1 | Name Extractable; no party |
 | | **C: Integration Complexity** | | |

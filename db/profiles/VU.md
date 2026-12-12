@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Bislama, English, French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/12, Engineering:1/8, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -117,10 +117,10 @@ There is no text to join. A recording is assigned to a sitting by the session in
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube recordings of the sittings |
 | A2 | Per-speech video granularity | 0 | Sitting recordings only, no speech positions in any source |
-| A3 | Programmatic video access | 2 | yt-dlp lists and downloads the recordings |
+| A3 | Programmatic video access | 1 | yt-dlp lists and downloads the recordings |
 | A4 | Video format directness | 0 | YouTube only (yt-dlp) |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 0 | No record of the debates online |
+| B1 | Proceedings format | 0 | No record of the debates online |
 | B2 | Per-speech text | 0 | No digital text online |
 | B3 | Speaker metadata quality | 0 | No speaker attribution in any source |
 | | **C: Integration Complexity** | | |
@@ -132,7 +132,7 @@ There is no text to join. A recording is assigned to a sitting by the session in
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 0 | Bislama, English and French; Bislama has limited NLP support |
 | D3 | Incremental update feasibility | 1 | New recordings found by polling the channel with yt-dlp (session in the title, day in the description) |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

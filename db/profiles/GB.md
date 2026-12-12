@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Commons, House of Lords |
 | **Languages** | English |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 17/23 (Data:9/12, Engineering:5/8, Operations:3/3) |
+| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -145,10 +145,10 @@ Sittings are matched by date and House (event JSON and Hansard calendar). Within
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | parliamentlive.tv |
 | A2 | Per-speech video granularity | 1 | Session recording with speaker-turn times in the event index |
-| A3 | Programmatic video access | 2 | Event IDs from the feed and listings, HLS URL from the play API, segments by plain HTTP |
+| A3 | Programmatic video access | 1 | Event IDs from the feed and listings, HLS URL from the play API, segments by plain HTTP |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 2 | Hansard API, JSON and XML, documented in Swagger |
+| B1 | Proceedings format | 3 | Hansard API, JSON and XML, documented in Swagger |
 | B2 | Per-speech text | 2 | One item per contribution |
 | B3 | Speaker metadata quality | 2 | Name and party abbreviation in the speaker field, member ID |
 | | **C: Integration Complexity** | | |

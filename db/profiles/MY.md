@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, Senate |
 | **Languages** | Malay |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:9/12, Engineering:3/8, Operations:3/3) |
+| **Integration Feasibility** | 16/23 (Data:8/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -131,10 +131,10 @@ Recordings and Hansard sittings are matched by the date in the YouTube title and
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube sitting recordings |
 | A2 | Per-speech video granularity | 1 | Session recordings; debate speech clock times in the Hansard |
-| A3 | Programmatic video access | 2 | Channel RSS feed and yt-dlp |
+| A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Machine-readable proceedings quality | 1 | CSV download and JSON page data in the site's own format, without documentation |
+| B1 | Proceedings format | 3 | CSV download and JSON page data in the site's own format, without documentation |
 | B2 | Per-speech text | 2 | One record per speaker turn in CSV and JSON |
 | B3 | Speaker metadata quality | 1 | Name in the records; no party |
 | | **C: Integration Complexity** | | |
@@ -146,7 +146,7 @@ Recordings and Hansard sittings are matched by the date in the YouTube title and
 | D1 | Existing tooling | 1 | GovTech's Hansard parser and Hansard Sovereign, both updated in 2026 |
 | D2 | Language simplicity | 2 | Malay. Against: English terms, set in italics, occur in many speeches. |
 | D3 | Incremental update feasibility | 2 | Catalogue JSON lists each sitting with date and file name; YouTube channel feed |
-| | **Total** | **15/23** | |
+| | **Total** | **16/23** | |
 
 ## Copyright / Terms of Use
 
