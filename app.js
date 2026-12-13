@@ -4,229 +4,6 @@
 
 // ─── Section 1: Constants & Configuration ───
 
-const PARLIAMENT_COORDS = {
-  // National parliaments — capital / legislative-seat cities [lat, lng]
-  AD: [42.507, 1.522],   // Andorra la Vella
-  AE: [24.453, 54.377],  // Abu Dhabi
-  AF: [34.528, 69.172],  // Kabul
-  AG: [17.117, -61.846], // St. John's
-  AL: [41.327, 19.818],  // Tirana
-  AM: [40.183, 44.515],  // Yerevan
-  AO: [-8.839, 13.234],  // Luanda
-  AR: [-34.614, -58.381],// Buenos Aires
-  AT: [48.208, 16.373],  // Vienna
-  AU: [-35.282, 149.129],// Canberra
-  AZ: [40.410, 49.868],  // Baku
-  BA: [43.856, 18.413],  // Sarajevo
-  BB: [13.097, -59.616], // Bridgetown
-  BD: [23.810, 90.413],  // Dhaka
-  BE: [50.846, 4.352],   // Brussels
-  BF: [12.372, -1.525],  // Ouagadougou
-  BG: [42.697, 23.322],  // Sofia
-  BH: [26.225, 50.578],  // Manama
-  BI: [-3.427, 29.930],  // Gitega
-  BJ: [6.497, 2.605],    // Porto-Novo
-  BN: [4.942, 114.950],  // Bandar Seri Begawan
-  BO: [-16.500, -68.150],// La Paz
-  BR: [-15.799, -47.864],// Brasília
-  BS: [25.048, -77.355], // Nassau
-  BT: [27.473, 89.639],  // Thimphu
-  BW: [-24.654, 25.912], // Gaborone
-  BY: [53.905, 27.555],  // Minsk
-  BZ: [17.252, -88.759], // Belmopan
-  CA: [45.425, -75.700], // Ottawa
-  CD: [-4.322, 15.313],  // Kinshasa
-  CF: [4.361, 18.555],   // Bangui
-  CG: [-4.267, 15.283],  // Brazzaville
-  CH: [46.947, 7.444],   // Bern
-  CI: [6.821, -5.276],   // Yamoussoukro
-  CL: [-33.442, -70.654],// Santiago
-  CM: [3.867, 11.517],   // Yaoundé
-  CN: [39.904, 116.391], // Beijing
-  CO: [4.711, -74.072],  // Bogotá
-  CR: [9.932, -84.079],  // San José
-  CU: [23.113, -82.367], // Havana
-  CV: [14.933, -23.513], // Praia
-  CY: [35.186, 33.382],  // Nicosia
-  CZ: [50.088, 14.420],  // Prague
-  DE: [52.518, 13.376],  // Berlin
-  DJ: [11.572, 43.145],  // Djibouti
-  DK: [55.676, 12.568],  // Copenhagen
-  DM: [15.301, -61.388], // Roseau
-  DO: [18.486, -69.931], // Santo Domingo
-  DZ: [36.753, 3.059],   // Algiers
-  EC: [-0.180, -78.468], // Quito
-  EE: [59.437, 24.753],  // Tallinn
-  EG: [30.044, 31.236],  // Cairo
-  ER: [15.338, 38.932],  // Asmara
-  ES: [40.416, -3.703],  // Madrid
-  ET: [9.025, 38.747],   // Addis Ababa
-  FI: [60.173, 24.941],  // Helsinki
-  FJ: [-18.142, 178.438],// Suva
-  FM: [6.915, 158.160],  // Palikir
-  FR: [48.861, 2.318],   // Paris
-  GA: [0.391, 9.454],    // Libreville
-  GB: [51.500, -0.124],  // London
-  GD: [12.056, -61.749], // St. George's
-  GE: [41.693, 44.802],  // Tbilisi
-  GH: [5.556, -0.197],   // Accra
-  GM: [13.456, -16.578], // Banjul
-  GN: [9.538, -13.677],  // Conakry
-  GQ: [3.750, 8.774],    // Malabo
-  GR: [37.975, 23.736],  // Athens
-  GT: [14.634, -90.549], // Guatemala City
-  GW: [11.862, -15.598], // Bissau
-  GY: [6.802, -58.155],  // Georgetown
-  HN: [14.073, -87.192], // Tegucigalpa
-  HR: [45.813, 15.978],  // Zagreb
-  HT: [18.540, -72.336], // Port-au-Prince
-  HU: [47.507, 19.046],  // Budapest
-  ID: [-6.175, 106.845], // Jakarta
-  IE: [53.341, -6.261],  // Dublin
-  IL: [31.769, 35.216],  // Jerusalem
-  IN: [28.614, 77.209],  // New Delhi
-  IQ: [33.340, 44.401],  // Baghdad
-  IR: [35.689, 51.389],  // Tehran
-  IS: [64.146, -21.942], // Reykjavik
-  IT: [41.903, 12.496],  // Rome
-  JM: [18.018, -76.806], // Kingston
-  JO: [31.956, 35.946],  // Amman
-  JP: [35.676, 139.751], // Tokyo
-  KE: [-1.292, 36.822],  // Nairobi
-  KG: [42.875, 74.594],  // Bishkek
-  KH: [11.555, 104.928], // Phnom Penh
-  KI: [1.451, 173.018],  // Tarawa
-  KM: [-11.702, 43.256], // Moroni
-  KN: [17.302, -62.717], // Basseterre
-  KP: [39.020, 125.738], // Pyongyang
-  KR: [37.566, 126.978], // Seoul
-  KW: [29.376, 47.977],  // Kuwait City
-  KZ: [51.160, 71.470],  // Astana
-  LA: [17.967, 102.633], // Vientiane
-  LB: [33.888, 35.495],  // Beirut
-  LC: [14.010, -60.987], // Castries
-  LI: [47.141, 9.521],   // Vaduz
-  LK: [6.932, 79.848],   // Sri Jayawardenepura Kotte
-  LR: [6.301, -10.797],  // Monrovia
-  LS: [-29.310, 27.478], // Maseru
-  LT: [54.687, 25.280],  // Vilnius
-  LU: [49.611, 6.130],   // Luxembourg
-  LY: [32.902, 13.181],  // Tripoli
-  MA: [33.972, -6.849],  // Rabat
-  MC: [43.731, 7.420],   // Monaco
-  MD: [47.010, 28.864],  // Chișinău
-  ME: [42.441, 19.264],  // Podgorica
-  MG: [-18.880, 47.507], // Antananarivo
-  MH: [7.092, 171.381],  // Majuro
-  MK: [41.997, 21.432],  // Skopje
-  ML: [12.639, -8.003],  // Bamako
-  MM: [19.764, 96.129],  // Naypyidaw
-  MN: [47.922, 106.905], // Ulaanbaatar
-  MR: [18.086, -15.979], // Nouakchott
-  MT: [35.898, 14.513],  // Valletta
-  MU: [-20.166, 57.502], // Port Louis
-  MV: [4.175, 73.509],   // Malé
-  MW: [-13.963, 33.787], // Lilongwe
-  MX: [19.432, -99.133], // Mexico City
-  MY: [3.139, 101.687],  // Kuala Lumpur
-  MZ: [-25.966, 32.573], // Maputo
-  NA: [-22.570, 17.084], // Windhoek
-  NE: [13.512, 2.125],   // Niamey
-  NG: [9.058, 7.491],    // Abuja
-  NI: [12.136, -86.251], // Managua
-  NL: [52.080, 4.309],   // The Hague
-  NO: [59.913, 10.746],  // Oslo
-  NP: [27.717, 85.324],  // Kathmandu
-  NR: [-0.548, 166.921], // Yaren
-  NZ: [-41.278, 174.787],// Wellington
-  OM: [23.588, 58.382],  // Muscat
-  PA: [8.983, -79.520],  // Panama City
-  PE: [-12.046, -77.043],// Lima
-  PG: [-6.315, 147.180], // Port Moresby
-  PH: [14.600, 120.984], // Manila
-  PK: [33.693, 73.064],  // Islamabad
-  PL: [52.225, 21.012],  // Warsaw
-  PS: [31.903, 35.204],  // Ramallah
-  PT: [38.712, -9.133],  // Lisbon
-  PW: [7.501, 134.624],  // Ngerulmud
-  PY: [-25.282, -57.635],// Asunción
-  QA: [25.286, 51.535],  // Doha
-  RO: [44.427, 26.103],  // Bucharest
-  RS: [44.787, 20.457],  // Belgrade
-  RU: [55.755, 37.617],  // Moscow
-  RW: [-1.944, 30.060],  // Kigali
-  SA: [24.689, 46.722],  // Riyadh
-  SB: [-9.432, 160.025], // Honiara
-  SC: [-4.620, 55.455],  // Victoria
-  SD: [15.601, 32.530],  // Khartoum
-  SE: [59.327, 18.068],  // Stockholm
-  SG: [1.290, 103.852],  // Singapore
-  SI: [46.057, 14.505],  // Ljubljana
-  SK: [48.149, 17.107],  // Bratislava
-  SL: [8.465, -13.232],  // Freetown
-  SM: [43.936, 12.447],  // San Marino
-  SN: [14.716, -17.467], // Dakar
-  SO: [2.047, 45.318],   // Mogadishu
-  SR: [5.852, -55.204],  // Paramaribo
-  SS: [4.851, 31.580],   // Juba
-  ST: [0.337, 6.733],    // São Tomé
-  SV: [13.699, -89.191], // San Salvador
-  SY: [33.513, 36.292],  // Damascus
-  SZ: [-26.466, 31.200], // Lobamba
-  TD: [12.106, 15.044],  // N'Djamena
-  TG: [6.138, 1.222],    // Lomé
-  TH: [13.756, 100.502], // Bangkok
-  TJ: [38.560, 68.774],  // Dushanbe
-  TL: [-8.559, 125.560], // Dili
-  TM: [37.960, 58.381],  // Ashgabat
-  TN: [36.807, 10.184],  // Tunis
-  TO: [-21.212, -175.200],// Nuku'alofa
-  TR: [39.933, 32.866],  // Ankara
-  TT: [10.654, -61.501], // Port of Spain
-  TV: [-8.520, 179.198], // Funafuti
-  TW: [25.034, 121.564], // Taipei
-  TZ: [-6.163, 35.752],  // Dodoma
-  UA: [50.450, 30.524],  // Kyiv
-  UG: [0.314, 32.581],   // Kampala
-  US: [38.890, -77.009], // Washington DC
-  UY: [-34.901, -56.164],// Montevideo
-  UZ: [41.311, 69.280],  // Tashkent
-  VC: [13.156, -61.228], // Kingstown
-  VE: [10.481, -66.904], // Caracas
-  VN: [21.028, 105.854], // Hanoi
-  VU: [-17.734, 168.322],// Port Vila
-  WS: [-13.833, -171.769],// Apia
-  XK: [42.663, 21.166],  // Pristina (Kosovo)
-  YE: [15.355, 44.207],  // Sana'a
-  ZA: [-33.925, 18.424], // Cape Town (legislative capital)
-  ZM: [-15.387, 28.323], // Lusaka
-  ZW: [-17.829, 31.054], // Harare
-  // Supranational
-  EU: [48.597, 7.767],   // Strasbourg
-  // German Länder — state capitals
-  'DE-BW': [48.776, 9.177],
-  'DE-BY': [48.135, 11.582],
-  'DE-BE': [52.520, 13.405],
-  'DE-BB': [52.391, 13.064],
-  'DE-HB': [53.079, 8.802],
-  'DE-HH': [53.550, 9.993],
-  'DE-HE': [50.110, 8.682],
-  'DE-MV': [53.636, 11.401],
-  'DE-NI': [52.376, 9.737],
-  'DE-NW': [51.233, 6.783],
-  'DE-RP': [49.995, 8.247],
-  'DE-SL': [49.234, 6.997],
-  'DE-SN': [51.051, 13.738],
-  'DE-ST': [51.659, 11.960],
-  'DE-SH': [54.323, 10.135],
-  'DE-TH': [50.984, 11.030],
-  // Regional — non-German
-  'ES-CT': [41.387, 2.170],
-  'ES-GA': [42.878, -8.544],
-  'ES-CN': [28.469, -16.255],
-  'ES-PV': [42.847, -2.672],
-};
-
 const TYPE_ORDER = ['National', 'Regional', 'Supranational'];
 
 function scoreColorHex(score, max) {
@@ -269,18 +46,19 @@ const TABLE_COLUMNS = [
 const state = {
   data: [],
   filteredData: [],
-  worldTopo: null,
+  hexmap: null, // the hexagon maps of the data: the fine map of the world and the map of each world region
+  mapRegion: '', // the world region the map shows; none is the world
+  mapTarget: '', // the region the map is on its way to (from one region to another it goes by way of the world)
   filters: { type: '', min: 0, values: {} }, // values: filter id → the values that pass (filters.js)
   addressQuery: '', // the query string the state was last read from or written to
   activeView: 'map',
   sortColumn: 'score',
   sortDirection: 'desc',
   selectedParliament: null,
-  mapInitialized: false,
-  mapWidth: 0,
   profileOverlayOpen: false,
   profileCode: null,
   returnScrollY: 0, // scroll position to return to when the profile closes
+  cameFrom: null, // the page of this site that a link to a profile was followed from (its name), or null
 };
 
 // ─── Section 3: Data Loading & Preparation ───
@@ -296,11 +74,8 @@ function prepareData(parliaments) {
 
 async function loadData() {
   try {
-    const [json, topoResp] = await Promise.all([
-      OPTV.loadJSON('parliaments.json'),
-      fetch(OPTV.root + 'vendor/world-atlas-2.0.2-countries-110m.json'),
-    ]);
-    state.worldTopo = await topoResp.json();
+    const json = await OPTV.loadJSON('parliaments.json');
+    state.hexmap = json.hexmap || null;
     setReportRegions(json.regions || []);
     state.data = prepareData(json.parliaments || []);
     state.filteredData = [...state.data];
@@ -547,273 +322,244 @@ function truncate(str, len) {
 }
 
 // ─── Section 6: Map View ───
+// The map is a hexagon map (hexmap.js; the maps come with the data, drawn in scripts/hexgrid*.txt): the fine map of the
+// world, or, zoomed in with the buttons above it, the map of one world region, on which the countries carry their codes.
+// A country has the colour of its national parliament's score if that parliament passes the filters, and a neutral
+// fill if not. The regional parliaments and the European Parliament have no country of their own on the map: on the
+// map of their world region they are dots at their seats, in the colour of their score; the map of the world does
+// not show them. A click or tap selects a parliament; on a touch screen a tap on
+// the world goes to the world region that was tapped, since a hexagon of the world is too small to hit.
 
-// mapProjection shows the whole world (zoom 1); mapViewProjection is the same projection at the current zoom, which
-// mapPath draws the countries with. The map is redrawn at every zoom step instead of scaling an SVG group: while a
-// group's scale keeps changing, a browser may show it as a blurred bitmap and draw it sharp only some time after.
-let mapSvg, mapG, mapProjection, mapViewProjection, mapPath, mapZoom;
-const MAP_CLIP_MARGIN = 8; // countries are cut off this many pixels outside the map, so the cut edges stay unseen
-const MAP_ZOOM_STEP = 2;
-// The deepest zoom sets the two closest pins this many screen pixels apart (center to center), so that
-// every pin can be hovered and tapped on its own, e.g. the Bundestag and the Berlin Abgeordnetenhaus
-const MAP_PIN_GAP = 16;
-const MAP_ZOOM_LIMITS = [12, 1000]; // the deepest zoom is never below or above these
+const MAP_PIN = 4.5; // radius of a dot in pixels, at any size of the map
+const MAP_STILL = window.matchMedia('(prefers-reduced-motion: reduce)');
+const MAP_COARSE = window.matchMedia('(pointer: coarse)');
+let mapRun = 0;
 
-// The deepest zoom for the current projection; it grows as the map narrows
-function mapMaxZoom() {
-  const pts = Object.values(PARLIAMENT_COORDS).map(([lat, lng]) => mapProjection([lng, lat]));
-  let minDist = Infinity;
-  for (let i = 0; i < pts.length; i++) {
-    for (let j = i + 1; j < pts.length; j++) {
-      const d = Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]);
-      if (d > 0 && d < minDist) minDist = d;
-    }
-  }
-  return Math.min(MAP_ZOOM_LIMITS[1], Math.max(MAP_ZOOM_LIMITS[0], MAP_PIN_GAP / minDist));
-}
+const mapGrid = () => (state.mapRegion ? state.hexmap.regions[state.mapRegion] : state.hexmap.world);
 
-// ISO 3166-1 numeric ID → alpha-2 code (partial, for countries in our dataset)
-const NUMERIC_TO_ALPHA2 = {
-  '004': 'AF', '008': 'AL', '012': 'DZ', '020': 'AD', '024': 'AO',
-  '028': 'AG', '032': 'AR', '051': 'AM', '036': 'AU', '040': 'AT',
-  '031': 'AZ', '044': 'BS', '048': 'BH', '050': 'BD', '052': 'BB',
-  '056': 'BE', '084': 'BZ', '204': 'BJ', '064': 'BT', '068': 'BO',
-  '070': 'BA', '072': 'BW', '076': 'BR', '096': 'BN', '100': 'BG',
-  '854': 'BF', '108': 'BI', '132': 'CV', '116': 'KH', '120': 'CM',
-  '124': 'CA', '140': 'CF', '148': 'TD', '152': 'CL', '156': 'CN',
-  '170': 'CO', '174': 'KM', '178': 'CG', '180': 'CD', '188': 'CR',
-  '384': 'CI', '191': 'HR', '192': 'CU', '196': 'CY', '203': 'CZ',
-  '208': 'DK', '262': 'DJ', '212': 'DM', '214': 'DO', '218': 'EC',
-  '818': 'EG', '222': 'SV', '226': 'GQ', '232': 'ER', '233': 'EE',
-  '748': 'SZ', '231': 'ET', '242': 'FJ', '246': 'FI', '250': 'FR',
-  '266': 'GA', '270': 'GM', '268': 'GE', '276': 'DE', '288': 'GH',
-  '300': 'GR', '308': 'GD', '320': 'GT', '324': 'GN', '624': 'GW',
-  '328': 'GY', '332': 'HT', '340': 'HN', '348': 'HU', '352': 'IS',
-  '356': 'IN', '360': 'ID', '364': 'IR', '368': 'IQ', '372': 'IE',
-  '376': 'IL', '380': 'IT', '388': 'JM', '392': 'JP', '400': 'JO',
-  '398': 'KZ', '404': 'KE', '296': 'KI', '408': 'KP', '410': 'KR',
-  '414': 'KW', '417': 'KG', '418': 'LA', '428': 'LV', '422': 'LB',
-  '426': 'LS', '430': 'LR', '434': 'LY', '438': 'LI', '440': 'LT',
-  '442': 'LU', '450': 'MG', '454': 'MW', '458': 'MY', '462': 'MV',
-  '466': 'ML', '470': 'MT', '584': 'MH', '478': 'MR', '480': 'MU',
-  '484': 'MX', '583': 'FM', '498': 'MD', '492': 'MC', '496': 'MN',
-  '499': 'ME', '504': 'MA', '508': 'MZ', '104': 'MM', '516': 'NA',
-  '520': 'NR', '524': 'NP', '528': 'NL', '554': 'NZ', '558': 'NI',
-  '562': 'NE', '566': 'NG', '807': 'MK', '578': 'NO', '512': 'OM',
-  '586': 'PK', '585': 'PW', '275': 'PS', '591': 'PA', '598': 'PG',
-  '600': 'PY', '604': 'PE', '608': 'PH', '616': 'PL', '620': 'PT',
-  '634': 'QA', '642': 'RO', '643': 'RU', '646': 'RW', '659': 'KN',
-  '662': 'LC', '670': 'VC', '882': 'WS', '674': 'SM', '678': 'ST',
-  '682': 'SA', '686': 'SN', '688': 'RS', '690': 'SC', '694': 'SL',
-  '702': 'SG', '703': 'SK', '705': 'SI', '090': 'SB', '706': 'SO',
-  '710': 'ZA', '728': 'SS', '724': 'ES', '144': 'LK', '729': 'SD',
-  '740': 'SR', '752': 'SE', '756': 'CH', '760': 'SY', '158': 'TW',
-  '762': 'TJ', '834': 'TZ', '764': 'TH', '626': 'TL', '768': 'TG',
-  '776': 'TO', '780': 'TT', '788': 'TN', '792': 'TR', '795': 'TM',
-  '798': 'TV', '800': 'UG', '804': 'UA', '784': 'AE', '826': 'GB',
-  '840': 'US', '858': 'UY', '860': 'UZ', '548': 'VU', '862': 'VE',
-  '704': 'VN', '887': 'YE', '894': 'ZM', '716': 'ZW',
-};
-
-function initMap() {
-  if (state.mapInitialized) return;
-
-  const container = document.getElementById('mapContainer');
-  const svg = d3.select('#mapSvg');
-  const width = container.clientWidth;
-  state.mapWidth = width;
-  const height = parseInt(getComputedStyle(document.getElementById('mapSvg')).height);
-
-  mapProjection = d3.geoNaturalEarth1()
-    .scale(width / 5.5)
-    .translate([width / 2, height / 2]);
-  mapViewProjection = d3.geoNaturalEarth1();
-  setMapView(d3.zoomIdentity, width, height);
-
-  mapPath = d3.geoPath().projection(mapViewProjection);
-
-  mapZoom = d3.zoom()
-    .scaleExtent([1, mapMaxZoom()])
-    .on('zoom', (event) => {
-      setMapView(event.transform);
-      mapG.selectAll('.country-path').attr('d', mapPath);
-      positionMapPins(event.transform);
-      updateMapControls(event.transform);
-    });
-
-  svg.call(mapZoom);
-
-  // Zoom buttons zoom around the map center; reset returns to the full world view
-  document.getElementById('mapZoomIn').addEventListener('click', () => {
-    mapSvg.transition().duration(300).call(mapZoom.scaleBy, MAP_ZOOM_STEP);
-  });
-  document.getElementById('mapZoomOut').addEventListener('click', () => {
-    mapSvg.transition().duration(300).call(mapZoom.scaleBy, 1 / MAP_ZOOM_STEP);
-  });
-  document.getElementById('mapZoomReset').addEventListener('click', () => {
-    mapSvg.transition().duration(300).call(mapZoom.transform, d3.zoomIdentity);
-  });
-
-  mapG = svg.append('g');
-  mapSvg = svg;
-
-  // A click or tap selects the nearest pin within reach; a finger gets more reach than the pins' few pixels
-  let pointerType = 'mouse';
-  svg.on('pointerdown.pin', (event) => { pointerType = event.pointerType; });
-  svg.on('click.pin', (event) => {
-    const d = nearestPin(event, pointerType === 'mouse' ? 8 : 24);
-    if (d) selectParliament(d);
-  });
-
-  // Draw countries
-  const countries = topojson.feature(state.worldTopo, state.worldTopo.objects.countries);
-
-  mapG.append('g')
-    .attr('class', 'countries')
-    .selectAll('path')
-    .data(countries.features)
-    .enter()
-    .append('path')
-    .attr('d', mapPath)
-    .attr('fill', 'var(--map-land)')
-    .attr('stroke', 'var(--map-land-stroke)')
-    .attr('stroke-width', 0.5)
-    .attr('class', 'country-path');
-
-  // Pins group
-  mapG.append('g').attr('class', 'pins');
-
-  state.mapInitialized = true;
-}
-
-// Set mapViewProjection to the zoom t; given the map's width and height, also cut the countries off outside it
-function setMapView(t, width, height) {
-  const [tx, ty] = mapProjection.translate();
-  mapViewProjection
-    .scale(mapProjection.scale() * t.k)
-    .translate([tx * t.k + t.x, ty * t.k + t.y]);
-  if (width !== undefined) {
-    mapViewProjection.clipExtent([
-      [-MAP_CLIP_MARGIN, -MAP_CLIP_MARGIN],
-      [width + MAP_CLIP_MARGIN, height + MAP_CLIP_MARGIN],
-    ]);
-  }
-}
-
-// A pin's position on screen at the zoom t
-function pinPoint(d, t) {
-  const [lat, lng] = PARLIAMENT_COORDS[d.shortcode];
-  return t.apply(mapProjection([lng, lat]));
-}
-
-// Move the pins to their places at the zoom t; they keep their size at every zoom
-function positionMapPins(t) {
-  mapG.selectAll('.map-pin')
-    .attr('cx', d => pinPoint(d, t)[0])
-    .attr('cy', d => pinPoint(d, t)[1]);
-  mapG.selectAll('.map-pin-diamond')
-    .attr('transform', d => {
-      const [x, y] = pinPoint(d, t);
-      return `translate(${x},${y}) rotate(45)`;
-    });
-}
-
-// Disable the buttons that would do nothing at the current zoom
-function updateMapControls(t) {
-  const atIdentity = Math.abs(t.k - 1) < 1e-3 && Math.abs(t.x) < 0.5 && Math.abs(t.y) < 0.5;
-  const [minK, maxK] = mapZoom.scaleExtent();
-  document.getElementById('mapZoomIn').disabled = t.k >= maxK * (1 - 1e-6);
-  document.getElementById('mapZoomOut').disabled = t.k <= minK + 1e-3;
-  document.getElementById('mapZoomReset').disabled = atIdentity;
+// The colour of the code on a score colour: dark on the yellow of the middle band, white on the others
+function scoreInk(p) {
+  return scoreColor(p.feasibility.total, p.feasibility.max) === 'var(--score-medium)' ? '#26243a' : '#fff';
 }
 
 function renderMap() {
-  if (!state.mapInitialized) initMap();
-  else resizeMap(); // the window may have changed size while the table was shown
-  updateMapPins();
-  updateCountryHighlights();
+  const container = document.getElementById('hexMap');
+  if (!state.hexmap || !state.hexmap.world) {
+    container.innerHTML = '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
+    return;
+  }
+  const { HEX, middle, outline, pieces, bounds, viewBox } = HEXMAP;
+  const grid = mapGrid();
+  const shown = new Set(state.filteredData.map(p => p.shortcode));
+  const byCode = Object.fromEntries(state.data.map(p => [p.shortcode, p]));
+  const national = state.data.filter(p => p.type === 'National' && grid.hexes[p.shortcode]);
+  const view = bounds([...national.flatMap(p => grid.hexes[p.shortcode]), ...grid.land], HEX * (state.mapRegion ? 0.6 : 1.4));
+  // The map of a region is drawn with hexagons of the size a country code needs (that of the map with room for codes
+  // at the full width), so a narrow region does not fill the width; on a narrow screen it does (style.css)
+  const base = bounds([...state.data.filter(p => p.type === 'National').flatMap(p => p.hexes || []), ...state.hexmap.land], HEX * 0.6).width;
+  const fit = state.mapRegion ? Math.min(view.width / base, 1) : 1;
+
+  const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land)}"></path>` : '';
+  const countries = national.map(p => {
+    const hexes = grid.hexes[p.shortcode];
+    const middles = pieces(hexes)[0].map(middle);
+    const centre = [0, 1].map(axis => middles.reduce((sum, spot) => sum + spot[axis], 0) / middles.length);
+    const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
+    const on = shown.has(p.shortcode);
+    const fill = on ? ` style="fill:${scoreColor(p.feasibility.total, p.feasibility.max)}"` : '';
+    const code = `<text class="fx-hex-code" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em"${on ? ` style="fill:${scoreInk(p)}"` : ''}>${escapeHtml(p.shortcode)}</text>`;
+    const attrs = on
+      ? ` data-p="${escapeHtml(p.shortcode)}" role="button" tabindex="0" aria-label="${escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`)}"`
+      : ' aria-hidden="true"';
+    return `<g class="hex-country${on ? '' : ' hex-off'}"${attrs}><path class="fx-geo-shape"${fill} d="${outline(hexes)}"></path>${code}</g>`;
+  }).join('');
+
+  // The dots, on the map of a world region only (on the world they would lie on top of each other): every parliament
+  // that is no national parliament and passes the filters, at its seat. A dot whose place lies outside its country
+  // on this map (the map is drawn by hand in places) stands on the country's nearest hexagon
+  const pins = state.filteredData.filter(p => state.mapRegion && p.type !== 'National' && grid.pins && grid.pins[p.shortcode]).map(p => {
+    let [x, y] = grid.pins[p.shortcode].map(value => value * HEX);
+    const home = (grid.hexes[p.shortcode.split('-')[0]] || []).map(middle);
+    if (home.length) {
+      const [hx, hy] = home.reduce((best, spot) => (Math.hypot(spot[0] - x, spot[1] - y) < Math.hypot(best[0] - x, best[1] - y) ? spot : best));
+      const away = Math.hypot(hx - x, hy - y);
+      if (away > HEX * 0.5) {
+        x = hx + (x - hx) / away * HEX * 0.3;
+        y = hy + (y - hy) / away * HEX * 0.3;
+      }
+    }
+    const label = escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`);
+    const colour = scoreColor(p.feasibility.total, p.feasibility.max);
+    return `<g class="hex-pin${p.type === 'Supranational' ? ' hex-pin-diamond' : ''}" data-p="${escapeHtml(p.shortcode)}" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" role="button" tabindex="0" aria-label="${label}">${
+      p.type === 'Supranational' ? `<rect style="fill:${colour}"></rect>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" style="fill:${colour}"></circle>`}</g>`;
+  }).join('');
+
+  container.className = `fx-geo fx-hex hex-report${state.mapRegion ? '' : ' fx-hex-fine'}`;
+  container.innerHTML = `<svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%" data-shows="${escapeHtml(state.mapRegion)}" focusable="false">${land}${countries}${pins}</svg>`;
+  document.querySelectorAll('#mapZoom .fx-zoom-button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.zoomRegion === state.mapTarget)));
+  fitMap();
+  markSelectedOnMap();
 }
 
-function updateMapPins() {
-  const pinsG = mapG.select('.pins');
-  const tooltip = document.getElementById('mapTooltip');
-
-  // Separate EU (diamond) from others (circles)
-  const circles = state.filteredData.filter(p => p.type !== 'Supranational' && PARLIAMENT_COORDS[p.shortcode]);
-  const diamonds = state.filteredData.filter(p => p.type === 'Supranational' && PARLIAMENT_COORDS[p.shortcode]);
-
-  // Circles
-  const circSel = pinsG.selectAll('.map-pin').data(circles, d => d.shortcode);
-
-  circSel.exit().remove();
-
-  circSel.enter()
-    .append('circle')
-    .attr('class', 'map-pin')
-    .merge(circSel)
-    .attr('r', d => (d.type === 'Regional' ? 4 : 5))
-    .attr('fill', d => scoreColorHex(d.feasibility.total, d.feasibility.max))
-    .attr('stroke', '#fff')
-    .attr('stroke-width', 1.5)
-    .style('cursor', 'pointer')
-    .call(bindPinTooltip, tooltip);
-
-  // Diamonds (supranational)
-  const diamSel = pinsG.selectAll('.map-pin-diamond').data(diamonds, d => d.shortcode);
-
-  diamSel.exit().remove();
-
-  diamSel.enter()
-    .append('rect')
-    .attr('class', 'map-pin-diamond')
-    .attr('width', 8.5)
-    .attr('height', 8.5)
-    .merge(diamSel)
-    .attr('fill', d => scoreColorHex(d.feasibility.total, d.feasibility.max))
-    .attr('stroke', '#fff')
-    .attr('stroke-width', 1.5)
-    .style('cursor', 'pointer')
-    .call(bindPinTooltip, tooltip);
-
-  positionMapPins(d3.zoomTransform(mapSvg.node()));
-}
-
-// Hover tooltip for a mouse only: on a touch screen it would stay open, and the selected parliament shows in the sidebar
-function bindPinTooltip(selection, tooltip) {
-  selection
-    .on('pointerenter', (event, d) => { if (event.pointerType === 'mouse') showTooltip(event, d, tooltip); })
-    .on('pointermove', (event) => { if (event.pointerType === 'mouse') moveTooltip(event, tooltip); })
-    .on('pointerleave', () => hideTooltip(tooltip));
-}
-
-// The pin nearest to a click or tap, if its center is within reach (screen pixels)
-function nearestPin(event, reach) {
-  const t = d3.zoomTransform(mapSvg.node());
-  const [mx, my] = d3.pointer(event, mapSvg.node());
-  let best = null;
-  let bestDist = reach;
-  mapG.selectAll('.map-pin, .map-pin-diamond').each(d => {
-    const [x, y] = pinPoint(d, t);
-    const dist = Math.hypot(x - mx, y - my);
-    if (dist <= bestDist) {
-      best = d;
-      bestDist = dist;
+// What depends on the size the map is drawn at: the country codes show where they can be read, and the dots keep
+// their size in pixels
+function fitMap() {
+  HEXMAP.fit();
+  const svg = document.querySelector('#hexMap > svg');
+  if (!svg || !svg.clientWidth) return;
+  const unit = svg.viewBox.baseVal.width / svg.getBoundingClientRect().width; // units of the drawing per pixel
+  const r = MAP_PIN * unit;
+  svg.querySelectorAll('.hex-pin').forEach(pin => {
+    const [x, y] = [Number(pin.dataset.x), Number(pin.dataset.y)];
+    const circle = pin.querySelector('circle');
+    if (circle) circle.setAttribute('r', r.toFixed(2));
+    const rect = pin.querySelector('rect');
+    if (rect) {
+      const side = r * 1.7;
+      rect.setAttribute('x', (x - side / 2).toFixed(2));
+      rect.setAttribute('y', (y - side / 2).toFixed(2));
+      rect.setAttribute('width', side.toFixed(2));
+      rect.setAttribute('height', side.toFixed(2));
+      rect.setAttribute('transform', `rotate(45 ${x} ${y})`);
     }
   });
-  return best;
 }
 
-function updateCountryHighlights() {
-  const countryCodes = new Set(
-    state.filteredData.map(p => p.derived.countryCode2)
-  );
+// An outline around a mark of the map, drawn above all countries: a line on the country's own shape would lie under
+// the neighbours drawn after it. A wide line in the colour of the page under a narrow one in the colour of the text
+function outlineOnMap(mark, name) {
+  const svg = mark.closest('svg');
+  const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+  group.setAttribute('class', `fx-geo-outline ${name}`);
+  const shape = mark.querySelector('path, circle, rect');
+  for (const line of ['fx-line-casing', 'fx-line-core']) {
+    const copy = shape.cloneNode(false);
+    copy.removeAttribute('style');
+    copy.setAttribute('class', line);
+    group.append(copy);
+  }
+  svg.append(group);
+  return group;
+}
 
-  mapG.selectAll('.country-path')
-    .attr('fill', function (d) {
-      const numId = d.id ? String(d.id).padStart(3, '0') : '';
-      const alpha2 = NUMERIC_TO_ALPHA2[numId];
-      return alpha2 && countryCodes.has(alpha2) ? 'var(--map-land-highlight)' : 'var(--map-land)';
-    });
+// The selected parliament keeps its outline on the map
+function markSelectedOnMap() {
+  document.querySelectorAll('#hexMap .hex-selected').forEach(node => node.remove());
+  const mark = state.selectedParliament && document.querySelector(`#hexMap [data-p="${CSS.escape(state.selectedParliament)}"]`);
+  if (mark) outlineOnMap(mark, 'hex-selected');
+}
+
+// The map goes to a world region, or back to the world: the new drawing is made, and the countries move from their
+// old places into their new shapes (HEXMAP.move). From one region to another it goes by way of the world
+function zoomMap(region) {
+  if (region === state.mapTarget) return;
+  state.mapTarget = region;
+  const run = (mapRun += 1);
+  const step = (to, duration) => {
+    const before = document.querySelector('#hexMap > svg');
+    const old = before && !MAP_STILL.matches ? HEXMAP.snapshot(before) : null;
+    state.mapRegion = to;
+    renderMap();
+    if (old) HEXMAP.move(document.querySelector('#hexMap > svg'), old, duration);
+  };
+  if (state.mapRegion && region && state.mapRegion !== region && !MAP_STILL.matches) {
+    step('', 450);
+    setTimeout(() => {
+      if (mapRun === run) step(region, 600);
+    }, 520);
+  } else {
+    step(region, 600);
+  }
+}
+
+// The world region of the hexagon of the world nearest to a click or tap
+function mapRegionAt(svg, event) {
+  const { middle } = HEXMAP;
+  const box = svg.getBoundingClientRect();
+  const view = svg.viewBox.baseVal;
+  const x = view.x + (event.clientX - box.left) / box.width * view.width;
+  const y = view.y + (event.clientY - box.top) / box.height * view.height;
+  let best = '';
+  let nearest = Infinity;
+  for (const [code, cells] of Object.entries(state.hexmap.world.hexes)) {
+    for (const cell of cells) {
+      const [cx, cy] = middle(cell);
+      const distance = Math.hypot(cx - x, cy - y);
+      if (distance < nearest) {
+        nearest = distance;
+        best = code;
+      }
+    }
+  }
+  const p = state.data.find(d => d.shortcode === best);
+  return p ? p.region : '';
+}
+
+function initMap() {
+  const container = document.getElementById('hexMap');
+  const tooltip = document.getElementById('mapTooltip');
+  const regions = (state.hexmap && state.hexmap.regions) || {};
+  document.getElementById('mapZoom').innerHTML = ['', ...Object.keys(regions)]
+    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${region === state.mapTarget}">${escapeHtml(region || 'World')}</button>`).join('');
+  document.getElementById('mapZoom').addEventListener('click', event => {
+    const button = event.target.closest('.fx-zoom-button');
+    if (button) zoomMap(button.dataset.zoomRegion);
+  });
+
+  const parliamentOf = mark => state.data.find(p => p.shortcode === mark.dataset.p);
+  container.addEventListener('click', event => {
+    const svg = container.querySelector('svg');
+    // A touch screen: a tap on the world goes to the region that was tapped
+    if (svg && !state.mapRegion && (MAP_COARSE.matches || PHONE_LAYOUT.matches)) {
+      const region = mapRegionAt(svg, event);
+      if (region) zoomMap(region);
+      return;
+    }
+    const mark = event.target.closest('[data-p]');
+    if (mark) selectParliament(parliamentOf(mark));
+  });
+  container.addEventListener('keydown', event => {
+    const mark = event.target.closest('[data-p]');
+    if (mark && (event.key === 'Enter' || event.key === ' ')) {
+      event.preventDefault();
+      selectParliament(parliamentOf(mark));
+    }
+  });
+
+  // Hover: the tooltip and an outline, for a mouse only (on a touch screen the tooltip would stay open, and the
+  // selected parliament shows in the sidebar); the keyboard focus draws the outline too
+  let over = null;
+  let line = null;
+  const leave = () => {
+    if (line) line.remove();
+    line = null;
+    over = null;
+    hideTooltip(tooltip);
+  };
+  container.addEventListener('pointermove', event => {
+    if (event.pointerType !== 'mouse') return;
+    const mark = event.target.closest('[data-p]');
+    if (!mark) return leave();
+    if (mark !== over) {
+      leave();
+      over = mark;
+      line = outlineOnMap(mark, 'hex-over');
+      showTooltip(event, parliamentOf(mark), tooltip);
+    } else {
+      moveTooltip(event, tooltip);
+    }
+  });
+  container.addEventListener('pointerleave', leave);
+  container.addEventListener('focusin', event => {
+    const mark = event.target.closest('[data-p]');
+    if (line) line.remove();
+    line = mark && mark.matches(':focus-visible') ? outlineOnMap(mark, 'hex-over') : null;
+  });
+  container.addEventListener('focusout', () => {
+    if (line && !over) line.remove();
+  });
+
+  new ResizeObserver(fitMap).observe(container);
 }
 
 function showTooltip(event, d, tooltip) {
@@ -849,28 +595,6 @@ function moveTooltip(event, tooltip) {
 
 function hideTooltip(tooltip) {
   tooltip.classList.remove('visible');
-}
-
-// Redraw the map for a new width. Only a real width change counts: a hidden map has width 0, and on
-// phones the address bar folding away while scrolling resizes the window, which must not reset the zoom.
-function resizeMap() {
-  if (!state.mapInitialized) return;
-  const container = document.getElementById('mapContainer');
-  const width = container.clientWidth;
-  if (width === 0 || width === state.mapWidth) return;
-  state.mapWidth = width;
-  const height = parseInt(getComputedStyle(document.getElementById('mapSvg')).height);
-
-  mapProjection
-    .scale(width / 5.5)
-    .translate([width / 2, height / 2]);
-  setMapView(d3.zoomIdentity, width, height);
-  mapZoom.scaleExtent([1, mapMaxZoom()]);
-
-  // Reset zoom; this redraws the countries and pins
-  mapSvg.call(mapZoom.transform, d3.zoomIdentity);
-  updateMapPins();
-  updateCountryHighlights();
 }
 
 // ─── Section 7: Sidebar Stats ───
@@ -956,6 +680,7 @@ function selectParliament(p) {
   if (!p) return;
   state.selectedParliament = p.shortcode;
   renderSidebarDetail(p);
+  markSelectedOnMap();
   if (NARROW_LAYOUT.matches) {
     document.getElementById('sidebar').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -1019,6 +744,7 @@ function renderSidebarDetail(p) {
   document.getElementById('backToOverview').addEventListener('click', () => {
     state.selectedParliament = null;
     document.querySelectorAll('.data-table tbody tr').forEach(r => r.classList.remove('selected'));
+    markSelectedOnMap();
     renderSidebarStats();
     // In the one-column layout, return to the row or the map the parliament was chosen from
     if (NARROW_LAYOUT.matches) {
@@ -1413,6 +1139,34 @@ function renderProfileMarkdown(md, p) {
 // A profile has its own address, /report/#CODE: it can be linked, the browser's back button
 // (or back gesture) closes it, and closing returns to the place the profile was opened from.
 // The filters stay in the query string before it: /report/?type=National&B1=1#DE.
+// A profile that was opened by a link on another page of this site (a country on a map of the
+// Findings page, a parliament of an update) leads back there: the button on its left names that
+// page and goes back in the browser's history. The close button always shows the Report.
+
+// The page of this site that a link to a profile was followed from, as the name on the back
+// button, or null: the visitor came from elsewhere, opened the link in a new tab or window
+// (there is no page to go back to), or reloaded the Report itself
+function pageBefore() {
+  let from;
+  try {
+    from = new URL(document.referrer);
+  } catch (err) {
+    return null;
+  }
+  if (from.origin !== location.origin || !from.href.startsWith(OPTV.root) || history.length < 2) return null;
+  const page = from.href.slice(OPTV.root.length).split(/[?#]/)[0].replace(/index\.html$/, '');
+  return { '': 'Intro', 'findings/': 'Findings', 'updates/': 'Updates' }[page] || null;
+}
+
+// Whether the open profile is the one a link from another page of this site led to
+function ledHere() {
+  return Boolean(history.state && history.state.linked && state.cameFrom);
+}
+
+function backFromProfile() {
+  if (ledHere()) history.back();
+  else closeProfile();
+}
 
 function profileFromHash() {
   let code;
@@ -1473,6 +1227,8 @@ async function showProfileOverlay(p) {
   contentArea.style.display = 'none';
   filterBar.style.display = 'none';
   overlay.style.display = 'block';
+  // The back button names where it leads: the page the visitor came from, or the Report's overview
+  document.getElementById('profileBackBtn').textContent = `\u2190 ${ledHere() ? state.cameFrom : 'Overview'}`;
 
   body.innerHTML = '<div class="loading">Loading profile\u2026</div>';
   window.scrollTo(0, 0);
@@ -1501,7 +1257,7 @@ function hideProfileOverlay() {
   contentArea.style.display = '';
   filterBar.style.display = '';
   // The window may have changed size while the map was hidden
-  if (state.activeView === 'map') resizeMap();
+  if (state.activeView === 'map') fitMap();
   window.scrollTo(0, state.returnScrollY);
 }
 
@@ -1679,26 +1435,12 @@ function switchView(view) {
   renderSidebarStats();
 }
 
-// ─── Section 10: Dark Mode ───
-
-// site.js toggles the darkmode class (its click listener runs first);
-// the map follows the changed CSS variables.
-function initDarkMode() {
-  const btn = document.querySelector('.darkmode-btn');
-  btn.addEventListener('click', () => {
-    if (state.activeView === 'map' && state.mapInitialized) {
-      updateCountryHighlights();
-    }
-  });
-}
-
 // ─── Section 11: Initialization ───
 
 document.addEventListener('DOMContentLoaded', async () => {
-  initDarkMode();
-
   const ok = await loadData();
   if (!ok) return;
+  initMap();
 
   // The filter bar needs the world regions of the data; the address says which filters, view and sort order to start with
   renderFilterBar();
@@ -1712,7 +1454,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   });
 
   // Profile overlay close buttons
-  document.getElementById('profileBackBtn').addEventListener('click', closeProfile);
+  document.getElementById('profileBackBtn').addEventListener('click', backFromProfile);
   document.getElementById('profileCloseBtn').addEventListener('click', closeProfile);
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && state.profileOverlayOpen) {
@@ -1727,9 +1469,10 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Initial render
   onFilterChange();
 
-  // A link to a profile (/report/#CODE) opens it; closing it stays on the Report page
+  // A link to a profile (/report/#CODE) opens it; closing it stays on the Report page, and the back button leads to the page of this site that the link was on
   const linked = profileFromHash();
   if (linked) {
+    state.cameFrom = pageBefore();
     history.replaceState({ profile: linked.shortcode, linked: true }, '', location.href);
     showProfileOverlay(linked);
   }
@@ -1740,7 +1483,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     clearTimeout(resizeTimeout);
     resizeTimeout = setTimeout(() => {
       if (state.activeView === 'map' && !state.profileOverlayOpen) {
-        resizeMap();
+        fitMap();
       }
     }, 250);
   });

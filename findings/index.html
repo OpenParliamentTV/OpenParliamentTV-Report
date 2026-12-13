@@ -29,26 +29,26 @@
         <img class="brand-logo" src="../img/optv-mark-compact.png" alt="">
         <span class="brand-text">
           <span class="brand-name">Open <b>Parliament TV</b></span>
-          <span class="brand-sep">&middot;</span>
+          <span class="brand-sep">/</span>
           <span class="brand-subtitle">Integration Feasibility Report</span>
         </span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Main">
         <a class="nav-link" href="../">
           <span class="icon-info-circled" aria-hidden="true"></span>
-          Intro
+          <span class="nav-label" data-label="Intro">Intro</span>
         </a>
         <a class="nav-link" href="../report/">
           <span class="icon-chart-bar" aria-hidden="true"></span>
-          Report
+          <span class="nav-label" data-label="Report">Report</span>
         </a>
         <a class="nav-link active" href="../findings/" aria-current="page">
           <span class="icon-lightbulb" aria-hidden="true"></span>
-          Findings
+          <span class="nav-label" data-label="Findings">Findings</span>
         </a>
         <a class="nav-link" href="../updates/">
           <span class="icon-clock-3" aria-hidden="true"></span>
-          Updates
+          <span class="nav-label" data-label="Updates">Updates</span>
         </a>
       </nav>
       <div class="header-actions">
@@ -81,6 +81,18 @@
         <p class="findings-lead">We compiled the per-parliament profiles (see <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Report</a>) as part of our internal research on <b>data availability, document standards, workflows and video infrastructure</b> of parliaments which we wanted to integrate into <b>Open Parliament TV</b>. Only much later we decided to make this data available in the form of this report. The structure of the report and the data we gathered is influenced by that practical implementation approach. </p>
         <p class="findings-lead" style="margin-bottom: 0;">This page sums up what we found across the profiles of <b>all national parliaments</b>. </p>
         <p class="findings-lead" id="findingsDate">All figures are calculated from the current parliament profiles (data of <b><time id="findingsUpdated" datetime="2026-12-12">12 December 2026</time></b>). </p>
+        <!-- One parliament to follow through the charts (findings.js): shown once the data is loaded -->
+        <div class="findings-mark" id="findingsMark" hidden>
+          <label for="markInput">Follow one parliament through the charts</label>
+          <!-- A searchable list of the national parliaments, the same control as on the Updates page (site.js) -->
+          <div class="combo" id="markCombo">
+            <input class="text-input combo-input" id="markInput" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="markList" placeholder="No parliament" autocomplete="off" spellcheck="false">
+            <button class="combo-clear" id="markClear" type="button" aria-label="Follow no parliament" hidden>&times;</button>
+            <span class="combo-arrow icon-down-open" aria-hidden="true"></span>
+            <ul class="combo-list" id="markList" role="listbox" aria-label="National parliaments" hidden></ul>
+          </div>
+          <p class="findings-mark-note" id="markNote" hidden><span class="fx-mark-sample" aria-hidden="true"></span>Its country, dot and code carry a blinking yellow ring in every chart, and a blinking yellow pointer stands under the part of a bar that counts it.</p>
+        </div>
         <p class="findings-note findings-error" id="findingsError" hidden>The current data could not be loaded. The figures in the text are those of 12 December 2026, and the charts are missing. Please reload the page.</p>
       </header>
 
@@ -91,7 +103,7 @@
         <p class="findings-lead">The findings are based on <b>one profile per parliament</b>. We wrote each profile using the <b>parliament's websites, interfaces and files</b> and scored it on 14 criteria. The <b>Integration Feasibility Score</b> describes how feasible it is to <b>import a parliament's current debates</b> into <b>Open Parliament TV</b>. It is not a ranking of parliaments. </p>
         <h3>Parliaments covered</h3>
         <figure class="findings-figure" data-figure="composition">
-          <figcaption>The national parliaments that the findings cover, by world region. </figcaption>
+          <figcaption>The national parliaments that the findings cover, on a world map of hexagons. Every parliament has at least one hexagon, so that small countries stay visible, and a larger country has as many as its shape covers on the world map. The buttons zoom to a world region, where the countries carry their codes.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
         <ul>
@@ -105,6 +117,11 @@
           <li><b>Not scored:</b> terms of use and copyright are not scored because they require a legal assessment. Each profile links to the terms. Research corpora are not scored because they help with historical data but not with current sittings. The size of the archive, the layout of the chamber and the style of debate are not scored either.</li>
           <li><b>Up-to-date sources:</b> a source only counts if it published new data in the twelve months before the profile was verified. Each profile shows its verification date. When the sources of a profile change, we verify it again and recalculate the score. The <a class="btn-link btn-inline" href="../updates/"><span class="icon-clock-3" aria-hidden="true"></span>Updates</a> page lists the changes that led to this.</li>
         </ul>
+        <figure class="findings-figure" data-figure="criteria">
+          <figcaption>The 14 criteria of the feasibility score by topic. Each bar shows how many national parliaments reach full points, part of the points or none. Under each criterion stands what full points require.</figcaption>
+          <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
+        </figure>
+        <p>Nearly all parliaments get the points for having video and for video that can be listed and downloaded automatically. The points for speeches that can be addressed in the video, for links between text and video and for documented interfaces are the rarest.</p>
         <h3>Use of AI</h3>
         <p>When researching the parliament profiles, we used different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Report</a>) and several text sections of the findings on this page have been written using AI. The summaries of parliament updates (see <a class="btn-link btn-inline" href="../updates/"><span class="icon-clock-3" aria-hidden="true"></span>Updates</a>) are fully generated by AI.</p>
         <h3>Biases</h3>
@@ -124,11 +141,15 @@
           <div class="fx-stat fx-hue-video" data-stat="video.yes"><p class="fx-stat-value"><b data-fig="video.yes">165</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish recordings of their plenary debates</p></div>
           <div class="fx-stat fx-hue-record" data-stat="record.data"><p class="fx-stat-value"><b data-fig="record.data">47</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish the written record as data</p></div>
         </div>
-        <figure class="findings-figure" data-figure="ladder">
-          <figcaption>Availability of video and written record at the level of the sitting, the agenda item and the speech</figcaption>
+        <figure class="findings-figure" data-figure="reach">
+          <figcaption>Where recordings and a written record of the debates are published.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
-        <p>Almost all parliaments with video publish it per sitting. Far fewer provide it per agenda item or per speech. Most parliaments also publish a written record, but usually as a PDF or web page for reading and only rarely as data. A number in an outlined box with a small stack symbol is a link: it opens the Report page with the list of the parliaments that the number counts.</p>
+        <figure class="findings-figure" data-figure="ladder">
+          <figcaption>Video and written record at the level of the sitting, the agenda item and the speech. Both sides use the same scale, the <span data-fig="n">195</span> national parliaments, so the bars narrow towards the speech.</figcaption>
+          <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
+        </figure>
+        <p>Almost all parliaments with video publish it per sitting. Far fewer provide it per agenda item or per speech. Most parliaments also publish a written record, but usually as a PDF or web page for reading and only rarely as data. A number in an outlined box with a small stack symbol is a link, in the text and on the bars of the charts: it opens the Report page with the list of the parliaments that the number counts. A country on a map, a dot or a country code stands for one parliament and opens its profile.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <p>For most kinds of data the profiles use three values:</p>
@@ -173,7 +194,7 @@
           <div class="fx-stat fx-hue-video" data-stat="speech.none"><p class="fx-stat-value"><b data-fig="speech.none">107</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish recordings without any speech times</p></div>
         </div>
         <figure class="findings-figure" data-figure="patterns">
-          <figcaption>All national parliaments, grouped by how single speeches can be addressed in their video and by world region. Click a code to open the parliament's profile, or the number of a group to see the group in the Report.</figcaption>
+          <figcaption>All national parliaments by how single speeches can be addressed in their video. Click a country to open the parliament's profile, or the number of a group to see the group in the Report.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
         <p>How much work is left depends on the group. If there is a video per speech, the video can be used as it is. If there are speech times, each speech can be addressed as a time range in the recording of the sitting. The times either come as data or have to be scraped from a web page or PDF. If there are no speech times, the speeches have to be located in the recording first, and there is currently no general tool for this (see <a href="#joining">section 8</a>).</p>
@@ -195,7 +216,7 @@
         <h2><span class="findings-num">5</span><span class="findings-icon fx-hue-link"><span class="icon-unlink" aria-hidden="true"></span></span><span>Links between text and video</span></h2>
         <p class="findings-lead">In most national parliaments the written record and the video recordings are produced by different departments in different systems, and the published data does not connect them. <span class="fig" data-fig="join.linked">21</span> parliaments link text and video for each speech. For another <span class="fig" data-fig="join.matchable">30</span>, the published data allows the speeches of the record and of the video to be matched. For <span class="fig" data-fig="join.none">144</span>, nothing connects text and video at the level of the speech.</p>
         <figure class="findings-figure" data-figure="silos">
-          <figcaption>Links between text and video. Each square stands for one national parliament.</figcaption>
+          <figcaption>Speeches in the text, speeches in the video, and what joins them. The national parliaments stand side by side on one line, and each bar covers those it is true for. The bars overlap where a parliament publishes speeches on both sides.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
         <p>If there is no link, text and video have to be matched using the date of the sitting, the speaker names, the order of the speeches or the times. In our experience this matching takes more effort than downloading and parsing the data, even for parliaments whose text and video are both well structured.</p>
@@ -221,11 +242,11 @@
           <div class="fx-stat fx-hue-link" data-stat="api.video"><p class="fx-stat-value"><b data-fig="api.video">3</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">document an interface for their video</p></div>
           <div class="fx-stat fx-hue-link" data-stat="crit.C4.full"><p class="fx-stat-value"><b data-fig="crit.C4.full">2</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">offer all data an import needs through documented interfaces</p></div>
         </div>
-        <figure class="findings-figure" data-figure="criteria">
-          <figcaption>The 14 criteria of the feasibility score, sorted by the number of national parliaments that reach full points. The colours show the topic of each criterion.</figcaption>
+        <figure class="findings-figure" data-figure="steps">
+          <figcaption>From video that exists to interfaces that are documented: national parliaments at each step.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
-        <p>Nearly all parliaments get the points for having video and for video that can be listed and downloaded automatically. Very few get the points for documented interfaces. Undocumented interfaces can change or disappear with any redesign of the website, usually without notice.</p>
+        <p>Almost every parliament with video publishes it in a way that a program can list and download. <span class="fig" data-fig="api.any">35</span> offer an official API for at least a part of their data, and very few document everything an import needs. Undocumented interfaces can change or disappear with any redesign of the website, usually without notice.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <p>We count an interface as documented if the parliament publishes a description of the endpoint, its parameters and the fields that contain the video URL or the text. Interfaces that we only know from player code or network requests count as undocumented, even if they have been stable for years. Public web pages that display the data do not count either. A video feed offered by the parliament counts. An API that only returns links to player pages does not.</p>
@@ -248,7 +269,7 @@
           <div class="fx-stat fx-hue-score" data-stat="band.high" data-in="Europe" data-of="band.high"><p class="fx-stat-value"><b data-fig="band.high" data-in="Europe">11</b> <span class="fx-stat-of">of <span data-fig="band.high">11</span></span></p><p class="fx-stat-label">national parliaments with 20 or more points are in Europe</p></div>
         </div>
         <figure class="findings-figure" data-figure="regions">
-          <figcaption>World regions with the average feasibility score of their national parliaments and the hosting of their video. Each square stands for one parliament.</figcaption>
+          <figcaption>Every national parliament by its feasibility score, world region and video hosting. Each dot stands for one parliament.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
         <p>A YouTube channel provides a list of recordings and a way to download them, which is enough for <span class="fig" data-fig="twin.score">5</span> points. <span class="fig" data-fig="twin.n">36</span> national parliaments have exactly this profile: session recordings on YouTube or as a stream, without speech times, one working language, no usable text. This is the largest group of parliaments with identical points on all 14 criteria. Parliaments with higher scores run at least part of their own infrastructure. <span class="fig" data-fig="band.high" data-in="Europe">11</span> of the <span class="fig" data-fig="band.high">11</span> national parliaments with 20 or more points are in Europe. <a href="#method">Section 1</a> discusses how far this is a result of our scoring.</p>
@@ -391,7 +412,7 @@
           <div class="fx-stat fx-hue-link" data-stat="corpus.aligned"><p class="fx-stat-value"><b data-fig="corpus.aligned">65</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have a corpus in which text is aligned with audio</p></div>
         </div>
         <figure class="findings-figure" data-figure="corpora">
-          <figcaption>Corpora that cover several parliaments, with the parliaments whose profiles list them. Click a code to open the profile, which describes the corpus.</figcaption>
+          <figcaption>Corpora that cover several parliaments, with the parliaments whose profiles list them. Each map shows the part of the world the corpus covers. Click a country to open the profile, which describes the corpus.</figcaption>
           <div class="findings-figure-body"><p class="findings-fallback">This chart is drawn from the report's data, which could not be loaded.</p></div>
         </figure>
         <details class="findings-detail" open>
@@ -434,6 +455,7 @@
 
   <script src="../criteria.js"></script>
   <script src="../filters.js"></script>
+  <script src="../hexmap.js"></script>
   <script src="../findings.js"></script>
 </body>
 </html>

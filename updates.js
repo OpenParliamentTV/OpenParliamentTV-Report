@@ -4,7 +4,7 @@
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCard, root, GLOBAL } = OPTV;
+  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, fold, parliamentPicker } = OPTV;
 
   const BATCH = 50;              // entries added to the page at a time
   const TYPE_NOTES = {
@@ -58,7 +58,6 @@
 
   // ---------- Filters ----------
 
-  const fold = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
   // Everything the keyword search looks at, built when an entry is searched for the first time
   function haystack(entry) {
@@ -133,18 +132,19 @@
     return p ? `${p.parliament} (${code})` : code;
   }
 
-  // Add the next entries to the list, with a heading where a new month (or a year without months) starts
+  // Add the next entries to the list, each card in a cell of the grid. Where a new month (or a year without months) starts, its heading stands in the cell above the card, so the cards run on without a break
   function renderMore(upTo = state.rendered + BATCH) {
     const end = Math.min(upTo, state.filtered.length);
     let html = '';
     for (let i = state.rendered; i < end; i++) {
       const entry = state.filtered[i];
       const group = entry.date.slice(0, 7);
+      let heading = '';
       if (group !== state.lastGroup) {
-        html += `<h2 class="updates-group">${monthHeading(group)}</h2>`;
+        heading = `<h2 class="updates-group">${monthHeading(group)}</h2>`;
         state.lastGroup = group;
       }
-      html += updateCard(entry, state.parliaments, { selected: state.filters.code });
+      html += `<div class="updates-cell">${heading}${updateCard(entry, state.parliaments, { selected: state.filters.code })}</div>`;
     }
     el('updatesList').insertAdjacentHTML('beforeend', html);
     state.rendered = end;
@@ -249,8 +249,8 @@
 
   // ---------- Parliament picker ----------
 
-  // A text field that filters the list of parliaments as you type (the combobox pattern of WAI-ARIA): the arrow keys move through the list, Enter chooses, Escape closes it and gives back the chosen parliament
-  const picker = { options: [], shown: [], active: -1 };
+  // The searchable list of the parliaments is the picker of site.js (OPTV.parliamentPicker); this is its text for a parliament
+  let picker;
 
   function pickerLabel(code) {
     if (!code) return '';
@@ -259,91 +259,19 @@
     return p ? `${p.country} · ${p.parliament} (${code})` : code;
   }
 
-  function renderPicker() {
-    const input = el('parliamentInput'), list = el('parliamentList');
-    list.innerHTML = picker.shown.length
-      ? picker.shown.map((o, i) => `<li class="combo-option${i === picker.active ? ' active' : ''}" id="parliamentOption${i}" role="option" data-index="${i}" aria-selected="${o.value === state.filters.code}">${escapeHtml(o.label)}</li>`).join('')
-      : '<li class="combo-empty" role="presentation">No parliament matches</li>';
-    if (picker.active >= 0) {
-      input.setAttribute('aria-activedescendant', `parliamentOption${picker.active}`);
-      list.children[picker.active].scrollIntoView({ block: 'nearest' });
-    } else {
-      input.removeAttribute('aria-activedescendant');
-    }
-  }
-
-  // Show the options that contain every word typed; with nothing typed, all of them with the chosen one marked
-  function openPicker(text = '') {
-    const terms = fold(text).split(/\s+/).filter(Boolean);
-    picker.shown = terms.length ? picker.options.filter(o => o.value && terms.every(term => o.search.includes(term))) : picker.options;
-    picker.active = terms.length ? (picker.shown.length ? 0 : -1) : Math.max(0, picker.shown.findIndex(o => o.value === state.filters.code));
-    el('parliamentList').hidden = false;
-    el('parliamentInput').setAttribute('aria-expanded', 'true');
-    renderPicker();
-  }
-
-  function closePicker() {
-    const input = el('parliamentInput');
-    el('parliamentList').hidden = true;
-    input.setAttribute('aria-expanded', 'false');
-    input.removeAttribute('aria-activedescendant');
-    picker.active = -1;
-    input.value = pickerLabel(state.filters.code);
-  }
-
-  function choose(value) {
-    state.filters.code = value;
-    closePicker();
-    update();
-  }
-
   function bindPicker() {
-    const input = el('parliamentInput'), list = el('parliamentList');
-    const isOpen = () => !list.hidden;
-    // Opening the list empties the field for a new search; the list marks the chosen parliament, and leaving the field or Escape gives its name back
-    const reopen = () => {
-      input.value = '';
-      openPicker();
-    };
-    input.addEventListener('focus', () => {
-      input.placeholder = 'Search parliaments';
-      reopen();
+    picker = parliamentPicker({
+      input: el('parliamentInput'),
+      list: el('parliamentList'),
+      clear: el('parliamentClear'),
+      value: () => state.filters.code,
+      label: pickerLabel,
+      choose: value => {
+        state.filters.code = value;
+        update();
+      },
+      placeholder: 'All parliaments',
     });
-    input.addEventListener('mousedown', () => {
-      if (document.activeElement === input && !isOpen()) reopen();
-    });
-    input.addEventListener('blur', () => {
-      input.placeholder = 'All parliaments';
-      closePicker();
-    });
-    input.addEventListener('input', () => openPicker(input.value));
-    input.addEventListener('keydown', e => {
-      const last = picker.shown.length - 1;
-      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-        e.preventDefault();
-        if (!isOpen()) return reopen();
-        if (last < 0) return;
-        picker.active = e.key === 'ArrowDown' ? Math.min(picker.active + 1, last) : Math.max(picker.active - 1, 0);
-        renderPicker();
-      } else if (e.key === 'Enter' && isOpen()) {
-        e.preventDefault();
-        if (picker.active >= 0) choose(picker.shown[picker.active].value);
-      } else if (e.key === 'Escape' && isOpen()) {
-        e.preventDefault();
-        closePicker();
-      } else if (!isOpen() && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
-        // Typing into the closed field starts a new search, not one that ends in the chosen name
-        input.value = '';
-      }
-    });
-    // A press on the list keeps the focus in the field, so the field does not close the list before the choice
-    list.addEventListener('mousedown', e => e.preventDefault());
-    list.addEventListener('click', e => {
-      const option = e.target.closest('.combo-option');
-      if (option) choose(picker.shown[Number(option.dataset.index)].value);
-    });
-    el('parliamentClear').addEventListener('mousedown', e => e.preventDefault());
-    el('parliamentClear').addEventListener('click', () => choose(''));
   }
 
   // ---------- Setup ----------
@@ -355,14 +283,15 @@
       const pa = state.parliaments[a], pb = state.parliaments[b];
       return pa.country.localeCompare(pb.country) || a.localeCompare(b);
     });
-    picker.options = [
+    bindPicker();
+    picker.options([
       { value: '', label: 'All parliaments', search: '' },
       { value: GLOBAL, label: pickerLabel(GLOBAL), search: fold('global no single parliament') },
       ...codes.map(code => {
         const p = state.parliaments[code];
         return { value: code, label: pickerLabel(code), search: fold(`${p.country} ${p.parliament} ${p.native_name || ''} ${code}`) };
       }),
-    ];
+    ]);
 
     el('typeChips').innerHTML = state.types.map(type =>
       `<button type="button" class="type-chip update-type-${type.toLowerCase()}" data-type="${type}" aria-pressed="false">${type}</button>`
@@ -383,7 +312,6 @@
       clearTimeout(timer);
       timer = setTimeout(() => { f.q = e.target.value.trim(); update({ controls: false }); }, 200);
     });
-    bindPicker();
     el('fromInput').addEventListener('change', e => { f.from = fullDate(e.target.value, false); update({ controls: false }); });
     el('toInput').addEventListener('change', e => { f.to = fullDate(e.target.value, true); update({ controls: false }); });
     el('sortSelect').addEventListener('change', e => { f.sort = e.target.value; update(); });
@@ -461,7 +389,8 @@
     if (index >= state.rendered) renderMore(index + BATCH);
     const node = document.getElementById(id);
     node.classList.add('update-target');
-    node.scrollIntoView({ block: 'start' });
+    // The cell, so that the heading of a month that starts with this entry is in view too
+    node.closest('.updates-cell').scrollIntoView({ block: 'start' });
   }
 
   async function init() {

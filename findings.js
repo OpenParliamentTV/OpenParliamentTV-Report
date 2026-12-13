@@ -1,14 +1,15 @@
 /* ================================================================
    Findings page — findings.js
-   The page is one long text, written in findings/index.html. This script adds three things to it:
+   The page is one long text, written in findings/index.html. This script adds four things to it:
    1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position.
    2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart or list shows them (the Method section, which leads the page, says so). data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
-   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements: segmented bars, squares, rings and lists of codes.
-   Colours: violet for video, magenta for the written record, petrol for what joins the two, slate for the rest (--fx-* in style.css; each has a lighter step and a track). They were chosen away from the score colours, which appear here only where a score is shown.
+   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same; a corpus's map is cut from a third map, of the world with room for codes), a dot of the score histogram, a column of the overlap strip, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link.
+   4. The marked parliament. The reader can pick one parliament (?mark=DE in the address): its marks are outlined in every chart, and a pointer stands under the part of a bar that counts it.
+   Colours: violet for video, magenta for the written record, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip, the share of parliaments with a high score).
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, root } = OPTV;
+  const { loadJSON, escapeHtml, root, fold, parliamentPicker } = OPTV;
 
   const NARROW_LAYOUT = window.matchMedia('(max-width: 1023px)'); // keep in sync with style.css
   const PHONE_LAYOUT = window.matchMedia('(max-width: 767px)');   // keep in sync with style.css
@@ -156,6 +157,7 @@
     'text.records': 'text=records',
     'text.parsed': 'text=parsed',
     'text.none': 'text=none',
+    'text.any': 'text=records,parsed',
     'speaker.name': 'name=data',
     'speaker.id': 'ids=own,wikidata',
     'speaker.wikidata': 'ids=wikidata',
@@ -163,6 +165,12 @@
     'join.linked': 'join=linked',
     'join.matchable': 'join=matchable',
     'join.none': 'join=none',
+    // Speeches in the text and in the video: in the text only, in both, in the video only, in neither
+    'overlap.text': 'text=records,parsed&speech=novideo,none',
+    'overlap.both': 'text=records,parsed&speech=pages,data,clip',
+    'overlap.video': 'text=none&speech=pages,data,clip',
+    'overlap.neither': 'text=none&speech=novideo,none',
+    'api.any': 'docs=partly,both,all',
     'api.video': 'docs=both,all',
     // The rest
     'band.high': 'min=20',
@@ -208,12 +216,16 @@
 
   let parliaments = [];
   let figureCache = {};
+  // The parliament the reader follows through the charts (its shortcode, from ?mark= in the address), or ''
+  let marked = '';
+  // The hexagon map as the data brings it (scripts/hexgrid.txt): its columns and rows and the hexagons of land without a national parliament
+  let hexmap = null;
 
   const groupQuery = group => GROUPS[group] ?? `type=National&region=${encodeURIComponent(group)}`;
   const stateOf = (...queries) => parseReportQuery(`?${queries.filter(Boolean).join('&')}`);
   const membersOf = state => parliaments.filter(p => matchesReportFilters(p, state));
 
-  // A figure: { v: its value, of: what it is a share of, members: the parliaments behind it, href: the Report page with these parliaments }; a figure of COUNTED has no members and no href
+  // A figure: { v: its value, of: what it is a share of, list: the parliaments it counts, members: the parliaments its filters give, href: the Report page with these parliaments }; a figure of COUNTED has no members and no href
   function figureOf(name, group = 'national') {
     const id = `${group}/${name}`;
     if (figureCache[id]) return figureCache[id];
@@ -230,7 +242,7 @@
       const answers = TAB_FILTERS.filter(filter => filter.tier && twins.length)
         .map(filter => `${filter.id}=${[...new Set(twins.map(filter.of))].join(',')}`).join('&');
       figure = name === 'twin.n'
-        ? { v: twins.length, of: whole.length, counted: twins.length, state: stateOf(groupQuery(group), answers) }
+        ? { v: twins.length, of: whole.length, counted: twins.length, list: twins, state: stateOf(groupQuery(group), answers) }
         : { v: twins[0]?.feasibility.total ?? 0 };
     } else if (/^crit\.[A-D]\d\.(full|partial|zero)$/.test(name)) {
       const [, id, part] = name.split('.');
@@ -239,12 +251,12 @@
         const value = p.feasibility.criteria[id];
         return part === 'full' ? value === max : part === 'zero' ? value === 0 : value > 0 && value < max;
       };
-      figure = { v: whole.filter(reached).length, of: whole.length };
+      figure = { v: whole.filter(reached).length, of: whole.length, list: whole.filter(reached) };
       figure.counted = figure.v;
       const query = CRITERION_QUERIES[id]?.[part];
       if (query) figure.state = stateOf(groupQuery(group), query);
     } else if (COUNTED[name]) {
-      figure = { v: whole.filter(COUNTED[name]).length, of: whole.length };
+      figure = { v: whole.filter(COUNTED[name]).length, of: whole.length, list: whole.filter(COUNTED[name]) };
     } else if (name in FIGURES) {
       const state = stateOf(groupQuery(group), FIGURES[name]);
       figure = { v: membersOf(state).length, of: whole.length, state };
@@ -262,6 +274,7 @@
         figure.href = `${root}report/${reportQuery({ ...figure.state, view: 'table' })}`;
       }
     }
+    figure.list ??= figure.members;
     if (WHOLES[name]) figure.of = figureOf(WHOLES[name], group).v;
     return (figureCache[id] = figure);
   }
@@ -305,31 +318,73 @@
 
   let parliamentsByCode = {};
 
+  // What every mark of one parliament carries (a code, a square of the map, a dot): the link to its profile, the parliament it stands for (data-p), which the tooltip and the mark read, and what the chart says about it (data-tip). tab: false keeps a mark out of the order of the Tab key, for marks that repeat what another chart or a list offers
+  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/#${encodeURIComponent(p.shortcode)}"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${p.country}${tip ? `: ${tip}` : ''}`)}"`;
+
   // A parliament as a code that links to its profile
   function chip(code) {
     const p = parliamentsByCode[code];
-    return `<a class="type-badge findings-chip" href="${root}report/#${encodeURIComponent(code)}" title="${escapeHtml(`${p.parliament} (${p.country})`)}">${escapeHtml(code)}</a>`;
+    return `<a class="type-badge findings-chip" ${markAttrs(p)}>${escapeHtml(code)}</a>`;
   }
 
   const chips = codes => [...codes].sort().map(chip).join('');
 
-  const TONES = ['strong', 'mid', 'none'];
+  // A bar in parts with its counts on it. parts are { value, tone or fill (a class of its own), label, short, name, group, count }: name is the figure whose count the part shows, and where the Report can show its parliaments the part itself is the link; count: false leaves the count out. The counts sit in small plates, at the left in a solid part and at the right in the others, so that in a column of bars they line up at both ends. fitCounts() finds a place for a count that is wider than its part. Below the bar stand the counts as text, which shows only where a count had to be left out. A small pointer under a part says that the marked parliament is one of those it counts. flip draws the bar from right to left, for the left half of mirrored bars
+  function meter(parts, hue, flip = false) {
+    const shown = parts.filter(part => part.value);
+    const fill = part => part.fill || `fx-tone-${part.tone}`;
+    const text = part => `${number(part.value)} ${part.label}`;
+    const brief = part => `${number(part.value)} ${part.short || part.label}`;
+    const segments = shown.map(part => {
+      const figure = part.name ? figureOf(part.name, part.group) : null;
+      const plate = part.count === false ? '' : `<span class="fx-n">${number(part.value)}${figure?.href ? LINK_ICON : ''}</span>`;
+      const holds = marked && figure?.list?.some(p => p.shortcode === marked);
+      const attrs = `class="fx-seg ${fill(part)}${holds ? ' fx-holds-mark' : ''}" style="flex-grow:${part.value}"`;
+      return figure?.href
+        ? `<a ${attrs} href="${escapeHtml(figure.href)}" title="${escapeHtml(`${text(part)}: ${linkLabel(figure)}`)}" aria-label="${escapeHtml(`${text(part)}: ${linkLabel(figure)}`)}">${plate}</a>`
+        : `<span ${attrs} title="${escapeHtml(text(part))}">${plate}</span>`;
+    }).join('');
+    const one = shown.filter(part => part.count !== false).length === 1;
+    return `<div class="fx-meter-box fx-hue-${hue}${flip ? ' fx-flip' : ''}${one ? ' fx-meter-one' : ''}">
+      <div class="fx-meter" role="group" aria-label="${escapeHtml(shown.map(text).join(', '))}">${segments}</div>
+      <p class="fx-meter-cap">${shown.filter(part => part.count !== false).map(part => `<span><span class="fx-key ${fill(part)}" aria-hidden="true"></span>${escapeHtml(brief(part))}</span>`).join('')}</p>
+    </div>`;
+  }
 
-  // A thin bar in up to three tones of one colour: the full tone, its lighter step, and the track for what is missing. parts are [count, label]; a tone without a count is left out
-  function stack(parts, hue) {
-    const label = parts.filter(([count]) => count).map(([count, text]) => `${number(count)} ${text}`).join(', ');
-    const segments = parts
-      .map(([count, text], i) => (count ? `<span class="fx-seg fx-tone-${TONES[i]}" style="flex-grow:${count}" title="${escapeHtml(`${number(count)} ${text}`)}"></span>` : ''))
-      .join('');
-    return `<div class="fx-stack fx-hue-${hue}" role="img" aria-label="${escapeHtml(label)}">${segments}</div>`;
+  // The counts on the bars, by the room they have: a count stays in its part if it fits, without its link icon if that is what it takes (fx-n-slim); if not it moves into the free room at the start of the next part (fx-n-out); if there is none it is left out (fx-n-off), and the bar shows its counts as text below
+  function fitCounts() {
+    document.querySelectorAll('.fx-meter').forEach(bar => {
+      const parts = [...bar.children];
+      parts.forEach(part => part.classList.remove('fx-n-slim', 'fx-n-out', 'fx-n-off'));
+      const sizes = parts.map(part => {
+        const plate = part.querySelector('.fx-n');
+        if (!plate) return { width: part.clientWidth, full: 0, slim: 0 };
+        const icon = plate.querySelector('[class^="icon-"]');
+        const full = plate.offsetWidth + 6;
+        return { width: part.clientWidth, full, slim: full - (icon ? icon.offsetWidth + 4 : 0) };
+      });
+      // What a part needs for its own count, if the count fits in it
+      const own = size => (size.width >= size.full ? size.full : size.width >= size.slim ? size.slim : null);
+      let left = false;
+      parts.forEach((part, i) => {
+        const size = sizes[i];
+        if (!size.full || size.width >= size.full) return;
+        if (size.width >= size.slim) return part.classList.add('fx-n-slim');
+        const next = sizes[i + 1];
+        const room = next && own(next) !== null ? next.width - own(next) - 2 : 0;
+        if (room >= size.slim) {
+          part.classList.add('fx-n-out');
+          if (room < size.full) part.classList.add('fx-n-slim');
+        } else {
+          part.classList.add('fx-n-off');
+          left = true;
+        }
+      });
+      bar.parentElement.classList.toggle('fx-meter-short', left);
+    });
   }
 
   const key = (hue, tone) => `<span class="fx-key fx-hue-${hue} fx-tone-${tone}" aria-hidden="true"></span>`;
-
-  // parts are [count, label, name of the figure]; the count of a part with a figure is its link
-  const caption = (parts, hue) => `<p class="fx-cap">${parts
-    .map(([value, text, name], i) => (value ? `<span>${key(hue, TONES[i])}${name ? count(name) : `<b>${number(value)}</b>`} ${escapeHtml(text)}</span>` : ''))
-    .join('')}</p>`;
 
   // Squares, one for each member of a small whole. parts are [count, tone, label]
   function squares(parts, hue) {
@@ -357,66 +412,216 @@
     ? squares([[value, 'strong', 'included'], [of - value, 'none', 'not included']], hue)
     : ring(value, of, hue));
 
-  // The colour a criterion's bar takes, by what the criterion is about
-  const CRITERION_HUES = { 'Video Access': 'video', 'Text / Proceedings': 'record', Integration: 'link', 'Ecosystem & Operations': 'slate' };
-  const CRITERION_GROUPS = [['video', 'Video'], ['record', 'Written record'], ['link', 'Joining the two'], ['slate', 'Tools and operation']];
+  // The topics of the criteria, in the order of the Report's tabs: the category in criteria.js, the colour, and the name on this page
+  const CRITERION_GROUPS = [
+    ['Video Access', 'video', 'Video'],
+    ['Text / Proceedings', 'record', 'Written record'],
+    ['Integration', 'link', 'Joining the two'],
+    ['Ecosystem & Operations', 'slate', 'Tools and operation'],
+  ];
+
+  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are three kinds, all in the data (scripts/hexgrid*.txt): the fine map of the world, with many small hexagons and no room for codes; the map of each world region, which a map of the world can be zoomed to; and a map of the world with room for a country code in every hexagon, from which the maps of the corpora are cut. The hexagons come with the data (scripts/hexgrid.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right. The hexagons of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. frame names the parliaments the map has to show: without it the map shows the world, with it only that part. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
+  // The geometry of the hexagons, the move between two states of a map and the fitting of the country codes are in hexmap.js, which the Report page shares
+  const { HEX, middle: hexMiddle, outline: hexOutline, pieces: hexPieces, bounds: hexBounds, viewBox, fit: fitMaps } = HEXMAP;
+
+  // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone: at the same size of a hexagon a country has more of them there, so the region shows its shape
+  const zoomed = {};
+  // The region a map is on its way to, which its buttons show as chosen: from one region to another the map goes by way of the world
+  const zoomTarget = {};
+
+  // The buttons that zoom the maps of one name: the world and each world region that has a map
+  const zoomBar = zoom => `<div class="fx-zoom" role="group" aria-label="Zoom the map to a world region" data-zoom="${escapeHtml(zoom)}">${['', ...pageData.regions.filter(region => hexmap.regions?.[region])]
+    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${(zoomTarget[zoom] ?? zoomed[zoom] ?? '') === region}">${escapeHtml(region || 'World')}</button>`).join('')}</div>`;
+
+  // zoom names a map of the world that the buttons of that name can zoom to a world region (several maps can share a name and its buttons); bar: false leaves the buttons to the caller (zoomBar)
+  function hexMap(markOf, { label = '', frame = null, hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
+    if (!hexmap) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
+    // The map that is drawn. A map of the world is the fine map of the world (hexmap.world: many small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments. A map with a frame is cut from the map with room for codes (p.hexes)
+    const region = zoom && !frame ? zoomed[zoom] || '' : '';
+    const grid = frame ? null : region ? hexmap.regions?.[region] : hexmap.world;
+    const hexesOf = p => (grid ? grid.hexes[p.shortcode] : p.hexes) || [];
+    const landCells = grid ? grid.land : hexmap.land;
+    const national = parliaments.filter(p => isNational(p) && hexesOf(p).length);
+    if (!national.length) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
+    // What the drawing shows: every hexagon of the map without the empty columns and rows at its edges, or the hexagons of the parliaments of the frame; with a little room around them
+    const view = hexBounds(frame ? frame.flatMap(p => p.hexes || []) : [...national.flatMap(hexesOf), ...landCells], frame ? HEX * 1.1 : HEX * (region ? 0.6 : 1.4));
+    // The map of a region is drawn with hexagons of the size a country code needs (that of the map with room for codes at the full width), so it is narrower than the full width if the region is narrow; on a narrow screen it takes the full width (style.css)
+    const fit = region ? Math.min(view.width / hexBounds([...parliaments.filter(isNational).flatMap(p => p.hexes || []), ...hexmap.land], HEX * 0.6).width, 1) : 1;
+    const striped = fill => /fx-tone-mid|fx-step-3/.test(fill);
+    const land = landCells.length ? `<path class="fx-geo-land" d="${hexOutline(landCells)}"></path>` : '';
+    const shapes = national.map(p => {
+      const { fill, tip } = markOf(p);
+      const hexes = hexesOf(p);
+      // The code stands on the hexagon nearest to the middle of the country, or of its largest piece if it is in several (islands); on stripes it has a rim in the colour of the page
+      const middles = hexPieces(hexes)[0].map(hexMiddle);
+      const centre = [0, 1].map(axis => middles.reduce((sum, middle) => sum + middle[axis], 0) / middles.length);
+      const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
+      const text = `<text class="fx-hex-code${striped(fill) ? ' fx-hex-code-rim' : ''}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em">${escapeHtml(p.shortcode)}</text>`;
+      return `<a class="${fill}" data-region="${escapeHtml(p.region)}" ${markAttrs(p, tip, tab(p))}><path class="fx-geo-shape ${fill}"${striped(fill) ? ` style="fill:url(#fx-stripes-${hue})"` : ''} d="${hexOutline(hexes)}"></path>${text}</a>`;
+    }).join('');
+    return `${zoom && bar && !frame ? zoomBar(zoom) : ''}<div class="fx-geo fx-hex${grid && !region ? ' fx-hex-fine' : ''} fx-hue-${hue}" role="group" aria-label="${escapeHtml(region ? `${label}: ${region}` : label)}"><svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%"${zoom && !frame ? ` data-zoom="${escapeHtml(zoom)}" data-shows="${escapeHtml(region)}"` : ''} focusable="false">${land}${shapes}</svg></div>`;
+  }
+
+  // A zoom button shows its world region, or the world, on every map of its name. From one region to another the map first goes back to the world and then into the new region, so that the reader sees where it lies
+  function initZoom() {
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const runs = {};
+    const bars = zoom => [...document.querySelectorAll(`.fx-zoom[data-zoom="${CSS.escape(zoom)}"]`)];
+    const maps = zoom => [...document.querySelectorAll(`svg[data-zoom="${CSS.escape(zoom)}"]`)];
+
+    // One step: the charts are drawn again with the maps of this name on the given region, the buttons keep their place in the window and the focus, and the maps move from the old state to the new one (HEXMAP.move)
+    function show(zoom, region, duration) {
+      // What the maps show now: where and how large each country is drawn
+      const old = still.matches ? [] : maps(zoom).map(HEXMAP.snapshot);
+      const before = bars(zoom)[0]?.getBoundingClientRect().top;
+      const focused = document.activeElement?.closest?.('.fx-zoom')?.dataset.zoom === zoom;
+      zoomed[zoom] = region;
+      redraw();
+      const bar = bars(zoom)[0];
+      if (bar && before !== undefined) window.scrollBy(0, bar.getBoundingClientRect().top - before);
+      if (focused) [...bar.children].find(button => button.dataset.zoomRegion === (zoomTarget[zoom] ?? region))?.focus({ preventScroll: true });
+      maps(zoom).forEach((svg, i) => {
+        if (old[i]) HEXMAP.move(svg, old[i], duration);
+      });
+    }
+
+    // On a phone or another touch screen a hexagon of the world is too small to hit: a tap on the world goes to the world region of the country nearest to it, where the countries can be opened
+    const coarse = window.matchMedia('(pointer: coarse)');
+    function regionAt(svg, event) {
+      // The place of the tap in the units of the drawing, and the hexagon of the fine map of the world nearest to it
+      const box = svg.getBoundingClientRect();
+      const view = svg.viewBox.baseVal;
+      const x = view.x + (event.clientX - box.left) / box.width * view.width;
+      const y = view.y + (event.clientY - box.top) / box.height * view.height;
+      let best = '';
+      let nearest = Infinity;
+      for (const [code, cells] of Object.entries(hexmap.world?.hexes || {})) {
+        for (const cell of cells) {
+          const [cx, cy] = hexMiddle(cell);
+          const distance = Math.hypot(cx - x, cy - y);
+          if (distance < nearest) {
+            nearest = distance;
+            best = code;
+          }
+        }
+      }
+      return parliamentsByCode[best]?.region || '';
+    }
+
+    el('findingsBody').addEventListener('click', event => {
+      const world = (coarse.matches || PHONE_LAYOUT.matches) ? event.target.closest('svg[data-zoom][data-shows=""]') : null;
+      const button = event.target.closest('.fx-zoom-button');
+      if (!button && !world) return;
+      const zoom = button ? button.parentElement.dataset.zoom : world.dataset.zoom;
+      const region = button ? button.dataset.zoomRegion : regionAt(world, event);
+      if (world) {
+        if (!region) return;
+        event.preventDefault();
+      }
+      if ((zoomTarget[zoom] ?? zoomed[zoom] ?? '') === region) return;
+      zoomTarget[zoom] = region;
+      const run = (runs[zoom] = (runs[zoom] || 0) + 1);
+      if (zoomed[zoom] && region && zoomed[zoom] !== region && !still.matches) {
+        show(zoom, '', 450);
+        setTimeout(() => {
+          if (runs[zoom] === run) show(zoom, region, 600);
+        }, 520);
+      } else {
+        show(zoom, region, 600);
+      }
+    });
+  }
+
+  // The striped fills of the maps, as patterns that a country shape can be filled with: one for each colour
+  function addStripes() {
+    document.body.insertAdjacentHTML('beforeend', `<svg class="fx-defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>${['video', 'record', 'link', 'slate']
+      .map(hue => `<pattern id="fx-stripes-${hue}" class="fx-hue-${hue}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="fx-stripe-ground" width="5" height="5"></rect><rect class="fx-stripe-line" width="2" height="5"></rect></pattern>`).join('')}</defs></svg>`);
+  }
+
+  // The outline of a country of a map, as lines of their own that are drawn above all countries: a line on the country's shape would lie under the neighbours drawn after it. Each outline is two lines, a wide one under a narrow one in another colour, so that it shows on every fill; the outline of the marked country blinks. Returns the group of the lines, or null for a mark that is no country of a map
+  const OUTLINES = {
+    over: ['fx-line-casing', 'fx-line-core'],
+    mark: ['fx-mark-edge', 'fx-mark-core'],
+  };
+
+  function outlineCountry(mark, kind) {
+    const shape = mark.closest('svg') && mark.querySelector('path');
+    if (!shape) return null;
+    const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+    group.setAttribute('class', `fx-geo-outline fx-geo-outline-${kind}`);
+    group.innerHTML = OUTLINES[kind].map(name => `<path class="${name}" d="${shape.getAttribute('d')}"></path>`).join('');
+    mark.closest('svg').append(group);
+    return group;
+  }
 
   // ----- The charts -----
 
-  // The national parliaments by world region: a square for each, and the count as a link to the Report
+  // The national parliaments on the map. Pointing at the name or the count of a region shows which countries this report counts in it (initRegionHover)
   function renderComposition(data) {
-    const national = data.parliaments.filter(isNational);
-    return `<div class="fx-groups">${data.regions.map(region => `<div class="fx-group">
-      ${squares([[national.filter(p => p.region === region).length, 'strong', region]], 'slate')}
-      <p>${count('n', region)} ${escapeHtml(region)}</p>
-    </div>`).join('')}</div>`;
+    return `${hexMap(p => ({ fill: 'fx-tone-strong', tip: p.region }), { label: 'The national parliaments on a world map of hexagons', hue: 'slate', tab: () => false, zoom: 'composition' })}
+      <p class="fx-legend fx-legend-below">${data.regions.map(region => `<span data-show-region="${escapeHtml(region)}">${count('n', region)} ${escapeHtml(region)}</span>`).join('')}</p>`;
   }
 
+  // While a region's name or count is pointed at or has the focus, the squares of the other regions fade
+  function initRegionHover() {
+    const figure = document.querySelector('[data-figure="composition"]');
+    if (!figure) return;
+    const show = region => figure.querySelectorAll('[data-region]').forEach(mark => mark.classList.toggle('fx-dim', Boolean(region) && mark.dataset.region !== region));
+    const regionOf = event => event.target.closest?.('[data-show-region]')?.dataset.showRegion || '';
+    figure.addEventListener('pointerover', event => show(regionOf(event)));
+    figure.addEventListener('pointerleave', () => show(''));
+    figure.addEventListener('focusin', event => show(regionOf(event)));
+    figure.addEventListener('focusout', () => show(''));
+  }
+
+  // Video and written record at the level of the sitting, the agenda item and the speech, as mirrored bars: the levels in the middle, video to the left and the record to the right, both on the scale of all parliaments, so that the bars narrow towards the speech
   function renderLadder() {
-    const cell = (side, hue, names, labels) => {
-      const parts = names.map((name, i) => [name ? figureOf(name).v : 0, labels[i], name]);
-      return `<div class="fx-cell" data-side="${side}">${stack(parts, hue)}${caption(parts, hue)}</div>`;
+    const TONE = ['strong', 'mid', 'none'];
+    const side = (hue, names, labels, flip) => {
+      const parts = names.map((name, i) => ({ value: name ? figureOf(name).v : 0, tone: TONE[i], label: labels[i], name })).filter(part => part.value);
+      return `<div class="fx-cell">${meter(parts, hue, flip)}
+        <p class="fx-cap">${parts.filter(part => part.tone !== 'none').map(part => `<span>${key(hue, part.tone)}${escapeHtml(part.label)}</span>`).join('')}</p>
+      </div>`;
     };
-    const missing = side => `<div class="fx-cell fx-cell-empty" data-side="${side}"><p class="fx-cap">The profiles record no value for this level</p></div>`;
+    const missing = '<div class="fx-cell fx-cell-empty"><p class="fx-cap">The profiles record no value for this level</p></div>';
     const levels = [
       ['Sitting',
-        cell('Video', 'video', ['video.yes', '', 'video.no'], ['recordings of sittings', '', 'no current recordings']),
-        cell('Written record', 'record', ['record.data', 'record.read', 'record.none'], ['as data', 'in pages or documents', 'no current record'])],
+        side('video', ['video.yes', '', 'video.no'], ['recordings of sittings', '', 'no current recordings'], true),
+        side('record', ['record.data', 'record.read', 'record.none'], ['as data', 'in pages or documents', 'no current record'])],
       ['Agenda item',
-        cell('Video', 'video', ['agenda.video', 'agenda.times', 'agenda.none'], ['a video per item', 'a position in the recording', 'neither']),
-        missing('Written record')],
+        side('video', ['agenda.video', 'agenda.times', 'agenda.none'], ['a video per item', 'a position in the recording', 'neither'], true),
+        missing],
       ['Speech',
-        cell('Video', 'video', ['speech.clip', 'speech.times', 'speech.neither'], ['a video per speech', 'a position in the recording', 'neither']),
-        cell('Written record', 'record', ['text.records', 'text.parsed', 'text.none'], ['one record per speech', 'inside pages or documents', 'no text per speech'])],
+        side('video', ['speech.clip', 'speech.times', 'speech.neither'], ['a video per speech', 'a position in the recording', 'neither'], true),
+        side('record', ['text.records', 'text.parsed', 'text.none'], ['one record per speech', 'inside pages or documents', 'no text per speech'])],
     ];
     const tone = (name, label) => `<span>${key('video', name)}${key('record', name)}${label}</span>`;
-    return `<p class="fx-legend">${tone('strong', 'Directly available')}${tone('mid', 'Partly, or with extra work')}${tone('none', 'Not available')}</p>
-      <div class="fx-ladder">
-        <div class="fx-ladder-head"></div>
-        <div class="fx-ladder-head"><span class="icon-videocam fx-ink-video" aria-hidden="true"></span> Video</div>
-        <div class="fx-ladder-head"><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Written record</div>
-        ${levels.map(([level, video, text]) => `<div class="fx-ladder-level">${level}</div>${video}${text}`).join('')}
+    return `<p class="fx-legend">${tone('strong', 'Directly available')}${tone('mid', 'Partly, or with extra work')}<span>${key('slate', 'none')}Not available</span></p>
+      <div class="fx-mirror">
+        <div class="fx-mirror-head fx-mirror-left"><span class="icon-videocam fx-ink-video" aria-hidden="true"></span> Video</div>
+        <div class="fx-mirror-head"></div>
+        <div class="fx-mirror-head"><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Written record</div>
+        ${levels.map(([level, video, text], i) => `<div class="fx-mirror-side fx-mirror-left" style="--level:${i}" data-side="Video">${video}</div><div class="fx-mirror-level" style="--level:${i}">${level}</div><div class="fx-mirror-side fx-mirror-right" style="--level:${i}" data-side="Written record">${text}</div>`).join('')}
       </div>`;
   }
 
-  // The format of the record of the debates: the levels of the criterion "Proceedings format"
+  // The format of the record of the debates: the levels of the criterion "Proceedings format", and the fill of each: solid for data, striped for what has to be parsed, the neutral track for no record
   const FORMATS = [
-    ['record.data', 'Data (XML, JSON, CSV)'],
-    ['record.pages', 'HTML pages or Word files'],
-    ['record.pdf', 'PDF only'],
-    ['record.none', 'No current record'],
+    ['record.data', 'Data (XML, JSON, CSV)', 'strong'],
+    ['record.pages', 'HTML pages or Word files', 'mid'],
+    ['record.pdf', 'PDF only', 'mid'],
+    ['record.none', 'No current record', 'none'],
   ];
 
   function renderFormats() {
     const n = figureOf('n').v;
-    return `<div class="fx-rows fx-formats">${FORMATS.map(([name, label]) => {
-      const value = figureOf(name).v;
-      return `<div class="fx-row">
-        <span class="fx-label">${escapeHtml(label)}</span>
-        <div class="fx-bar fx-hue-record" role="img" aria-label="${number(value)} of ${number(n)}" title="${number(value)} of ${number(n)}, ${percent(value, n)}"><span style="width:${value / n * 100}%"></span></div>
-        <span class="fx-value">${count(name)}</span>
-      </div>`;
-    }).join('')}</div>`;
+    return `<div class="fx-rows fx-meters fx-formats">${FORMATS.map(([name, label, tone]) => `<div class="fx-row">
+        <p class="fx-label">${escapeHtml(label)}</p>
+        ${meter([
+          { value: figureOf(name).v, tone, label: 'national parliaments', name },
+          { value: n - figureOf(name).v, fill: 'fx-tone-rest', label: 'others', count: false },
+        ], 'record')}
+      </div>`).join('')}</div>`;
   }
 
   // The ways a parliament's video can be addressed, from the least work to the most: four steps of one colour, and the track for no video
@@ -429,13 +634,14 @@
   ];
 
   function renderPatterns(data) {
-    const total = figureOf('n').v;
-    const groups = PATTERNS.map(([name, title, note], i) => ({ name, title, note, step: i + 1, counted: figureOf(name).members }));
-    const summary = `<div class="fx-stack fx-stack-tall" role="img" aria-label="${escapeHtml(groups.map(group => `${group.counted.length} ${group.title}`).join(', '))}">
-      ${groups.map(group => (group.counted.length ? `<span class="fx-seg fx-step-${group.step}" style="flex-grow:${group.counted.length}" title="${escapeHtml(`${group.title}: ${group.counted.length} of ${total}`)}"></span>` : '')).join('')}
-    </div>
-    <p class="fx-legend">${groups.map(group => `<span><span class="fx-key fx-step-${group.step}" aria-hidden="true"></span><b>${number(group.counted.length)}</b> ${escapeHtml(group.title.toLowerCase())}</span>`).join('')}</p>`;
-    return summary + groups.map(group => {
+    const groups = PATTERNS.map(([name, title, note], i) => ({ name, title, note, fill: `fx-step-${i + 1}`, counted: figureOf(name).members }));
+    const groupOf = new Map(groups.flatMap(group => group.counted.map(p => [p.shortcode, group])));
+    const summary = meter(groups.map(group => ({ value: group.counted.length, fill: group.fill, label: group.title.toLowerCase(), name: group.name, count: false })), 'video');
+    const legend = `<p class="fx-legend">${groups.map(group => `<span><span class="fx-key ${group.fill}" aria-hidden="true"></span>${count(group.name)} ${escapeHtml(group.title.toLowerCase())}</span>`).join('')}</p>`;
+    const markOf = p => ({ fill: groupOf.get(p.shortcode)?.fill || 'fx-step-5', tip: groupOf.get(p.shortcode)?.title });
+    const label = 'The national parliaments by how single speeches can be addressed in their video';
+    const map = hexMap(markOf, { label, hue: 'video', zoom: 'patterns' });
+    const lists = groups.map(group => {
       const regions = data.regions.map(region => {
         const codes = group.counted.filter(p => p.region === region).map(p => p.shortcode);
         return `<div class="fx-region${codes.length ? '' : ' fx-region-empty'}">
@@ -444,58 +650,181 @@
         </div>`;
       }).join('');
       return `<section class="fx-pattern">
-        <h3><span class="fx-key fx-step-${group.step}" aria-hidden="true"></span>${escapeHtml(group.title)} <span class="fx-count">${count(group.name)}</span></h3>
+        <h3><span class="fx-key ${group.fill}" aria-hidden="true"></span>${escapeHtml(group.title)} <span class="fx-count">${count(group.name)}</span></h3>
         <p class="fx-note">${escapeHtml(group.note)}</p>
         <div class="fx-regions">${regions}</div>
       </section>`;
     }).join('');
+    return `${legend}${summary}${map}
+      <details class="fx-list">
+        <summary>The parliaments of each group as a list <span class="icon-down-open" aria-hidden="true"></span></summary>
+        ${lists}
+      </details>`;
   }
 
+  // Where video and a record as data exist: two small maps side by side
+  function renderReach() {
+    const video = new Set(figureOf('video.yes').members);
+    const data = new Set(figureOf('record.data').members);
+    const read = new Set(figureOf('record.read').members);
+    const panel = (hue, icon, title, text, map) => `<div class="fx-reach-map fx-hue-${hue}">
+        <h3><span class="${icon} fx-ink-${hue}" aria-hidden="true"></span> ${title}</h3>
+        ${map}
+        <p class="fx-cap">${text}</p>
+      </div>`;
+    const item = (hue, tone, name, text) => `<span>${key(hue, tone)}${count(name)} ${text}</span>`;
+    return `${zoomBar('reach')}<div class="fx-reach">
+      ${panel('video', 'icon-videocam', 'Video', item('video', 'strong', 'video.yes', 'recordings of sittings') + item('video', 'none', 'video.no', 'no current recordings'),
+        hexMap(p => (video.has(p) ? { fill: 'fx-tone-strong', tip: 'Recordings of sittings' } : { fill: 'fx-tone-none', tip: 'No current recordings' }), { label: 'National parliaments with recordings of their sittings', hue: 'video', tab: () => false, zoom: 'reach', bar: false }))}
+      ${panel('record', 'icon-doc-text', 'Written record', item('record', 'strong', 'record.data', 'as data') + item('record', 'mid', 'record.read', 'in pages or documents') + item('record', 'none', 'record.none', 'no current record'),
+        hexMap(p => (data.has(p) ? { fill: 'fx-tone-strong', tip: 'Written record as data' } : read.has(p) ? { fill: 'fx-tone-mid', tip: 'Written record in pages or documents' } : { fill: 'fx-tone-none', tip: 'No current record' }), { label: 'National parliaments by the form of their written record', hue: 'record', tab: () => false, zoom: 'reach', bar: false }))}
+    </div>`;
+  }
+
+  // Speeches in the text, speeches in the video, and what joins them: the parliaments stand side by side on one line, sorted so that those with speeches on both sides are in the middle. Each of the three bars covers the parliaments it is true for, so the bars overlap where a parliament has both, and the third bar shows how many of them are joined. One column is one parliament: it is a link to the profile
   function renderSilos() {
-    const parts = [['join.linked', 'strong', 'linked speech by speech'], ['join.matchable', 'mid', 'speeches can be matched'], ['join.none', 'none', 'nothing per speech']]
-      .map(([name, tone, label]) => [figureOf(name).v, tone, label, name]);
-    return `${squares(parts, 'link')}
-      <p class="fx-legend fx-legend-below">${parts.map(([value, tone, label, name]) => `<span>${key('link', tone)}${count(name)} ${escapeHtml(label)}</span>`).join('')}</p>`;
+    const has = name => new Set(figureOf(name).members);
+    const sets = { text: has('text.any'), video: has('speech.addressable'), linked: has('join.linked'), matchable: has('join.matchable') };
+    const join = p => (sets.linked.has(p) ? 2 : sets.matchable.has(p) ? 1 : 0);
+    // Text only, both, video only, neither; inside each group the joined parliaments stand towards the middle
+    const group = p => (sets.text.has(p) ? (sets.video.has(p) ? 1 : 0) : sets.video.has(p) ? 2 : 3);
+    const line = parliaments.filter(isNational).sort((a, b) => group(a) - group(b) || (group(a) === 2 ? join(b) - join(a) : join(a) - join(b)) || a.shortcode.localeCompare(b.shortcode));
+    // The stretches of the line for which a value holds, as bars on the grid of all parliaments
+    const bars = (row, valueOf, fills) => {
+      let html = '';
+      for (let start = 0; start < line.length;) {
+        const value = valueOf(line[start]);
+        let end = start;
+        while (end < line.length && valueOf(line[end]) === value) end += 1;
+        if (fills[value]) html += `<span class="fx-strip-bar ${fills[value]}" style="grid-area:${row}/${start + 1}/auto/${end + 1}"></span>`;
+        start = end;
+      }
+      return html;
+    };
+    const firstOf = test => Math.max(line.findIndex(test), 0) + 1;
+    const label = (row, from, hue, html) => `<p class="fx-strip-label fx-hue-${hue}" style="grid-area:${row}/${from}/auto/-1">${html}</p>`;
+    const TEXT = ['no text per speech', 'text per speech'];
+    const VIDEO = ['no video per speech', 'video per speech'];
+    const JOIN = ['not joined', 'can be matched', 'linked'];
+    const columns = line.map((p, i) => `<a class="fx-strip-col" style="grid-area:2/${i + 1}/7/auto" ${markAttrs(p, `${TEXT[+sets.text.has(p)]}, ${VIDEO[+sets.video.has(p)]}, ${JOIN[join(p)]}`, false)}></a>`).join('');
+    const groups = [['overlap.text', 'text only'], ['overlap.both', 'both'], ['overlap.video', 'video only'], ['overlap.neither', 'neither']];
+    let from = 1;
+    const brackets = groups.map(([name, text], i) => {
+      const size = line.filter(p => group(p) === i).length;
+      const html = size ? `<p class="fx-strip-group fx-strip-group-${i}" style="grid-area:7/${from}/auto/${from + size}"><span>${count(name)} ${text}</span></p>` : '';
+      from += size;
+      return html;
+    }).join('');
+    return `<div class="fx-strip" style="--n:${line.length}">
+        ${label(1, 1, 'record', `${key('record', 'strong')}${count('text.any')} publish the text speech by speech`)}
+        ${bars(2, p => +sets.text.has(p), [null, 'fx-hue-record fx-tone-strong'])}
+        ${label(3, firstOf(p => sets.video.has(p)), 'video', `${key('video', 'strong')}${count('speech.addressable')} can address single speeches in the video`)}
+        ${bars(4, p => +sets.video.has(p), [null, 'fx-hue-video fx-tone-strong'])}
+        ${label(5, firstOf(p => join(p) > 0), 'link', `${key('link', 'strong')}${count('join.linked')} link the two <span class="fx-strip-and">${key('link', 'mid')}${count('join.matchable')} can be matched</span>`)}
+        ${bars(6, join, [null, 'fx-hue-link fx-tone-mid', 'fx-hue-link fx-tone-strong'])}
+        ${columns}
+        ${brackets}
+      </div>
+      <p class="fx-legend fx-strip-groups">${groups.map(([name, text]) => `<span>${count(name)} ${text}</span>`).join('')}</p>`;
   }
 
+  // The 14 criteria by topic: per criterion one bar of the parliaments with full points, part of the points and none
   function renderCriteria() {
     const value = name => figureOf(name).v;
-    const rows = CRITERIA_ORDER.map(id => ({ id, info: CRITERIA_INFO[id], full: value(`crit.${id}.full`), partial: CRITERIA_INFO[id].max > 1 ? value(`crit.${id}.partial`) : 0, zero: value(`crit.${id}.zero`) }))
-      .sort((a, b) => b.full - a.full || b.partial - a.partial);
-    return `<p class="fx-legend">${CRITERION_GROUPS.map(([hue, label]) => `<span>${key(hue, 'strong')}${key(hue, 'mid')}${label}</span>`).join('')}<span class="fx-legend-note">Dark: full points. Light: part of the points.</span></p>
-      <div class="fx-rows fx-criteria">${rows.map(row => {
-        const hue = CRITERION_HUES[row.info.cat];
-        return `<div class="fx-row" title="${escapeHtml(`Full points: ${row.info.levels[row.info.max]}`)}">
-          <span class="fx-label">${key(hue, 'strong')}${escapeHtml(row.info.name)}</span>
-          ${stack([[row.full, 'full points'], [row.partial, 'part of the points'], [row.zero, 'no points']], hue)}
-          <span class="fx-value">${count(`crit.${row.id}.full`)}${row.partial ? ` <small>+ ${count(`crit.${row.id}.partial`)} partly</small>` : ''}</span>
-        </div>`;
-      }).join('')}
-      </div>`;
+    const legend = `<p class="fx-legend fx-hue-slate"><span>${key('slate', 'strong')}Full points</span><span>${key('slate', 'mid')}Part of the points</span><span>${key('slate', 'none')}No points</span></p>`;
+    return legend + CRITERION_GROUPS.map(([cat, hue, title]) => {
+      const rows = CRITERIA_ORDER.filter(id => CRITERIA_INFO[id].cat === cat)
+        .map(id => ({ id, info: CRITERIA_INFO[id], full: value(`crit.${id}.full`), partial: value(`crit.${id}.partial`), zero: value(`crit.${id}.zero`) }))
+        .sort((a, b) => b.full - a.full || b.partial - a.partial);
+      return `<section class="fx-crit-group">
+        <h3><span class="${TAB_ICONS[cat]} fx-ink-${hue}" aria-hidden="true"></span> ${title}</h3>
+        <div class="fx-rows fx-meters">${rows.map(row => `<div class="fx-row">
+          <p class="fx-label"><b>${escapeHtml(row.info.name)}</b> <span class="fx-points">${row.info.max} ${row.info.max === 1 ? 'point' : 'points'}</span><span class="fx-sub">${escapeHtml(row.info.levels[row.info.max])}</span></p>
+          ${meter([
+            { value: row.full, tone: 'strong', label: 'with full points', short: 'full', name: `crit.${row.id}.full` },
+            { value: row.partial, tone: 'mid', label: 'with part of the points', short: 'part', name: `crit.${row.id}.partial` },
+            { value: row.zero, tone: 'none', label: 'without points', short: 'none', name: `crit.${row.id}.zero` },
+          ], hue)}
+        </div>`).join('')}</div>
+      </section>`;
+    }).join('');
+  }
+
+  // From video that exists to interfaces that are documented: five counts, each a part of the one before it as long as the data says so
+  const STEPS = [
+    ['video.yes', 'Recordings of sittings are online'],
+    ['crit.A3.full', 'A program can list and download the recordings'],
+    ['api.any', 'An official API covers the video or the record'],
+    ['api.video', 'Documented official APIs cover the video and the record'],
+    ['crit.C4.full', 'All data an import needs comes through documented interfaces'],
+  ];
+
+  function renderSteps() {
+    const n = figureOf('n').v;
+    const steps = STEPS.map(([name, label]) => ({ name, label, figure: figureOf(name) }));
+    const nested = steps.every((step, i) => !i || step.figure.list.every(p => steps[i - 1].figure.list.includes(p)));
+    return `<div class="fx-rows fx-meters fx-steps">${steps.map(step => `<div class="fx-row">
+        <p class="fx-label">${escapeHtml(step.label)}</p>
+        ${meter([
+          { value: step.figure.v, tone: 'strong', label: 'national parliaments', name: step.name },
+          { value: n - step.figure.v, fill: 'fx-tone-rest', label: 'others', count: false },
+        ], 'link')}
+      </div>`).join('')}</div>
+      ${nested ? '<p class="fx-note fx-note-below">Each group is a part of the one above it.</p>' : ''}`;
   }
 
   // A mean score as the Report page shows scores: a bar in the colour of its band
   const scoreBar = mean => `<span class="score-bar" role="img" aria-label="${mean.toFixed(1)} of ${MAX_SCORE} points"><span class="score-bar-fill" style="width:${mean / MAX_SCORE * 100}%;background:${scoreColor(mean, MAX_SCORE)}"></span></span>`;
 
+  // Where a parliament's video is hosted, as the fill of its dot
+  const HOSTING = {
+    own: ['fx-tone-strong', 'Video on a platform of its own'],
+    youtube: ['fx-dot-ring', 'Video on YouTube'],
+    none: ['fx-tone-none', 'No current video'],
+  };
+  const hostingOf = p => ({ youtube: 'youtube', stream: 'own', file: 'own' }[REPORT_FILTER_BY_ID.source.of(p)] || 'none');
+
+  // Every national parliament as a dot at its score, a row of stacks for each region. The fill of a dot is the hosting of its video; the line under the stacks carries the colours of the score, which is what it measures
   function renderRegions(data) {
-    return `<p class="fx-legend">
-        <span>${key('video', 'strong')}Video on YouTube</span><span>${key('video', 'mid')}Video on a platform of its own</span><span>${key('video', 'none')}No current video</span>
+    const scores = Array.from({ length: MAX_SCORE + 1 }, (_, score) => score);
+    const place = score => `${(score + 0.5) / scores.length * 100}%`;
+    const rows = data.regions.map(region => {
+      const members = figureOf('n', region).members;
+      const mean = figureOf('score.mean', region).v;
+      const stacks = scores.map(score => `<div class="fx-dot-stack" style="--band:${scoreColor(score, MAX_SCORE)}">${members
+        .filter(p => p.feasibility.total === score)
+        .sort((a, b) => Object.keys(HOSTING).indexOf(hostingOf(a)) - Object.keys(HOSTING).indexOf(hostingOf(b)) || a.shortcode.localeCompare(b.shortcode))
+        .map(p => `<a class="fx-dot ${HOSTING[hostingOf(p)][0]}" ${markAttrs(p, HOSTING[hostingOf(p)][1])}></a>`).join('')}</div>`).join('');
+      return `<div class="fx-dots-row">
+        <div class="fx-dots-label">
+          <h3>${escapeHtml(region)}</h3>
+          <p>${count('n', region)} parliaments</p>
+          <p><b>${mean.toFixed(1)}</b> points on average</p>
+        </div>
+        <div class="fx-dots-plot fx-hue-video" role="group" aria-label="${escapeHtml(`${region}: ${members.length} parliaments by score, ${mean.toFixed(1)} points on average`)}">
+          <div class="fx-dots">${stacks}</div>
+          <span class="fx-dots-mean" style="left:${place(mean)}" title="${escapeHtml(`${region}: ${mean.toFixed(1)} points on average`)}"></span>
+        </div>
+        <p class="fx-dots-counts fx-hue-video">${[['own', 'video.own', 'own platform'], ['youtube', 'video.youtube', 'YouTube'], ['none', 'video.no', 'no video']]
+          .map(([host, name, text]) => `<span><span class="fx-dot ${HOSTING[host][0]}" aria-hidden="true"></span>${count(name, region)} ${text}</span>`).join('')}</p>
+      </div>`;
+    }).join('');
+    const twins = figureOf('twin.n');
+    const twinScore = Math.round(figureOf('twin.score').v);
+    return `<p class="fx-legend fx-hue-video">
+        ${Object.values(HOSTING).map(([fill, text]) => `<span><span class="fx-dot ${fill}" aria-hidden="true"></span>${text}</span>`).join('')}
+        <span><span class="fx-dots-mean fx-dots-mean-key" aria-hidden="true"></span>Average of the region</span>
       </p>
-      <div class="fx-cards">${data.regions.map(region => {
-        const value = name => figureOf(name, region).v;
-        const mean = value('score.mean');
-        return `<div class="fx-card">
-          <h3>${escapeHtml(region)} <span class="fx-count">${count('n', region)}</span></h3>
-          <p class="fx-card-score">${scoreBar(mean)}<span><b>${mean.toFixed(1)}</b> of ${MAX_SCORE} points on average</span></p>
-          ${squares([[value('video.youtube'), 'strong', 'video on YouTube'], [value('video.own'), 'mid', 'video on a platform of its own'], [value('video.no'), 'none', 'no current video']], 'video')}
-          <ul class="fx-card-list">${[
-            ['video.youtube', 'with video on YouTube'],
-            ['video.own', 'with video on their own platform'],
-            ['video.no', 'without current video'],
-            ['speech.addressable', 'where single speeches can be addressed'],
-          ].map(([name, text]) => `<li>${count(name, region)} ${text}</li>`).join('')}</ul>
-        </div>`;
-      }).join('')}</div>`;
+      <div class="fx-dots-chart">
+        ${rows}
+        <div class="fx-dots-row fx-dots-axis-row">
+          <div class="fx-dots-label"><p>Points of 23</p></div>
+          <div class="fx-dots-plot">
+            <div class="fx-dots fx-dots-axis">${scores.map(score => `<span${score % 5 && score !== MAX_SCORE ? ' class="fx-dots-minor"' : ''}>${score}</span>`).join('')}</div>
+            ${twins.v ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} of the parliaments with ${twinScore} points reach them in the same way: a channel on YouTube or a stream, and nothing per speech</p>` : ''}
+          </div>
+        </div>
+      </div>`;
   }
 
   // What each corpus is, in a few words. A corpus that is not listed here still shows, without a note
@@ -520,19 +849,181 @@
         if (corpus.alignment !== 'text') family.aligned = true;
       }
     }
+    // The part of the world a corpus's map shows: the regions its parliaments lie in. A region with only a few of them (fewer than three and less than a fifth) is not shown whole: only those parliaments have to be on the map. A very large country that is not in the corpus does not widen the map either (Russia, which this report counts in Europe, reaches to the Pacific)
+    const LARGE = 6;
+    const frameOf = family => {
+      const members = [...family.codes].map(code => parliamentsByCode[code]);
+      const sizes = {};
+      for (const p of members) sizes[p.region] = (sizes[p.region] || 0) + 1;
+      const largest = Math.max(...Object.values(sizes));
+      const whole = Object.keys(sizes).filter(region => sizes[region] === largest || sizes[region] >= 3 || sizes[region] / members.length >= 0.2);
+      // All regions, or all but one: the world, as the other maps show it
+      if (whole.length >= data.regions.length - 1) return null;
+      return [...new Set([...whole.flatMap(region => figureOf('n', region).members).filter(p => (p.hexes || []).length <= LARGE), ...members])];
+    };
+    const list = family => `<div class="fx-chips">${chips(family.codes)}</div>`;
     const group = (title, aligned, hue) => {
       const members = Object.values(families).filter(family => family.aligned === aligned).sort((a, b) => b.codes.size - a.codes.size || a.name.localeCompare(b.name));
       if (!members.length) return '';
       return `<section class="fx-corpus-group">
         <h3>${key(hue, 'strong')}${title}</h3>
-        ${members.map(family => `<div class="fx-corpus">
+        <div class="fx-corpus-maps">${members.map(family => `<div class="fx-corpus">
             <h4>${escapeHtml(family.name)} <span class="fx-count">${number(family.codes.size)}</span></h4>
             ${CORPUS_NOTES[family.name] ? `<p class="fx-note">${escapeHtml(CORPUS_NOTES[family.name])}</p>` : ''}
-            <div class="fx-chips">${chips(family.codes)}</div>
-          </div>`).join('')}
+            ${hexMap(p => (family.codes.has(p.shortcode) ? { fill: 'fx-tone-strong', tip: `In ${family.name}` } : { fill: 'fx-tone-none', tip: `Not in ${family.name}` }), { label: `The national parliaments in ${family.name}`, hue, frame: frameOf(family), tab: p => family.codes.has(p.shortcode), zoom: `corpus ${family.name}` })}
+            <details class="fx-list fx-list-small"><summary>${number(family.codes.size)} ${family.codes.size === 1 ? 'parliament' : 'parliaments'} as a list <span class="icon-down-open" aria-hidden="true"></span></summary>${list(family)}</details>
+          </div>`).join('')}</div>
       </section>`;
     };
     return group('Aligned with audio', true, 'link') + group('Text only', false, 'record');
+  }
+
+  // ----- The tooltip -----
+  // One tooltip for every mark of a parliament: its name, country and score, and what the chart says about it. For a mouse and for the keyboard; on a touch screen a tap opens the profile
+  function initTip() {
+    const tip = document.createElement('div');
+    tip.className = 'map-tooltip fx-tip';
+    tip.setAttribute('aria-hidden', 'true');
+    document.body.append(tip);
+    let shown = null;
+    // The outline of the country the tooltip belongs to
+    let line = null;
+    const hide = () => {
+      line?.remove();
+      line = null;
+      shown = null;
+      tip.classList.remove('visible');
+    };
+    // The tooltip stands above its mark; on the shape of a country, which can be large, above the pointer
+    const place = (mark, event) => {
+      const box = event && mark.closest('svg') ? { left: event.clientX, top: event.clientY - 6, bottom: event.clientY + 14, width: 0 } : mark.getBoundingClientRect();
+      const left = Math.min(Math.max(box.left + box.width / 2 - tip.offsetWidth / 2, 8), document.documentElement.clientWidth - tip.offsetWidth - 8);
+      const above = box.top - tip.offsetHeight - 8;
+      tip.style.left = `${left}px`;
+      tip.style.top = `${above > 8 ? above : box.bottom + 8}px`;
+    };
+    const show = (mark, event) => {
+      const p = parliamentsByCode[mark.dataset.p];
+      if (!p) return;
+      if (mark === shown) return place(mark, event);
+      line?.remove();
+      line = outlineCountry(mark, 'over');
+      shown = mark;
+      tip.innerHTML = `<div class="tt-name">${escapeHtml(p.parliament)}</div>
+        <div class="tt-meta">${escapeHtml(p.shortcode)} &middot; ${escapeHtml(p.country)}</div>
+        ${mark.dataset.tip ? `<div class="tt-value">${escapeHtml(mark.dataset.tip)}</div>` : ''}
+        <div class="tt-score">${scoreBar(p.feasibility.total)}<span>${p.feasibility.total}/${MAX_SCORE}</span></div>`;
+      place(mark, event);
+      tip.classList.add('visible');
+    };
+    const body = el('findingsBody');
+    body.addEventListener('pointerover', event => {
+      if (event.pointerType !== 'mouse') return;
+      const mark = event.target.closest('[data-p]');
+      if (mark) show(mark, event);
+      else hide();
+    });
+    body.addEventListener('pointermove', event => {
+      if (shown && event.pointerType === 'mouse' && shown.closest('svg')) place(shown, event);
+    });
+    body.addEventListener('pointerleave', hide);
+    body.addEventListener('focusin', event => {
+      const mark = event.target.closest('[data-p]');
+      if (mark?.matches(':focus-visible')) show(mark);
+      else hide();
+    });
+    body.addEventListener('focusout', hide);
+    // Scrolling leaves a mark that the pointer was on; a mark that has the keyboard focus keeps its tooltip, which moves with it
+    window.addEventListener('scroll', () => {
+      if (shown && shown === document.activeElement) place(shown);
+      else hide();
+    }, { passive: true });
+  }
+
+  // ----- The marked parliament -----
+  // The reader can pick one parliament and follow it through the page: its country, dot and code carry a blinking ring in the signal colour in every chart (--fx-mark in style.css: a bright yellow with a dark edge, which shows on every fill in both colour modes), and a pointer in that colour stands under the part of a bar that counts it. The choice is kept in the address (?mark=DE)
+  let pageData = null;
+
+  function applyMark() {
+    document.querySelectorAll('.fx-marked').forEach(node => node.classList.remove('fx-marked'));
+    document.querySelectorAll('.fx-geo-outline-mark').forEach(node => node.remove());
+    if (marked) {
+      document.querySelectorAll(`[data-p="${CSS.escape(marked)}"]`).forEach(node => {
+        node.classList.add('fx-marked');
+        outlineCountry(node, 'mark');
+      });
+    }
+    const p = parliamentsByCode[marked];
+    el('markInput').value = p ? markName(p) : '';
+    el('markClear').hidden = !p;
+    el('markNote').hidden = !p;
+  }
+
+  // The text of a parliament in the field and the list, as on the Updates page
+  const markName = p => `${p.country} \u00b7 ${p.parliament} (${p.shortcode})`;
+
+  function setMark(code) {
+    marked = parliamentsByCode[code] && isNational(parliamentsByCode[code]) ? code : '';
+    const url = new URL(location.href);
+    if (marked) url.searchParams.set('mark', marked);
+    else url.searchParams.delete('mark');
+    history.replaceState(history.state, '', url);
+    redraw();
+  }
+
+  // Draw every chart again, with what is marked and zoomed
+  function redraw() {
+    renderCharts(pageData);
+    fillCodes();
+    applyMark();
+    fitCounts();
+    fitMaps();
+  }
+
+  // The field is the searchable list of parliaments of the Updates page (OPTV.parliamentPicker), with the national parliaments as its options
+  function initMark() {
+    const national = parliaments.filter(isNational).sort((a, b) => a.country.localeCompare(b.country) || a.shortcode.localeCompare(b.shortcode));
+    const picker = parliamentPicker({
+      input: el('markInput'),
+      list: el('markList'),
+      clear: el('markClear'),
+      value: () => marked,
+      label: code => (parliamentsByCode[code] ? markName(parliamentsByCode[code]) : ''),
+      choose: setMark,
+      placeholder: 'No parliament',
+    });
+    picker.options([
+      { value: '', label: 'No parliament', search: '' },
+      ...national.map(p => ({ value: p.shortcode, label: markName(p), search: fold(`${p.country} ${p.parliament} ${p.native_name || ''} ${p.shortcode}`) })),
+    ]);
+    el('findingsMark').hidden = false;
+    marked = new URLSearchParams(location.search).get('mark')?.toUpperCase() || '';
+    if (!parliamentsByCode[marked] || !isNational(parliamentsByCode[marked])) marked = '';
+  }
+
+  // ----- Coming back to the page -----
+  // A visitor who follows a link from here (a country to its profile, a count to the Report) and comes back finds the page as it was: the place in the text and the world regions the maps were zoomed to. Both are kept in the entry of the browser's history, since the charts are drawn only after the data has loaded and the browser cannot restore the place by itself
+  function keepState() {
+    history.replaceState({ ...history.state, findings: { y: Math.round(window.scrollY), zoomed: { ...zoomed, ...zoomTarget } } }, '');
+  }
+
+  function initState() {
+    let timer = 0;
+    window.addEventListener('scroll', () => {
+      clearTimeout(timer);
+      timer = setTimeout(keepState, 200);
+    }, { passive: true });
+    window.addEventListener('pagehide', keepState);
+    // Following a link: keep the state at once, before the page is left
+    el('findingsBody').addEventListener('click', event => {
+      if (event.target.closest('a[href]')) keepState();
+    }, true);
+  }
+
+  // What the entry of the history kept, when the visitor came back to it or reloaded the page; nothing on a first visit
+  function keptState() {
+    const how = performance.getEntriesByType('navigation')[0]?.type;
+    return (how === 'back_forward' || how === 'reload') && history.state?.findings ? history.state.findings : null;
   }
 
   // ----- Filling the page -----
@@ -593,11 +1084,13 @@
   function renderCharts(data) {
     const charts = {
       composition: () => renderComposition(data),
+      reach: () => renderReach(),
       ladder: () => renderLadder(),
       formats: () => renderFormats(),
       patterns: () => renderPatterns(data),
       silos: () => renderSilos(),
       criteria: () => renderCriteria(),
+      steps: () => renderSteps(),
       regions: () => renderRegions(data),
       corpora: () => renderCorpora(data),
     };
@@ -609,26 +1102,47 @@
 
   async function init() {
     initNavigation();
+    const kept = keptState();
+    if (kept) Object.assign(zoomed, kept.zoomed);
     try {
       const data = await loadJSON('parliaments.json');
+      hexmap = data.hexmap || null;
+      addStripes();
       setReportRegions(data.regions);
       parliaments = data.parliaments;
       figureCache = {};
       parliamentsByCode = Object.fromEntries(data.parliaments.map(p => [p.shortcode, p]));
+      pageData = data;
+      initMark();
       fillFigures();
       fillStats();
       fillCodes();
       fillDate(data.updated);
       renderCharts(data);
+      applyMark();
+      initTip();
+      initZoom();
+      initRegionHover();
+      fitCounts();
+      fitMaps();
+      new ResizeObserver(() => {
+        fitCounts();
+        fitMaps();
+      }).observe(el('findingsBody'));
+      document.fonts?.ready.then(fitCounts);
     } catch (error) {
       console.error('Failed to load the data:', error);
       el('findingsDate').hidden = true;
       el('findingsError').hidden = false;
     }
-    // The charts change the height of the page: go to the linked place again and find the current section
-    showHashTarget();
+    // The charts change the height of the page: go to the place the visitor left, or to the linked place, and find the current section
+    if (kept) window.scrollTo(0, kept.y);
+    else showHashTarget();
     track();
+    initState();
   }
 
+  // The place in the page is restored here, once the charts are drawn
+  history.scrollRestoration = 'manual';
   document.addEventListener('DOMContentLoaded', init);
 })();

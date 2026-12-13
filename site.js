@@ -3,7 +3,7 @@
    Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
    ================================================================ */
 
-// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page.
+// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page.
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
   const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -34,10 +34,103 @@ window.OPTV = (() => {
       + `<span class="update-codes-rest" hidden>${rest.map(chip).join('')}</span>`;
   }
 
+  // Text without accents and capitals, for a search that does not depend on them
+  const fold = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+
+  // A text field that filters a list of parliaments as you type (the combobox pattern of WAI-ARIA): the arrow keys move through the list, Enter chooses, Escape closes it and gives back the chosen parliament. input, list and clear are the elements of the control (.combo in style.css); value() is the chosen value, label(value) its text in the field, choose(value) takes a new choice; placeholder stands in the empty field while it is closed. The options are { value, label, search }, set with options(list): search is the folded text the typed words are looked for in, and an option without a value (the choice of none) shows only while nothing is typed. The page sets the text of the field and shows or hides the clear button whenever its value changes
+  function parliamentPicker({ input, list, clear, value, label, choose, placeholder }) {
+    const picker = { options: [], shown: [], active: -1 };
+    const isOpen = () => !list.hidden;
+
+    function render() {
+      list.innerHTML = picker.shown.length
+        ? picker.shown.map((o, i) => `<li class="combo-option${i === picker.active ? ' active' : ''}" id="${list.id}Option${i}" role="option" data-index="${i}" aria-selected="${o.value === value()}">${escapeHtml(o.label)}</li>`).join('')
+        : '<li class="combo-empty" role="presentation">No parliament matches</li>';
+      if (picker.active >= 0) {
+        input.setAttribute('aria-activedescendant', `${list.id}Option${picker.active}`);
+        list.children[picker.active].scrollIntoView({ block: 'nearest' });
+      } else {
+        input.removeAttribute('aria-activedescendant');
+      }
+    }
+
+    // Show the options that contain every word typed; with nothing typed, all of them with the chosen one marked
+    function open(text = '') {
+      const terms = fold(text).split(/\s+/).filter(Boolean);
+      picker.shown = terms.length ? picker.options.filter(o => o.value && terms.every(term => o.search.includes(term))) : picker.options;
+      picker.active = terms.length ? (picker.shown.length ? 0 : -1) : Math.max(0, picker.shown.findIndex(o => o.value === value()));
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      render();
+    }
+
+    function close() {
+      list.hidden = true;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+      picker.active = -1;
+      input.value = label(value());
+    }
+
+    function pick(chosen) {
+      choose(chosen);
+      close();
+    }
+
+    // Opening the list empties the field for a new search; the list marks the chosen parliament, and leaving the field or Escape gives its name back
+    const reopen = () => {
+      input.value = '';
+      open();
+    };
+    input.addEventListener('focus', () => {
+      input.placeholder = 'Search parliaments';
+      reopen();
+    });
+    input.addEventListener('mousedown', () => {
+      if (document.activeElement === input && !isOpen()) reopen();
+    });
+    input.addEventListener('blur', () => {
+      input.placeholder = placeholder;
+      close();
+    });
+    input.addEventListener('input', () => open(input.value));
+    input.addEventListener('keydown', e => {
+      const last = picker.shown.length - 1;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+        e.preventDefault();
+        if (!isOpen()) return reopen();
+        if (last < 0) return;
+        picker.active = e.key === 'ArrowDown' ? Math.min(picker.active + 1, last) : Math.max(picker.active - 1, 0);
+        render();
+      } else if (e.key === 'Enter' && isOpen()) {
+        e.preventDefault();
+        if (picker.active >= 0) pick(picker.shown[picker.active].value);
+      } else if (e.key === 'Escape' && isOpen()) {
+        e.preventDefault();
+        close();
+      } else if (!isOpen() && e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        // Typing into the closed field starts a new search, not one that ends in the chosen name
+        input.value = '';
+      }
+    });
+    // A press on the list keeps the focus in the field, so the field does not close the list before the choice
+    list.addEventListener('mousedown', e => e.preventDefault());
+    list.addEventListener('click', e => {
+      const option = e.target.closest('.combo-option');
+      if (option) pick(picker.shown[Number(option.dataset.index)].value);
+    });
+    clear.addEventListener('mousedown', e => e.preventDefault());
+    clear.addEventListener('click', () => pick(''));
+
+    return { options(options) { picker.options = options; } };
+  }
+
   return {
     root,
     GLOBAL,
     escapeHtml,
+    fold,
+    parliamentPicker,
     async loadJSON(name) {
       const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
       if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);

@@ -24,26 +24,28 @@
   --map-land-highlight: #535263;
   --map-water: var(--secondary-bg-color);
 
-  /* Findings page: violet for video, magenta for the written record, petrol for what joins the two. Each has a lighter step, a track and a tint. Chosen away from the score colours and checked for colour-blind readers; -1 to -4 are the ordered steps of the violet */
-  --fx-video: #681eb2;
-  --fx-video-mid: #b093e5;
-  --fx-video-track: #e3daf7;
-  --fx-video-tint: #f2edff;
-  --fx-video-1: #681eb2;
-  --fx-video-2: #824aca;
-  --fx-video-3: #9e77dc;
-  --fx-video-4: #b99ee9;
-  --fx-record: #c547cb;
-  --fx-record-mid: #d58dd7;
-  --fx-record-track: #f2d5f2;
-  --fx-record-tint: #fbeafb;
-  --fx-link: #136b94;
-  --fx-link-mid: #79b4d2;
-  --fx-link-track: #cde4f0;
-  --fx-link-tint: #e4f3fc;
+  /* Findings page: violet for video, magenta for the written record, petrol for what joins the two. Each has a track and a tint, violet and petrol also a lighter step. Chosen away from the score colours and checked for colour-blind readers */
+  --fx-video: #6628ab;
+  --fx-video-mid: #af95e0;
+  --fx-video-track: #e1ddeb;
+  --fx-video-tint: #f1eff8;
+  --fx-video-pale: #dcd2f1; /* the faintest violet fill of a map: between the lighter step and the tint */
+  --fx-record: #c14fc6;
+  --fx-record-track: #e9dae9;
+  --fx-record-tint: #f6edf6;
+  --fx-link: #216b90;
+  --fx-link-mid: #7eb3cf;
+  --fx-link-track: #d6e2e8;
+  --fx-link-tint: #eaf2f6;
+  /* Text on a solid fill and on its lighter step */
+  --fx-on-strong: #fff;
+  --fx-on-mid: #26243a;
+  /* The marked parliament: a bright yellow with a dark edge, the same in both colour modes. On every fill of the graphics at least one of the two has a contrast of 3.6:1 or more. The yellow is brighter than the score's, which it must not be taken for */
+  --fx-mark: #ffd21f;
+  --fx-mark-edge: #1b1a26;
 
   --radius: 4px;
-  --header-height: 50px;
+  --header-height: 50px; /* the fixed header */
   --profile-bar-height: 57px; /* sticky Back/close bar of the profile */
   --findings-bar-height: 44px; /* sticky contents bar of the Findings page on narrow screens */
   --sidebar-width: 600px;
@@ -64,22 +66,20 @@ body.darkmode {
   --map-land-highlight: #C3C2D3;
   --map-water: var(--secondary-bg-color);
 
-  --fx-video: #ba7afb;
-  --fx-video-mid: #8961b4;
-  --fx-video-track: #645775;
-  --fx-video-tint: #554a64;
-  --fx-video-1: #cdaef2;
-  --fx-video-2: #b98cea;
-  --fx-video-3: #a272d4;
-  --fx-video-4: #865eb1;
-  --fx-record: #f43d99;
-  --fx-record-mid: #b84b7c;
-  --fx-record-track: #794f5f;
-  --fx-record-tint: #664451;
-  --fx-link: #09b2c7;
-  --fx-link-mid: #278290;
-  --fx-link-track: #42646a;
-  --fx-link-tint: #39555a;
+  --fx-video: #b87ef4;
+  --fx-video-mid: #8863af;
+  --fx-video-track: #615b6a;
+  --fx-video-tint: #524d5a;
+  --fx-video-pale: #62557a;
+  --fx-record: #ed4998;
+  --fx-record-track: #6c575e;
+  --fx-record-tint: #5b4a50;
+  --fx-link: #2fb1c4;
+  --fx-link-mid: #32818e;
+  --fx-link-track: #516164;
+  --fx-link-tint: #455255;
+  --fx-on-strong: #26243a;
+  --fx-on-mid: #fff;
 
   --score-low: #e8756e;
   --score-verylow: #c75050;
@@ -101,6 +101,13 @@ html, body {
 body {
   /* The track of a bar: a light tint of the text colour */
   --bar-track: color-mix(in srgb, var(--primary-fg-color) 18%, var(--primary-bg-color));
+  /* The score's five sections from left to right, as in the score slider: verylow 0–4, low 5–8, medium 9–13, good 14–19, high 20–23 */
+  --score-sections: linear-gradient(to right,
+    var(--score-verylow) 0%,    var(--score-verylow) 21.7%,
+    var(--score-low)     21.7%, var(--score-low)     39.1%,
+    var(--score-medium)  39.1%, var(--score-medium)  60.9%,
+    var(--score-good)    60.9%, var(--score-good)    87.0%,
+    var(--score-high)    87.0%, var(--score-high)    100%);
   color: var(--primary-fg-color);
   background: var(--secondary-bg-color);
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
@@ -215,7 +222,8 @@ body.darkmode .brand-logo {
 }
 
 .brand-sep {
-  color: var(--border-color);
+  opacity: 0.6;
+  pointer-events: none;
 }
 
 .brand-subtitle {
@@ -225,16 +233,6 @@ body.darkmode .brand-logo {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-}
-
-/* The report's name in the header and the Intro heading: letters run through the score palette, from red to green */
-.brand-subtitle,
-.intro-report-name {
-  background: linear-gradient(to right,
-    var(--score-verylow), var(--score-low), var(--score-medium), var(--score-good), var(--score-high));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
 }
 
 /* Main menu */
@@ -261,22 +259,43 @@ body.darkmode .brand-logo {
   flex-shrink: 0;
 }
 
+/* The active item and the one under the pointer get a rounded background in the secondary background colour, as in the contents list of the Findings page, as high as the buttons, with the same gap above it as below it to the header line. Behind the text (z-index -1, within the header's stacking context) */
 .nav-link::after {
   content: '';
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 2px;
+  top: 8px;
+  bottom: 8px;
+  left: 2px;
+  right: 2px;
+  border-radius: var(--radius);
   background: transparent;
+  z-index: -1;
 }
 
-.nav-link:hover::after {
-  background: var(--border-color);
-}
-
+.nav-link:hover::after,
 .nav-link.active::after {
-  background: var(--primary-fg-color);
+  background: var(--secondary-bg-color);
+}
+
+.nav-link.active {
+  font-weight: 400;
+}
+
+/* The label reserves the width of its bold form, so the items do not shift when the active one turns bold */
+.nav-label::after {
+  content: attr(data-label);
+  display: block;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-weight: 400;
+}
+
+/* The active item looks pressed: a faint outline, lighter than the buttons' border, and a faint inset shadow */
+.nav-link.active::after {
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--border-color) 70%, transparent),
+    inset 0 1px 2px color-mix(in srgb, var(--shadow-color) 60%, transparent);
 }
 
 .header-actions {
@@ -740,14 +759,7 @@ select:focus {
   width: 100%;
   height: 6px;
   border-radius: 3px;
-  /* color-coded: verylow 0–4, low 5–8, medium 9–13, good 14–19, high 20–23 */
-  background: linear-gradient(to right,
-    var(--score-verylow) 0%,        var(--score-verylow) 21.7%,
-    var(--score-low)     21.7%,     var(--score-low)     39.1%,
-    var(--score-medium)  39.1%,     var(--score-medium)  60.9%,
-    var(--score-good)    60.9%,     var(--score-good)    87.0%,
-    var(--score-high)    87.0%,     var(--score-high)    100%
-  );
+  background: var(--score-sections);
   outline: none;
   margin-top: 6px;
   cursor: pointer;
@@ -979,16 +991,49 @@ select:focus {
 }
 
 /* ===== Map ===== */
+/* The Report's map is a hexagon map (app.js, hexmap.js; the fx- classes of the Findings page draw it): the countries in the colour of their score, the regional parliaments as dots */
 .map-container {
   position: relative;
-  background: var(--map-water);
+  padding: 14px 16px 18px;
   overflow: hidden;
 }
 
-#mapSvg {
-  width: 100%;
-  height: 560px;
-  display: block;
+/* A country or a dot that can be chosen */
+.hex-report [data-p] {
+  cursor: pointer;
+}
+
+.hex-report [data-p]:focus {
+  outline: none;
+}
+
+/* A country whose parliament the filters leave out: a neutral fill, and its code in the colour of the text */
+.hex-report .hex-off .fx-geo-shape {
+  fill: var(--bar-track);
+}
+
+/* A dot: a regional parliament, or the European Parliament as a diamond, with a rim in the colour of the page. app.js gives it its size */
+.hex-report .hex-pin circle,
+.hex-report .hex-pin rect {
+  stroke: var(--primary-bg-color);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+/* The outline of the selected parliament stays; it is a little stronger than the one under the pointer */
+.hex-report .hex-selected .fx-line-casing {
+  stroke-width: 6;
+}
+
+.hex-report .hex-selected .fx-line-core {
+  stroke-width: 3;
+}
+
+.hex-report .fx-geo-outline circle,
+.hex-report .fx-geo-outline rect {
+  fill: none;
+  pointer-events: none;
+  vector-effect: non-scaling-stroke;
 }
 
 .map-tooltip {
@@ -1024,57 +1069,6 @@ select:focus {
   display: flex;
   align-items: center;
   gap: 6px;
-}
-
-/* Map zoom and reset buttons */
-.map-controls {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 5;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.map-btn-group {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius);
-  overflow: hidden;
-}
-
-.map-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px;
-  height: 30px;
-  padding: 0;
-  border: none;
-  background: var(--primary-bg-color);
-  color: var(--primary-fg-color);
-  cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
-}
-
-.map-btn [class^="icon-"] {
-  font-size: 14px;
-}
-
-.map-btn + .map-btn {
-  border-top: 1px solid var(--border-color);
-}
-
-.map-btn:hover:not(:disabled) {
-  background: var(--active-bg-color);
-  color: #fff;
-}
-
-.map-btn:disabled {
-  color: var(--border-color);
-  cursor: default;
 }
 
 /* ===== Sidebar ===== */
@@ -1853,6 +1847,7 @@ select:focus {
 
   .nav-link.active {
     border-left-color: var(--primary-fg-color);
+    background: var(--secondary-bg-color);
   }
 
   .header-actions {
@@ -1992,12 +1987,6 @@ select:focus {
 
   .view-btn span:not(svg) {
     /* hide label text on mobile, keep icon */
-  }
-
-  /* The map as high as the world needs at this width (app.js scales it to the width), and no room kept below it */
-  #mapSvg {
-    height: auto;
-    aspect-ratio: 8 / 5;
   }
 
   .main-content {
@@ -2223,25 +2212,56 @@ button.chip-remove {
   margin: 0 0 8px;
 }
 
-/* Cards in as many columns as fit; a month's heading runs across all of them */
+/* Cards in as many columns as fit */
 .updates-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
   gap: 12px;
 }
 
+/* Updates page: the cards run on through the grid without a break between months. Each card stands in a cell of two rows of the list's grid, one for a month's heading and one for the card, so the cards of a row share their top edge and height, and a row in which no month starts has a heading row of no height. The space between rows comes from margins for that reason. The list cuts off the headings' rules at its right edge */
+.updates-months {
+  row-gap: 0;
+  overflow-x: clip;
+}
+
+.updates-cell {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  min-width: 0;
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.updates-cell > .update {
+  grid-row: 2;
+  margin-top: 12px;
+}
+
+/* A month's heading stands above its first card; its rule runs on to the right end of the row */
 .updates-group {
-  grid-column: 1 / -1;
-  margin: 16px 0 0;
+  grid-row: 1;
+  align-self: end;
+  position: relative;
+  margin: 28px 0 0;
   padding-bottom: 6px;
-  border-bottom: 1px solid var(--border-color);
   font-size: 15px;
   font-weight: 500;
   line-height: 1.3;
 }
 
-.updates-list > .updates-group:first-child {
-  margin-top: 4px;
+.updates-group::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100vw;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* The first row needs less space above its headings than the rows below: the list moves up by the difference */
+.updates-months:not(:empty) {
+  margin-top: -24px;
 }
 
 /* A card. An entry linked by its #ID stops below the fixed header */
@@ -2889,31 +2909,27 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   border: 0;
 }
 
-/* Colours of the graphics (fx-). An element names its colour (fx-hue-*), and its parts take the full tone for what is there, the lighter step for what is there in part, and the track for what is missing. The score colours appear only where a score is shown */
+/* Colours of the graphics (fx-). An element names its colour (fx-hue-*), and its parts are solid in that colour for what is there, striped in it for what is there in part or with extra work, and a neutral track without any colour for what is missing. The score colours appear only where a score is shown */
 .fx-hue-video {
   --hue: var(--fx-video);
-  --hue-mid: var(--fx-video-mid);
   --hue-track: var(--fx-video-track);
   --hue-tint: var(--fx-video-tint);
 }
 
 .fx-hue-record {
   --hue: var(--fx-record);
-  --hue-mid: var(--fx-record-mid);
   --hue-track: var(--fx-record-track);
   --hue-tint: var(--fx-record-tint);
 }
 
 .fx-hue-link {
   --hue: var(--fx-link);
-  --hue-mid: var(--fx-link-mid);
   --hue-track: var(--fx-link-track);
   --hue-tint: var(--fx-link-tint);
 }
 
 .fx-hue-slate {
   --hue: var(--primary-fg-color);
-  --hue-mid: color-mix(in srgb, var(--primary-fg-color) 50%, var(--primary-bg-color));
   --hue-track: var(--bar-track);
   --hue-tint: var(--secondary-bg-color);
 }
@@ -2921,7 +2937,6 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
 /* A share of the parliaments with a high score: the colour of that score */
 .fx-hue-score {
   --hue: var(--score-high);
-  --hue-mid: color-mix(in srgb, var(--score-high) 50%, var(--primary-bg-color));
   --hue-track: var(--bar-track);
   --hue-tint: var(--secondary-bg-color);
 }
@@ -2931,56 +2946,190 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
 }
 
 .fx-tone-mid {
-  background: var(--hue-mid);
+  background: repeating-linear-gradient(135deg, var(--hue) 0 2px, var(--hue-tint) 2px 5px);
 }
 
 .fx-tone-none {
+  background: var(--bar-track);
+}
+
+/* What a bar of one count leaves of the whole: fainter than the track, which stands for a count of its own */
+.fx-tone-rest {
+  background: color-mix(in srgb, var(--bar-track) 45%, var(--primary-bg-color));
+}
+
+/* In a stat tile, which stands on the tint of its colour, the track keeps that colour */
+.fx-stat .fx-tone-none {
   background: var(--hue-track);
 }
 
-/* The ordered steps of the violet: from a video per speech to recordings without speech times, and the track for no video */
-.fx-step-1 { background: var(--fx-video-1); }
-.fx-step-2 { background: var(--fx-video-2); }
-.fx-step-3 { background: var(--fx-video-3); }
-.fx-step-4 { background: var(--fx-video-4); }
-.fx-step-5 { background: var(--fx-video-track); }
+/* Five ordered steps of the violet: solid for a video per speech, the lighter step for speech times in data, stripes for speech times that have to be scraped, a pale violet for recordings without speech times (video, but nothing per speech), and the neutral track for no video */
+.fx-step-1 { background: var(--fx-video); }
+.fx-step-2 { background: var(--fx-video-mid); }
+.fx-step-3 { background: repeating-linear-gradient(135deg, var(--fx-video) 0 2px, var(--fx-video-tint) 2px 5px); }
+.fx-step-4 { background: var(--fx-video-pale); }
+.fx-step-5 { background: var(--bar-track); }
 
 /* An icon or a drawing in one of the colours */
 .fx-ink-video { color: var(--fx-video); }
 .fx-ink-record { color: var(--fx-record); }
 .fx-ink-link { color: var(--fx-link); }
 
-/* A thin bar in parts, with a gap between them */
-.fx-stack {
-  display: flex;
-  gap: 2px;
-  height: 8px;
-}
-
-.fx-stack-tall {
-  height: 14px;
-  margin-bottom: 10px;
-}
-
+/* A part of a bar: as wide as its count */
 .fx-seg {
   flex-basis: 0;
   min-width: 3px;
   border-radius: 4px;
 }
 
-/* A bar for one count */
-.fx-bar {
-  height: 8px;
-  border-radius: 4px;
-  background: var(--hue-track);
-  overflow: hidden;
+/* A bar in parts with its counts on it (findings.js, meter). A count sits in a small plate in the colour of the page: at the left in a solid part, at the right in the others; one that is wider than its part loses its link icon (fx-n-slim), stands at the start of the next part (fx-n-out) or is left out (fx-n-off), and then the counts show as text below the bar (fx-meter-short) */
+.fx-meter {
+  display: flex;
+  gap: 2px;
+  height: 22px;
 }
 
-.fx-bar > span {
-  display: block;
-  height: 100%;
-  border-radius: 4px;
-  background: var(--hue);
+.fx-meter .fx-seg {
+  position: relative;
+  border-radius: 3px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.fx-n {
+  position: absolute;
+  top: 50%;
+  right: 3px;
+  z-index: 1;
+  height: 16px;
+  padding: 0 6px;
+  border-radius: 8px;
+  background: var(--primary-bg-color);
+  font-size: 12px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 16px;
+  white-space: nowrap;
+  transform: translateY(-50%);
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.fx-n [class^="icon-"] {
+  margin-left: 4px;
+  font-size: 0.8em;
+  opacity: 0.8;
+}
+
+.fx-tone-strong > .fx-n {
+  right: auto;
+  left: 3px;
+}
+
+/* On the neutral track the count needs no plate */
+.fx-tone-none:not(.fx-n-out) > .fx-n {
+  background: none;
+}
+
+/* A bar that shows one count: the counts of a column of such bars stand at their start */
+.fx-meter-one .fx-n {
+  right: auto;
+  left: 3px;
+}
+
+.fx-n-out > .fx-n {
+  right: auto;
+  left: calc(100% + 5px);
+}
+
+.fx-n-off > .fx-n,
+.fx-n-slim > .fx-n [class^="icon-"] {
+  display: none;
+}
+
+/* A part that is a link: its count fills like the other links of the page */
+a.fx-seg:hover > .fx-n,
+a.fx-seg:focus-visible > .fx-n {
+  background: var(--active-bg-color);
+  color: #fff;
+}
+
+/* A bar drawn from right to left (the left half of mirrored bars): the counts change sides with it. Only where the two halves stand side by side */
+@container (min-width: 641px) {
+  .fx-flip > .fx-meter {
+    flex-direction: row-reverse;
+  }
+
+  .fx-flip .fx-n {
+    right: auto;
+    left: 3px;
+  }
+
+  .fx-flip .fx-tone-strong > .fx-n {
+    right: 3px;
+    left: auto;
+  }
+
+  .fx-flip .fx-n-out > .fx-n {
+    right: calc(100% + 5px);
+    left: auto;
+  }
+}
+
+/* The part of a bar that counts the marked parliament: a small pointer under it, in the signal colour on a dark one */
+.fx-holds-mark::before,
+.fx-holds-mark::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.fx-holds-mark::before {
+  width: 20px;
+  height: 12px;
+  margin: 1px 0 0 -10px;
+  background: var(--fx-mark-edge);
+}
+
+.fx-holds-mark::after {
+  width: 13px;
+  height: 7.8px;
+  margin: 4px 0 0 -6.5px;
+  background: var(--fx-mark);
+}
+
+.fx-holds-mark::before,
+.fx-holds-mark::after {
+  animation: fx-mark-blink 1.4s ease-in-out infinite;
+}
+
+/* The blink of the mark of the followed parliament: it fades out and in again, once in a little more than a second. Every mark blinks in the same time */
+@keyframes fx-mark-blink {
+  0%,
+  20% {
+    opacity: 1;
+  }
+
+  60% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.findings-body .fx-meter-cap {
+  display: none;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin: 4px 0 0;
+  font-size: 12px;
+}
+
+.findings-body .fx-meter-short > .fx-meter-cap {
+  display: flex;
 }
 
 .fx-key {
@@ -3007,16 +3156,6 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   width: 10px;
   height: 10px;
   border-radius: 2px;
-}
-
-/* A chart of its own that is made of squares: larger ones */
-.findings-figure-body > .fx-squares {
-  gap: 3px;
-}
-
-.findings-figure-body > .fx-squares > .fx-square {
-  width: 13px;
-  height: 13px;
 }
 
 /* A ring: one share of a large whole, with the share in its middle */
@@ -3104,67 +3243,6 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   line-height: 1.35;
 }
 
-/* The national parliaments by world region: a group of squares for each */
-.fx-groups {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px 22px;
-}
-
-.fx-group .fx-squares {
-  width: 118px;
-}
-
-.findings-body .fx-group p {
-  max-width: 130px;
-  margin: 6px 0 0;
-  font-size: 13px;
-  line-height: 1.35;
-}
-
-/* The world regions as cards: the mean score as the Report page draws scores, and a square for each parliament */
-.fx-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-  gap: 12px;
-}
-
-.fx-card {
-  padding: 14px;
-  border: 1px solid var(--border-color);
-  border-radius: var(--radius);
-}
-
-.findings-body .fx-card-score {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 4px 0 12px;
-  font-size: 13px;
-}
-
-.fx-card-score .score-bar {
-  flex: none;
-}
-
-.fx-card-score .score-bar-fill {
-  display: block;
-}
-
-/* The counts of a region, one per line */
-.findings-body .fx-card-list {
-  margin: 10px 0 0;
-  padding: 0;
-  list-style: none;
-  font-size: 13px;
-  line-height: 1.45;
-}
-
-.findings-body .fx-card-list li {
-  margin: 0;
-  padding: 2px 0;
-}
-
 .findings-body .fx-legend,
 .findings-body .fx-cap {
   display: flex;
@@ -3223,36 +3301,7 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   gap: 4px;
 }
 
-/* Video and written record at three levels of a sitting */
-.fx-ladder {
-  display: grid;
-  grid-template-columns: 110px minmax(0, 1fr) minmax(0, 1fr);
-  gap: 20px 28px;
-  align-items: start;
-}
-
-.fx-ladder-head {
-  font-size: 12px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.3px;
-}
-
-.fx-ladder-head [class^="icon-"] {
-  font-size: 14px;
-}
-
-.fx-ladder-level {
-  font-weight: 500;
-  line-height: 1.2;
-}
-
-.fx-cell-empty .fx-cap {
-  margin-top: 0;
-  opacity: 0.7;
-}
-
-/* Rows of a label, a bar and a count */
+/* Rows of a label and a bar */
 .fx-rows {
   display: grid;
   gap: 10px;
@@ -3260,31 +3309,703 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
 
 .fx-row {
   display: grid;
-  grid-template-columns: minmax(140px, 250px) minmax(0, 1fr) 120px;
-  gap: 4px 14px;
   align-items: center;
 }
 
-.fx-formats .fx-row {
-  grid-template-columns: minmax(140px, 250px) minmax(0, 1fr) 40px;
+/* The hexagon map (findings.js, hexMap): every national parliament a shape of hexagons, a link to its profile, with its country code where the map is drawn large enough (fx-hex-codes). The fills are those of the other graphics */
+.fx-geo {
+  container: fxgeo / inline-size;
+  position: relative;
+  max-width: 1120px;
 }
 
-.fx-label .fx-key {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  vertical-align: 1px;
+.fx-geo > svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
-.fx-value {
+.fx-geo path {
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Land without a national parliament of the report: an outline */
+.fx-geo-land {
+  fill: var(--primary-bg-color);
+  stroke: var(--map-land-stroke);
+}
+
+.fx-geo-shape {
+  fill: var(--bar-track);
+  stroke: var(--primary-bg-color);
+}
+
+.fx-geo-shape.fx-tone-strong,
+.fx-geo-shape.fx-step-1 {
+  fill: var(--hue);
+}
+
+.fx-geo-shape.fx-step-2 {
+  fill: var(--fx-video-mid);
+}
+
+.fx-geo-shape.fx-step-4 {
+  fill: var(--fx-video-pale);
+}
+
+/* The outline of the country that is pointed at or has the focus, and of the marked one. They are lines of their own, drawn above all countries (findings.js, outlineCountry): a line on the country itself would lie under the neighbours that are drawn after it. Each is a wide line under a narrow one in another colour, so that it shows on every fill */
+.fx-geo .fx-geo-outline path {
+  fill: none;
+  pointer-events: none;
+}
+
+.fx-geo .fx-line-casing {
+  stroke: var(--primary-bg-color);
+  stroke-width: 5;
+}
+
+.fx-geo .fx-line-core {
+  stroke: var(--primary-fg-color);
+  stroke-width: 2.2;
+}
+
+.fx-geo .fx-mark-edge {
+  stroke: var(--fx-mark-edge);
+  stroke-width: 6;
+}
+
+.fx-geo .fx-mark-core {
+  stroke: var(--fx-mark);
+  stroke-width: 3;
+}
+
+/* The outline of the marked country blinks */
+.fx-geo .fx-geo-outline-mark {
+  animation: fx-mark-blink 1.4s ease-in-out infinite;
+}
+
+/* The mark of the marked parliament on a dot, a column and a code: rings in the dark edge, the signal colour and the dark edge again (--mark-rings), which blink */
+.fx-dot.fx-marked,
+.fx-strip-col.fx-marked,
+a.findings-chip.fx-marked {
+  z-index: 2;
+  outline: none;
+  box-shadow: var(--mark-rings);
+  animation: fx-mark-rings 1.4s ease-in-out infinite;
+}
+
+.fx-dot.fx-marked {
+  --mark-rings: 0 0 0 1.5px var(--fx-mark-edge), 0 0 0 4.5px var(--fx-mark), 0 0 0 6px var(--fx-mark-edge);
+  --mark-rings-off: 0 0 0 1.5px transparent, 0 0 0 4.5px transparent, 0 0 0 6px transparent;
+  position: relative;
+}
+
+.fx-strip-col.fx-marked {
+  --mark-rings: 0 0 0 1px var(--fx-mark-edge), 0 0 0 3.5px var(--fx-mark), 0 0 0 4.5px var(--fx-mark-edge);
+  --mark-rings-off: 0 0 0 1px transparent, 0 0 0 3.5px transparent, 0 0 0 4.5px transparent;
+  border-radius: 2px;
+}
+
+a.findings-chip.fx-marked {
+  --mark-rings: 0 0 0 1px var(--fx-mark-edge), 0 0 0 3.5px var(--fx-mark), 0 0 0 4.5px var(--fx-mark-edge);
+  --mark-rings-off: 0 0 0 1px transparent, 0 0 0 3.5px transparent, 0 0 0 4.5px transparent;
+  position: relative;
+}
+
+/* The same blink for rings that are shadows: the rings keep their size and fade (--mark-rings-off) */
+@keyframes fx-mark-rings {
+  0%,
+  20% {
+    box-shadow: var(--mark-rings);
+  }
+
+  60% {
+    box-shadow: var(--mark-rings-off);
+  }
+
+  100% {
+    box-shadow: var(--mark-rings);
+  }
+}
+
+/* Readers who asked for less motion get the mark without the blink */
+@media (prefers-reduced-motion: reduce) {
+  .fx-geo .fx-geo-outline-mark,
+  .fx-dot.fx-marked,
+  .fx-strip-col.fx-marked,
+  a.findings-chip.fx-marked,
+  .fx-holds-mark::before,
+  .fx-holds-mark::after {
+    animation: none;
+  }
+}
+
+.fx-geo a:focus-visible {
+  outline: none;
+}
+
+.fx-geo a.fx-dim {
+  opacity: 0.25;
+}
+
+.fx-geo a {
+  transition: opacity 0.15s;
+}
+
+/* The stripes of a striped fill, as a pattern for country shapes (findings.js, addStripes) */
+.fx-defs {
+  position: absolute;
+}
+
+.fx-stripe-ground {
+  fill: var(--hue-tint);
+}
+
+.fx-stripe-line {
+  fill: var(--hue);
+}
+
+/* The hexagon map: between two countries a line in the colour of the page; the country code in the middle of each country */
+.fx-hex path {
+  stroke-width: 1.6;
+}
+
+.fx-hex-code {
+  display: none;
+  fill: var(--primary-fg-color);
+  font-size: var(--hex-code, 7.6px); /* in the units of the drawing; findings.js sets it by the size of the map (fitMaps) */
+  font-weight: 500;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.fx-hex-codes .fx-hex-code {
+  display: inline;
+}
+
+/* On stripes a code has a rim in the colour of the page */
+.fx-hex-code-rim {
+  paint-order: stroke;
+  stroke: var(--primary-bg-color);
+  stroke-width: 0.5em;
+  stroke-linejoin: round;
+}
+
+.fx-hex a.fx-tone-strong > .fx-hex-code,
+.fx-hex a.fx-step-1 > .fx-hex-code {
+  fill: var(--fx-on-strong);
+}
+
+.fx-hex a.fx-step-2 > .fx-hex-code {
+  fill: var(--fx-on-mid);
+}
+
+/* The move between the world and a world region (findings.js, moveMap): a country moves and grows about its own middle; the old drawing lies above the new one while it fades; and the map is cut at its edge while its height changes */
+.fx-hex a {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.fx-hex-ghost {
+  position: absolute;
+  top: 0;
+  pointer-events: none;
+}
+
+/* A map takes the share of the width that findings.js gives it (--fit: a narrow world region is drawn with hexagons of the usual size, not stretched to the full width), in the middle; on a narrow screen every map takes the full width */
+.fx-hex > svg:not(.fx-hex-ghost) {
+  width: var(--fit, 100%);
+  margin: 0 auto;
+}
+
+@container fxgeo (max-width: 600px) {
+  .fx-hex > svg:not(.fx-hex-ghost) {
+    width: 100%;
+  }
+}
+
+/* The fine map of the world: thin lines between its small hexagons, thinner outlines on a country that is pointed at or marked */
+.fx-hex-fine path {
+  stroke-width: 0.7;
+}
+
+.fx-hex-fine .fx-line-casing {
+  stroke-width: 3.6;
+}
+
+.fx-hex-fine .fx-line-core {
+  stroke-width: 1.6;
+}
+
+.fx-hex-fine .fx-mark-edge {
+  stroke-width: 4.6;
+}
+
+.fx-hex-fine .fx-mark-core {
+  stroke-width: 2.2;
+}
+
+.fx-hex-moving {
+  overflow: hidden;
+}
+
+/* The buttons that zoom a map to a world region: a row above the map; the region that is shown is filled */
+.fx-zoom {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.fx-zoom-button {
+  padding: 2px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 1em;
+  background: var(--primary-bg-color);
+  color: inherit;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.fx-zoom-button:hover,
+.fx-zoom-button[aria-pressed="true"] {
+  border-color: var(--active-bg-color);
+  background: var(--active-bg-color);
+  color: #fff;
+}
+
+.fx-zoom-button[aria-pressed="true"] {
+  font-weight: 500;
+}
+
+.fx-reach-map .fx-geo,
+.fx-meter-box + .fx-zoom {
+  margin-top: 0;
+}
+
+.fx-meter-box + .fx-zoom {
+  margin-top: 18px;
+}
+
+/* The corpora side by side, each with the map of its part of the world */
+.fx-corpus-maps {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+  gap: 8px 28px;
+  align-items: start;
+}
+
+.fx-corpus-maps .fx-geo {
+  margin-top: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.fx-list.fx-list-small {
+  margin-top: 6px;
+  border-top: 0;
+}
+
+.fx-list.fx-list-small > summary {
+  justify-content: flex-start;
+  gap: 6px;
+  padding-top: 4px;
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.fx-list.fx-list-small[open] > summary {
+  margin-bottom: 8px;
+}
+
+/* A bar that is the legend of the map below it */
+.fx-meter-box + .fx-geo {
+  margin-top: 18px;
+}
+
+/* Two small maps side by side: where video is published, and where the written record */
+.fx-reach {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.findings-figure .fx-reach-map > h3 {
+  margin-bottom: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-reach-map > h3 [class^="icon-"] {
+  font-size: 14px;
+}
+
+.findings-body .fx-reach-map .fx-cap {
+  margin-top: 10px;
+}
+
+/* A list that stands behind a chart, folded */
+.fx-list {
+  margin-top: 18px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fx-list > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 0;
+  list-style: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-list > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fx-list > summary [class^="icon-"] {
+  transition: transform 0.2s;
+}
+
+.fx-list[open] > summary {
+  margin-bottom: 16px;
+}
+
+.fx-list[open] > summary [class^="icon-"] {
+  transform: rotate(180deg);
+}
+
+/* The tooltip of a parliament's mark (findings.js): the tooltip of the Report's map, placed by the window */
+.fx-tip {
+  position: fixed;
+  z-index: 100;
+}
+
+.fx-tip .tt-value {
+  margin-bottom: 4px;
+  font-size: 13px;
+}
+
+.fx-tip .score-bar {
+  width: 50px;
+}
+
+.fx-tip .score-bar-fill {
+  display: block;
+}
+
+/* Mirrored bars: the levels of a sitting in the middle, video to the left and the written record to the right, on one scale */
+.fx-mirror {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 18px 16px;
+  align-items: start;
+}
+
+.fx-mirror-head {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-mirror-head [class^="icon-"] {
+  font-size: 14px;
+}
+
+.fx-mirror-left {
   text-align: right;
-  font-variant-numeric: tabular-nums;
+}
+
+.fx-mirror-level {
+  min-width: 90px;
+  font-weight: 500;
+  line-height: 22px;
+  text-align: center;
+}
+
+.fx-mirror-left .fx-cap {
+  justify-content: flex-end;
+}
+
+.fx-cell-empty .fx-cap {
+  margin-top: 0;
+  line-height: 22px;
+  opacity: 0.7;
+}
+
+/* Speeches in the text, in the video, and what joins them: three bars on the line of all parliaments. One column of the grid is one parliament */
+.fx-strip {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  grid-template-rows: auto 22px auto 22px auto 22px auto;
+  row-gap: 4px;
+}
+
+/* The name of a bar stands above its start, over the columns, so that its count stays a link */
+.findings-body .fx-strip-label {
+  position: relative;
+  z-index: 3;
+  margin: 8px 0 0;
+  background: var(--primary-bg-color);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.fx-strip-and {
+  margin-left: 12px;
   white-space: nowrap;
 }
 
-.fx-value small {
+.fx-strip-bar {
+  border-radius: 3px;
+}
+
+/* A column is a link to its parliament: it lies over the three bars and shows when it is pointed at or marked */
+.fx-strip-col {
+  z-index: 1;
+}
+
+.fx-strip-col:hover,
+.fx-strip-col:focus-visible {
+  outline: 2px solid var(--primary-fg-color);
+  outline-offset: 1px;
+  border-radius: 2px;
+}
+
+/* The four groups of the line, as brackets under it */
+.findings-body .fx-strip-group {
+  margin: 6px 1px 0;
+  padding-top: 5px;
+  border-top: 2px solid var(--primary-fg-color);
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.fx-strip-group-1 {
+  text-align: center;
+}
+
+.findings-body .fx-strip-groups {
+  display: none;
+  margin: 8px 0 0;
+}
+
+.fx-strip-group-3 {
+  text-align: right;
+}
+
+/* Every parliament as a dot at its score: a row of stacks per region, with the region's name before it and its counts by hosting after it */
+.fx-dots-chart {
+  display: grid;
+  gap: 18px;
+}
+
+.fx-dots-row {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr) 150px;
+  gap: 4px 20px;
+  align-items: end;
+}
+
+.findings-body .fx-dots-label p,
+.findings-body .fx-dots-counts {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.fx-dots-counts > span {
+  display: block;
+  white-space: nowrap;
+}
+
+.fx-dots-plot {
+  position: relative;
+}
+
+.fx-dots {
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  align-items: end;
+}
+
+/* A stack: two dots side by side where the column is wide enough, filled from the bottom; under it the colour of its score */
+.fx-dot-stack {
+  display: flex;
+  flex-flow: row wrap-reverse;
+  justify-content: center;
+  gap: 2px;
+  min-height: 12px;
+  padding: 0 2px 4px;
+  border-bottom: 3px solid var(--band);
+}
+
+.fx-dot {
+  flex: none;
+  display: inline-block;
+  width: 12px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.fx-dot-stack > .fx-dot {
+  width: min(12px, 50% - 1px);
+}
+
+/* A ring that keeps its proportions at any size */
+.fx-dot-ring {
+  background: radial-gradient(circle closest-side, transparent 42%, var(--hue) 46%);
+}
+
+a.fx-dot:hover,
+a.fx-dot:focus-visible {
+  outline: 2px solid var(--primary-fg-color);
+  outline-offset: 2px;
+}
+
+/* A code that is marked: filled, like a code that is pointed at */
+a.findings-chip.fx-marked {
+  border-color: var(--active-bg-color);
+  background: var(--active-bg-color);
+  color: #fff;
+}
+
+.fx-legend .fx-dot,
+.fx-dots-counts .fx-dot {
+  margin-right: 6px;
+  vertical-align: -1px;
+}
+
+/* The average of a region: a small pointer under the line of its row */
+.fx-dots-mean {
+  position: absolute;
+  top: 100%;
+  margin: 1px 0 0 -5px;
+  border: 5px solid transparent;
+  border-top-width: 0;
+  border-bottom: 7px solid var(--primary-fg-color);
+}
+
+.fx-dots-mean-key {
+  position: static;
+  display: inline-block;
+  margin: 0 6px 0 0;
+}
+
+.fx-dots-axis {
   font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.fx-dots-axis-row {
+  align-items: start;
+}
+
+.findings-body .fx-dots-note {
+  margin: 8px 0 0;
+  padding-left: 8px;
+  border-left: 2px solid var(--score-low);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* One parliament to follow through the charts: a field under the lead of the page */
+.findings-mark {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 4px 0 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+  font-size: 14px;
+}
+
+.findings-mark label {
+  font-weight: 500;
+}
+
+.findings-body .findings-mark-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 13px;
+}
+
+/* What the mark looks like, shown with the note: a dot with the rings */
+.fx-mark-sample {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 9px 0 7px;
+  border-radius: 50%;
+  background: var(--bar-track);
+  box-shadow: 0 0 0 1.5px var(--fx-mark-edge), 0 0 0 4.5px var(--fx-mark), 0 0 0 6px var(--fx-mark-edge);
+  vertical-align: 0;
+}
+
+/* Rows of a label and a bar with its counts: the criteria of the score by topic, and the steps to documented interfaces */
+.fx-meters .fx-row {
+  grid-template-columns: minmax(160px, 300px) minmax(0, 1fr);
+  gap: 4px 20px;
+}
+
+.findings-body .fx-meters .fx-label {
+  margin: 0;
+  line-height: 1.35;
+}
+
+.fx-points {
+  margin-left: 4px;
+  font-size: 12px;
+  opacity: 0.7;
+  white-space: nowrap;
+}
+
+.fx-sub {
+  display: block;
+  font-size: 12.5px;
   opacity: 0.8;
+}
+
+.fx-crit-group + .fx-crit-group {
+  margin-top: 22px;
+}
+
+.findings-figure .fx-crit-group > h3 {
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.fx-crit-group > h3 [class^="icon-"] {
+  margin-right: 4px;
+  font-size: 14px;
+}
+
+.findings-body .fx-note-below {
+  margin: 14px 0 0;
 }
 
 /* Every parliament by the way its video can be addressed, in a column per region */
@@ -3571,42 +4292,91 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
     transform: none;
   }
 
-  /* One level after the other, each with its video and its written record */
-  .fx-ladder {
+  /* The label above its bar */
+  .fx-meters .fx-row {
     grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
   }
 
-  .fx-ladder-head {
+  /* One level after the other, each with its video and its written record, both from left to right */
+  .fx-mirror {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .fx-mirror-head {
     display: none;
   }
 
-  .fx-ladder-level:not(:nth-child(4)) {
-    margin-top: 6px;
+  .fx-mirror-level {
+    order: calc(var(--level) * 3);
+    line-height: 1.4;
+    text-align: left;
+  }
+
+  .fx-mirror-level:not(:nth-child(5)) {
+    margin-top: 8px;
     padding-top: 14px;
     border-top: 1px solid var(--border-color);
   }
 
-  .fx-cell::before {
+  .fx-mirror-left {
+    order: calc(var(--level) * 3 + 1);
+  }
+
+  .fx-mirror-right {
+    order: calc(var(--level) * 3 + 2);
+  }
+
+  /* The brackets of the four groups keep their lines; their counts stand in a line of text below */
+  .fx-strip-group > span {
+    display: none;
+  }
+
+  .findings-body .fx-strip-groups {
+    display: flex;
+  }
+
+  .fx-mirror-left,
+  .fx-mirror-left .fx-cap {
+    text-align: left;
+    justify-content: flex-start;
+  }
+
+  .fx-mirror-side::before {
     content: attr(data-side);
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 4px;
     font-size: 12px;
     font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 0.3px;
   }
 
-  /* Label and count on one line, the bar below them */
-  .fx-row,
-  .fx-formats .fx-row {
-    grid-template-columns: minmax(0, 1fr) auto;
+  /* The region above its dots, its counts below them */
+  .fx-dots-row {
+    grid-template-columns: minmax(0, 1fr);
   }
 
-  .fx-row > .fx-stack,
-  .fx-row > .fx-bar {
-    grid-row: 2;
-    grid-column: 1 / -1;
+  .fx-dots-counts > span {
+    display: inline;
+    margin-right: 12px;
+  }
+
+  /* One dot per line of a stack */
+  .fx-dot-stack {
+    padding: 0 1px 3px;
+  }
+
+  .fx-dot-stack > .fx-dot {
+    width: min(9px, 100% - 2px);
+  }
+
+  .fx-dots-minor {
+    visibility: hidden;
+  }
+
+  .fx-reach {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   /* The regions one below the other; a region without a parliament is left out */

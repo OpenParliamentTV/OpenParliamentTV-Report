@@ -24,7 +24,7 @@ A parliament's code is its ISO 3166-1 code (`FI`), or its ISO 3166-2 code for a 
 
 The data and the texts of the report (everything in `db/`, and the texts of the pages) are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). The code of the site (`*.html`, `*.js`, `*.css`) is licensed under the [MIT License](LICENSE-CODE).
 
-Third-party files keep their own licences: d3, topojson-client and the world map of world-atlas in `vendor/` (ISC, see the licence files there; the map is made from Natural Earth data, which is in the public domain) and the Open Sans fonts in `fonts/OpenSans/` (SIL Open Font License 1.1).
+Third-party files keep their own licences: the Open Sans fonts in `fonts/OpenSans/` (SIL Open Font License 1.1). The hexagon maps in the data are drawn from the country shapes of world-atlas (ISC licence), which are made from Natural Earth data, in the public domain.
 
 ## How to cite
 
