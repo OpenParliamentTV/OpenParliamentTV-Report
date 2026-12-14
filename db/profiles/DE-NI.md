@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end second of each agenda item in the stream, from the API. |
 | **Per-Speech Timestamps Available** | Yes | Start and end second of each speech in the stream, from the API. |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | HLS segments without login; MP4 of any time range from the platform's download service. |
 | **Video Download Format** | MP4 | Rendered by the platform for the requested range. |
 | **Machine-Readable Video Access** | Yes | The API gives stream name and speech offsets; the clip URL follows a fixed pattern. |
@@ -97,6 +98,7 @@
 | SpeakGer data set | `https://berd-platform.de/records/g3225-rba63` | Corpus |
 | SpeakGer code | `https://github.com/K-RLange/SpeakGer` | Tool |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| StateParl | `https://stateparl.de` | Corpus |
 | OPTV DE-NI adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/DE-NI` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -105,6 +107,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer (version 2) | WP 8–18 | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
 | GerParCor | 1982-06-22 to 2021-09-15 | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
+| StateParl | All 16 Landtage from 2000; Niedersachsen to 2026-01-29 on the website (GESIS release v3.0.0 to 2025-12), per paragraph | None (text only) | N/A | Free access with registration (GESIS) | `https://stateparl.de` |
 
 ## Integration Assessment
 

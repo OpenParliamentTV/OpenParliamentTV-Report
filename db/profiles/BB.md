@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The minutes give clock times only for the start and suspensions of a sitting. |
 | **Per-Speech Timestamps Available** | Yes | The first cue of each speaker turn in the WebVTT transcript carries the speaker's name; start and end per turn also in the video page's JSON. Against: the times are cue boundaries of an automatic transcript. |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | Files on CloudFront |
 | **Programmatic Video Download** | Yes | MP4 on a CloudFront host by plain HTTP. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Stream URL in the plain HTML of each video page, redirecting to the MP4. |

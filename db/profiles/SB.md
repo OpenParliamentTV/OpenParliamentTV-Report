@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters of their own; the minutes give clock times only at the opening, suspensions, resumptions and adjournment. Against: YouTube's automatic chapters divide a few recordings into topic sections |
 | **Per-Speech Timestamps Available** | No | The automatic chapters do not follow speaker turns |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

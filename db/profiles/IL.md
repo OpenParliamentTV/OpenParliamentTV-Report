@@ -31,7 +31,8 @@
 | **Per-Speech Video** | No | |
 | **Per-Agenda-Item Timestamps Available** | No | The sittings database lists agenda items without positions in the recording; the protocol gives clock times only for the opening, breaks and close |
 | **Per-Speech Timestamps Available** | No | A time index per protocol segment exists only in the Knesset data dumps that ivrit.ai used (see Notes) |
-| **Video Format** | HLS (M3U8) | knesset.tv player, Bynet CDN |
+| **Video Format** | HLS (M3U8) | knesset.tv player |
+| **Video Hosting** | Own | Bynet CDN |
 | **Programmatic Video Download** | Yes | HLS playlists and segments open without restriction |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | knesset.tv listing JSON and the VideoObject `contentUrl` of each recording page |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only. Against: the sittings database code reads a member ID per speaker turn, but its API returned no records (see Proceedings Sources) |
 | **Speaker Wikidata ID** | No | Wikidata P9770 holds the website member ID, which the KNS_MkSiteCode table maps to PersonID |
 | **Text-Video Cross-References** | Partial | The sitting record of the sittings database gives the protocol file and the sitting's recording; no link per speech |
-| **Existing Aligned Corpus** | Yes | ivrit.ai knesset-plenums and VoxKnesset, downloadable after a Hugging Face login (see Existing Corpora) |
+| **Existing Aligned Corpus** | Yes | ivrit.ai knesset-plenums, downloadable after a Hugging Face login (see Existing Corpora) |
 
 ## Video Sources
 
@@ -133,7 +134,7 @@
 | Knesset Corpus | Plenary and committee protocols 1992 to 2024-04, about 35 million sentences | None (text only) | N/A | CC BY-SA 4.0 | https://huggingface.co/datasets/HaifaCLGroup/KnessetCorpus |
 | ParlaMint-IL 1.0 | Plenary and committee protocols 1994 to 2024, ParlaMint TEI | None (text only) | N/A | CC BY-SA 4.0 | http://hdl.handle.net/11356/2032 |
 | ivrit.ai knesset-plenums | About 1,550 plenary sittings, 2009-03 to 2025-02, about 8,825 hours | Word | Whisper with stable-ts | ivrit.ai License | https://huggingface.co/datasets/ivrit-ai/knesset-plenums |
-| VoxKnesset | 2,307 hours of single-speaker segments, 2009–2025 | Segment | Whisper with stable-ts | ivrit.ai License | https://huggingface.co/datasets/ivrit-ai/VoxKnesset |
+| VoxKnesset | 2,307 hours of single-speaker segments, 2009–2025 | Sample (segments) | Whisper with stable-ts | ivrit.ai License | https://huggingface.co/datasets/ivrit-ai/VoxKnesset |
 
 ### Knesset Corpus and ParlaMint-IL
 

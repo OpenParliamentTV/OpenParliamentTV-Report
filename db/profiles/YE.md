@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters in the recordings; the minutes give times only for the opening and the close |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | Unknown | No current video; the archive recordings play only in the Telegram app |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | The Telegram web preview does not serve the recordings |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

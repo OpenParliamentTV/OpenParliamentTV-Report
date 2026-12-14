@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | YouTube chapters with agenda item number and title; debate ranges in the ParlDok JSON |
 | **Per-Speech Timestamps Available** | Yes | Start and end second of each speech in the ParlDok JSON (undocumented). Against: answers in government question time, short interventions and debates in a second video of the day have no range |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the ParlDok JSON names the video of each protocol |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the descriptions repeat the title |
 | **Per-Speech Timestamps Available** | No | No chapters and no reachable Hansard |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel feeds of both media channels; yt-dlp lists their live recordings |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, sittings 2016-10 to 2022-01 (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -97,7 +98,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Sierra Leone) | 102.4 hours of plenary sittings, 2016-10 to 2022-01 | Segment (10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Sierra Leone) | 102.4 hours of plenary sittings, 2016-10 to 2022-01 | Sample (segments of 10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

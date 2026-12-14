@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end time per agenda item in the player's events data. Against: the endpoint is undocumented. |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time per statement in the transcript list. Against: what the chair says has no times of its own. |
 | **Video Format** | HLS (M3U8), DASH, MP4 | The player streams HLS or DASH; MP4 for download. |
+| **Video Hosting** | blueonline.tv | Streams, cuts and the player's playlist |
 | **Programmatic Video Download** | Yes | MP4 of any time range over plain HTTP. |
 | **Video Download Format** | MP4 | Cut by the server to the requested range. |
 | **Machine-Readable Video Access** | Yes | Video list of the Sejm API with a stream URL per transmission. |
@@ -105,12 +106,15 @@
 | Polish Parliamentary Corpus | `https://clip.ipipan.waw.pl/PPC` | Corpus |
 | sejm-mcp (GitHub) | `https://github.com/leniwyposel/sejm-mcp` | Tool |
 | sejm_scraper (GitHub) | `https://github.com/LuxF3rre/sejm_scraper` | Tool |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaSpeech-PL 1.0 | Sejm sittings in ParlaMint-PL 4.0; 535k sentences, about 1,000 hours | Word | Wav2Vec2-XLS-R with Viterbi alignment | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1686 |
+| WorldSpeech (Poland) | 2,731.9 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-PL 5.0 | 2015-11-12 to 2022-06-30; Sejm terms 8–9, Senate terms 9–10 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | Polish Parliamentary Corpus (PPC) | Sejm and Senate, 1919 to the 2023–2027 term | None (text only) | N/A | Public domain (data), CC BY (annotations) | https://clip.ipipan.waw.pl/PPC |
 

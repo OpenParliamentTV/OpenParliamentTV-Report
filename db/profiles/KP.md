@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or times in the reports; no record of the debates |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | Third-party copies of the KCTV reports |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the reports |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |

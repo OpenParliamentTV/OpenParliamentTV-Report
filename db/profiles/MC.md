@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the debates give only the opening time of the sitting |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | CN-TV RSS feed and WordPress API list the sitting posts with their YouTube embed; YouTube channel feed |

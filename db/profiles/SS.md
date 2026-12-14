@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | YouTube | Third-party news reports |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No sitting recording; the news reports download with yt-dlp |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | No channel lists sitting recordings |

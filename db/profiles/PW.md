@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or descriptions; no order of business online |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: the camera cuts to each speaker and shows their nameplate |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

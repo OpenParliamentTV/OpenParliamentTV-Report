@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The weekly program has no times per item |
 | **Per-Speech Timestamps Available** | No | The stenogram gives only the opening and closing time; the player has no chapters |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct file download with byte-range support |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The website's JSON API lists each sitting's video files |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The stenogram record lists its sitting's video files; no per-speech links |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -105,7 +106,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-BG (ParlaMint 5.0) | 2014-10-27 to 2022-07-29 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
-| EuroSpeech (Bulgaria) | 2,200 hours; the card states no period, segments seen are from sittings 2011-06 to 2022-11 | Segment (3–20 s) | ASR and two-stage CER matching | Other (the dataset card cites a president.bg copyright policy that references CC BY 2.5 BG) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Bulgaria) | 2,200 hours; the card states no period, segments seen are from sittings 2011-06 to 2022-11 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (the dataset card cites a president.bg copyright policy that references CC BY 2.5 BG) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 
 ### EuroSpeech
 

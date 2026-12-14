@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Extractable | Start and end position on the day's recording; the player seeks, the server returns the whole recording |
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock range and positions per agenda item on the session page (HTML) |
 | **Per-Speech Timestamps Available** | Extractable | Start and end in seconds and clock time per speech in the Mediathek list and speech page (HTML) |
-| **Video Format** | HLS (M3U8) | Wowza Streaming Engine |
+| **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | Wowza Streaming Engine on a host of envia TEL |
 | **Programmatic Video Download** | Yes | Playlist and segments fetch without restriction |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Playlist URL and positions in static HTML, fetched without a browser |

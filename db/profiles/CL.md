@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The intervention list on camara.cl gives durations, not start times. Against: Parvel's full transcripts need a paid account (see Notes). |
 | **Video Format** | MP4 | TV archive; the YouTube copy is secondary. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 download per sitting. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The TV archive search results give each sitting's file name; YouTube channel feed. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | BCN person URI. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, Senate only (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -133,7 +134,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Chile) | 1,740 hours of Senate recordings (dataset card, 2026-09) | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Chile) | 1,740 hours of Senate recordings (dataset card, 2026-09) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | ParlaIbero-CL | Chamber of Deputies plenary interventions, 1990-03-11 to 2025-12-17 | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/IKBNRL |
 
 ### WorldSpeech

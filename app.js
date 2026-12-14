@@ -49,6 +49,8 @@ const state = {
   hexmap: null, // the hexagon maps of the data: the fine map of the world and the map of each world region
   mapRegion: '', // the world region the map shows; none is the world
   mapTarget: '', // the region the map is on its way to (from one region to another it goes by way of the world)
+  mapFocus: '',  // the country a tap on the world went to: the map of its region shows it
+  mapAt: null,   // the place in the middle of a region's map that is wider than its box, in the units of the drawing; null until the map is placed
   filters: { type: '', min: 0, values: {} }, // values: filter id → the values that pass (filters.js)
   addressQuery: '', // the query string the state was last read from or written to
   activeView: 'map',
@@ -298,6 +300,7 @@ function renderTable() {
       document.querySelectorAll('.data-table tbody tr').forEach(r => r.classList.remove('selected'));
       tr.classList.add('selected');
       selectParliament(state.data.find(p => p.shortcode === code));
+      mapToSelected();
     });
   });
 }
@@ -328,19 +331,19 @@ function truncate(str, len) {
 // fill if not. The regional parliaments and the European Parliament have no country of their own on the map: on the
 // map of their world region they are dots at their seats, in the colour of their score; the map of the world does
 // not show them. A click or tap selects a parliament; on a touch screen a tap on
-// the world goes to the world region that was tapped, since a hexagon of the world is too small to hit.
+// the world goes to the world region that was tapped, since a hexagon of the world is too small to hit. There, and on
+// a phone, a hexagon of a region's map keeps a least size (hexmap.js, style.css): the map then is wider than its box
+// and moves sideways in it, first showing the country that was tapped, and the dots are larger.
 
-const MAP_PIN = 4.5; // radius of a dot in pixels, at any size of the map
+const MAP_PIN = 4.5;       // radius of a dot in pixels, at any size of the map
+const MAP_PIN_TOUCH = 7;   // on a touch screen and on a phone
+const MAP_PIN_HIT = 10;    // and the radius there within which a finger hits the dot
 const MAP_STILL = window.matchMedia('(prefers-reduced-motion: reduce)');
 const MAP_COARSE = window.matchMedia('(pointer: coarse)');
 let mapRun = 0;
 
 const mapGrid = () => (state.mapRegion ? state.hexmap.regions[state.mapRegion] : state.hexmap.world);
-
-// The colour of the code on a score colour: dark on the yellow of the middle band, white on the others
-function scoreInk(p) {
-  return scoreColor(p.feasibility.total, p.feasibility.max) === 'var(--score-medium)' ? '#26243a' : '#fff';
-}
+const mapTouch = () => MAP_COARSE.matches || PHONE_LAYOUT.matches;
 
 function renderMap() {
   const container = document.getElementById('hexMap');
@@ -354,10 +357,10 @@ function renderMap() {
   const byCode = Object.fromEntries(state.data.map(p => [p.shortcode, p]));
   const national = state.data.filter(p => p.type === 'National' && grid.hexes[p.shortcode]);
   const view = bounds([...national.flatMap(p => grid.hexes[p.shortcode]), ...grid.land], HEX * (state.mapRegion ? 0.6 : 1.4));
-  // The map of a region is drawn with hexagons of the size a country code needs (that of the map with room for codes
-  // at the full width), so a narrow region does not fill the width; on a narrow screen it does (style.css)
-  const base = bounds([...state.data.filter(p => p.type === 'National').flatMap(p => p.hexes || []), ...state.hexmap.land], HEX * 0.6).width;
-  const fit = state.mapRegion ? Math.min(view.width / base, 1) : 1;
+  // The maps of the regions are drawn with hexagons of one size, at which the widest region fills the width
+  // (HEXMAP.share), so a narrow region does not fill it; on a narrow screen it does (style.css), and on a touch
+  // screen or a phone it is at least as wide as hexagons of the least size take (--least)
+  const fit = state.mapRegion ? HEXMAP.share(state.hexmap.regions, state.mapRegion) : 1;
 
   const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land)}"></path>` : '';
   const countries = national.map(p => {
@@ -367,7 +370,7 @@ function renderMap() {
     const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
     const on = shown.has(p.shortcode);
     const fill = on ? ` style="fill:${scoreColor(p.feasibility.total, p.feasibility.max)}"` : '';
-    const code = `<text class="fx-hex-code" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em"${on ? ` style="fill:${scoreInk(p)}"` : ''}>${escapeHtml(p.shortcode)}</text>`;
+    const code = `<text class="fx-hex-code" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em">${escapeHtml(p.shortcode)}</text>`;
     const attrs = on
       ? ` data-p="${escapeHtml(p.shortcode)}" role="button" tabindex="0" aria-label="${escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`)}"`
       : ' aria-hidden="true"';
@@ -391,27 +394,31 @@ function renderMap() {
     const label = escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`);
     const colour = scoreColor(p.feasibility.total, p.feasibility.max);
     return `<g class="hex-pin${p.type === 'Supranational' ? ' hex-pin-diamond' : ''}" data-p="${escapeHtml(p.shortcode)}" data-x="${x.toFixed(1)}" data-y="${y.toFixed(1)}" role="button" tabindex="0" aria-label="${label}">${
-      p.type === 'Supranational' ? `<rect style="fill:${colour}"></rect>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" style="fill:${colour}"></circle>`}</g>`;
+      p.type === 'Supranational' ? `<rect style="fill:${colour}"></rect>` : `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" style="fill:${colour}"></circle>`
+    }<circle class="hex-pin-hit" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}"></circle></g>`;
   }).join('');
 
   container.className = `fx-geo fx-hex hex-report${state.mapRegion ? '' : ' fx-hex-fine'}`;
-  container.innerHTML = `<svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%" data-shows="${escapeHtml(state.mapRegion)}" focusable="false">${land}${countries}${pins}</svg>`;
+  const least = state.mapRegion ? `;--least:${HEXMAP.least(view).toFixed(0)}px` : '';
+  container.innerHTML = `<svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%${least}" data-shows="${escapeHtml(state.mapRegion)}" focusable="false">${land}${countries}${pins}</svg>`;
   document.querySelectorAll('#mapZoom .fx-zoom-button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.zoomRegion === state.mapTarget)));
   fitMap();
   markSelectedOnMap();
 }
 
-// What depends on the size the map is drawn at: the country codes show where they can be read, and the dots keep
-// their size in pixels
+// What depends on the size the map is drawn at: the country codes show where they can be read, the dots keep
+// their size in pixels, and a map that is wider than its box stands at its place
 function fitMap() {
   HEXMAP.fit();
-  const svg = document.querySelector('#hexMap > svg');
+  const svg = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
   if (!svg || !svg.clientWidth) return;
   const unit = svg.viewBox.baseVal.width / svg.getBoundingClientRect().width; // units of the drawing per pixel
-  const r = MAP_PIN * unit;
+  const r = (mapTouch() ? MAP_PIN_TOUCH : MAP_PIN) * unit;
+  const hit = (mapTouch() ? MAP_PIN_HIT : MAP_PIN) * unit;
   svg.querySelectorAll('.hex-pin').forEach(pin => {
     const [x, y] = [Number(pin.dataset.x), Number(pin.dataset.y)];
-    const circle = pin.querySelector('circle');
+    pin.querySelector('.hex-pin-hit').setAttribute('r', hit.toFixed(2));
+    const circle = pin.querySelector('circle:not(.hex-pin-hit)');
     if (circle) circle.setAttribute('r', r.toFixed(2));
     const rect = pin.querySelector('rect');
     if (rect) {
@@ -423,6 +430,32 @@ function fitMap() {
       rect.setAttribute('transform', `rotate(45 ${x} ${y})`);
     }
   });
+  placeMap(svg);
+}
+
+// Where the map of a region stands in its box when it is wider than the box (a touch screen, a phone): where the
+// reader moved it to, which holds when the map is drawn again (a filter, a profile that closes); and when the map
+// has just come to the region, at the country that was tapped on the world, or else at the country of the selected
+// parliament, or else in the middle
+function placeMap(svg) {
+  if (!state.mapRegion) return;
+  if (state.mapAt === null) {
+    const hexes = mapGrid().hexes;
+    const country = [state.mapFocus, (state.selectedParliament || '').split('-')[0]].find(code => hexes[code]);
+    const view = svg.viewBox.baseVal;
+    state.mapAt = country ? HEXMAP.across(hexes[country]) : view.x + view.width / 2;
+  }
+  HEXMAP.centre(svg, state.mapAt);
+}
+
+// A parliament that was chosen elsewhere than on the map (a row of the table, a link to its profile): the map of a
+// region goes to its country
+function mapToSelected() {
+  const country = (state.selectedParliament || '').split('-')[0];
+  if (!state.mapRegion || !mapGrid().hexes[country]) return;
+  state.mapFocus = country;
+  state.mapAt = null;
+  if (state.activeView === 'map') fitMap();
 }
 
 // An outline around a mark of the map, drawn above all countries: a line on the country's own shape would lie under
@@ -431,7 +464,7 @@ function outlineOnMap(mark, name) {
   const svg = mark.closest('svg');
   const group = document.createElementNS('http://www.w3.org/2000/svg', 'g');
   group.setAttribute('class', `fx-geo-outline ${name}`);
-  const shape = mark.querySelector('path, circle, rect');
+  const shape = mark.querySelector('path, circle:not(.hex-pin-hit), rect');
   for (const line of ['fx-line-casing', 'fx-line-core']) {
     const copy = shape.cloneNode(false);
     copy.removeAttribute('style');
@@ -450,15 +483,18 @@ function markSelectedOnMap() {
 }
 
 // The map goes to a world region, or back to the world: the new drawing is made, and the countries move from their
-// old places into their new shapes (HEXMAP.move). From one region to another it goes by way of the world
-function zoomMap(region) {
+// old places into their new shapes (HEXMAP.move). From one region to another it goes by way of the world. focus is
+// the country that the map of the region shows first, where it is wider than its box
+function zoomMap(region, focus = '') {
   if (region === state.mapTarget) return;
   state.mapTarget = region;
   const run = (mapRun += 1);
   const step = (to, duration) => {
-    const before = document.querySelector('#hexMap > svg');
+    const before = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
     const old = before && !MAP_STILL.matches ? HEXMAP.snapshot(before) : null;
     state.mapRegion = to;
+    state.mapFocus = focus;
+    state.mapAt = null;
     renderMap();
     if (old) HEXMAP.move(document.querySelector('#hexMap > svg'), old, duration);
   };
@@ -472,8 +508,8 @@ function zoomMap(region) {
   }
 }
 
-// The world region of the hexagon of the world nearest to a click or tap
-function mapRegionAt(svg, event) {
+// The country of the hexagon of the world nearest to a click or tap, as its national parliament
+function mapCountryAt(svg, event) {
   const { middle } = HEXMAP;
   const box = svg.getBoundingClientRect();
   const view = svg.viewBox.baseVal;
@@ -491,8 +527,7 @@ function mapRegionAt(svg, event) {
       }
     }
   }
-  const p = state.data.find(d => d.shortcode === best);
-  return p ? p.region : '';
+  return state.data.find(d => d.shortcode === best);
 }
 
 function initMap() {
@@ -510,9 +545,9 @@ function initMap() {
   container.addEventListener('click', event => {
     const svg = container.querySelector('svg');
     // A touch screen: a tap on the world goes to the region that was tapped
-    if (svg && !state.mapRegion && (MAP_COARSE.matches || PHONE_LAYOUT.matches)) {
-      const region = mapRegionAt(svg, event);
-      if (region) zoomMap(region);
+    if (svg && !state.mapRegion && mapTouch()) {
+      const country = mapCountryAt(svg, event);
+      if (country && country.region) zoomMap(country.region, country.shortcode);
       return;
     }
     const mark = event.target.closest('[data-p]');
@@ -538,7 +573,7 @@ function initMap() {
   };
   container.addEventListener('pointermove', event => {
     if (event.pointerType !== 'mouse') return;
-    const mark = event.target.closest('[data-p]');
+    const mark = container.classList.contains('fx-hex-dragging') ? null : event.target.closest('[data-p]');
     if (!mark) return leave();
     if (mark !== over) {
       leave();
@@ -557,6 +592,14 @@ function initMap() {
   });
   container.addEventListener('focusout', () => {
     if (line && !over) line.remove();
+  });
+
+  // A map that is wider than its box is moved in it (hexmap.js): the place it is moved to is kept, and what the
+  // pointer was on is left
+  HEXMAP.pan(container, () => {
+    const svg = container.querySelector('svg:not(.fx-hex-ghost)');
+    if (svg && state.mapRegion && state.mapAt !== null) state.mapAt = HEXMAP.centreOf(svg);
+    leave();
   });
 
   new ResizeObserver(fitMap).observe(container);
@@ -609,14 +652,14 @@ function renderSidebarStats() {
 
   container.innerHTML = `
     <h3>Integration Feasibility Score</h3>
-    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers by Stage 2 importance. The score measures how feasible it is to programmatically generate <a href="${STAGE2_FORMAT_URL}" target="_blank" rel="noopener">Stage 2 format</a> data for live/recent debates.</p>
+    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers. The score describes how feasible it is to import a parliament's current debates into Open Parliament TV (<a href="../findings/#method">more info</a>): </p>
 
     <table class="sidebar-table">
       <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th></tr></thead>
       <tbody>
-        <tr><td><strong>Data</strong></td><td>${TIER_INFO.data.max}</td><td>Stage 2 readiness: can you produce the required + core-value fields?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Video available (A1), per-speech granularity (A2), programmatic access (A3), per-speech text (B2), speaker metadata (B3), text-video integration (C1), session metadata (C3)</details></td></tr>
-        <tr><td><strong>Engineering</strong></td><td>${TIER_INFO.engineering.max}</td><td>Adapter complexity: how much engineering to build it?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Format directness (A4), proceedings format (B1), API completeness (C2), documentation (C4), incremental updates (D3)</details></td></tr>
-        <tr><td><strong>Operations</strong></td><td>${TIER_INFO.operations.max}</td><td>Platform context: external factors affecting deployment<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Existing tooling (D1), language simplicity (D2)</details></td></tr>
+        <tr><td><strong>Data</strong></td><td>${TIER_INFO.data.max}</td><td>Can the required data be produced?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Video available, per-speech granularity, programmatic access, per-speech text, speaker metadata, text-video integration, session metadata</details></td></tr>
+        <tr><td><strong>Engineering</strong></td><td>${TIER_INFO.engineering.max}</td><td>How much effort is it to build a data adapter?<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Format directness, proceedings format, API completeness, documentation, incremental updates</details></td></tr>
+        <tr><td><strong>Operations</strong></td><td>${TIER_INFO.operations.max}</td><td>External factors affecting deployment<details class="sidebar-criteria"><summary>Criteria <span class="icon-down-open" aria-hidden="true"></span></summary>Existing tooling, language simplicity</details></td></tr>
       </tbody>
     </table>
 
@@ -635,9 +678,9 @@ function renderCriteriaCategory(cat, items) {
   return `<div class="criteria-category">
     <div class="criteria-cat-label">${cat}</div>
     ${items.map(c => `
-      <div class="detail-field" title="${c.id}: ${c.name} (${TIER_INFO[c.tier].label} tier)">
+      <div class="detail-field" title="${c.name} (${TIER_INFO[c.tier].label} tier)">
         <span class="field-label">${c.name}</span>
-        <span class="field-value" style="color:${scoreColorHex(c.score, c.max)};font-weight:400">${c.score}/${c.max}</span>
+        <span class="field-value" style="color:${scoreTextColor(c.score, c.max)};font-weight:400">${c.score}/${c.max}</span>
       </div>
     `).join('')}
   </div>`;
@@ -889,7 +932,7 @@ function colorCodeScore(text, max) {
   const stripped = text.replace(/<[^>]+>/g, '').trim();
   const num = parseInt(stripped, 10);
   if (isNaN(num)) return text;
-  const color = scoreColor(num, max);
+  const color = scoreTextColor(num, max);
   return `<span style="color:${color};font-weight:500">${text}</span>`;
 }
 
@@ -1217,6 +1260,8 @@ async function showProfileOverlay(p) {
   if (state.selectedParliament !== p.shortcode) {
     state.selectedParliament = p.shortcode;
     renderSidebarDetail(p);
+    markSelectedOnMap();
+    mapToSelected();
   }
 
   const overlay = document.getElementById('profileOverlay');

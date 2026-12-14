@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Debate per intervention in the open data, start and end per intervention in the av JSON. Against: the XVII open data file lacks the first legislative session. |
 | **Per-Speech Timestamps Available** | Yes | Start and end offset per intervention in the av meeting JSON. |
 | **Video Format** | MP4, HLS (M3U8), DASH | The player loads the same file as HLS, DASH or MP4. |
+| **Video Hosting** | Own | Archive designed and developed by Metatheke Software; files on the parliament's own host |
 | **Programmatic Video Download** | Yes | Per-speech and per-sitting MP4 by direct URL. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | JSON per sitting; clip URLs follow from the recording's path and the offsets. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Deputy ID per intervention in the open data; the av JSON has none, and members of the Government have none in either. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The open data record of each intervention links its av video page and its Diário pages. Against: the XVII file lacks the first legislative session, and the link gives pages shared by several speeches, not the speech text. |
-| **Existing Aligned Corpus** | Yes | FalAR and EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: FalAR and EuroSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -112,6 +113,7 @@
 | FalAR paper | `https://arxiv.org/abs/2605.27062` | Docs |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
+| ParlaIbero-PT (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VRPUFU` | Corpus |
 | OPTV PT adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/PT` | Tool |
 | centraldedados/parlamento (no commits since 2019) | `https://github.com/centraldedados/parlamento` | Tool |
 | centraldedados/parlamento-deputados (no commits since 2018) | `https://github.com/centraldedados/parlamento-deputados` | Tool |
@@ -121,9 +123,10 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| FalAR | 2,041 sittings over about 20 years from 2005, 5,800 hours | Segment (up to 30 s) | CAMÕES Whisper ASR and Smith-Waterman matching | CC BY 4.0 | https://huggingface.co/datasets/inesc-id/FalAR |
-| EuroSpeech (Portugal) | Sittings from 2005, 5,096 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| FalAR | 2,041 sittings over about 20 years from 2005, 5,800 hours | Sample (segments of up to 30 s) | CAMÕES Whisper ASR and Smith-Waterman matching | CC BY 4.0 | https://huggingface.co/datasets/inesc-id/FalAR |
+| EuroSpeech (Portugal) | Sittings from 2005, 5,096 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-PT 5.0 | 2015-01 to 2024-03, 248,577 speeches | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| ParlaIbero-PT | 1976-06-03 to 2025-12-12, 4,939 plenary sittings of the Diário (I Série), one row per intervention with member ID and party | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/VRPUFU |
 
 ### FalAR and EuroSpeech
 

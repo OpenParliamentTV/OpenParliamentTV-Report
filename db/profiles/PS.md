@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | YouTube | Archive clips to 2023-08 only |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No current video; the archive clips download with yt-dlp. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | No current video. |

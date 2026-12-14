@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The clips are separate uploads without a position in the sitting recording; the recordings have no chapters |
 | **Per-Speech Timestamps Available** | No | As for agenda items. Not verified: whether the Versión Estenográfica gives clock times (opens only from Mexico) |
 | **Video Format** | YouTube | The Canal del Congreso sitting recordings are MP4 |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for the clips |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the VOD JSON API lists the sitting recordings |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No reachable text |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -105,12 +106,15 @@
 | Federal Copyright Law (WIPO Lex) | `https://www.wipo.int/wipolex/es/legislation/details/23966` | Docs |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/MX` | API |
 | Wikidata: member of the Chamber of Deputies of Mexico | `https://www.wikidata.org/wiki/Q18534310` | Data portal |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaIbero-MX | 1988-08-15 to 2025-11-26, 2,537 plenary sittings of the Chamber of Deputies, one row per intervention with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/0IS1YE |
+| WorldSpeech (Mexico) | 901.6 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | Intervenciones parlamentarias MX | 2000-08-29 to 2025-07-01, Versión Estenográfica of the Chamber of Deputies, one row per intervention with speaker line and text | None (text only) | N/A | Not stated ("Free") | https://huggingface.co/datasets/carevies/intervenciones_parlamentarias_mx |
 | Diario de Debates de la Cámara de Diputados | 1917-04-02 to 2024-04 (legislatures XXVII to LXV), one row per line of the record, no speaker field | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/22261846 |
 

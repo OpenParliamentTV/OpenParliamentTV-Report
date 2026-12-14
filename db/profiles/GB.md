@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Extractable | Speaker turns with their start time in the event index; the share link with start and end only positions the player. Against Yes: the CDN cuts any time range, but the site uses that only for the sitting's own range. |
 | **Per-Agenda-Item Timestamps Available** | Extractable | UTC start of each agenda item in the HTML index of the event page. |
 | **Per-Speech Timestamps Available** | Extractable | UTC start of each speaker turn in the HTML index of the event page, from 2015; short interventions have no entry. Against Yes: the Hansard API's Timecode is missing on many contributions and does not match the video. |
-| **Video Format** | HLS (M3U8) | Red Bee Media CDN, with a WebVTT subtitle track. |
+| **Video Format** | HLS (M3U8) | With a WebVTT subtitle track. |
+| **Video Hosting** | Red Bee Media | |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP; yt-dlp has an extractor. |
 | **Video Download Format** | MP4 (converted from HLS) | The site sends download links for sections only by e-mail. |
 | **Machine-Readable Video Access** | Yes | Event IDs from the Atom feed or the listing pages; stream URL from the vendor's play API (JSON). |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID of the Members API. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | No links between Hansard and the video; both name each oral question by its number, and the Hansard API has clock times on part of the contributions. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -114,7 +115,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-GB 5.0 | Commons and Lords, 2015-01-05 to 2022-07-21 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
-| EuroSpeech (United Kingdom) | House of Commons and Westminster Hall recordings, 5,212 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (PRU terms for the audio, Open Government Licence for the transcripts, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (United Kingdom) | House of Commons and Westminster Hall recordings, 5,212 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (PRU terms for the audio, Open Government Licence for the transcripts, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 
 ## Integration Assessment
 

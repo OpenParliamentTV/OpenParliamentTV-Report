@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start second and title of each agenda item in the 3Q player JSON. The times on the Mediathek page are the draft agenda's planned times |
 | **Per-Speech Timestamps Available** | No | Chapters only per agenda item and oral question; the protocol gives clock times only for start, breaks and end |
 | **Video Format** | MP4 | Also HLS and DASH, all listed in the player JSON |
+| **Video Hosting** | 3Q | |
 | **Programmatic Video Download** | Yes | Direct MP4 file |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Player JSON per recording, found via the ID in the session page HTML |

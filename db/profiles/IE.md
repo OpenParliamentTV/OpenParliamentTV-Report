@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Start clock time (to the minute) and duration of each business item in the video on demand page |
 | **Per-Speech Timestamps Available** | No | The XML's `recordedTime` per speech is in 10-minute steps that consecutive speeches share, so it does not mark a speech's start. Against: every speech carries one. |
 | **Video Format** | MP4, HLS (M3U8) | |
+| **Video Hosting** | Own | Files on CloudFront (video.oireachtas.ie) |
 | **Programmatic Video Download** | Yes | Direct MP4 per business item |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The video on demand page of each sitting day lists the MP4 URL of each item in the HTML |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member code per speaker |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Per sitting only: video on demand pages link the day's debate record, and the day's debate page plays the day's archive recording |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -108,6 +109,14 @@
 | Copyright and re-use | `https://www.oireachtas.ie/en/copyright-and-reuse/` | Web |
 | Open Data PSI Licence | `https://www.oireachtas.ie/en/open-data/license/` | Web |
 | Broadcast Proceedings PSI Licence | `https://www.oireachtas.ie/en/open-data/license-2/` | Web |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Ireland) | 60.6 hours in Irish (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

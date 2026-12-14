@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The Order Paper gives only the start time of the sitting |
 | **Per-Speech Timestamps Available** | No | The Debates give clock times only for the opening, the break and the adjournment |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only; the member pages are not referenced |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Debates and recordings do not refer to each other |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -99,6 +100,14 @@
 | Facebook page | `https://www.facebook.com/p/National-Assembly-of-Zambia-100068817176099/` | Web |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/ZM` | API |
 | Wikidata: Member of the National Assembly of Zambia | `https://www.wikidata.org/wiki/Q18607856` | Data portal |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Zambia) | 291.6 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

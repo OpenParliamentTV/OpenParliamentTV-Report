@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the descriptions repeat the title. |
 | **Per-Speech Timestamps Available** | No | The Q&A pages give a clock time, to the minute, only for supplementary questions; the record book only at the opening and close of each sitting. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed. |

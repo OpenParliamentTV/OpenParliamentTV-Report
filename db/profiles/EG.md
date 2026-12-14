@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters, no current minutes |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the broadcasters' recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feeds |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -124,6 +125,14 @@
 | Wikidata: House of Representatives | `https://www.wikidata.org/wiki/Q1501976` | Data portal |
 | Wikidata: Senate | `https://www.wikidata.org/wiki/Q64744338` | Data portal |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/EG` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Egypt) | 22.0 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Agenda items on the chair's clips in the player data; item headings and clock times in the minutes. |
 | **Per-Speech Timestamps Available** | Yes | Start and end of each clip in the player data. Against: the endpoint is undocumented; the documented API gives only the duration. |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | The Open API lists the clips; the player data returns the stream URL. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID per contribution in the minutes (0 for non-members). |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Links per sitting in both directions; no link between a speech and its clip. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -90,12 +91,15 @@
 | kr-hearings-data | `https://github.com/kyusik-yang/kr-hearings-data` | Corpus |
 | Open API copyright policy | `https://open.assembly.go.kr/portal/policy/copyRightPage.do` | Docs |
 | KOGL license types | `https://www.kogl.or.kr/info/licenseTypeEn.do` | Docs |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | kr-hearings-data | 16th to 22nd Assembly (2000 to 2026-09-22), plenary and committee minutes, one row per speaker turn | None (text only) | N/A | CC BY 4.0 | `https://github.com/kyusik-yang/kr-hearings-data` |
+| WorldSpeech (South Korea) | 1,454.1 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 Each speaker turn carries the member code of the Open API and the speaker's party on the date of the speech, which the minutes do not give. The text comes from the minutes viewer (for the 18th Assembly from the HWP files), and the crawler is part of the repository.
 

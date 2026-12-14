@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end clock time per agenda item in the meeting record XML. |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time and video offsets per speech in the speech list XML. |
 | **Video Format** | HLS (M3U8), MP4 | HLS clips in the player; MP4 per recording. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Recording MP4 and per-speech HLS by direct URL. |
 | **Video Download Format** | MP4 | Whole recording; per-speech clips only as HLS. |
 | **Machine-Readable Video Access** | Yes | Recording ID and offsets per speech in the speech list XML. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID in the speech list XML. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each speech list record links the speech's text and its video range. |
-| **Existing Aligned Corpus** | Yes | Althingi's Parliamentary Speeches and EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | Althingi's Parliamentary Speeches (see Existing Corpora). |
 
 ## Video Sources
 
@@ -100,7 +101,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Althingi's Parliamentary Speeches | Speeches 2005–2016, 542 hours, 199,614 segments | Segment (about 10 s) | Not stated | CC BY 4.0 | http://hdl.handle.net/20.500.12537/277 |
-| EuroSpeech (Iceland) | Meetings of the 141st–156th sessions (2012–2025), 1,586 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (Copyright Act art. 22, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Iceland) | Meetings of the 141st–156th sessions (2012–2025), 1,586 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Copyright Act art. 22, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-IS 5.0 | 2015-01 to 2022-06, 95,286 speeches | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 
 ### Althingi's Parliamentary Speeches and ParlaMint-IS

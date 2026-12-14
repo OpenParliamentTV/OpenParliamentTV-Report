@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | There is no session recording; the clips have a duration but no start time. |
 | **Per-Speech Timestamps Available** | No | As for agenda items. The protocol gives clock times only for the start, breaks and end of a sitting. |
 | **Video Format** | MP4 | Progressive MP4 from the Landtag's own video server. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URLs. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Player IDs in the session page; the player endpoint returns JSON with the MP4 URLs. |

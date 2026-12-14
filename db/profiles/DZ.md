@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Each video belongs to one agenda item; no sitting recording to place items in. |
 | **Per-Speech Timestamps Available** | Yes | Start and name of each deputy as a YouTube chapter of the debate parts. Against: seen in one general debate (Finance Bill 2027); the chapters are lines of the free-text description, and two of its 33 parts have none. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the clips and parts. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and `yt-dlp --flat-playlist` list the videos; yt-dlp returns the chapters. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -101,7 +102,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Algeria) | About 93 hours of APN YouTube clips | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Algeria) | About 93 hours of APN YouTube clips | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

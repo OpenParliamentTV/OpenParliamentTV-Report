@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Each agenda item is its own video, and no sitting recording is published after 2022-06. The protocol gives clock times only for the start, breaks and end. |
 | **Per-Speech Timestamps Available** | Yes | Start of each speech as a YouTube chapter of the agenda item's video. Against: the times are lines of the free-text video description, from which YouTube builds the chapters. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | yt-dlp lists the sitting playlists; channel RSS feed. |

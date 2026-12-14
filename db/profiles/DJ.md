@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | YouTube | RTD's news reports and speech clips |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No sitting recording; RTD's clips download with yt-dlp |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | RTD's upload list holds no sitting recording |

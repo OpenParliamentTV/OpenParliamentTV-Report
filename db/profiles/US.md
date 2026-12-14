@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Clerk floor proceedings XML: clock time to the second for each floor action |
 | **Per-Speech Timestamps Available** | Extractable | Third-party: C-SPAN chronicle, clock time per speaker turn in an HTML fragment (House only); House data has none |
 | **Video Format** | HLS (M3U8), DASH | |
+| **Video Hosting** | Own | Azure |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | No MP4 file offered |
 | **Machine-Readable Video Access** | Yes | Undocumented HouseLive JSON API returns the stream URLs per day |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | `bioGuideId` attribute of `congMember` |
 | **Speaker Wikidata ID** | No | Not in the source; bioguide IDs map to Wikidata (P1157) |
 | **Text-Video Cross-References** | Partial | Record MODS and the Clerk's floor actions share the bill number per agenda item; no speech-level reference |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -117,12 +118,15 @@
 | ConSpeak | `https://doi.org/10.7910/DVN/5BYHIV` | Corpus |
 | C-SPAN copyright and licensing | `https://www.c-span.org/about/copyrightsAndLicensing/` | Docs |
 | GovInfo policies | `https://www.govinfo.gov/about/policies` | Docs |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Congressional Record for the 43rd–114th Congresses (Gentzkow, Shapiro, Taddy) | Bound edition 43rd–111th Congress, daily edition 97th–114th Congress (to 2017) | None (text only) | N/A | ODC-By 1.0 | `https://data.stanford.edu/congress_text` |
+| WorldSpeech (United States) | 3,725.9 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ConSpeak ("You Have the Floor", ICWSM 2025) | 1995–2024, speeches grouped by speaker | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/5BYHIV` |
 
 ## Integration Assessment

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock times and agenda item number per speech in the Mediathek list (HTML) |
 | **Per-Speech Timestamps Available** | Extractable | Start and end in seconds in each speech page (HTML); clock times in the list |
 | **Video Format** | MP4 | Each recording also as WebM |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 link in each speech page |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Speech list and speech pages are static HTML, fetched without a browser |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time of the item's first speech in its agenda item page; the open data gives only the 10-minute turn in which an item starts. |
 | **Per-Speech Timestamps Available** | Extractable | Start clock time per speech in an HTML comment of the agenda item pages, to the second since 2024-10 and to the minute before; the video file names give their start clock time. |
 | **Video Format** | MP4 | One MP4 per 10 minutes. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 file URLs. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | JSON endpoints of the archive list sittings, their parts and the video files. |
@@ -110,6 +111,8 @@
 | Large Corpus of Czech Parliament Plenary Hearings | `https://hdl.handle.net/11234/1-3126` | Corpus |
 | Czech Parliament Meetings | `https://hdl.handle.net/11858/00-097C-0000-0005-CF9C-4` | Corpus |
 | ParlaMint 5.0 | `https://hdl.handle.net/11356/2004` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
@@ -118,8 +121,9 @@
 | ParCzech4Speech 1.0 | ParCzech 4.0 sittings (2013-11 to 2023-07), 2,695 hours | Sentence | WhisperX, Wav2Vec 2.0 | CC BY 4.0 | https://hdl.handle.net/11234/1-5946 |
 | ParlaSpeech-CZ 1.0 | ParlaMint-CZ 4.0 sittings, 1,218 hours | Word | ASR word timing | CC BY-SA 4.0 | https://hdl.handle.net/11356/1785 |
 | ParCzech 4.0 | 2013-11 to 2023-07, 4,590 hours of audio | Not stated (audio alignment in the annotated TEI) | Not stated | CC0 | https://hdl.handle.net/11234/1-5360 |
-| Large Corpus of Czech Parliament Plenary Hearings | 444 hours | Segment | Not stated | CC BY 4.0 | https://hdl.handle.net/11234/1-3126 |
-| Czech Parliament Meetings | 88 hours | Segment | ASR alignment, corrected by annotators | CC BY-NC-ND 3.0 | https://hdl.handle.net/11858/00-097C-0000-0005-CF9C-4 |
+| Large Corpus of Czech Parliament Plenary Hearings | 444 hours | Sample (segments) | Not stated | CC BY 4.0 | https://hdl.handle.net/11234/1-3126 |
+| Czech Parliament Meetings | 88 hours | Sample (segments) | ASR alignment, corrected by annotators | CC BY-NC-ND 3.0 | https://hdl.handle.net/11858/00-097C-0000-0005-CF9C-4 |
+| WorldSpeech (Czech Republic) | 3,717.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-CZ 5.0 | 2013-11-25 to 2023-07-26 | None (text only) | N/A | CC BY 4.0 | https://hdl.handle.net/11356/2004 |
 
 ### ParCzech4Speech and ParCzech 4.0

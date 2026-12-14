@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item events with offsets in the sitting JSON |
 | **Per-Speech Timestamps Available** | Yes | Speaker events with start offsets in the sitting JSON. Against: start only, the end is the next event |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Synedrio | A platform of Write System S.r.l. |
 | **Programmatic Video Download** | Yes | HLS playlist and segments without login |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Recording list JSON gives the HLS URL of each sitting (undocumented) |

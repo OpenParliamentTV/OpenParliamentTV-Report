@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | N/A | No video |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | No video |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

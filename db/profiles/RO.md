@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | See Per-Agenda-Item Video |
 | **Per-Speech Timestamps Available** | Extractable | Start and end of each contribution in the stenogram HTML; missing for about one sitting in ten |
 | **Video Format** | MP4 | F4V for 2014–2017 |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Year pages of the video archive link each MP4; the file name follows the date |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member number and legislature in the speaker link |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The stenogram gives each contribution its position in the sitting recording |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, Senate only (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -94,7 +95,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Romania) | 686 hours of Senate sittings, 2021–2026; each segment gives its Senate MP4 and its start and end in it | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Romania) | 686 hours of Senate sittings, 2021–2026; each segment gives its Senate MP4 and its start and end in it | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ## Integration Assessment
 

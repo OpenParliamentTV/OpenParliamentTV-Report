@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end clock time of each item, to the minute, in the open data agenda XML; the recording's start clock time is in its file name (from 2026-06) |
 | **Per-Speech Timestamps Available** | No | The stenogram gives clock times only for votes; the debate XML gives each debate speech's duration, not its start |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Server-rendered sitting and stenogram pages link the player pages, whose HTML gives the MP4 |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Per sitting: the stenogram page and the sitting page link the sitting's recordings |
-| **Existing Aligned Corpus** | Yes | EuroSpeech |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -119,7 +120,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Latvia) | 1,219 hours with a character error rate below 20 %; source recordings 2011-10 to 2024-12 | Segment (3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Section 21 of the Latvian Copyright Law) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Latvia) | 1,219 hours with a character error rate below 20 %; source recordings 2011-10 to 2024-12 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Section 21 of the Latvian Copyright Law) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-LV (ParlaMint 5.0) | 2014-11-04 to 2022-10-27 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | LinkedSaeima | 1993 to 2017 (5th to 12th Saeima) | None (text only) | N/A | Not stated | https://dati.saeima.korpuss.lv/ |
 

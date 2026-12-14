@@ -31,7 +31,8 @@
 | **Per-Speech Video** | No | |
 | **Per-Agenda-Item Timestamps Available** | Yes | Start, end and title of each agenda item and oral question in the player's German text track (VTT), on most videos from 2019 |
 | **Per-Speech Timestamps Available** | No | Only agenda item times; the protocol gives clock times only for the opening, breaks and resumption |
-| **Video Format** | HLS (M3U8) | Vimeo player |
+| **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Vimeo | Channel of the Bürgerschaft |
 | **Programmatic Video Download** | Yes | yt-dlp on the player URL from the channel feed. Against: embedding is disabled on 4 of the 10 newest videos, which yt-dlp then fetches only with a Vimeo login |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Vimeo channel RSS feed with page and player URLs |

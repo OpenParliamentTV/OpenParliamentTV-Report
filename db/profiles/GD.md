@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Video descriptions list at most the bills; the Hansard table of contents gives page numbers only |
 | **Per-Speech Timestamps Available** | No | Hansard clock times only at the opening, breaks and adjournment |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

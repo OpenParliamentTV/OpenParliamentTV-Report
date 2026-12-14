@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | See Per-Speech Timestamps |
 | **Per-Speech Timestamps Available** | Extractable | Start and end clock time of each intervention, to the minute, in the Acta PDF; the recording runs from the opening to the close given there. Against: the video source gives no start time of its own. |
 | **Video Format** | MP4 | MP4 file in the video page source |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URL |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Static HTML: the year listings link the video pages, each page holds the MP4 URL |

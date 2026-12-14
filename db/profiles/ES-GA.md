@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item markers in the player data (JSON) and in the Mediateca RSS feed. |
 | **Per-Speech Timestamps Available** | Yes | Start and end offset and clock time with timezone per speech in the player data (JSON, see Video Sources). |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Séneca | A platform of Spica S.L. |
 | **Programmatic Video Download** | Yes | HLS playlist and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | HLS URL in the plain HTML of the watch page; recording IDs from the RSS feed and the item JSON. Against: Akamai refuses plain HTTP clients; requests with a browser fingerprint pass without a browser. |

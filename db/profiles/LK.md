@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time of a debate's first speech in the Hansard PDF; segment clock times in the on-demand pages |
 | **Per-Speech Timestamps Available** | Extractable | Clock time before each debate speech in the Hansard PDF, to the minute; segment clock times in the on-demand pages |
 | **Video Format** | MP4 | HTML5 player |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URLs, download link per segment |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Each segment page lists the sitting's MP4 URLs with clock times |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only in the member directory |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Hansard speech times match segment start times; no links between them |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -89,12 +90,15 @@
 | Manthri.lk Hansard mirror (Verité Research, PDF to 2026-04) | `https://www.manthri.lk/en/hansards` | Web |
 | Wikidata: Member of Parliament of Sri Lanka | `https://www.wikidata.org/wiki/Q18964938` | Data portal |
 | IPU ParLine: Sri Lanka | `https://api.data.ipu.org/v1/parliaments/LK` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | lk_hansard (Sri Lanka Document Datasets) | 2023-11-17 to present, plus samples of 2019 and 2009 | None (text only) | N/A | MIT | https://github.com/nuuuwan/lk_hansard |
+| WorldSpeech (Sri Lanka) | 358.0 hours in Sinhala and Tamil (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ### lk_hansard
 

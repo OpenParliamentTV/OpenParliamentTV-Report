@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters on YouTube; the Hansard contents give column numbers, not times. |
 | **Per-Speech Timestamps Available** | No | The Hansard gives the clock time every ten minutes, not per speech. Against: the live recording starts with the sitting, so up to the first suspension each speech lies in a known ten-minute window. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only on the member pages, not in the Hansard. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither the Hansard listing nor the YouTube recordings link the other. |
-| **Existing Aligned Corpus** | Yes | AfriSpeech-Parliament (see Existing Corpora). Against: its files open only after a Hugging Face login and an approved access request |
+| **Existing Aligned Corpus** | No | Against: AfriSpeech-Parliament holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -117,7 +118,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | HOME project parliamentary activity datasets (Ghana speeches) | 2005-01-07 to 2024-07-30, 352,280 utterances from 1,679 Hansards | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/HISX4G |
-| AfriSpeech-Parliament | 553 Ghanaian clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Segment (16-second audio clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| AfriSpeech-Parliament | 553 Ghanaian clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
 
 ### HOME project parliamentary activity datasets
 

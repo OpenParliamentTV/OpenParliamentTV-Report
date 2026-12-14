@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The sitting chronicle lists agenda items without times |
 | **Per-Speech Timestamps Available** | No | Stenogram clock times only on registrations and votes |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 over HTTP |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 URL in the video page source; the file path follows the sitting date |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Deputy ID selects a deputy's contributions in the transcript search; the stenogram page has names only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Video pages and stenograms do not link to each other |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -102,12 +103,15 @@
 | Russian State Duma Transcripts, 2000–2025 | `https://doi.org/10.7910/DVN/M4FUWK` | Corpus |
 | Russian state institutions full-text datasets | `https://doi.org/10.20375/0000-0013-BE18-B` | Corpus |
 | Duma Speeches (Discuss-data) | `https://discuss-data.net/dataset/fb52dac2-66e3-47a3-86c5-b2a3dadf41bf/` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Russian State Duma Transcripts, 2000–2025 (Avagian, Baranov) | 2000–2025, one row per speech with deputy ID, agenda question and faction; only a subset is downloadable | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/M4FUWK |
+| WorldSpeech (Russia) | 1,534.2 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | Russian state institutions full-text datasets (Comai) | Stenograms from transcript.duma.gov.ru, 1994-01 to 2023-12 | None (text only) | N/A | ODC-By 1.0 | https://doi.org/10.20375/0000-0013-BE18-B |
 | Duma Speeches (dekoder, Discuss-data) | 1994-01 to 2021-06, more than 385,000 speeches from the API | None (text only) | N/A | Open access, no license named | https://discuss-data.net/dataset/fb52dac2-66e3-47a3-86c5-b2a3dadf41bf/ |
 

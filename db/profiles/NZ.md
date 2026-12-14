@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end of each item in the sitting JSON |
 | **Per-Speech Timestamps Available** | Yes | Speaker log JSON: start offset in the day video and duration per speaker turn |
 | **Video Format** | HLS (M3U8) | Archive to 2023 as MP4 |
+| **Video Hosting** | Own | Azure |
 | **Programmatic Video Download** | Yes | Static HLS playlists and segments |
 | **Video Download Format** | MP4 (converted from HLS) | The site's download function sends clips by e-mail |
 | **Machine-Readable Video Access** | Yes | Undocumented JSON API of the video site, no browser needed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member GUID in the Hansard JSON, the same as in the video item member lists |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Hansard links the sitting day's video; per-speech clock times on both sides match without a reference |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -89,12 +90,15 @@
 | Br3nda/aotearoa_hansard (Hansard search API) | `https://github.com/Br3nda/aotearoa_hansard` | Tool |
 | kayakr/parliament.nz (Hansard to Akoma Ntoso, 2017, former website) | `https://github.com/kayakr/parliament.nz` | Tool |
 | ParlSpeech V2 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlSpeech V2 | 1987-09-16 to 2019-07-24 | None (text only) | N/A | CC0 1.0 | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN |
+| WorldSpeech (New Zealand) | 437.3 hours in English and Māori (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

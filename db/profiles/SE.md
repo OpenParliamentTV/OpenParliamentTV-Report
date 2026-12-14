@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start time and duration of each debate in the debate data. |
 | **Per-Speech Timestamps Available** | Yes | Start offset and duration per speech in the debate data. |
 | **Video Format** | MP4, HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 per debate. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The debate data of the open data API gives the file URLs. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Riksdag person ID (`intressent_id`). |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The debate data gives text, video offset and duration per speech; each speech record names its debate document. |
-| **Existing Aligned Corpus** | Yes | RixVox, RixVox-v2 and EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | RixVox and RixVox-v2 (see Existing Corpora). |
 
 ## Video Sources
 
@@ -97,7 +98,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | RixVox | 2003–2023, 5,493 hours | Sentence | aeneas | CC BY 4.0 | `https://huggingface.co/datasets/KBLab/rixvox` |
 | RixVox-v2 | 1966–2024, about 23,000 hours (release 2025-05) | Sentence | CTC forced alignment (PyTorch) | ODC-BY 1.0 | `https://huggingface.co/datasets/KBLab/rixvox-v2` |
-| EuroSpeech (Sweden) | Debates 2001/02 to 2024/25, 3,819 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (Swedish law 2022:818, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
+| EuroSpeech (Sweden) | Debates 2001/02 to 2024/25, 3,819 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Swedish law 2022:818, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParlaMint-SE (ParlaMint 5.0) | 2015-09 to 2022-05 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 
 ### RixVox and RixVox-v2

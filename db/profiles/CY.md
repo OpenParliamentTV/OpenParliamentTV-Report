@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No YouTube chapters; the record gives no agenda item times |
 | **Per-Speech Timestamps Available** | No | The record gives clock times only at the opening, breaks and close |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the sitting recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | yt-dlp lists the channel's live recordings; the channel's RSS feed is not available |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Per sitting: each recording's description gives period, session and sitting number, under which the archive lists the record. The record itself is not linked. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -90,7 +91,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Cyprus) | 394.4 hours of plenary sittings, 2019-06 to 2026-02 | Segment (10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Cyprus) | 394.4 hours of plenary sittings, 2019-06 to 2026-02 | Sample (segments of 10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

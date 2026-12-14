@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The Hansard contents list gives page numbers, not times |
 | **Per-Speech Timestamps Available** | No | Hansard clock times only for the opening, the breaks and the adjournment |
 | **Video Format** | HLS (M3U8), MP4 | The JW Player media JSON lists an HLS manifest and MP4 renditions |
+| **Video Hosting** | JW Player | Recordings of the parliament's live stream portal |
 | **Programmatic Video Download** | Yes | Direct MP4 per recording |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Media IDs in the portal's recording list, MP4 URLs in the JW Player media JSON |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Order Papers and Votes and Proceedings give no times except the start of the sitting. Against: YouTube's automatic chapters divide some recordings into topic sections |
 | **Per-Speech Timestamps Available** | No | The automatic chapters do not follow speaker turns |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No text to refer to |
-| **Existing Aligned Corpus** | Yes | AfriSpeech-Parliament (see Existing Corpora). Against: its files open only after a Hugging Face login and an approved access request |
+| **Existing Aligned Corpus** | No | Against: AfriSpeech-Parliament holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -122,7 +123,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| AfriSpeech-Parliament | 1,818 Nigerian clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Segment (16-second audio clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| AfriSpeech-Parliament | 1,818 Nigerian clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
 
 The clips come from the parliaments' YouTube channels, but the dataset gives no chamber, video IDs, offsets or dates, so the clips cannot be mapped to sittings or speeches.
 

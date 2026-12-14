@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | The description lists the agenda items, each followed by its speeches' start times. Against: an item has no time of its own; its first speech's time stands for it. |
 | **Per-Speech Timestamps Available** | Yes | Start of each debate speech as a YouTube chapter. Against: the times are lines of the free-text description, from which YouTube builds the chapters, and about a quarter of the recordings have none. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp listing. |

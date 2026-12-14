@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Order papers only in the paid Official Gazette, without times |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: YouTube's automatic chapters divide some recordings into topic sections, without speaker names |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings; sittings are found by title among other GIS content |

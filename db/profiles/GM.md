@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Video descriptions name the agenda items without times; Votes and Proceedings give clock times only for the convening, suspensions, resumptions and adjournment. Against: YouTube's automatic chapters divide some recordings into topic sections |
 | **Per-Speech Timestamps Available** | No | Hansard clock time only at the opening of the sitting |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

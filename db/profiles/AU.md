@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Each debate starts at its first speech's time in the Hansard XML; In and Out times of a few segments (e.g. Question Time) in the ParlView JSON |
 | **Per-Speech Timestamps Available** | Yes | Start clock time of each speech in the Hansard XML, to the minute only; the video timecode is Canberra clock time |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | Azure CDN |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | ParlView JSON API with the HLS URL of each recording |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | MPID (`name.id`) |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Hansard clock times match the video timecode, without a reference. Against Yes: from 2014 ParlInfo linked each Hansard fragment to the old ParlView player at the speech's position (`VideoLink` in the fragment JSON, e.g. 2019), but these links open the ParlView start page, and records of 2025–2026 have no link |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -104,12 +105,15 @@
 | ParlView Conditions of Access | `https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Conditions_of_Access` | Docs |
 | YouTube Conditions of Use | `https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/Australian_Parliament_House_Streaming_Portal_-_Conditions_of_Use` | Docs |
 | Copyright | `https://www.aph.gov.au/Help/Disclaimer_Privacy_Copyright` | Docs |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Australian Parliamentary Debates database (Katz, Alexander) | House of Representatives, 1998-03-02 to 2025-07-31 | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/7336075 |
+| WorldSpeech (Australia) | 568.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | RAPID-CDL Hansard datasets (Hames, Alpert) | Both chambers: transcript files in the original XML and SGML, 1901-05-05 to 2026-09-17 (preliminary version); Parquet tables of text, speakers and debate titles from the same transcripts (release of 2026-09-21) | None (text only) | N/A | CC BY-NC-ND 4.0 | https://zenodo.org/records/22868754 |
 | Hansard XML harvest (Sherratt) | Both chambers, 1901–2005 | None (text only) | N/A | CC BY-NC-ND (Parliament) | https://github.com/wragge/hansard-xml |
 

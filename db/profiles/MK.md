@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The archive's speaker log is empty for the plenary recordings; the stenogram gives only the opening and closing time. Against: YouTube's automatic captions contain the chair's calls of the next speaker |
 | **Video Format** | HLS (M3U8) | Wowza stream per recording |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 per recording from the download server |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Recording list with stream URLs in the archive's undocumented JSON service |
@@ -130,7 +131,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| Vezilka Macedonian Speech Collection (parliament configuration) | 1,806 hours of clips from plenary sittings (release of 2026-10-26); the sittings and the period are not stated | Segment (clips of 0.3–30 s with automatic transcripts, not reviewed) | Vezilka-ASRI (automatic speech recognition) | CC BY 4.0 | https://huggingface.co/datasets/vezilka-ai/macedonian-speech |
+| Vezilka Macedonian Speech Collection (parliament configuration) | 1,806 hours of clips from plenary sittings (release of 2026-10-26); the sittings and the period are not stated | Sample (clips of 0.3–30 s with automatic transcripts, not reviewed) | Vezilka-ASRI (automatic speech recognition) | CC BY 4.0 | https://huggingface.co/datasets/vezilka-ai/macedonian-speech |
 
 The clips carry no sitting number, recording, position or speaker, so they cannot be placed in a recording or matched to the stenogram text.
 

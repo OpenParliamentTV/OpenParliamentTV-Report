@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Against: the budget committee stage recordings of 2026-02-23 to 2026-03-13 have one YouTube chapter per budget head |
 | **Per-Speech Timestamps Available** | No | No chapters or descriptions on the sitting recordings; the verbatim gives a clock time only at the opening |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither the PDFs nor the recordings refer to the other |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -101,7 +102,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Seychelles) | 1,602 hours of National Assembly sittings from the YouTube channel; sampled rows date from 2021-03 to 2025-12 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Seychelles) | 1,602 hours of National Assembly sittings from the YouTube channel; sampled rows date from 2021-03 to 2025-12 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

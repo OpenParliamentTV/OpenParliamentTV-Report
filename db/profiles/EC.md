@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item and start time of each intervention in the datos interventions JSON |
 | **Per-Speech Timestamps Available** | Yes | UTC start time and duration of each intervention in the datos interventions JSON; the recording's start time from YouTube |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp listing |

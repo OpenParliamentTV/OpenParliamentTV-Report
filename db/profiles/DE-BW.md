@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Each agenda item in the chapter list starts with its first entry's offset (HTML) |
 | **Per-Speech Timestamps Available** | Extractable | Start offset in seconds per speaking slot in the video page HTML; no end time |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | Files on a host of the web agency Babiel |
 | **Programmatic Video Download** | Yes | Direct MP4 link in each video page |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 URL and chapter list in static HTML, no browser needed |

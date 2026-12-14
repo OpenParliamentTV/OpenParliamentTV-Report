@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Business type with start and end per speaker segment in the Video Library JSON; item titles only per video. |
 | **Per-Speech Timestamps Available** | Yes | Start and end offset per speaker segment in the Video Library JSON. |
 | **Video Format** | HLS (M3U8), YouTube | Video Library HLS; Sansad TV clips on YouTube. |
+| **Video Hosting** | YouTube, Own | Sansad TV clips on YouTube; the Video Library streams from an Oracle Cloud bucket |
 | **Programmatic Video Download** | Yes | yt-dlp lists formats for the Sansad TV clips. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Video Library search JSON lists video IDs; YouTube channel listing. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | The same member code in the debate API, the Video Library and the member API. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No links. elibrary links YouTube videos only to 198 Prime Minister's speeches and President's addresses (1992 to 2023-02). |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -117,6 +118,14 @@
 | sansadsaar-proceedings-data (debate API scraper) | `https://github.com/NakliTechie/sansadsaar-proceedings-data` | Tool |
 | eparlibscrapR (for the former eParlib, 2021) | `https://github.com/asilatakarandikar/eparlibscrapR` | Tool |
 | Wikidata: Member of the Lok Sabha | `https://www.wikidata.org/wiki/Q16556694` | Data portal |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (India) | 1,706.7 hours in Hindi (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

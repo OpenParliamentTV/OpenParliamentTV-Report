@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or descriptions in the archived recordings; no clock times in the archived Hansard reports |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | N/A | No current video |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | No current video; the archived recordings download with yt-dlp |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

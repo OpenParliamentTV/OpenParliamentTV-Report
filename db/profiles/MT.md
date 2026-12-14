@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item markers with offsets in the player JSON; their titles only in the player page |
 | **Per-Speech Timestamps Available** | Yes | Speaker markers with start offsets in the undocumented player JSON; no end times |
 | **Video Format** | MP4, HLS (M3U8) | |
+| **Video Hosting** | ConnectedViews | A service of Arbor Media; files on Amazon S3 |
 | **Programmatic Video Download** | Yes | Direct MP4 per sitting on Amazon S3 |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 URL in the player page source, plain HTTP |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | ConnectedViews person ID, the same across sittings |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No current transcript to link to the recordings. Against: the parliament's media list links each sitting to its recording |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -92,7 +93,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Malta) | 613 hours with a character error rate below 20 % (3,282 hours aligned in all); segments seen are from sittings 2008-05 to 2022-06 | Segment (3–20 s) | ASR and two-stage alignment | Other (the dataset card cites the Re-Use of Public Sector Information Act, Cap. 546) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Malta) | 613 hours with a character error rate below 20 % (3,282 hours aligned in all); segments seen are from sittings 2008-05 to 2022-06 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites the Re-Use of Public Sector Information Act, Cap. 546) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 
 ### EuroSpeech
 

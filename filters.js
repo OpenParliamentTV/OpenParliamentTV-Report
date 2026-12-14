@@ -41,17 +41,32 @@ const TAB_FILTERS = [
     },
   },
   {
-    id: 'source', name: 'Video hosting and format directness', cat: 'Video Access', tier: 'engineering',
-    basis: 'Criteria A1 (Video available) and A4 (Video format directness), with the field Video Format',
+    id: 'host', name: 'Video hosting', cat: 'Video Access',
+    basis: 'Criterion A1 (Video available), with the field Video Hosting',
     values: {
       none: 'No session video from the last 12 months',
-      youtube: 'YouTube (no direct file URL; download via yt-dlp)',
-      stream: 'Own platform, HLS stream (requires conversion to MP4)',
-      file: 'Own platform, direct MP4/WebM download without conversion',
+      youtube: 'YouTube',
+      external: 'Another external platform or a broadcaster\'s site',
+      own: 'Own platform (also one run by a video service)',
+    },
+    // The main host of the video decides: YouTube by its name, any other by its kind
+    of: p => {
+      const main = p.hosting?.[0];
+      if (!points(p, 'A1') || !main) return 'none';
+      if (main.name === 'YouTube') return 'youtube';
+      return main.kind === 'own' || main.kind === 'service' ? 'own' : 'external';
+    },
+  },
+  {
+    id: 'source', name: 'Video format directness', cat: 'Video Access', tier: 'engineering',
+    basis: 'Criteria A1 (Video available) and A4 (Video format directness)',
+    values: {
+      none: 'No session video from the last 12 months',
+      stream: 'No direct file: video on YouTube or Facebook, or an HLS stream to convert',
+      file: 'Direct MP4/WebM download without conversion',
     },
     of: p => {
       if (!points(p, 'A1')) return 'none';
-      if (/YouTube/i.test(p.data_availability.video_format || '')) return 'youtube';
       return points(p, 'A4') ? 'file' : 'stream';
     },
   },

@@ -12,6 +12,11 @@ function scoreColor(score, max) {
   return 'var(--score-verylow)';
 }
 
+// The same colour for text: the score colours are fills, too light to read as text on the page, so text takes the shade of its band that reads there (--score-*-text in style.css)
+function scoreTextColor(score, max) {
+  return scoreColor(score, max).replace(')', '-text)');
+}
+
 const CRITERIA_INFO = {
   A1: {
     name: 'Video available',

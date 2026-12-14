@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The stenogram gives clock times only for the registration and each vote. |
 | **Video Format** | N/A | No plenary video online. |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The debate PDFs give a clock time only for the opening; the PTV recordings have no chapters. |
 | **Per-Speech Timestamps Available** | No | Clips are separate uploads without a position in a sitting recording. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the clips. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the Videos tab. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Speakers only by name; the member ID appears only in the members directory. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No links between clips and PDFs; both give the sitting date and the speaker. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, Senate only (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -105,7 +106,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Pakistan, Urdu) | Senate sittings from the Senate and PTV Parliament channels; the Urdu configuration (73.1 hours) also holds Khyber Pakhtunkhwa and Balochistan assembly recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Pakistan, Urdu) | Senate sittings from the Senate and PTV Parliament channels; the Urdu configuration (73.1 hours) also holds Khyber Pakhtunkhwa and Balochistan assembly recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 Each segment gives the source YouTube URL and its start and end in the recording. The National Assembly is not covered; the English configuration for Pakistan comes from the Punjab provincial assembly.
 

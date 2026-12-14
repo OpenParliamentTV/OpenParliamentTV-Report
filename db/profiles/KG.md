@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the protocol gives clock times only for the start of the morning and afternoon parts |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | `yt-dlp --flat-playlist` lists the channel's live recordings |

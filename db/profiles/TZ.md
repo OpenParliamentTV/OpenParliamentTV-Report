@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | YouTube descriptions list the agenda without times. |
 | **Per-Speech Timestamps Available** | No | No chapters on YouTube; the Hansard gives only the opening and adjournment times. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the channel's live recordings. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | The Hansard names speakers only; member IDs only in the POLIS member data. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither the POLIS records nor the YouTube recordings link the other. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -105,6 +106,14 @@
 | tanzania-parliament-parser (IPI PAN; Hansard PDF to ParlaMint TEI) | `https://github.com/ipipan/tanzania-parliament-parser` | Tool |
 | Wikidata: Member of the National Assembly of Tanzania | `https://www.wikidata.org/wiki/Q17599130` | Data portal |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/TZ` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Tanzania) | 748.8 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | No source gives speech positions in the sitting recordings. |
 | **Video Format** | YouTube | Archive to 2024-02. |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No current sitting recording; the archive downloads with yt-dlp. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | The channel feed lists no sitting recording from the last 12 months. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No links between the PDF records and the videos. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -103,7 +104,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Kuwait, Arabic) | 175.5 hours from 339 sitting recordings, 1994-05 to 2023-12 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Kuwait, Arabic) | 175.5 hours from 339 sitting recordings, 1994-05 to 2023-12 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

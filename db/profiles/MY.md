@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | See Per-Speech Timestamps |
 | **Per-Speech Timestamps Available** | Extractable | Clock time to the minute above each member's debate speech in the Hansard PDF (see Proceedings Sources); the recording's start time is in its YouTube metadata. Against: question time has only the ten-minute markers. The third-party Live Transcriber (see Notes) gives each speaker turn's offset in the recordings, but keeps only the five most recent sittings. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of a sitting recording. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and `yt-dlp --flat-playlist` list the recordings. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Author ID in the JSON, the same across sittings. Against: missing for the chair in some roles and for some members, and not in the CSV. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Hansard clock times match the recordings through their start time; no links between them |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -96,7 +97,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Malaysia, Malay) | About 432 hours: Dewan Rakyat sittings of 2020 to 2025 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Malaysia, Malay) | About 432 hours: Dewan Rakyat sittings of 2020 to 2025 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

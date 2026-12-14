@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | No chapters, speech times or clock times in any source |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URLs |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The website's JSON lists each sitting with its MP4 URL |

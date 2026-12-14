@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end time per debate in the session JSON. |
 | **Per-Speech Timestamps Available** | Yes | Start time and duration per speech in the session JSON; start time per speech in the Mediathek JSON. |
 | **Video Format** | HLS (M3U8), MP4 | The resolver returns both for each speech. |
+| **Video Hosting** | Insys | Video platform provider of the Mediathek |
 | **Programmatic Video Download** | Yes | Direct MP4 per speech. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The Mediathek JSON gives each speech's video ID; the resolver returns the file URLs. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | PAD person ID. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The session JSON links each speech's text and its position in the Mediathek; the Mediathek JSON links each speech's text. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -86,12 +87,17 @@
 | Stenographic protocols dataset and API | `https://www.parlament.gv.at/recherchieren/open-data/daten-und-lizenz/stenographische-protkolle/index.html` | Docs |
 | OPTV AT adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/AT` | Tool |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-AT (ParlaMint 5.0) | Nationalrat, 1996-01 to 2022-10 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
+| WorldSpeech (Austria) | 1,077.5 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
+| GerParCor | Nationalrat, 1918-10-21 to 2021-05-17, per sitting | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
 
 ### ParlaMint-AT
 

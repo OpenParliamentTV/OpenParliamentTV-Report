@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The descriptions list the agenda without times. Against: YouTube's auto-generated chapters on a few recordings mark topics such as "Tabling of reports" |
 | **Per-Speech Timestamps Available** | No | The auto-generated chapters do not follow speaker turns |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -100,6 +101,14 @@
 | Hansard, House, 2011-04 to 2011-07 (historical) | `https://jis.gov.jm/media/Apl-July-2011-INDEX-and-text-combined-FINAL.pdf` | Web |
 | Hansard, Senate, 2015-09 to 2015-12 (historical) | `https://www.jampja.org/wp-content/uploads/2021/03/Hansard-Senate-Sep-Dec-2015-Vol-41-FINAL.pdf` | Web |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/JM` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Jamaica) | 9.6 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

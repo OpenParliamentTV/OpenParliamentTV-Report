@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end clock time of each agenda item, to the second, in the open data XML |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time of each speech, to the second, in the open data XML; the live stream's start time places them in the recording |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID (`asm_id`) per member speech in the open data XML; rapporteurs carry a rapporteur ID instead |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The YouTube descriptions link the sitting's page; the XML speech times match the recording without a reference |
-| **Existing Aligned Corpus** | Yes | EuroSpeech |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -108,7 +109,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Lithuania) | 2,681 hours with a character error rate below 20 %; segments seen are from sittings 1998 to 2023-06 | Segment (3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Article 22 of the Lithuanian Law on Copyright and Related Rights) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Lithuania) | 2,681 hours with a character error rate below 20 %; segments seen are from sittings 1998 to 2023-06 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Article 22 of the Lithuanian Law on Copyright and Related Rights) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-LT (ParlaMint 2.1) | 2012-11-16 to 2020-11-10 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1432 |
 | LiDA corpus of Seimas debate transcripts | 1990-03-10 to 2022 | None (text only) | N/A | CC BY-SA 4.0 | https://lida.dataverse.lt/dataset.xhtml?persistentId=hdl:21.12137/WVXN4V |
 

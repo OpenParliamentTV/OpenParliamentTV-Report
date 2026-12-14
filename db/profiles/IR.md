@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the descriptions give the sitting number and at most a topic |
 | **Per-Speech Timestamps Available** | No | No chapters and no reachable verbatim record |
 | **Video Format** | MP4 | Aparat and ICANA's website serve MP4 |
+| **Video Hosting** | Aparat, IRIB | Aparat channel of the parliament's news agency ICANA; Telewebion, the platform of the state broadcaster IRIB, for sittings missing there |
 | **Programmatic Video Download** | Yes | Direct MP4 links in the Aparat video data |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Aparat JSON channel list and video data |

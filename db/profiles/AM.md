@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The minutes give only the times of secret ballots and of the close; no YouTube chapters. |
 | **Per-Speech Timestamps Available** | No | The stenogram gives the start time of each sitting part, not of speeches. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | The website's video archive JSON lists each recording's YouTube URL with its sitting; also the channel feed. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only in the member directory. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Per sitting: each archive video carries the keys that retrieve its sitting's stenogram; no link per speech. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -134,7 +135,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Armenia) | 1,139 hours of plenary sittings, 2019-01 to 2026-04-16, and one sitting of 2016-10 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Armenia) | 1,139 hours of plenary sittings, 2019-01 to 2026-04-16, and one sitting of 2016-10 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

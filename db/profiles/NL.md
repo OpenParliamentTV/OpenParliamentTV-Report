@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end per agenda item in the report XML and the Debat Direct JSON |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time per speech in the report XML; speaker events in the Debat Direct JSON |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Videodock | Develops Debat Direct with the House |
 | **Programmatic Video Download** | Yes | MP4 of any range from the site's fragment service; HLS segments by plain HTTP |
 | **Video Download Format** | MP4 | Generated per range by the site's fragment service |
 | **Machine-Readable Video Access** | Yes | Debat Direct JSON API gives the HLS URL per debate |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Persistent speaker ID, also used by Debat Direct; not the person ID of the OData API |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Debat Direct uses the report's meeting, agenda-item and speaker IDs; no shared speech ID |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -103,12 +104,15 @@
 | tkapi (Python bindings for the OData API) | `https://github.com/openkamer/tkapi` | Tool |
 | openkamer.tv (former third-party text and video site, 2009–2010, offline) | `http://openkamer.tv` | Web |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-NL (ParlaMint 5.0) | 2014-04 to 2022-09, both chambers | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| WorldSpeech (Netherlands) | 4,497.6 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The order of business gives only the time of the call to order |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: YouTube's automatic captions contain the Speaker's call of each member by title and name |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

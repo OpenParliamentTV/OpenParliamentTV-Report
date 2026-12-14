@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Section headings and clock times in the gazette text; clip records name only the sitting. |
 | **Per-Speech Timestamps Available** | Yes | Start and end time of each clip in the open data API. |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | HiNet CDN |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | The open data API lists the clip pages, which contain the HLS URL; the third-party ly.govapi.tw returns it directly. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | The per-speech data gives the name only. Against: the clip player page has a legislator key, but it changes with each session period. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each clip record gives the clip URL and the transcript URL. |
-| **Existing Aligned Corpus** | No | Judgement call: LY-IVOD-ASR-zhtw has only unreviewed automatic transcripts. Against: it times them within the clips of dataset 421, and WorldSpeech aligns the official text to IVOD committee clips (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | aigrant/taiwan-legislator-transcript gives the gazette text of each IVOD clip, 2022-03 to 2025-01 (see Existing Corpora). Against: LY-IVOD-ASR-zhtw and WorldSpeech hold only selected segments. |
 
 ## Video Sources
 
@@ -123,9 +124,9 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Taiwan) | 1,482 hours of IVOD committee clips, 2022-03 to 2026-04 | Segment (10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
+| WorldSpeech (Taiwan) | 1,482 hours of IVOD committee clips, 2022-03 to 2026-04 | Sample (segments of 10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | aigrant/taiwan-legislator-transcript | Term 10 session period 5 to term 11 session period 2 (2022-03 to 2025-01), gazette text per plenary and committee clip | Speech | N/A | Apache 2.0 | `https://huggingface.co/datasets/aigrant/taiwan-legislator-transcript` |
-| LY-IVOD-ASR-zhtw | Clips of the 11th term (from 2024-02) listed in dataset 421, machine transcripts not proofread | Segment (up to 28 s) | Breeze-ASR-25, pyannote | Non-commercial research, access after login and manual approval | `https://huggingface.co/datasets/lianghsun/ly-ivod-asr-zhtw` |
+| LY-IVOD-ASR-zhtw | Clips of the 11th term (from 2024-02) listed in dataset 421, machine transcripts not proofread | Sample (segments of up to 28 s) | Breeze-ASR-25, pyannote | Non-commercial research, access after login and manual approval | `https://huggingface.co/datasets/lianghsun/ly-ivod-asr-zhtw` |
 
 ### WorldSpeech (Taiwan)
 

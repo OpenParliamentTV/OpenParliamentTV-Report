@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Video descriptions list the agenda items without times |
 | **Per-Speech Timestamps Available** | No | Transcript clock times only at the opening and close of each sitting part |
 | **Video Format** | YouTube | Third-party copy; the official stream is HLS, live only |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Third-party: channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID under which the speech index lists each speech. Against: the transcripts give names only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -122,7 +123,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Türkiye) | 1,008 hours, mostly TBMM sittings 2024-10 to at least 2026-04, some from 2017, plus Ankara city council meetings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Türkiye) | 1,008 hours, mostly TBMM sittings 2024-10 to at least 2026-04, some from 2017, plus Ankara city council meetings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | ParlaMint-TR (ParlaMint 5.0) | 2011-06-28 to 2022-11-17, about 681,000 speeches | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 | GNACT | 1920–2024, OCR text per sitting and page | None (text only) | N/A | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/boun-tabilab/turkish_parliamentary_data |
 | TBMM Watch | 28th term, 2023-06-02 to 2026-08-10 (version 0.2.0 of 2026-09-28; monthly versions announced) | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.5281/zenodo.21505401 |

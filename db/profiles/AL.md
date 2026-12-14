@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The video description lists the agenda items without times; no chapters. |
 | **Per-Speech Timestamps Available** | No | The minutes give clock times only at the opening and the close. Against: YouTube's automatic captions contain the chair's calls of the next speaker. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the website backend also returns the channel's videos as JSON. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -91,7 +92,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Albania) | 257.4 hours: plenary sittings from 2023-06 to 2026-03 and one audiobook | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Albania) | 257.4 hours: plenary sittings from 2023-06 to 2026-03 and one audiobook | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

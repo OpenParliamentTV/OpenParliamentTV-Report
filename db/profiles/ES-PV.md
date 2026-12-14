@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | No reachable source. Against: the parliament's own video pages, which did not respond, carry subtitles aligned to the draft minutes (see Video Sources) |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Basque Government | Irekia, the Basque Government's portal |
 | **Programmatic Video Download** | Yes | Direct MP4 file on the Basque Government CDN |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 URL in the static HTML of each Irekia video page |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | Yes | Basque Parliament Speech Corpus 1.0 and mintzai-ST (see Existing Corpora) |
+| **Existing Aligned Corpus** | Yes | Basque Parliament Speech Corpus 1.0 (see Existing Corpora) |
 
 ## Video Sources
 
@@ -100,7 +101,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Basque Parliament Speech Corpus 1.0 (GTTS, UPV/EHU) | 2013–2022, 1,462 hours of plenary speech | Sentence (segments of 3–10 seconds) | wav2letter++ | CC0 1.0 | `https://huggingface.co/datasets/gttsehu/basque_parliament_1` |
-| mintzai-ST (Vicomtech) | 2011–2018, plenary sessions | Sentence (audio, transcript and translation) | Kaldi | CC BY-NC-ND 4.0 | `https://github.com/Vicomtech/mintzai-ST` |
+| mintzai-ST (Vicomtech) | 2011–2018, plenary sessions | Sample (sentences with audio, transcript and translation) | Kaldi | CC BY-NC-ND 4.0 | `https://github.com/Vicomtech/mintzai-ST` |
 | ParlaMint-ES-PV (ParlaMint 5.0) | 2015-02 to 2022-07 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 | BasqueParl (HiTZ, UPV/EHU) | 2012–2020 | None (text only) | N/A | Apache 2.0 | `https://huggingface.co/datasets/HiTZ/basqueparl` |
 

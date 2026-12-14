@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Entries with agenda item number and initiative code in the player's speaker list. |
 | **Per-Speech Timestamps Available** | Yes | Clock time per speaker turn, to the second, in the player's speaker list (JSON, see Video Sources); start only. The recording page gives the clock time at which the recording starts. |
 | **Video Format** | HLS (M3U8), MP4 | The player streams HLS; the recording page links an MP4. |
+| **Video Hosting** | Séneca | A platform of Spica S.L. |
 | **Programmatic Video Download** | Yes | Direct MP4 per recording. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 and HLS URL in the plain HTML of each recording page. |

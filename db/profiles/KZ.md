@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the stenograms have no clock times |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | Live HLS stream only during sittings |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the sitting recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Sitting list in the website's JSON with each recording's YouTube URL; YouTube channel feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only in the separate deputies list |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Stenogram and video lists do not link each other |
-| **Existing Aligned Corpus** | Yes | KSC2 contains transcribed speech from 20 Mazhilis and Senate sittings (see Existing Corpora). Against: the sittings are not named |
+| **Existing Aligned Corpus** | No | Against: KSC2 and WorldSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -113,12 +114,15 @@
 | KSC2 paper (Interspeech 2022) | `https://www.isca-archive.org/interspeech_2022/mussakhojayeva22_interspeech.html` | Docs |
 | KSC2 dataset | `https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2` | Corpus |
 | IPU ParLine: Kazakhstan | `https://api.data.ipu.org/v1/parliaments/KZ` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| KSC2 (Kazakh Speech Corpus 2, ISSAI) | About 23 hours from 20 Mazhilis and Senate plenary sittings, part of a 1,128-hour Kazakh speech corpus (2022) | Segment | Manual transcription | MIT (Hugging Face copy) | https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2 |
+| KSC2 (Kazakh Speech Corpus 2, ISSAI) | About 23 hours from 20 Mazhilis and Senate plenary sittings, part of a 1,128-hour Kazakh speech corpus (2022) | Sample (segments) | Manual transcription | MIT (Hugging Face copy) | https://huggingface.co/datasets/issai/Kazakh_Speech_Corpus_2 |
+| WorldSpeech (Kazakhstan) | 179.0 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ### KSC2
 

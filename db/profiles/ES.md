@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end clock time of each intervention, with its initiative, in the open data; to the minute. |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time per intervention in the open data; to the minute. |
 | **Video Format** | MP4, HLS (M3U8) | MP4 per intervention; HLS per sitting and per intervention. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 download. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | MP4 URLs in the open data files and in the server-rendered video pages. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID in the member links of the video page; not in the open data. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each intervention record links its MP4 and its page in the Diario. Against: the link gives the page, not the speech text. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -107,12 +108,15 @@
 | ParlaMint 5.0 (CLARIN.SI) | http://hdl.handle.net/11356/2004 | Corpus |
 | ParlaIbero-ES (Harvard Dataverse) | https://doi.org/10.7910/DVN/OKHGAB | Corpus |
 | ParlaMint-ES build scripts (ECPC, last commit 2024-07) | https://github.com/calzada/PARLAMINT-ES-MC | Tool |
+| WorldSpeech | https://huggingface.co/datasets/disco-eth/WorldSpeech | Corpus |
+| WorldSpeech paper | https://arxiv.org/abs/2605.09167 | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-ES 5.0 | 2015-01 to 2023-02 (10th to 14th legislature), plenary | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| WorldSpeech (Spain) | 2,097.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | ParlaIbero-ES | 1977-07 to 2025-12, plenary, one row per speech with member ID and party | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/OKHGAB |
 
 ## Integration Assessment

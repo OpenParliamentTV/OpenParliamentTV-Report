@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Extractable | Session recording with intervention offsets. Cuts of an intervention are only sent on request by e-mail. |
 | **Per-Agenda-Item Timestamps Available** | Extractable | Start and end in seconds per agenda item in the video page HTML. |
 | **Per-Speech Timestamps Available** | Extractable | Time, speaker and group per intervention in the video page, loaded by the page's scripts. The chapter track the player references returns 404. |
-| **Video Format** | HLS (M3U8), MP4 | Watchity CDN. |
+| **Video Format** | HLS (M3U8), MP4 | |
+| **Video Hosting** | Watchity | |
 | **Programmatic Video Download** | Yes | Direct MP4 per recording part, no authentication. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | HLS and MP4 URLs in the plain HTML of each video page. Against: the lists of indexed videos load only in a browser. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Video agenda items and Diari sections carry the same file number (número d'expedient), e.g. 300-00351/15. |
-| **Existing Aligned Corpus** | Yes | ParlamentParla, LSC-Parlament (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | LSC-Parlament (see Existing Corpora). |
 
 ## Video Sources
 
@@ -90,14 +91,17 @@
 | parlament-scrape (last commit 2022-03, earlier website) | `https://github.com/gullabi/parlament-scrape` | Tool |
 | parlament-schema (last commit 2021-10, earlier website) | `https://github.com/CollectivaT-dev/parlament-schema` | Tool |
 | Legal notice (Avís legal) | `https://www.parlament.cat/wp/pcat/serveis-parlament/avis-legal/` | Web |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| ParlamentParla v3 | 2008-01 to 2023-10, 317 plenary sessions, 1,059 h | Sentence (segments) | Unknown | CC BY 4.0 | `https://huggingface.co/datasets/projecte-aina/parlament_parla_v3` |
-| ParlamentParla 2.0 | 2007-07 to 2018-07, 611 h | Sentence (segments of 5–15 s) | CMU Sphinx, Smith-Waterman | CC BY 4.0 | `https://zenodo.org/records/5541827` |
+| ParlamentParla v3 | 2008-01 to 2023-10, 317 plenary sessions, 1,059 h | Sample (sentence segments) | Unknown | CC BY 4.0 | `https://huggingface.co/datasets/projecte-aina/parlament_parla_v3` |
+| ParlamentParla 2.0 | 2007-07 to 2018-07, 611 h | Sample (sentence segments of 5–15 s) | CMU Sphinx, Smith-Waterman | CC BY 4.0 | `https://zenodo.org/records/5541827` |
 | LSC-Parlament | 2021-10 to 2024-07, about 88 h of video | Sentence | Conformer ASR, sign language segmenter | CC BY 4.0 | `https://huggingface.co/datasets/LangTech-MT/LSC-Parlament` |
+| WorldSpeech (Catalonia) | 1,171.0 hours in Catalan (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-ES-CT (ParlaMint 5.0) | 2015-10 to 2022-07 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 
 ParlamentParla contains Catalan segments only; v3 anonymises the speakers' voices. LSC-Parlament covers the sessions with a sign language interpreter, with the times of the signing and of the speech audio per sentence and the text in Catalan or Spanish. ParlaMint-ES-CT has no Wikidata IDs.

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Start offset per agenda item in the video page HTML |
 | **Per-Speech Timestamps Available** | Extractable | Start offset per speech in the video page HTML (to the minute), start and end in seconds on each speech's page; from 2024-06-12 |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Playlists and segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Archive listing and video pages are static HTML; the playlist URL is built from the recording ID |

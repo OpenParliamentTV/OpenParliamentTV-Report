@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Descriptions and the agenda list the agenda items without times; no chapters |
 | **Per-Speech Timestamps Available** | No | No source gives speech positions |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the stenogram gives the clock time of each vote, not of the item's start |
 | **Per-Speech Timestamps Available** | No | Stenogram clock times only for the opening, breaks and close |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the sitting data links each sitting's recording |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The sitting record links the recording and the stenogram; nothing per speech |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech and ROMPAR hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -98,8 +99,8 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Moldova) | 1,059.5 hours of plenary sittings, 2011-03 to 2024-06 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
-| ROMPAR | 17.80 hours of Romanian and Moldovan parliamentary speech, period not stated | Segment (manual) | Manual segmentation and double annotation | Not stated (no dataset card) | https://huggingface.co/datasets/avramandrei/rompar |
+| WorldSpeech (Moldova) | 1,059.5 hours of plenary sittings, 2011-03 to 2024-06 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| ROMPAR | 17.80 hours of Romanian and Moldovan parliamentary speech, period not stated | Sample (manually cut segments) | Manual segmentation and double annotation | Not stated (no dataset card) | https://huggingface.co/datasets/avramandrei/rompar |
 
 ### WorldSpeech
 

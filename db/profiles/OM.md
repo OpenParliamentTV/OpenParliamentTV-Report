@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No sitting recording to place items in. |
 | **Per-Speech Timestamps Available** | No | Each intervention is a separate video. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for the clips. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; `yt-dlp --flat-playlist` lists the channel. |

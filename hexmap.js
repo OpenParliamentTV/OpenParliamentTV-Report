@@ -1,6 +1,6 @@
 /* ================================================================
    Hexagon maps — hexmap.js
-   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right, a hexagon being [column, row]. Here are the geometry of the hexagons (where one lies, the outline of several), the size of the country codes on a map, and the move from one state of a map to another (the world and a world region are two drawings). Each page draws its own maps with these. Loaded before findings.js and app.js.
+   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right, a hexagon being [column, row]. Here are the geometry of the hexagons (where one lies, the outline of several), the size of the country codes on a map, the least size of a hexagon on the map of a world region and the sideways move of a map that is wider than its box for it, and the move from one state of a map to another (the world and a world region are two drawings). Each page draws its own maps with these. Loaded before findings.js and app.js.
    ================================================================ */
 
 const HEXMAP = (() => {
@@ -10,6 +10,8 @@ const HEXMAP = (() => {
   const FONT = 7.6;                 // the size of a country code in the units of the drawing: it stands in one hexagon
   const CODE_MIN = 6.5;             // a country code shows where it is at least this many pixels high
   const CODE_MAX = 13;              // and on a map that is zoomed in it grows no larger than this many pixels
+  const HEX_MIN = 24;               // on a touch screen and on a phone a hexagon of a region's map is at least this many pixels wide: its code shows and a finger hits it
+  const DRAG_START = 4;             // a mouse that has moved this many pixels with its button down drags the map
 
   const middle = ([column, row]) => [(column + 0.5 + (row % 2 ? 0.5 : 0)) * HEX, row * HEX_PITCH + HEX_CAP * 2];
 
@@ -88,6 +90,83 @@ const HEXMAP = (() => {
 
   const viewBox = view => [view.x, view.y, view.width, view.height].map(value => value.toFixed(1)).join(' ');
 
+  // The share of the full width that the map of a world region takes: every region is drawn with hexagons of one size, at which the widest region fills the width, so a narrow region is narrower. regions are the maps of the regions as the data brings them, by name
+  const whole = grid => bounds([...Object.values(grid.hexes).flat(), ...grid.land], HEX * 0.6).width;
+  const share = (regions, region) => whole(regions[region]) / Math.max(...Object.values(regions).map(whole));
+
+  // The width in pixels a drawing needs for hexagons of the least size. A page gives it to the map of a region as --least; style.css makes it the least width of the map on a touch screen and on a phone, where the map then is wider than its box and the box scrolls sideways
+  const least = view => view.width / HEX * HEX_MIN;
+
+  // What the box of a map is told about a map that is wider than it: that the map can be moved (fx-hex-pan), and at which edges it goes on (fx-hex-more-left, fx-hex-more-right), where style.css fades it out. Measured on the map itself: the old drawing of a move widens what the box can scroll
+  function edges(box) {
+    const svg = box.querySelector(':scope > svg:not(.fx-hex-ghost)');
+    const wider = svg ? svg.getBoundingClientRect().width - box.clientWidth : 0;
+    box.classList.toggle('fx-hex-pan', wider > 1);
+    box.classList.toggle('fx-hex-more-left', wider > 1 && box.scrollLeft > 1);
+    box.classList.toggle('fx-hex-more-right', wider > 1 && box.scrollLeft < wider - 1);
+  }
+
+  // The place that stands in the middle of a map's box, across, in the units of the drawing: read, and set. In these units a place holds when the map is drawn again or at another size
+  function centreOf(svg) {
+    const box = svg.parentElement;
+    const view = svg.viewBox.baseVal;
+    return view.x + (box.scrollLeft + box.clientWidth / 2) / svg.getBoundingClientRect().width * view.width;
+  }
+
+  function centre(svg, x) {
+    const box = svg.parentElement;
+    const view = svg.viewBox.baseVal;
+    const left = (x - view.x) / view.width * svg.getBoundingClientRect().width - box.clientWidth / 2;
+    // A box that stands there already is left alone: setting its place again would stop a finger's swipe that still runs
+    if (Math.abs(left - box.scrollLeft) >= 0.5) box.scrollLeft = left;
+    edges(box);
+  }
+
+  // The middle of a country across, in the units of the drawing: where a map is moved to so that the country shows
+  const across = cells => cells.reduce((sum, cell) => sum + middle(cell)[0], 0) / cells.length;
+
+  // Moving the maps inside root that are wider than their boxes. A finger moves them by itself, since the box scrolls; a mouse drags them, and the click that ends a drag is no click on a country. onPan hears of every move, with the box
+  function pan(root, onPan) {
+    let drag = null;
+    let dragged = false;
+    root.addEventListener('pointerdown', event => {
+      dragged = false;
+      const box = event.pointerType === 'mouse' && event.button === 0 ? event.target.closest('.fx-hex-pan') : null;
+      if (box) drag = { box, x: event.clientX, left: box.scrollLeft, moved: false };
+    });
+    window.addEventListener('pointermove', event => {
+      if (!drag || (!drag.moved && Math.abs(event.clientX - drag.x) < DRAG_START)) return;
+      drag.moved = true;
+      drag.box.classList.add('fx-hex-dragging');
+      drag.box.scrollLeft = drag.left - (event.clientX - drag.x);
+    });
+    const end = () => {
+      if (!drag) return;
+      drag.box.classList.remove('fx-hex-dragging');
+      dragged = drag.moved;
+      drag = null;
+    };
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+    root.addEventListener('click', event => {
+      if (!dragged) return;
+      dragged = false;
+      event.preventDefault();
+      event.stopPropagation();
+    }, true);
+    // A country that is a link would be dragged away as a link
+    root.addEventListener('dragstart', event => {
+      if (event.target.closest?.('.fx-hex')) event.preventDefault();
+    });
+    // A scroll event does not rise from the box, so it is caught on its way down
+    root.addEventListener('scroll', event => {
+      const box = event.target;
+      if (!(box instanceof Element) || !box.classList.contains('fx-hex')) return;
+      edges(box);
+      if (onPan) onPan(box);
+    }, { capture: true, passive: true });
+  }
+
   // What a map shows now, for the move to its next state: where and how large each country is drawn, in pixels from the corner of the map's box. A country is an element with data-p (its parliament) that holds a path
   function snapshot(svg) {
     const origin = svg.parentElement.getBoundingClientRect();
@@ -114,7 +193,8 @@ const HEXMAP = (() => {
     const late = { duration, easing: 'ease-in' };
     old.svg.setAttribute('class', 'fx-hex-ghost');
     old.svg.setAttribute('aria-hidden', 'true');
-    Object.assign(old.svg.style, { left: `${old.left}px`, width: `${old.width}px`, height: `${old.height}px` });
+    // The old drawing stands where it stood in the window: its box may have been moved under it (a map wider than its box)
+    Object.assign(old.svg.style, { left: `${old.left + wrapper.scrollLeft}px`, width: `${old.width}px`, height: `${old.height}px` });
     wrapper.append(old.svg);
     old.svg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: duration * 0.5, easing: 'ease-out', fill: 'forwards' }).finished.then(() => old.svg.remove(), () => old.svg.remove());
     wrapper.classList.add('fx-hex-moving');
@@ -136,14 +216,16 @@ const HEXMAP = (() => {
     svg.querySelectorAll('.fx-geo-land, .fx-geo-outline').forEach(node => node.animate([{ opacity: 0 }, { opacity: 0, offset: 0.6 }, { opacity: 1 }], late));
   }
 
-  // The country codes of the hexagon maps show where the map is drawn large enough to read them, and on a map that is zoomed in they stay at a size for reading
+  // The country codes of the hexagon maps show where the map is drawn large enough to read them, and on a map that is zoomed in they stay at a size for reading; and the box of each map learns whether the map is wider than it. The old drawing of a move is left out: it would decide for the new one
   function fit() {
-    document.querySelectorAll('.fx-hex > svg').forEach(svg => {
+    document.querySelectorAll('.fx-hex > svg:not(.fx-hex-ghost)').forEach(svg => {
       const scale = svg.clientWidth / svg.viewBox.baseVal.width;
+      if (!scale) return;
       svg.parentElement.classList.toggle('fx-hex-codes', FONT * scale >= CODE_MIN);
       svg.style.setProperty('--hex-code', `${Math.min(FONT, CODE_MAX / scale).toFixed(2)}px`);
+      edges(svg.parentElement);
     });
   }
 
-  return { HEX, HEX_CAP, HEX_PITCH, FONT, middle, neighbours, outline, pieces, bounds, viewBox, snapshot, move, fit };
+  return { HEX, HEX_CAP, HEX_PITCH, FONT, middle, neighbours, outline, pieces, bounds, viewBox, share, least, centreOf, centre, across, pan, snapshot, move, fit };
 })();

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Clock time of each speech in the Referat XML, grouped by agenda item. |
 | **Per-Speech Timestamps Available** | Yes | Clock time of each main speech and reply in the Referat XML; the president's remarks have one in 2025-2026 except in voting blocks, and mostly none in the Referats of 2016-2017 and 2021-2022. Start and end offset per speech in the video platform data from 2022-2023, not for every meeting part. |
 | **Video Format** | MP4, HLS (M3U8) | MP4 (H.264/AAC) in the archive, HLS for streaming. |
+| **Video Hosting** | Qbrick | |
 | **Programmatic Video Download** | Yes | Direct MP4 file per meeting part. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The archive page contains the Qbrick video ID; the Qbrick media JSON gives the file URLs. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Stortinget person ID per speech, from 2016-2017. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The video data names the Referat and the clock time of each speech; the HTML Referat links agenda items to the video. Against Yes: no shared speech ID, and the Referat XML has no video link. |
-| **Existing Aligned Corpus** | Yes | Stortinget Speech Corpus, NPSC, EuroSpeech. |
+| **Existing Aligned Corpus** | Yes | NPSC (see Existing Corpora). |
 
 ## Video Sources
 
@@ -101,9 +102,9 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| Stortinget Speech Corpus (SSC) 1.0 | Plenary meetings 2010–2022, 5,190 hours | Segment (up to 30 s) | wav2vec2 ASR and Levenshtein matching | CC0 | https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-91/ |
+| Stortinget Speech Corpus (SSC) 1.0 | Plenary meetings 2010–2022, 5,190 hours | Sample (segments of up to 30 s) | wav2vec2 ASR and Levenshtein matching | CC0 | https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-91/ |
 | Norwegian Parliamentary Speech Corpus (NPSC) 2.0 | Plenary meetings 2017–2018, 140 hours | Sentence | ASR transcription corrected by hand | CC0 | https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-84/ |
-| EuroSpeech (Norway) | Plenary meetings (source list 2010–2024), 5,326 hours | Segment (3–20 s) | ASR and two-stage CER matching | NLOD 2.0 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Norway) | Plenary meetings (source list 2010–2024), 5,326 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | NLOD 2.0 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-NO | 1998-10 to 2022-05 | None (text only) | N/A | CC0 (Språkbanken 1.2), CC BY 4.0 (ParlaMint 5.0) | https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-77/ |
 | Norwegian Parliamentary Debates Dataset | 1945–2024, 982,333 speeches | None (text only) | N/A | CC BY | https://doi.org/10.6084/m9.figshare.27118044 |
 

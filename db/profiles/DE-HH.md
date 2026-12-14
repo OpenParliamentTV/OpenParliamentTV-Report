@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Clock times per agenda item in the Parlamentsdatenbank JSON; clip range per agenda item in the Mediathek page. |
 | **Per-Speech Timestamps Available** | Yes | Clock times per speech in the Parlamentsdatenbank JSON once the protocol is processed; offsets per speech in the Mediathek page from the day of the sitting. |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Intermediate Engineering | Builds and runs the Mediathek |
 | **Programmatic Video Download** | Yes | HLS segments without login; MP4 of any time range from the download function. |
 | **Video Download Format** | MP4 | Rendered by the server for the requested range. |
 | **Machine-Readable Video Access** | Yes | Static page per sitting with clip URLs and speech offsets, at a predictable URL. |

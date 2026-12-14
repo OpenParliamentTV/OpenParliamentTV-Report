@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The Order Paper in some video descriptions gives only the start time of the sitting |
 | **Per-Speech Timestamps Available** | No | The Hansard gives clock times only where the Speaker announces a break |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

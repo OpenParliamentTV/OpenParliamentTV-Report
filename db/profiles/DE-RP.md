@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The protocols give only the start and end of the sitting, and the video platform's player shows no timeline markers. |
 | **Per-Speech Timestamps Available** | No | As above; the speech files carry no position in the session recording. |
 | **Video Format** | MP4 | Speech files on the Landtag's document server. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URLs. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | File names follow sitting and running number and can be enumerated. Against: the speaker of each file is listed only in OPAL. |

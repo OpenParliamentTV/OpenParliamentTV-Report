@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | No source gives speech positions. |
 | **Video Format** | YouTube | Third-party recordings and clips |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No current sitting recording; the older recordings download with yt-dlp. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | No channel feed lists current sitting recordings. |

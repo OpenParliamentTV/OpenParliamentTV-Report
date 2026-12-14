@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Items are announced in the presiding officer's text; the first speech of an item has a clock time |
 | **Per-Speech Timestamps Available** | Extractable | Clock time to the second before each speech in the stenogram HTML; video start time from the YouTube live recording (from 2025-09-16) |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | None in the stenogram pages |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Stenogram clock times match the live recording through its start time; no links between them |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -110,7 +111,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-UA (ParlaMint 5.0) | 4th to 9th convocation, 2002-05-14 to 2023-11-10 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
-| EuroSpeech (Ukraine) | 1,191 hours at a CER below 20 %; segments seen are from sittings 2017-01 to 2024-12 | Segment (3–20 s) | ASR and two-stage dynamic alignment | Other (the dataset card cites Article 8 of the Ukrainian copyright law) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Ukraine) | 1,191 hours at a CER below 20 %; segments seen are from sittings 2017-01 to 2024-12 | Sample (segments of 3–20 s) | ASR and two-stage dynamic alignment | Other (the dataset card cites Article 8 of the Ukrainian copyright law) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 
 ### EuroSpeech
 

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Topics of the meeting's event table, with the time of their first event |
 | **Per-Speech Timestamps Available** | Yes | Event table in the video API: speaker, party and start offset per speaker turn; the end is the next event |
 | **Video Format** | HLS (M3U8), MP4 | |
+| **Video Hosting** | Own | Served through CloudFront; Wowza streams |
 | **Programmatic Video Download** | Yes | MP4 per meeting from legislature 55 (2019-06) |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Undocumented JSON API of the video portal |

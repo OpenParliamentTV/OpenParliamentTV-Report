@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda items with their speakers' offsets in the WebTV chronology XML. |
 | **Per-Speech Timestamps Available** | Yes | Start and end offset per speaker in the WebTV chronology XML (undocumented). |
 | **Video Format** | HLS (M3U8), MP4 | The player streams HLS; MP4 for download. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | MP4 per sitting and per intervention, without login. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The WebTV archive service lists sittings as XML; the sitting page gives the MP4 URLs. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Deputy ID in the chronology XML, the record XML and the OCD data. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The WebTV sitting page links each intervention's offsets to its anchor in the stenographic record. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech, Senate only (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -124,7 +125,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Italy) | Senate sittings, 4,813 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Italy) | Senate sittings, 4,813 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-IT 5.0 | Senate plenary, 2013-03 to 2022-09, 1,388 sittings | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 
 ### EuroSpeech and ParlaMint-IT

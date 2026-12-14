@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | Hansard clock times only at the opening and resumption of a sitting |
 | **Video Format** | HLS (M3U8) | RTBGo reports |
+| **Video Hosting** | RTB | RTBGo, the platform of the state broadcaster |
 | **Programmatic Video Download** | Yes | HLS playlists and segments of the reports load without login |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Undocumented RTBGo content API lists the reports and returns their HLS manifests |

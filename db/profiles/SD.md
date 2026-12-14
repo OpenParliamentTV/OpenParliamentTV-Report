@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters in the archived recordings; no record of the debates |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | N/A | No current video |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | No current video |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

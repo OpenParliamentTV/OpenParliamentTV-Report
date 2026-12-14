@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start of each agenda item (bill title and registration number) as a YouTube chapter. Against: only on the sittings with chapters (see Per-Speech Timestamps). |
 | **Per-Speech Timestamps Available** | Yes | Start, speaker and role of speeches as YouTube chapters, on most sitting uploads from 2025-12-10 to 2026-09-01. Against: within these, many debates have one chapter per agenda item only; no chapters before 2025-12-10 or on the sittings from 2026-09-15 on; the times are lines of the free-text description. |
 | **Video Format** | YouTube | The parliament's own player (stream.parliament.ge) refused every request (see Video Sources) |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No text source reachable |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -91,6 +92,14 @@
 | YouTube channel RSS feed | `https://www.youtube.com/feeds/videos.xml?channel_id=UCidFouPFxyvJee3iFrFukTg` | API |
 | Rules of Procedure (English) | `https://matsne.gov.ge/en/document/view/4401423` | Docs |
 | Open Government Partnership commitment GE0091 | `https://www.opengovpartnership.org/members/georgia/commitments/GE0091/` | Docs |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Georgia) | 206.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

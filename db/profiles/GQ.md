@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | N/A | No current plenary video; the TVGE live stream (HLS) is not recorded |
+| **Video Hosting** | N/A | |
 | **Programmatic Video Download** | No | No current plenary video |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | |

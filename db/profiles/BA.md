@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the stenogram marks agenda items without times |
 | **Per-Speech Timestamps Available** | No | The stenogram gives clock times only at the opening and close, and Parlametar's speech time is the start of the sitting |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Third-party: Parlametar person ID |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither parlament.ba nor Parlametar links the recordings, and the recordings link no text |
-| **Existing Aligned Corpus** | Yes | EuroSpeech, on the parlament.ba sitting audio |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -119,7 +120,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Bosnia and Herzegovina) | House of Representatives plenary, 2008-01 to 2024-10, 691 hours with a character error rate below 20 %; segments timed in the parlament.ba sitting MP3 | Segment (3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Law, Art. 44 and 47 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Bosnia and Herzegovina) | House of Representatives plenary, 2008-01 to 2024-10, 691 hours with a character error rate below 20 %; segments timed in the parlament.ba sitting MP3 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Law, Art. 44 and 47 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-BA 5.0 | 1998-11 to 2022-07, no Wikidata IDs | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 
 ## Integration Assessment

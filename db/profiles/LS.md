@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The Hansard gives clock times only for the opening, the tea break and the adjournment. |
 | **Video Format** | YouTube (live only) | The live stream page embeds the NA channel's live events. |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No recording to download. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | The channel feed lists no plenary video. |

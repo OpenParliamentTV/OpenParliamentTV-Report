@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Start clock time of each agenda item, to the minute, on the Sesión Digital page |
 | **Per-Speech Timestamps Available** | No | No clock time per speech. Against: in the speakers' lists, the durations of the consecutive per-speaker tracks give each speech's start (see Video Sources) |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | YouTube channel feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only in the API's member records |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | The Diario, the Sesión Digital page and the streams do not link each other |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -114,17 +115,24 @@
 | Senate Diario de Sesiones YouTube channel | `https://www.youtube.com/@diariodesesionescamaradese2113` | Web |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+| ParlaIbero-PY (Harvard Dataverse) | `https://doi.org/10.7910/DVN/PDX8GA` | Corpus |
+| ParlaIbero tools (corpus pipeline) | `https://github.com/rodrodr/parlaibero-tools` | Tool |
 | senatepyR (R client for the first API version) | `https://github.com/vsntos/senatepyR` | Tool |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Paraguay) | 133 hours of Chamber of Deputies sittings, about 2025-05 to 2026-03 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Paraguay) | 133 hours of Chamber of Deputies sittings, about 2025-05 to 2026-03 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| ParlaIbero-PY | Chamber of Deputies plenary interventions, 1988-12-13 to 2025-12-16 (none 2001–2002, 2006–2007, 2011–2012), 1,275 sittings, with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/PDX8GA |
 
 ### WorldSpeech
 
 Each segment gives the sitting date, the Sesión Digital page as source, and its start and end in the sitting audio (the page's MP3 tracks joined in order), with the Diario text it was aligned to. Segments name no speaker.
+
+### ParlaIbero-PY
+
+Built from the Diario de Sesiones (version 2.0, 2026-09-07): scans read by OCR for 1989–2017 and born-digital PDFs from 2018. Party and district come from the member records of SILpy, since the Diario names no party; 94 % of the members' speech rows are linked to a member.
 
 ## Integration Assessment
 
@@ -168,7 +176,7 @@ Text and video are joined per sitting by date and time: the open data API and th
 | C3 | Structured session metadata | 0 | Session number and period in the API; agenda items only in HTML and PDF |
 | C4 | Infrastructure documentation | 0 | Video through yt-dlp, text from PDF, agenda times from undocumented HTML pages |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 0 | No tool reads the sittings, the Diario or the video; senatepyR (2026) wraps only the first API version, whose sitting list is empty |
+| D1 | Existing tooling | 0 | No tool reads the sittings, the Diario or the video; senatepyR (2026) wraps only the first API version, whose sitting list is empty. Against: the ParlaIbero tools have a Paraguay step, but it only joins Diario text that the pipeline has already tagged |
 | D2 | Language simplicity | 0 | Spanish with Guaraní passages (limited NLP support) |
 | D3 | Incremental update feasibility | 2 | The API lists sittings by chamber and year with date and number on the day of the sitting. Against: it links neither the Sesión Digital page, the Diario nor the stream |
 | | **Total** | **8/23** | |

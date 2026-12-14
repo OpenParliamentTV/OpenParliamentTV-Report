@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | Hansard and sitting summaries give clock times only at the opening, the breaks and the adjournment |
 | **Per-Speech Timestamps Available** | No | As above; the speaker captions and clock in Talamua's picture are not data |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Hansard and recordings do not refer to each other |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, sittings 2020-11 to 2026-01 (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -119,7 +120,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Samoa) | 55.9 hours of plenary sittings, 2020-11 to 2026-01 | Segment (1–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Samoa) | 55.9 hours of plenary sittings, 2020-11 to 2026-01 | Sample (segments of 1–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

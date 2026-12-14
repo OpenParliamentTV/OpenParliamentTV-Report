@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start of the item's first intervention in the publication search XML |
 | **Per-Speech Timestamps Available** | Yes | Clock time to the second per intervention in the publication search XML; recording start in the ParlVU player page |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | Harmony platform on Azure; media on the Azure CDN |
 | **Programmatic Video Download** | Yes | HLS playlists and segments without login |
 | **Video Download Format** | MP4 (converted from HLS) | The player's clip function exports up to 30 minutes as MP4, by hand |
 | **Machine-Readable Video Access** | Yes | HLS URLs in the server-rendered player page (undocumented) |

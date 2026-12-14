@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The descriptions list the order of the day without times. Against: the budget speech recording of 2026-02-27 has YouTube's automatic topic chapters |
 | **Per-Speech Timestamps Available** | No | No chapters and no reachable proceedings |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | YouTube channel feed |

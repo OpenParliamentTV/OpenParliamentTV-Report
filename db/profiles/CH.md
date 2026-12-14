@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item ID with start and end time of each transcript record. |
 | **Per-Speech Timestamps Available** | Yes | Start and end time per transcript record. |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Simplex.tv | Player and clip files |
 | **Programmatic Video Download** | Yes | Direct MP4 per speech. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The MP4 URL is built from the transcript ID. |
@@ -114,6 +115,13 @@
 | swissparlpy (Python) | `https://github.com/metaodi/swissparlpy` | Tool |
 | swissparl (R) | `https://github.com/zumbov2/swissparl` | Tool |
 | Wikidata property P1307 (Swiss parliament ID) | `https://www.wikidata.org/wiki/Property:P1307` | Docs |
+| GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| GerParCor | National Council, 1999-12-06 to 2021-12-09, per sitting | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
 
 ## Integration Assessment
 

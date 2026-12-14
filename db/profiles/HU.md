@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Third-party: Parlamonitor JSON lists agenda items with the times of their speeches |
 | **Per-Speech Timestamps Available** | Yes | Third-party: Parlamonitor JSON, start and end of each speech in the day recording |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | HLS playlist and MPEG-TS segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | No MP4 download |
 | **Machine-Readable Video Access** | Yes | Player page returns the HLS URL; Parlamonitor JSON gives the player and HLS URL per speech |
@@ -107,12 +108,15 @@
 | Parlamonitor API documentation | `https://parlamonitor.k-monitor.hu/api/docs` | API |
 | Parlamonitor source code | `https://github.com/k-monitor/parlament` | Tool |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | Parlamonitor (K-Monitor) | 2026-05-09 to present (term 43) | Sentence | Whisper large-v3-turbo | Unknown (code AGPL-3.0) | https://parlamonitor.k-monitor.hu/api/docs |
+| WorldSpeech (Hungary) | 1,350.1 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-HU (ParlaMint 5.0) | 2014-05 to 2023-07 | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 
 ParlaMint-HU has no Wikidata IDs for its speakers.

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or times in the recordings' descriptions. |
 | **Per-Speech Timestamps Available** | No | Clips are separate uploads without a position in the sitting recording; the Debates PDF has no clock times. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for clips and sitting recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the Videos and Live tabs. |
@@ -115,6 +116,18 @@
 | mcp-dominican-layer (reads order-of-the-day and bill pages, 2025-04) | `https://github.com/EnzoVezzaro/mcp-dominican-layer` | Tool |
 | Wikidata: Member of the Chamber of Deputies of the Dominican Republic | `https://www.wikidata.org/wiki/Q21328590` | Data portal |
 | IPU ParLine API: Dominican Republic | `https://api.data.ipu.org/v1/parliaments/DO` | API |
+| ParlaIbero-DO (Harvard Dataverse) | `https://doi.org/10.7910/DVN/DZKXUG` | Corpus |
+| ParlaIbero tools (corpus pipeline) | `https://github.com/rodrodr/parlaibero-tools` | Tool |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| ParlaIbero-DO | Chamber of Deputies plenary interventions, 2001-02-07 to 2025-12-17, 2,225 sittings, with member ID, party and province | None (text only) | N/A | CC BY 4.0 | `https://doi.org/10.7910/DVN/DZKXUG` |
+
+### ParlaIbero-DO
+
+Built from the minutes of the plenary sittings (version 2.0, 2026-09-07). The minutes tell the sitting in the clerk's narration and quote each intervention after the member's name, so only about a sixth of their text is quoted speech; the corpus keeps the narration as rows without a speaker. It links 98.5 % of the speech rows to a register of deputies with party and province.
 
 ## Integration Assessment
 
@@ -158,7 +171,7 @@ A sitting's clips, its Debates PDF and its SIL record share the sitting number a
 | C3 | Structured session metadata | 0 | Agenda items only in PDF. Against: the SIL JSON gives legislative period, legislature and sitting number |
 | C4 | Infrastructure documentation | 0 | Video path depends on yt-dlp; text from PDF; SIL undocumented |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 0 | No tool for the proceedings or video; mcp-dominican-layer reads only order-of-the-day and bill pages |
+| D1 | Existing tooling | 0 | No tool for the proceedings or video; mcp-dominican-layer reads only order-of-the-day and bill pages, and the ParlaIbero tools hold no Dominican parser |
 | D2 | Language simplicity | 2 | Spanish only |
 | D3 | Incremental update feasibility | 2 | SIL JSON API lists new sittings with ID, number and date, newest first. Against: undocumented, and it lists the Debates PDF for some sittings only |
 | | **Total** | **12/23** | |

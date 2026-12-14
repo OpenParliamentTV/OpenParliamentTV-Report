@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end per agenda item in the Open Data API. |
 | **Per-Speech Timestamps Available** | Yes | Start and end per speech in the Open Data API, documented as the speech's video time. |
 | **Video Format** | HLS (M3U8) | One video stream with 32 audio renditions (floor sound and interpretation). |
+| **Video Hosting** | Own | Player and media on eup.glcloud.eu, delivered by Akamai |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | The player's download function is an order by e-mail. |
 | **Machine-Readable Video Access** | Yes | JSON in the player page gives each sitting's HLS URL and start time. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | EP person ID per speech, also for Commission members and other guests. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The verbatim report links each speech to its video range; the API has the same times but no video URL. |
-| **Existing Aligned Corpus** | Yes | VoxPopuli and Europarl-ST (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: VoxPopuli and Europarl-ST hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -110,8 +111,8 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| VoxPopuli | EP event recordings 2009–2020; 1,800 hours transcribed in 16 languages | Segment | VoxPopuli segmentation and alignment scripts | CC0 | https://github.com/facebookresearch/voxpopuli |
-| Europarl-ST | Debates 2008–2012, 9 languages | Segment | MLLP (UPV) | CC BY-NC 4.0 | https://arxiv.org/abs/1911.03167 |
+| VoxPopuli | EP event recordings 2009–2020; 1,800 hours transcribed in 16 languages | Sample (segments) | VoxPopuli segmentation and alignment scripts | CC0 | https://github.com/facebookresearch/voxpopuli |
+| Europarl-ST | Debates 2008–2012, 9 languages | Sample (segments) | MLLP (UPV) | CC BY-NC 4.0 | https://arxiv.org/abs/1911.03167 |
 | EU Debates | 2009–2023, about 87,000 speeches | None (text only) | N/A | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/coastalcph/eu_debates |
 | Europarl Parallel Corpus v7 | 1996–2011, 21 languages | None (text only) | N/A | No known restrictions | https://www.statmt.org/europarl/ |
 

@@ -31,7 +31,8 @@
 | **Per-Speech Video** | No | As above; no positions in the sitting recordings |
 | **Per-Agenda-Item Timestamps Available** | No | The chapters in CCTV's video JSON are fixed-length segments; no times in the pages or texts |
 | **Per-Speech Timestamps Available** | No | As above |
-| **Video Format** | HLS (M3U8) | CCTV CDN |
+| **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | CCTV | CCTV's player and video host behind the NPC's video pages |
 | **Programmatic Video Download** | Yes | Unencrypted HLS stream |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Video ID in the v.npc.gov.cn page source; CCTV's video info JSON returns the HLS URL |

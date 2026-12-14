@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Yes | The site's share function sets a start and end time, and the player then streams only that range, cut by the server; each speech's range comes from the index. Against: the index entries only position the player, the range is set in the share form, and the index gives start times only, so a speech ends at the next entry. |
 | **Per-Agenda-Item Timestamps Available** | Extractable | Each index entry names its agenda item (HTML). |
 | **Per-Speech Timestamps Available** | Extractable | Local clock time of each speaker turn in the HTML index of the event page, from 2017 |
-| **Video Format** | HLS (M3U8) | Unified Streaming server behind CloudFront, THEOplayer |
+| **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | Unified Streaming server behind CloudFront, THEOplayer |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Event IDs from the Atom feed; HLS URL in the plain HTML of the player fragment |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | No links between Hansard and Parliament TV; both give each parliamentary question its number (e.g. B/1311), and the Hansard's clock times to the minute before debate speeches match the index. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -88,6 +89,14 @@
 | nosdeputes.mu Hansard parser (last commit 2017-08) | `https://github.com/dominiquetheodore/projet_parlement` | Tool |
 | Wikidata: National Assembly of Mauritius | `https://www.wikidata.org/wiki/Q1854129` | Data portal |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/MU` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Mauritius) | 44.3 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 

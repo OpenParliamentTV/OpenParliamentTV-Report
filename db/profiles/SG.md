@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time at the start of each debate in the Official Report, to the minute; none per question. |
 | **Per-Speech Timestamps Available** | Extractable | Clock time before each debate speech in the Official Report, to the minute, placed by the YouTube live start time; none in Question Time. |
 | **Video Format** | MP4, HLS (M3U8) | CNA clips as MP4 and HLS; MDDI recordings on YouTube. |
+| **Video Hosting** | CNA, YouTube | Clips on the website of the broadcaster CNA (Mediacorp), delivered by Brightcove; sitting recordings on the YouTube channel of the ministry MDDI |
 | **Programmatic Video Download** | Yes | Direct MP4 URL per CNA clip; yt-dlp for older clips and YouTube. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The CNA video sitemap lists each new clip's MP4; YouTube channel RSS for the recordings. |

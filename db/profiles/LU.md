@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda-item sequences in the search JSON, as for speeches |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time per sequence in the undocumented search JSON. Judgement call: the clock time at which the recording starts follows only from the offsets in the sitting page HTML. |
 | **Video Format** | HLS (M3U8) | Sitting recording; cuts are MP4 |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | MP4 cut by URL |
 | **Video Download Format** | MP4 | Also MP3 |
 | **Machine-Readable Video Access** | Yes | Recording ID, HLS URL and sequence offsets in the static HTML of the sitting page |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Sequences name the speaker only; deputy IDs appear only in the attendance list and the podcast feeds |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The Chamberblietchen issue page links the pages of its sittings; no link per speech |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -108,7 +109,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Luxembourg) | 1,805 hours of plenary sittings, 2008–2025; each segment gives its sitting page ID and its start and end in the recording | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Luxembourg) | 1,805 hours of plenary sittings, 2008–2025; each segment gives its sitting page ID and its start and end in the recording | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ## Integration Assessment
 

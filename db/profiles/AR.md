@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time per agenda item in the sitting page, to the minute. |
 | **Per-Speech Timestamps Available** | Extractable | Clock time per clip in the sitting page, to the minute; the start time of the full recording is not given. |
 | **Video Format** | DASH, MP4 | The player streams DASH; MP4 for download. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | The download link of each clip returns the MP4. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The static HTML of each sitting page gives every clip's stream URL and download ID. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Data CP member ID per intervention (third-party); the deputy's tax number (CUIT) in each clip's file name. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The sitting page on hcdn.gob.ar links the sitting's Diario and its Videos Abiertos page; nothing links a clip to its text. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -124,7 +125,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Argentina) | About 252 hours of Chamber of Deputies recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Argentina) | About 252 hours of Chamber of Deputies recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | ParlaIbero-AR | Chamber of Deputies plenary interventions, 1983-11-29 to 2025-12-17 (none 1991–2000), with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/IVNYID |
 
 ### WorldSpeech

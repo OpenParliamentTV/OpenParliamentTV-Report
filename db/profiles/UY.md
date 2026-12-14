@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | The audio archive pages give each speaker turn's agenda topic and position in the sitting audio. Against: the positions refer to the audio, which has to be shifted onto the recording (see Video Sources). |
 | **Per-Speech Timestamps Available** | Yes | Start and speaker of each turn as a YouTube chapter, from 2023. Against: the times are lines of the free-text description, and some recordings have none, also in 2025 and 2026. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp listing. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only, in all sources. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither the recordings, the open data list nor the audio archive link the other side. Not verified: the diary and video pages on parlamento.gub.uy (see Notes). |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -112,7 +113,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaIbero-UY | 1985-02-14 to 2025-12-17, 2,813 plenary sittings of the House of Representatives, one row per intervention with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/KI1AOC |
-| WorldSpeech (Uruguay) | About 894 hours of House of Representatives and Senate recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Uruguay) | About 894 hours of House of Representatives and Senate recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### ParlaIbero-UY
 

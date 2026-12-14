@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | See Per-Speech Timestamps |
 | **Per-Speech Timestamps Available** | Extractable | Clock time to the minute above each member's or minister's main contribution in the Hansard PDF; stream start of each live part on its YouTube page. Against: short exchanges (points of information, procedural remarks) have no time. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

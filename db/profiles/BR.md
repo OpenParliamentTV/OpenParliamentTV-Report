@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Agenda items are announced in the Escriba transcript, whose 4-minute slots carry clock times. |
 | **Per-Speech Timestamps Available** | Yes | Start clock time per speech in the API, to the minute, without end time; the YouTube metadata gives the clock time at which the recording starts. |
 | **Video Format** | YouTube, MP4 | Session pages embed YouTube; per-speaker pages play MP4. |
+| **Video Hosting** | YouTube, Own | Session recordings on the Câmara's YouTube channel; per-speaker clips on the Câmara's own host |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the session recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | The per-speech MP4s are behind the bot check of the per-speaker pages. |
 | **Machine-Readable Video Access** | Yes | YouTube URL per session in the events API; per-speech MP4 URLs only in the per-speaker pages, which refuse automated requests. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Deputy ID: the API v2 records are requested by it, and Escriba links it. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Speech start times in the text records and in the clip list match without a shared ID; Escriba links each 4-minute slot to its audio and video segment. |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -123,6 +124,16 @@
 | Senado video units (session of 2026-10-13) | https://legis.senado.leg.br/dadosabertos/taquigrafia/videos/sessao/591263 | API |
 | TV Senado YouTube channel | https://www.youtube.com/@TVSenado | Web |
 | DadosAbertosBrasil (Python client) | https://github.com/GusFurtado/DadosAbertosBrasil | Tool |
+| ParlaIbero-BR (Harvard Dataverse) | https://doi.org/10.7910/DVN/VTXNW3 | Corpus |
+| WorldSpeech | https://huggingface.co/datasets/disco-eth/WorldSpeech | Corpus |
+| WorldSpeech paper | https://arxiv.org/abs/2605.09167 | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| ParlaIbero-BR | Chamber of Deputies plenary interventions, 2003-01-01 to 2025-12-19, 7,731 sittings, with member ID, party and district | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/VTXNW3 |
+| WorldSpeech (Brazil) | 1,763.5 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ## Integration Assessment
 

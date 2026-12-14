@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The descriptions list the agenda items without times; the recordings have no chapters. Against: the third-party Overheard RI gives AI-derived times of the agenda items for selected sittings (see Notes) |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: YouTube's automatic captions contain the chair's calls of the next speaker by name, and Overheard RI gives the times of a few selected contributions per sitting (see Notes) |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

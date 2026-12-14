@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Yes | One HLS clip per contribution, interventions included |
 | **Per-Agenda-Item Timestamps Available** | Yes | Clock start of each agenda item stream in its URL in the playlist JSON |
 | **Per-Speech Timestamps Available** | Yes | Clock start (UTC) of each clip in its URL in the playlist JSON; no end time |
-| **Video Format** | HLS (M3U8) | TV1 CDN |
+| **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | TV1 | |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP, no token |
 | **Video Download Format** | MP4 | Per-speech MP4 on the TV1 CDN from the download form |
 | **Machine-Readable Video Access** | Yes | Playlist JSON per agenda item; its URL only in the sitting overview HTML, which loads without a browser |

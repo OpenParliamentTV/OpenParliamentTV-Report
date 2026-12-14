@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Offset of the speech whose proofread text opens the item with "(Bod programu: …)". |
 | **Per-Speech Timestamps Available** | Extractable | Start and stop offsets in the recording in each speech page; start and end clock time to the second in the speech list. |
 | **Video Format** | HLS (M3U8) | Wowza playlists on tvw.nrsr.sk. |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Playlists and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | No MP4 download offered. |
 | **Machine-Readable Video Access** | No | The recording's file name appears only in speech pages, which need a browser to pass a challenge (see Video Sources). Against: the stream host answers plain HTTP. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID (PoslanecID) linked from the speech list. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each speech page holds the speech's text and its position in the recording. |
-| **Existing Aligned Corpus** | Yes | SloPalSpeech, EuroSpeech. |
+| **Existing Aligned Corpus** | No | Against: SloPalSpeech and EuroSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -97,8 +98,8 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| SloPalSpeech | Sittings to 2024, 2,806 hours, 402,966 segments | Segment (up to 30 s) | WhisperX and anchor matching | CC BY 4.0 | https://huggingface.co/datasets/NaiveNeuron/SloPalSpeech |
-| EuroSpeech (Slovakia) | MediaPortál recordings, 2,863 hours | Segment (3–20 s) | ASR and two-stage CER matching | Slovak Copyright Act § 5 e) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| SloPalSpeech | Sittings to 2024, 2,806 hours, 402,966 segments | Sample (segments of up to 30 s) | WhisperX and anchor matching | CC BY 4.0 | https://huggingface.co/datasets/NaiveNeuron/SloPalSpeech |
+| EuroSpeech (Slovakia) | MediaPortál recordings, 2,863 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Slovak Copyright Act § 5 e) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | SloPal | 2001–2024, 330,000 speaker-segmented transcripts | None (text only) | N/A | CC BY 4.0 | https://huggingface.co/datasets/NaiveNeuron/SloPal |
 | SVKCorp | 1994–2020, 375,024 speeches | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/7020534 |
 

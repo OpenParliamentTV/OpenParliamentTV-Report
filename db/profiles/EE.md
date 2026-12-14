@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item offsets in the stenogram site's JSON. |
 | **Per-Speech Timestamps Available** | Yes | Offset in the YouTube recording and clock start and end per speech in the stenogram site's JSON. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the sitting videos. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the YouTube IDs are also in the stenogram site's JSON. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member UUID per speech in the open data API and the stenogram site's JSON; missing in older sittings. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each speech record of the stenogram site's JSON holds the text and the speech's position in the sitting's YouTube video. Against: the documented API has no video reference, and some sittings have no links. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -106,7 +107,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Estonia) | 1,701 aligned hours (1,015 with a CER below 20 %); segments seen are from sittings 2021-05 to 2024-10 | Segment (3–20 s) | ASR and two-stage CER matching | Other (Estonian Copyright Act and the YouTube channel's CC BY-SA, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
+| EuroSpeech (Estonia) | 1,701 aligned hours (1,015 with a CER below 20 %); segments seen are from sittings 2021-05 to 2024-10 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Estonian Copyright Act and the YouTube channel's CC BY-SA, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParlaMint-EE (ParlaMint 5.0) | 2011-04 to 2022-06 | None (text only) | N/A | CC BY 4.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` |
 
 ### EuroSpeech and ParlaMint-EE

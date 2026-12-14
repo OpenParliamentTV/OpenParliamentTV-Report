@@ -31,7 +31,8 @@
 | **Per-Speech Video** | Extractable | Speeches are start positions in the session video; the clip tool needs an e-mail one-time password. |
 | **Per-Agenda-Item Timestamps Available** | Yes | Each agenda item in the transcript XML contains its speeches with clock times. |
 | **Per-Speech Timestamps Available** | Yes | Start and end clock time per speech in the transcript XML; video start time from the Kaltura entry or the embed page. |
-| **Video Format** | HLS (M3U8), MP4 | Kaltura; the player streams HLS, the same entry serves MP4. |
+| **Video Format** | HLS (M3U8), MP4 | The player streams HLS, the same entry serves MP4. |
+| **Video Hosting** | Kaltura | |
 | **Programmatic Video Download** | Yes | One MP4 per meeting from the Kaltura CDN. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Podcast feed and Kaltura API by plain HTTP (see Video Sources). |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | `tingdokID` per speaker. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The webTV page and the agenda-item debate page show each speech's text with its start in the session video. Against: the XML has times but no video reference. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech and FT Speech (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | FT Speech (see Existing Corpora). |
 
 ## Video Sources
 
@@ -126,7 +127,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Denmark) | Meetings 2010 to 2024, 7,014 hours | Segment (3–20 s) | ASR and two-stage CER matching | Folketing TV terms (per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
+| EuroSpeech (Denmark) | Meetings 2010 to 2024, 7,014 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Folketing TV terms (per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | FT Speech | Meetings 2010-10-05 to 2019-12-20, 1,857 hours | Utterance | Kaldi (GMM acoustic model) | Folketing open data and TV terms | `https://ftspeech.github.io/` |
 | ParlaMint-DK (ParlaMint 5.0) | 2014-10-07 to 2022-06-07 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 

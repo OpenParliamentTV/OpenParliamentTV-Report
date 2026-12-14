@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | YouTube | The Assembly's clips and the Congress streams. |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No sitting recording to download; the clips download with yt-dlp. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | No feed lists sitting recordings. |

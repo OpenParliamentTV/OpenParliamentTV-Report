@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The chronology names agenda items only in the chair's text. |
 | **Per-Speech Timestamps Available** | Yes | Start offset in the YouTube recording per speech, in the chronology JSON. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the sitting videos. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the YouTube IDs are also in the chronology JSON. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Name only. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each speech object holds the text, the YouTube ID and the start offset. Against: only in the undocumented API. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -118,7 +119,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Montenegro) | 47.9 hours of parliament recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Montenegro) | 47.9 hours of parliament recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

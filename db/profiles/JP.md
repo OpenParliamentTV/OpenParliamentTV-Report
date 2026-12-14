@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No agenda item times in the video page, the minutes or the GRIPS data. Against: GRIPS times the chair's sentence that opens each item, and the committee chair's report that opens most items has a start in the speaker list. |
 | **Per-Speech Timestamps Available** | Yes | Third-party: GRIPS JSON, start and end of each sentence of the minutes with its speaker. Against: GRIPS adds a sitting weeks after the day; the House's own offsets are only in the video page HTML, one per main speaker's slot. |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Playlists and segments load without token or cookie. |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | HLS URL in the HTML of the video page; no browser needed. |

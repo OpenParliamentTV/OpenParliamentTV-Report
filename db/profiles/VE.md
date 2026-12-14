@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The Orden del Día gives only the start time of the sitting |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: YouTube's automatic captions contain the chair's calls of the next speaker by name |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

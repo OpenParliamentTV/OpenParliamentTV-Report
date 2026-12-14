@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The clips are separate uploads without a position in the sitting; the SR recordings have no chapters. |
 | **Per-Speech Timestamps Available** | No | As for agenda items. The protocol gives clock times only for the start, breaks and end of a sitting. |
 | **Video Format** | YouTube | The SR session recordings are MP4 and HLS. |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for the clips. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed. |

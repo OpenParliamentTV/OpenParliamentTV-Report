@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The session system lists the agenda items without times |
 | **Per-Speech Timestamps Available** | No | No source gives speech times. Against: YouTube's automatic captions contain the chair's calls of each speaker, and the broadcast shows the speaker's name |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | yt-dlp lists the channel's live recordings; the session system links part of them to their sittings |

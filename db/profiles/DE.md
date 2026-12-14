@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Each RSS item gives the agenda item, start time and duration. |
 | **Per-Speech Timestamps Available** | Yes | Start time and duration per speech in the RSS feed. |
 | **Video Format** | HLS (M3U8), MP4 | Web player streams HLS; RSS enclosures and downloads are MP4. |
+| **Video Hosting** | TV1 | Feed, player and files on the TV1 CDN (webtv.bundestag.de) |
 | **Programmatic Video Download** | Yes | Direct MP4 per speech. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | RSS feed, filterable by electoral period, session and speaker. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | MdB-Stammdaten ID in the XML. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Mediathek video pages link to the speech's page in the PDF protocol; the feed and the XML do not reference each other. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -108,6 +109,8 @@
 | GermaParl | `https://doi.org/10.5281/zenodo.3735140` | Corpus |
 | Open Discourse | `https://opendiscourse.de` | Web |
 | Open Discourse data | `https://doi.org/10.7910/DVN/FIKIBO` | Corpus |
+| SpeakGer data set | `https://berd-platform.de/records/g3225-rba63` | Corpus |
+| GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
 | abgeordnetenwatch.de API | `https://www.abgeordnetenwatch.de/api` | API |
 | Bundesrat Mediathek | `https://www.bundesrat.de/DE/service/mediathek/mediathek-node.html` | Web |
 
@@ -115,10 +118,12 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Germany) | Bundestag plenary sittings 2021-02 to 2024-11 and committee meetings, 2,472 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (Bundestag terms of use) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
+| EuroSpeech (Germany) | Bundestag plenary sittings 2021-02 to 2024-11 and committee meetings, 2,472 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Bundestag terms of use) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParlaMint-DE_beta (PolMine) | 1949-09-07 to 2025-03-18 | None (text only) | N/A | CC BY 4.0 | `https://github.com/PolMine/ParlaMint-DE_beta` |
 | GermaParl v2.3.0-rc1 | 1949-09-07 to 2025-03-18 | None (text only) | N/A | CC BY 4.0 | `https://doi.org/10.5281/zenodo.3735140` |
 | Open Discourse | 1949-09-12 to 2022-12-16, no updates since | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/FIKIBO` |
+| SpeakGer (version 2) | Bundestag WP 1–20, to 2023, per speech, speakers linked to Wikidata | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
+| GerParCor | Bundestag 1949-09-07 to 2021-09-07 and Bundesrat 1949-09-07 to 2021-10-08, per sitting | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
 
 ### EuroSpeech
 

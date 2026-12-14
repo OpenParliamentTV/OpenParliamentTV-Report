@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No agenda item positions in the video data or the protocol |
 | **Per-Speech Timestamps Available** | No | The protocol gives only the start, the breaks and the end of each sitting day |
 | **Video Format** | MP4, HLS (M3U8) | The Vimeo player streams HLS; each video's download page offers MP4 downloads |
+| **Video Hosting** | Vimeo | Vimeo Pro pages, linked from the Landtag's video archive |
 | **Programmatic Video Download** | Yes | MP4 links on the download page, signed and valid for minutes |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The video archive, the Vimeo Pro pages and the download pages are static HTML; no browser needed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Speaker ID (spid) in the protocol app's speaker filter, the same across years. Against: the contributions carry only the name |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither side links the other; the video titles give the date and the protocol's agenda item numbers |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -109,7 +110,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Liechtenstein) | 830 hours of Landtag sittings, 2017-05 to 2026-03 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Liechtenstein) | 830 hours of Landtag sittings, 2017-05 to 2026-03 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | GerParCor | Liechtenstein 1997-03-13 to 2021-11-06 (504 sittings), per sitting | None (text only) | N/A | AGPL-3.0 | https://github.com/texttechnologylab/GerParCor |
 
 ### WorldSpeech

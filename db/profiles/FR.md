@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Offset of the first speech of each agenda point in the transcript XML; chapter timecodes in the video platform's XML. |
 | **Per-Speech Timestamps Available** | Yes | Offset in seconds from the start of the recording on each speech in the transcript XML. |
 | **Video Format** | HLS (M3U8), MP4 | |
+| **Video Hosting** | Vodalys | Runs the video portal and hosts the recordings |
 | **Programmatic Video Download** | Yes | Session MP4 by direct URL. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | HLS and MP4 URLs in the server-rendered video and compte rendu pages. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | `id_acteur` (e.g. PA794058). |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The HTML compte rendu gives each intervention the sitting's HLS URL and its start time. |
-| **Existing Aligned Corpus** | Yes | EuroSpeech, Sénat only (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -120,7 +121,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (France) | Sénat plenary sittings, 5,477 hours | Segment (3–20 s) | ASR and two-stage CER matching | Licence Ouverte | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (France) | Sénat plenary sittings, 5,477 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Licence Ouverte | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-FR 5.0 | National Assembly, 15th legislature (2017-06 to 2022-03) | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 
 ## Integration Assessment

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters on YouTube; no offsets in the PDFs, on mzalendo.com or in Bunge Hub. |
 | **Per-Speech Timestamps Available** | No | The PDFs give only the sitting's start and end time. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary videos. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; DSpace items carry the sitting's YouTube URL from 2024-03. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Third-party: Bunge Hub member IDs; mzalendo.com links fewer than half of the contributions to member pages. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | DSpace items link each sitting's PDF to its YouTube video (from 2024-03); no per-speech links. |
-| **Existing Aligned Corpus** | Yes | AfriSpeech-Parliament, downloadable after a Hugging Face login and an approved access request (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: AfriSpeech-Parliament and WorldSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -143,12 +144,15 @@
 | AfriSpeech-Parliament | `https://huggingface.co/datasets/intronhealth/afrispeech-parliament` | Corpus |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/KE` | API |
 | Parliament of Kenya on Wikidata | `https://www.wikidata.org/wiki/Q14468380` | Web |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| AfriSpeech-Parliament | 3,892 Kenyan clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Segment (16-second audio clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| AfriSpeech-Parliament | 3,892 Kenyan clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| WorldSpeech (Kenya) | 427.4 hours in English and Swahili (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 The clips come from the parliaments' YouTube channels, but the dataset gives no video IDs, offsets, dates or Hansard links, so the clips cannot be mapped to sittings or speeches. The audio files can be downloaded only after a Hugging Face login and an access request that the publisher approves.
 

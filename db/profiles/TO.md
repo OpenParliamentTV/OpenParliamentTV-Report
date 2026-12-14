@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters on YouTube; the minutes give clock times only per five-minute block |
 | **Per-Speech Timestamps Available** | No | The minutes head each five-minute transcription block with its clock times, not each speech. Against: each speech lies in a known five-minute window, and the live recordings have a start time. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed and yt-dlp list the recordings |

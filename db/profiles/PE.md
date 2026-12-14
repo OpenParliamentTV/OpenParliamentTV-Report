@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters; the Diario gives clock times only for the opening, breaks and close |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | RSS feed of the chamber's plenary playlist |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | The sessions table has a Video column, empty for every sitting |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, unicameral Congress 2021-11 to 2026-03 (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -95,7 +96,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaIbero-PE | 1995-06-01 to 2025-12-29, 3,061 plenary sittings of the unicameral Congress, one row per intervention, 89 % linked to a member roster | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/7MK94V |
-| WorldSpeech (Peru) | About 387 hours from 94 YouTube sitting recordings of the unicameral Congress, 2021-11-18 to 2026-03-19 | Segment (10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Peru) | About 387 hours from 94 YouTube sitting recordings of the unicameral Congress, 2021-11-18 to 2026-03-19 | Sample (segments of 10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech (Peru)
 

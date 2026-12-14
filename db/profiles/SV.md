@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | The summary PDF gives the clock time of each agenda step and vote, to the minute; YouTube gives the recording's start time. Against: the summary's times differ from the recording by up to five minutes |
 | **Per-Speech Timestamps Available** | No | The versión taquigráfica gives clock times only at the opening, recesses and close; no YouTube chapters |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |

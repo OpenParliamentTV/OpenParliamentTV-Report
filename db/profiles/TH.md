@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time to the second at which an item was taken up, as JSON in the PIS agenda page; YouTube gives the recording's start time. Against: some items taken up have no time |
 | **Per-Speech Timestamps Available** | Yes | Start and stop of each utterance in the ASRS player data. Against: readable only through the page script |
 | **Video Format** | YouTube | TP Channel copies. Against: ASRS, the House's own platform, has MP4 segments but serves them only to its page script |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | TP Channel RSS feed |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Names only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The ASRS page shows each utterance's text with its position in the segment video. Against: the text is automatic until the verbatim report is out; the report has no video link |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -143,7 +144,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Thailand) | 1,176 hours: House sittings from at least 2019-07 to 2025-10, Senate recordings, VOA Thai news | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Thailand) | 1,176 hours: House sittings from at least 2019-07 to 2025-10, Senate recordings, VOA Thai news | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

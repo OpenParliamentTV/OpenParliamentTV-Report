@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No positions in the sitting recording. |
 | **Per-Speech Timestamps Available** | No | The clips are separate files; no source gives their position in the sitting recording. |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4 URL per clip. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Clip URLs in JSON embedded in the static sitting pages, which the sitemap lists. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member profile slug in each portal record. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No text. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, National Assembly only (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -107,7 +108,7 @@ The House of Representatives publishes no transcripts of its sittings: its verba
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Nepal) | 58 hours of National Assembly archive clips, 2019-05 to 2025-07 | Segment (median 27 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Nepal) | 58 hours of National Assembly archive clips, 2019-05 to 2025-07 | Sample (segments, median 27 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

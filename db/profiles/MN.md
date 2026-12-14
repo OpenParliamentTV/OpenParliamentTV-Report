@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | The minutes PDF gives the clock time at which each agenda item ended, to the minute; YouTube gives the recording's start time. Against: start times only as the end of the previous item |
 | **Per-Speech Timestamps Available** | No | No times in the JSON records or at the speaker labels of the minutes; no YouTube chapters |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the website JSON gives the YouTube URL for some sittings from 2026-10 |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member ID in each record. Against: assigned by name, so speakers with the same given name are mixed up |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | The JSON sitting record has a YouTube URL only for some sittings from 2026-10, none of which has transcript records |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -102,7 +103,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Mongolia) | Plenary sittings from 2016-07 to at least 2024-05, and undated YouTube recordings of the State Great Hural | Segment | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Mongolia) | Plenary sittings from 2016-07 to at least 2024-05, and undated YouTube recordings of the State Great Hural | Sample (segments) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

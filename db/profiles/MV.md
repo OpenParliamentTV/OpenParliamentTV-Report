@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No YouTube chapters; sitting pages and records give no item times |
 | **Per-Speech Timestamps Available** | No | The speaker markers in the sitting record carry no clock times |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats of the sitting recordings |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | The channel RSS feed lists the sitting recordings |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member IDs only in the members page URLs |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The Web TV page links each recording to its sitting page, which links the record |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -111,7 +112,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Maldives) | 20.0 hours: six sittings of 2019-05 to 2020-03 and a few segments of three later recordings | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Maldives) | 20.0 hours: six sittings of 2019-05 to 2020-03 and a few segments of three later recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

@@ -2,10 +2,10 @@
    Findings page — findings.js
    The page is one long text, written in findings/index.html. This script adds four things to it:
    1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position.
-   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart or list shows them (the Method section, which leads the page, says so). data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
-   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same; a corpus's map is cut from a third map, of the world with room for codes), a dot of the score histogram, a column of the overlap strip, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link.
+   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which names the regional parliaments a corpus covers, for completeness, as codes with a dashed outline. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
+   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a column of the overlap strip, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link.
    4. The marked parliament. The reader can pick one parliament (?mark=DE in the address): its marks are outlined in every chart, and a pointer stands under the part of a bar that counts it.
-   Colours: violet for video, magenta for the written record, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip, the share of parliaments with a high score).
+   Colours: violet for video, magenta for the written record, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip).
    ================================================================ */
 
 (() => {
@@ -135,10 +135,11 @@
     n: '',
     'type.Regional': 'type=Regional',
     // Video
-    'video.yes': 'source=youtube,stream,file',
-    'video.no': 'source=none',
-    'video.youtube': 'source=youtube',
-    'video.own': 'source=stream,file',
+    'video.yes': 'host=youtube,external,own',
+    'video.no': 'host=none',
+    'video.youtube': 'host=youtube',
+    'video.external': 'host=external',
+    'video.own': 'host=own',
     'speech.clip': 'speech=clip',
     'speech.times': 'speech=pages,data',
     'speech.times.data': 'speech=data',
@@ -178,9 +179,9 @@
   };
   // The points of a criterion as filters, for crit.B1.full, crit.B1.partial and crit.B1.zero: full points, part of them, none. A criterion or a part that no filter expresses has no entry and so no link
   const CRITERION_QUERIES = {
-    A1: { full: 'source=youtube,stream,file', zero: 'source=none' },
+    A1: { full: 'host=youtube,external,own', zero: 'host=none' },
     A2: { full: 'speech=clip', partial: 'speech=pages,data', zero: 'speech=novideo,none' },
-    A4: { full: 'source=file', zero: 'source=none,youtube,stream' },
+    A4: { full: 'source=file', zero: 'source=none,stream' },
     B1: { full: 'record=data', partial: 'record=pdf,pages', zero: 'record=none' },
     B2: { full: 'text=records', partial: 'text=parsed', zero: 'text=none' },
     B3: { full: 'name=data&party=data', zero: 'name=none&party=none' },
@@ -194,6 +195,7 @@
   };
   // Figures on what the Report has no filter for: counted here, without a link to the Report
   const agendaVideo = value => p => p.data_availability.per_agenda_item_video === value;
+  const alignsRecord = corpus => corpus.alignment !== 'text' && corpus.alignment !== 'sample';
   const COUNTED = {
     'agenda.video': agendaVideo('yes'),
     'agenda.times': agendaVideo('extractable'),
@@ -201,10 +203,12 @@
     'status.operational': p => p.optv_status === 'Operational',
     'status.development': p => p.optv_status === 'In development',
     'corpus.any': p => (p.corpora || []).length > 0,
-    'corpus.aligned': p => (p.corpora || []).some(corpus => corpus.alignment !== 'text'),
+    // A corpus that aligns the record; a speech-recognition dataset of selected segments (alignment 'sample') does not count, as in the profiles' field Existing Aligned Corpus
+    'corpus.aligned': p => (p.corpora || []).some(alignsRecord),
+    'corpus.sample': p => !(p.corpora || []).some(alignsRecord) && (p.corpora || []).some(corpus => corpus.alignment === 'sample'),
   };
   // A figure that is a share of another figure instead of its whole group
-  const WHOLES = { 'video.youtube': 'video.yes' };
+  const WHOLES = { 'video.youtube': 'video.yes', 'video.external': 'video.yes', 'video.own': 'video.yes' };
   // The groups a figure can be about. The default is the national parliaments; any other name is a world region, which means its national parliaments
   const GROUPS = { national: 'type=National', all: '', regional: 'type=Regional' };
 
@@ -218,7 +222,7 @@
   let figureCache = {};
   // The parliament the reader follows through the charts (its shortcode, from ?mark= in the address), or ''
   let marked = '';
-  // The hexagon map as the data brings it (scripts/hexgrid.txt): its columns and rows and the hexagons of land without a national parliament
+  // The hexagon maps as the data brings them (scripts/hexgrid-*.txt): the fine map of the world and the map of each world region, each with its columns and rows, the hexagons of its national parliaments and those of land without one
   let hexmap = null;
 
   const groupQuery = group => GROUPS[group] ?? `type=National&region=${encodeURIComponent(group)}`;
@@ -319,15 +323,16 @@
   let parliamentsByCode = {};
 
   // What every mark of one parliament carries (a code, a square of the map, a dot): the link to its profile, the parliament it stands for (data-p), which the tooltip and the mark read, and what the chart says about it (data-tip). tab: false keeps a mark out of the order of the Tab key, for marks that repeat what another chart or a list offers
-  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/#${encodeURIComponent(p.shortcode)}"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${p.country}${tip ? `: ${tip}` : ''}`)}"`;
+  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/#${encodeURIComponent(p.shortcode)}"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
 
-  // A parliament as a code that links to its profile
+  // A parliament as a code that links to its profile. A regional parliament, which only the list of corpora names, has a dashed outline
   function chip(code) {
     const p = parliamentsByCode[code];
-    return `<a class="type-badge findings-chip" ${markAttrs(p)}>${escapeHtml(code)}</a>`;
+    return `<a class="type-badge findings-chip${isNational(p) ? '' : ' findings-chip-regional'}" ${markAttrs(p)}>${escapeHtml(code)}</a>`;
   }
 
-  const chips = codes => [...codes].sort().map(chip).join('');
+  // The codes in order, the national parliaments before the regional ones
+  const chips = codes => [...codes].sort((a, b) => isNational(parliamentsByCode[b]) - isNational(parliamentsByCode[a]) || a.localeCompare(b)).map(chip).join('');
 
   // A bar in parts with its counts on it. parts are { value, tone or fill (a class of its own), label, short, name, group, count }: name is the figure whose count the part shows, and where the Report can show its parliaments the part itself is the link; count: false leaves the count out. The counts sit in small plates, at the left in a solid part and at the right in the others, so that in a column of bars they line up at both ends. fitCounts() finds a place for a count that is wider than its part. Below the bar stand the counts as text, which shows only where a count had to be left out. A small pointer under a part says that the marked parliament is one of those it counts. flip draws the bar from right to left, for the left half of mirrored bars
   function meter(parts, hue, flip = false) {
@@ -420,7 +425,7 @@
     ['Ecosystem & Operations', 'slate', 'Tools and operation'],
   ];
 
-  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are three kinds, all in the data (scripts/hexgrid*.txt): the fine map of the world, with many small hexagons and no room for codes; the map of each world region, which a map of the world can be zoomed to; and a map of the world with room for a country code in every hexagon, from which the maps of the corpora are cut. The hexagons come with the data (scripts/hexgrid.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right. The hexagons of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. frame names the parliaments the map has to show: without it the map shows the world, with it only that part. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
+  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are two kinds, both in the data (scripts/hexgrid-*.txt): the fine map of the world, with many small hexagons and no room for codes, and the map of each world region, which a map of the world can be zoomed to and whose hexagons have room for a code. The hexagons come with the data: rows of hexagons with a corner at the top, every second row half a hexagon to the right. The hexagons of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
   // The geometry of the hexagons, the move between two states of a map and the fitting of the country codes are in hexmap.js, which the Report page shares
   const { HEX, middle: hexMiddle, outline: hexOutline, pieces: hexPieces, bounds: hexBounds, viewBox, fit: fitMaps } = HEXMAP;
 
@@ -428,25 +433,29 @@
   const zoomed = {};
   // The region a map is on its way to, which its buttons show as chosen: from one region to another the map goes by way of the world
   const zoomTarget = {};
+  // On a touch screen and on a phone a hexagon of a region's map keeps a least size (hexmap.js, style.css), so the map is wider than its box and moves sideways in it. Where each map stands, by its name: the place in the middle of its box, in the units of the drawing; none until the map is placed. And the country that a tap on the world went to, which the map of its region shows first
+  const panned = {};
+  const zoomFocus = {};
 
   // The buttons that zoom the maps of one name: the world and each world region that has a map
   const zoomBar = zoom => `<div class="fx-zoom" role="group" aria-label="Zoom the map to a world region" data-zoom="${escapeHtml(zoom)}">${['', ...pageData.regions.filter(region => hexmap.regions?.[region])]
     .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${(zoomTarget[zoom] ?? zoomed[zoom] ?? '') === region}">${escapeHtml(region || 'World')}</button>`).join('')}</div>`;
 
   // zoom names a map of the world that the buttons of that name can zoom to a world region (several maps can share a name and its buttons); bar: false leaves the buttons to the caller (zoomBar)
-  function hexMap(markOf, { label = '', frame = null, hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
+  function hexMap(markOf, { label = '', hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
     if (!hexmap) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
-    // The map that is drawn. A map of the world is the fine map of the world (hexmap.world: many small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments. A map with a frame is cut from the map with room for codes (p.hexes)
-    const region = zoom && !frame ? zoomed[zoom] || '' : '';
-    const grid = frame ? null : region ? hexmap.regions?.[region] : hexmap.world;
-    const hexesOf = p => (grid ? grid.hexes[p.shortcode] : p.hexes) || [];
-    const landCells = grid ? grid.land : hexmap.land;
+    // The map that is drawn: the fine map of the world (hexmap.world: many small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments
+    const region = zoom ? zoomed[zoom] || '' : '';
+    const grid = region ? hexmap.regions?.[region] : hexmap.world;
+    const hexesOf = p => grid?.hexes[p.shortcode] || [];
+    const landCells = grid?.land || [];
     const national = parliaments.filter(p => isNational(p) && hexesOf(p).length);
     if (!national.length) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
-    // What the drawing shows: every hexagon of the map without the empty columns and rows at its edges, or the hexagons of the parliaments of the frame; with a little room around them
-    const view = hexBounds(frame ? frame.flatMap(p => p.hexes || []) : [...national.flatMap(hexesOf), ...landCells], frame ? HEX * 1.1 : HEX * (region ? 0.6 : 1.4));
-    // The map of a region is drawn with hexagons of the size a country code needs (that of the map with room for codes at the full width), so it is narrower than the full width if the region is narrow; on a narrow screen it takes the full width (style.css)
-    const fit = region ? Math.min(view.width / hexBounds([...parliaments.filter(isNational).flatMap(p => p.hexes || []), ...hexmap.land], HEX * 0.6).width, 1) : 1;
+    // What the drawing shows: every hexagon of the map without the empty columns and rows at its edges, with a little room around them
+    const view = hexBounds([...national.flatMap(hexesOf), ...landCells], HEX * (region ? 0.6 : 1.4));
+    // The maps of the regions are drawn with hexagons of one size, at which the widest region fills the width (HEXMAP.share), so a narrow region is narrower than the full width; on a narrow screen it takes the full width (style.css), and on a touch screen or a phone it is at least as wide as hexagons of the least size take (--least)
+    const fit = region ? HEXMAP.share(hexmap.regions, region) : 1;
+    const least = region ? `;--least:${HEXMAP.least(view).toFixed(0)}px` : '';
     const striped = fill => /fx-tone-mid|fx-step-3/.test(fill);
     const land = landCells.length ? `<path class="fx-geo-land" d="${hexOutline(landCells)}"></path>` : '';
     const shapes = national.map(p => {
@@ -457,9 +466,39 @@
       const centre = [0, 1].map(axis => middles.reduce((sum, middle) => sum + middle[axis], 0) / middles.length);
       const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
       const text = `<text class="fx-hex-code${striped(fill) ? ' fx-hex-code-rim' : ''}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em">${escapeHtml(p.shortcode)}</text>`;
-      return `<a class="${fill}" data-region="${escapeHtml(p.region)}" ${markAttrs(p, tip, tab(p))}><path class="fx-geo-shape ${fill}"${striped(fill) ? ` style="fill:url(#fx-stripes-${hue})"` : ''} d="${hexOutline(hexes)}"></path>${text}</a>`;
+      return `<a class="${fill}" ${markAttrs(p, tip, tab(p))}><path class="fx-geo-shape ${fill}"${striped(fill) ? ` style="fill:url(#fx-stripes-${hue})"` : ''} d="${hexOutline(hexes)}"></path>${text}</a>`;
     }).join('');
-    return `${zoom && bar && !frame ? zoomBar(zoom) : ''}<div class="fx-geo fx-hex${grid && !region ? ' fx-hex-fine' : ''} fx-hue-${hue}" role="group" aria-label="${escapeHtml(region ? `${label}: ${region}` : label)}"><svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%"${zoom && !frame ? ` data-zoom="${escapeHtml(zoom)}" data-shows="${escapeHtml(region)}"` : ''} focusable="false">${land}${shapes}</svg></div>`;
+    return `${zoom && bar ? zoomBar(zoom) : ''}<div class="fx-geo fx-hex${grid && !region ? ' fx-hex-fine' : ''} fx-hue-${hue}" role="group" aria-label="${escapeHtml(region ? `${label}: ${region}` : label)}"><svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%${least}"${zoom ? ` data-zoom="${escapeHtml(zoom)}" data-shows="${escapeHtml(region)}"` : ''} focusable="false">${land}${shapes}</svg></div>`;
+  }
+
+  // Where the maps of the regions stand in their boxes, for those that are wider than their boxes: where the reader moved them to, which holds when the charts are drawn again; and a map that has just come to its region stands at the country that was tapped on the world, or else at the marked parliament's, or else in the middle
+  function placeMaps() {
+    document.querySelectorAll('svg[data-zoom]:not([data-shows=""]):not(.fx-hex-ghost)').forEach(svg => {
+      if (!svg.clientWidth) return;
+      const zoom = svg.dataset.zoom;
+      if (panned[zoom] === undefined) {
+        const hexes = hexmap.regions?.[svg.dataset.shows]?.hexes || {};
+        const country = [zoomFocus[zoom], marked].find(code => hexes[code]);
+        const view = svg.viewBox.baseVal;
+        panned[zoom] = country ? HEXMAP.across(hexes[country]) : view.x + view.width / 2;
+      }
+      HEXMAP.centre(svg, panned[zoom]);
+    });
+  }
+
+  // A map that is moved in its box (hexmap.js): its place is kept, also for the return to the page; the other maps of its name go with it (the two maps of the reach are read together); and the tooltip leaves the mark it was on
+  function initPan() {
+    HEXMAP.pan(el('findingsBody'), box => {
+      const svg = box.querySelector(':scope > svg[data-zoom]:not([data-shows=""]):not(.fx-hex-ghost)');
+      if (!svg || panned[svg.dataset.zoom] === undefined) return;
+      const at = HEXMAP.centreOf(svg);
+      panned[svg.dataset.zoom] = at;
+      document.querySelectorAll(`svg[data-zoom="${CSS.escape(svg.dataset.zoom)}"]:not(.fx-hex-ghost)`).forEach(other => {
+        if (other !== svg && other.dataset.shows === svg.dataset.shows && Math.abs(HEXMAP.centreOf(other) - at) > 1) HEXMAP.centre(other, at);
+      });
+      hideTip();
+      keepSoon();
+    });
   }
 
   // A zoom button shows its world region, or the world, on every map of its name. From one region to another the map first goes back to the world and then into the new region, so that the reader sees where it lies
@@ -467,15 +506,17 @@
     const still = window.matchMedia('(prefers-reduced-motion: reduce)');
     const runs = {};
     const bars = zoom => [...document.querySelectorAll(`.fx-zoom[data-zoom="${CSS.escape(zoom)}"]`)];
-    const maps = zoom => [...document.querySelectorAll(`svg[data-zoom="${CSS.escape(zoom)}"]`)];
+    const maps = zoom => [...document.querySelectorAll(`svg[data-zoom="${CSS.escape(zoom)}"]:not(.fx-hex-ghost)`)];
 
-    // One step: the charts are drawn again with the maps of this name on the given region, the buttons keep their place in the window and the focus, and the maps move from the old state to the new one (HEXMAP.move)
-    function show(zoom, region, duration) {
+    // One step: the charts are drawn again with the maps of this name on the given region, the buttons keep their place in the window and the focus, and the maps move from the old state to the new one (HEXMAP.move). focus is the country that the map of the region shows first, where it is wider than its box
+    function show(zoom, region, duration, focus = '') {
       // What the maps show now: where and how large each country is drawn
       const old = still.matches ? [] : maps(zoom).map(HEXMAP.snapshot);
       const before = bars(zoom)[0]?.getBoundingClientRect().top;
       const focused = document.activeElement?.closest?.('.fx-zoom')?.dataset.zoom === zoom;
       zoomed[zoom] = region;
+      zoomFocus[zoom] = focus;
+      delete panned[zoom];
       redraw();
       const bar = bars(zoom)[0];
       if (bar && before !== undefined) window.scrollBy(0, bar.getBoundingClientRect().top - before);
@@ -487,7 +528,7 @@
 
     // On a phone or another touch screen a hexagon of the world is too small to hit: a tap on the world goes to the world region of the country nearest to it, where the countries can be opened
     const coarse = window.matchMedia('(pointer: coarse)');
-    function regionAt(svg, event) {
+    function countryAt(svg, event) {
       // The place of the tap in the units of the drawing, and the hexagon of the fine map of the world nearest to it
       const box = svg.getBoundingClientRect();
       const view = svg.viewBox.baseVal;
@@ -505,7 +546,7 @@
           }
         }
       }
-      return parliamentsByCode[best]?.region || '';
+      return parliamentsByCode[best];
     }
 
     el('findingsBody').addEventListener('click', event => {
@@ -513,7 +554,9 @@
       const button = event.target.closest('.fx-zoom-button');
       if (!button && !world) return;
       const zoom = button ? button.parentElement.dataset.zoom : world.dataset.zoom;
-      const region = button ? button.dataset.zoomRegion : regionAt(world, event);
+      const tapped = button ? null : countryAt(world, event);
+      const region = button ? button.dataset.zoomRegion : tapped?.region || '';
+      const focus = tapped?.shortcode || '';
       if (world) {
         if (!region) return;
         event.preventDefault();
@@ -524,10 +567,10 @@
       if (zoomed[zoom] && region && zoomed[zoom] !== region && !still.matches) {
         show(zoom, '', 450);
         setTimeout(() => {
-          if (runs[zoom] === run) show(zoom, region, 600);
+          if (runs[zoom] === run) show(zoom, region, 600, focus);
         }, 520);
       } else {
-        show(zoom, region, 600);
+        show(zoom, region, 600, focus);
       }
     });
   }
@@ -555,24 +598,6 @@
   }
 
   // ----- The charts -----
-
-  // The national parliaments on the map. Pointing at the name or the count of a region shows which countries this report counts in it (initRegionHover)
-  function renderComposition(data) {
-    return `${hexMap(p => ({ fill: 'fx-tone-strong', tip: p.region }), { label: 'The national parliaments on a world map of hexagons', hue: 'slate', tab: () => false, zoom: 'composition' })}
-      <p class="fx-legend fx-legend-below">${data.regions.map(region => `<span data-show-region="${escapeHtml(region)}">${count('n', region)} ${escapeHtml(region)}</span>`).join('')}</p>`;
-  }
-
-  // While a region's name or count is pointed at or has the focus, the squares of the other regions fade
-  function initRegionHover() {
-    const figure = document.querySelector('[data-figure="composition"]');
-    if (!figure) return;
-    const show = region => figure.querySelectorAll('[data-region]').forEach(mark => mark.classList.toggle('fx-dim', Boolean(region) && mark.dataset.region !== region));
-    const regionOf = event => event.target.closest?.('[data-show-region]')?.dataset.showRegion || '';
-    figure.addEventListener('pointerover', event => show(regionOf(event)));
-    figure.addEventListener('pointerleave', () => show(''));
-    figure.addEventListener('focusin', event => show(regionOf(event)));
-    figure.addEventListener('focusout', () => show(''));
-  }
 
   // Video and written record at the level of the sitting, the agenda item and the speech, as mirrored bars: the levels in the middle, video to the left and the record to the right, both on the scale of all parliaments, so that the bars narrow towards the speech
   function renderLadder() {
@@ -776,13 +801,14 @@
   // A mean score as the Report page shows scores: a bar in the colour of its band
   const scoreBar = mean => `<span class="score-bar" role="img" aria-label="${mean.toFixed(1)} of ${MAX_SCORE} points"><span class="score-bar-fill" style="width:${mean / MAX_SCORE * 100}%;background:${scoreColor(mean, MAX_SCORE)}"></span></span>`;
 
-  // Where a parliament's video is hosted, as the fill of its dot
+  // Where a parliament's video is hosted, as the fill of its dot: the answers of the Report's filter Video hosting, each with its fill, its name in the legend, its figure and its short name in the counts of a region
   const HOSTING = {
-    own: ['fx-tone-strong', 'Video on a platform of its own'],
-    youtube: ['fx-dot-ring', 'Video on YouTube'],
-    none: ['fx-tone-none', 'No current video'],
+    own: ['fx-tone-strong', 'Video on a platform of its own', 'video.own', 'own platform'],
+    external: ['fx-dot-half', 'Video on another external platform', 'video.external', 'other platform'],
+    youtube: ['fx-dot-ring', 'Video on YouTube', 'video.youtube', 'YouTube'],
+    none: ['fx-tone-none', 'No current video', 'video.no', 'no video'],
   };
-  const hostingOf = p => ({ youtube: 'youtube', stream: 'own', file: 'own' }[REPORT_FILTER_BY_ID.source.of(p)] || 'none');
+  const hostingOf = REPORT_FILTER_BY_ID.host.of;
 
   // Every national parliament as a dot at its score, a row of stacks for each region. The fill of a dot is the hosting of its video; the line under the stacks carries the colours of the score, which is what it measures
   function renderRegions(data) {
@@ -805,8 +831,9 @@
           <div class="fx-dots">${stacks}</div>
           <span class="fx-dots-mean" style="left:${place(mean)}" title="${escapeHtml(`${region}: ${mean.toFixed(1)} points on average`)}"></span>
         </div>
-        <p class="fx-dots-counts fx-hue-video">${[['own', 'video.own', 'own platform'], ['youtube', 'video.youtube', 'YouTube'], ['none', 'video.no', 'no video']]
-          .map(([host, name, text]) => `<span><span class="fx-dot ${HOSTING[host][0]}" aria-hidden="true"></span>${count(name, region)} ${text}</span>`).join('')}</p>
+        <p class="fx-dots-counts fx-hue-video">${Object.values(HOSTING)
+          .filter(([, , name]) => figureOf(name, region).v)
+          .map(([fill, , name, text]) => `<span><span class="fx-dot ${fill}" aria-hidden="true"></span>${count(name, region)} ${text}</span>`).join('')}</p>
       </div>`;
     }).join('');
     const twins = figureOf('twin.n');
@@ -821,65 +848,92 @@
           <div class="fx-dots-label"><p>Points of 23</p></div>
           <div class="fx-dots-plot">
             <div class="fx-dots fx-dots-axis">${scores.map(score => `<span${score % 5 && score !== MAX_SCORE ? ' class="fx-dots-minor"' : ''}>${score}</span>`).join('')}</div>
-            ${twins.v ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} of the parliaments with ${twinScore} points reach them in the same way: a channel on YouTube or a stream, and nothing per speech</p>` : ''}
+            ${twins.v ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} of the parliaments with ${twinScore} points reach them in the same way: a channel on YouTube or another platform, or a stream, and nothing per speech</p>` : ''}
           </div>
         </div>
       </div>`;
   }
 
-  // What each corpus is, in a few words. A corpus that is not listed here still shows, without a note
+  // What each corpus is, in a few words, and the page that publishes it, shown as its source below the note. A corpus that is not listed here still shows, without a note and a source
   const CORPUS_NOTES = {
-    WorldSpeech: 'Recordings in segments of 3 to 30 seconds, matched with the transcripts; ETH Zurich',
-    EuroSpeech: 'Recordings in segments of 3 to 20 seconds, each with its source recording and times; ETH Zurich',
-    ParlaSpeech: 'Audio aligned by word or sentence with the ParlaMint transcripts; CLARIN.SI',
-    'AfriSpeech-Parliament': 'Segments of parliamentary recordings with transcripts, for speech recognition; Intron Health',
-    ParlaMint: 'Comparable corpora in one TEI schema, with linguistic annotation; CLARIN',
-    GerParCor: 'Plenary protocols of German-speaking parliaments, by sitting; Goethe University Frankfurt',
-    ParlaIbero: 'Plenary speeches of Ibero-American parliaments, one row per intervention; Universidad de Salamanca',
+    WorldSpeech: ['Recordings in segments of 3 to 30 seconds, matched with the transcripts; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/WorldSpeech'],
+    EuroSpeech: ['Recordings in segments of 3 to 20 seconds, each with its source recording and times; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/EuroSpeech'],
+    ParlaSpeech: ['Audio aligned by word or sentence with the ParlaMint transcripts; CLARIN.SI', 'https://clarinsi.github.io/parlaspeech/'],
+    'AfriSpeech-Parliament': ['Segments of parliamentary recordings with transcripts, for speech recognition; Intron Health', 'https://huggingface.co/datasets/intronhealth/afrispeech-parliament'],
+    ParlaMint: ['Comparable corpora in one TEI schema, with linguistic annotation; CLARIN', 'https://www.clarin.eu/parlamint'],
+    GerParCor: ['Plenary protocols of German-speaking parliaments, by sitting; Goethe University Frankfurt', 'https://github.com/texttechnologylab/GerParCor'],
+    ParlaIbero: ['Plenary speeches of Ibero-American parliaments, one row per intervention; Universidad de Salamanca', 'https://dataverse.harvard.edu/dataverse/parlaibero'],
+    SpeakGer: ['Speeches of the Bundestag and the German state parliaments, one row per speech, speakers linked to Wikidata; TU Dortmund', 'https://berd-platform.de/records/g3225-rba63'],
+    StateParl: ['Speeches of the German state parliaments since 2000, by paragraph, with speaker IDs; FU Berlin', 'https://stateparl.de'],
+  };
+
+  // The parliaments a corpus covers that the report has no profile of: historical parliaments, and parliaments of territories, regions and cities that the report does not include. They count in the number of the corpus, so that it is the corpus's own, and stand as a grey "+ N" after its codes, which names them on pointing. Kept by hand from each corpus's own documentation of its parliaments (for WorldSpeech the dataset card)
+  const CORPUS_OUTSIDE = {
+    GerParCor: [
+      'Reichstag of the North German Confederation and Customs Parliament, 1867–1895',
+      'Reichstag of the German Empire, 1895–1918',
+      'Reichstag of the Weimar Republic, 1919–1932',
+      'Reichstag, 1933–1942',
+    ],
+    WorldSpeech: [
+      'Legislative Assembly of Puerto Rico',
+      'National Assembly of Quebec, Canada',
+      'Legislative Assembly of Nunavut, Canada',
+      'Flemish Parliament, Belgium',
+      'Parliament of Åland, Finland',
+      'Assembly of Kosovo',
+      'Legislative Council of Hong Kong',
+      'Kerala Legislative Assembly, India',
+      'Maharashtra Legislative Assembly, India',
+      'Punjab Legislative Assembly, India',
+    ],
   };
 
   function renderCorpora(data) {
-    // The families of the corpora that the profiles of the national parliaments list
+    // The families of the corpora that the profiles list. Unlike everything else on the page this includes the regional parliaments: some corpora cover mostly them (the German state parliaments), and a corpus without them would look smaller than it is. Their codes have a dashed outline, and the caption says that they are not part of the findings
     const families = {};
-    for (const p of data.parliaments.filter(isNational)) {
+    for (const p of data.parliaments.filter(p => isNational(p) || p.type === 'Regional')) {
       for (const corpus of p.corpora || []) {
         if (!corpus.family) continue;
-        const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), aligned: false });
+        const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), kind: 'text', outside: CORPUS_OUTSIDE[corpus.family] || [] });
         family.codes.add(p.shortcode);
-        if (corpus.alignment !== 'text') family.aligned = true;
+        // A family that aligns the record anywhere counts as aligned, one of samples as samples, the rest as text
+        if (alignsRecord(corpus)) family.kind = 'aligned';
+        else if (corpus.alignment === 'sample' && family.kind === 'text') family.kind = 'sample';
       }
     }
-    // The part of the world a corpus's map shows: the regions its parliaments lie in. A region with only a few of them (fewer than three and less than a fifth) is not shown whole: only those parliaments have to be on the map. A very large country that is not in the corpus does not widen the map either (Russia, which this report counts in Europe, reaches to the Pacific)
-    const LARGE = 6;
-    const frameOf = family => {
-      const members = [...family.codes].map(code => parliamentsByCode[code]);
-      const sizes = {};
-      for (const p of members) sizes[p.region] = (sizes[p.region] || 0) + 1;
-      const largest = Math.max(...Object.values(sizes));
-      const whole = Object.keys(sizes).filter(region => sizes[region] === largest || sizes[region] >= 3 || sizes[region] / members.length >= 0.2);
-      // All regions, or all but one: the world, as the other maps show it
-      if (whole.length >= data.regions.length - 1) return null;
-      return [...new Set([...whole.flatMap(region => figureOf('n', region).members).filter(p => (p.hexes || []).length <= LARGE), ...members])];
+    // Each corpus with what it is and the parliaments in it, as a list of country codes: the corpora stand side by side, without maps, since a corpus can reach beyond one world region (ParlaMint, ParlaIbero), which no map of a region shows
+    const size = family => family.codes.size + family.outside.length;
+    const [note, url] = [0, 1].map(i => family => CORPUS_NOTES[family.name]?.[i] || '');
+    // The parliaments of a corpus that the report has no profile of, as a grey "+ N" that names them
+    const more = family => {
+      if (!family.outside.length) return '';
+      const names = `Not in the report: ${family.outside.join('; ')}`;
+      return `<span class="type-badge findings-chip-more" title="${escapeHtml(names)}" aria-label="${escapeHtml(`${family.outside.length} more. ${names}`)}">+ ${number(family.outside.length)}</span>`;
     };
-    const list = family => `<div class="fx-chips">${chips(family.codes)}</div>`;
-    const group = (title, aligned, hue) => {
-      const members = Object.values(families).filter(family => family.aligned === aligned).sort((a, b) => b.codes.size - a.codes.size || a.name.localeCompare(b.name));
+    const group = (title, kind, hue) => {
+      const members = Object.values(families).filter(family => family.kind === kind).sort((a, b) => size(b) - size(a) || a.name.localeCompare(b.name));
       if (!members.length) return '';
       return `<section class="fx-corpus-group">
         <h3>${key(hue, 'strong')}${title}</h3>
-        <div class="fx-corpus-maps">${members.map(family => `<div class="fx-corpus">
-            <h4>${escapeHtml(family.name)} <span class="fx-count">${number(family.codes.size)}</span></h4>
-            ${CORPUS_NOTES[family.name] ? `<p class="fx-note">${escapeHtml(CORPUS_NOTES[family.name])}</p>` : ''}
-            ${hexMap(p => (family.codes.has(p.shortcode) ? { fill: 'fx-tone-strong', tip: `In ${family.name}` } : { fill: 'fx-tone-none', tip: `Not in ${family.name}` }), { label: `The national parliaments in ${family.name}`, hue, frame: frameOf(family), tab: p => family.codes.has(p.shortcode), zoom: `corpus ${family.name}` })}
-            <details class="fx-list fx-list-small"><summary>${number(family.codes.size)} ${family.codes.size === 1 ? 'parliament' : 'parliaments'} as a list <span class="icon-down-open" aria-hidden="true"></span></summary>${list(family)}</details>
+        <div class="fx-corpora">${members.map(family => `<div class="fx-corpus">
+            <h4>${escapeHtml(family.name)} <span class="fx-count">${number(size(family))}</span></h4>
+            ${note(family) ? `<p class="fx-note">${escapeHtml(note(family))}</p>` : ''}
+            ${url(family) ? `<p class="fx-note fx-corpus-source">Source: <a href="${escapeHtml(url(family))}" target="_blank" rel="noopener">${escapeHtml(url(family).replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></p>` : ''}
+            <div class="fx-chips" role="group" aria-label="${escapeHtml(`The parliaments in ${family.name}`)}">${chips(family.codes)}${more(family)}</div>
           </div>`).join('')}</div>
       </section>`;
     };
-    return group('Aligned with audio', true, 'link') + group('Text only', false, 'record');
+    const regional = Object.values(families).some(family => [...family.codes].some(code => !isNational(parliamentsByCode[code])));
+    const outside = Object.values(families).some(family => family.outside.length);
+    const legend = regional || outside ? `<p class="fx-legend"><span><span class="type-badge findings-chip findings-chip-sample" aria-hidden="true">DE</span>National parliament</span>${regional ? '<span><span class="type-badge findings-chip findings-chip-regional findings-chip-sample" aria-hidden="true">DE-BY</span>Regional parliament, not part of the findings</span>' : ''}${outside ? '<span><span class="type-badge findings-chip-more findings-chip-sample" aria-hidden="true">+ 4</span>Parliaments without a profile in the report</span>' : ''}</p>` : '';
+    return legend + group('Aligned with the recordings', 'aligned', 'link') + group('Samples for speech recognition', 'sample', 'slate') + group('Text only', 'text', 'record');
   }
 
   // ----- The tooltip -----
   // One tooltip for every mark of a parliament: its name, country and score, and what the chart says about it. For a mouse and for the keyboard; on a touch screen a tap opens the profile
+  let hideTip = () => {};
+
   function initTip() {
     const tip = document.createElement('div');
     tip.className = 'map-tooltip fx-tip';
@@ -894,6 +948,7 @@
       shown = null;
       tip.classList.remove('visible');
     };
+    hideTip = hide;
     // The tooltip stands above its mark; on the shape of a country, which can be large, above the pointer
     const place = (mark, event) => {
       const box = event && mark.closest('svg') ? { left: event.clientX, top: event.clientY - 6, bottom: event.clientY + 14, width: 0 } : mark.getBoundingClientRect();
@@ -978,6 +1033,7 @@
     applyMark();
     fitCounts();
     fitMaps();
+    placeMaps();
   }
 
   // The field is the searchable list of parliaments of the Updates page (OPTV.parliamentPicker), with the national parliaments as its options
@@ -1002,17 +1058,21 @@
   }
 
   // ----- Coming back to the page -----
-  // A visitor who follows a link from here (a country to its profile, a count to the Report) and comes back finds the page as it was: the place in the text and the world regions the maps were zoomed to. Both are kept in the entry of the browser's history, since the charts are drawn only after the data has loaded and the browser cannot restore the place by itself
+  // A visitor who follows a link from here (a country to its profile, a count to the Report) and comes back finds the page as it was: the place in the text, the world regions the maps were zoomed to and where the maps were moved to in their boxes. All are kept in the entry of the browser's history, since the charts are drawn only after the data has loaded and the browser cannot restore the place by itself. A map on its way to another region has no place there yet
   function keepState() {
-    history.replaceState({ ...history.state, findings: { y: Math.round(window.scrollY), zoomed: { ...zoomed, ...zoomTarget } } }, '');
+    const target = { ...zoomed, ...zoomTarget };
+    const places = Object.fromEntries(Object.entries(panned).filter(([zoom]) => target[zoom] === zoomed[zoom]));
+    history.replaceState({ ...history.state, findings: { y: Math.round(window.scrollY), zoomed: target, panned: places } }, '');
+  }
+
+  let keepTimer = 0;
+  function keepSoon() {
+    clearTimeout(keepTimer);
+    keepTimer = setTimeout(keepState, 200);
   }
 
   function initState() {
-    let timer = 0;
-    window.addEventListener('scroll', () => {
-      clearTimeout(timer);
-      timer = setTimeout(keepState, 200);
-    }, { passive: true });
+    window.addEventListener('scroll', keepSoon, { passive: true });
     window.addEventListener('pagehide', keepState);
     // Following a link: keep the state at once, before the page is left
     el('findingsBody').addEventListener('click', event => {
@@ -1083,7 +1143,6 @@
 
   function renderCharts(data) {
     const charts = {
-      composition: () => renderComposition(data),
       reach: () => renderReach(),
       ladder: () => renderLadder(),
       formats: () => renderFormats(),
@@ -1103,7 +1162,10 @@
   async function init() {
     initNavigation();
     const kept = keptState();
-    if (kept) Object.assign(zoomed, kept.zoomed);
+    if (kept) {
+      Object.assign(zoomed, kept.zoomed);
+      Object.assign(panned, kept.panned || {});
+    }
     try {
       const data = await loadJSON('parliaments.json');
       hexmap = data.hexmap || null;
@@ -1122,12 +1184,14 @@
       applyMark();
       initTip();
       initZoom();
-      initRegionHover();
+      initPan();
       fitCounts();
       fitMaps();
+      placeMaps();
       new ResizeObserver(() => {
         fitCounts();
         fitMaps();
+        placeMaps();
       }).observe(el('findingsBody'));
       document.fonts?.ready.then(fitCounts);
     } catch (error) {

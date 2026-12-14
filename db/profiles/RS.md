@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters in the archive or on YouTube |
 | **Per-Speech Timestamps Available** | No | The stenographic notes give the clock time every ten minutes, not per speech. Against: each speech lies in a known ten-minute window. |
 | **Video Format** | MP4 | Also MPEG files and YouTube copies |
+| **Video Hosting** | Videonet | Archive pages and files on the vendor's host |
 | **Programmatic Video Download** | Yes | Direct MP4 links |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The archive page lists the MP4 of each part in plain HTML |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Third-party: Otvoreni Parlament person ID per speech |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Session pages link the notes only; the video archive links no text |
-| **Existing Aligned Corpus** | Yes | ParlaSpeech-RS, EuroSpeech |
+| **Existing Aligned Corpus** | Yes | ParlaSpeech-RS |
 
 ## Video Sources
 
@@ -117,7 +118,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaSpeech-RS (1.0, enriched in ParlaSpeech 3.0) | 2013–2022, 900 hours, 291k sentences | Word | ASR-based word alignment; Kaldi MFA in 3.0 | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1834 |
-| EuroSpeech (Serbia) | 1,856 hours with a character error rate below 20 % | Segment (3–20 s) | ASR and two-stage CER matching | Serbian Law on Copyright and Related Rights, Art. 6(2) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Serbia) | 1,856 hours with a character error rate below 20 % | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Serbian Law on Copyright and Related Rights, Art. 6(2) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-RS (ParlaMint 5.0) | 1997-12 to 2022-07 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 
 ### ParlaSpeech-RS

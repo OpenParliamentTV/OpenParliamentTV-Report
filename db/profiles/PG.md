@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters in the descriptions. Against: YouTube's automatic chapters divide some recordings into topic sections |
 | **Per-Speech Timestamps Available** | No | The automatic chapters do not follow speaker turns |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | The channel feed and `yt-dlp --flat-playlist` list the recordings |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Agenda item call records in the LandtagLive event JSON |
 | **Per-Speech Timestamps Available** | Yes | Speaker change records with time to the second in the LandtagLive event JSON (undocumented) |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | J3S | LandtagLive, built by J3S GmbH; served through Cloudflare |
 | **Programmatic Video Download** | Yes | Playlists and segments download without restriction |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Event JSON by plain POST request; recording URL built from the date |

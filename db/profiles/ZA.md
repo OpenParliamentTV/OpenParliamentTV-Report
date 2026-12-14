@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | The video description lists the order paper and the scheduled sitting hours only. |
 | **Per-Speech Timestamps Available** | No | The Hansard gives clock times only for the opening and the adjournment, and the recording starts some time before the opening. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; PMG Hansard records link the sitting's recording. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Third-party: each PMG Hansard record links the sitting's YouTube recording (most from 2020, all from 2025). |
-| **Existing Aligned Corpus** | Yes | WorldSpeech, NCHLT Speech II and AfriSpeech-Parliament (see Existing Corpora) |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech, NCHLT Speech II and AfriSpeech-Parliament hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -113,9 +114,9 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (South Africa) | Sittings 2012-02 to 2026-03, about 52 hours in the ten official languages other than English | Segment (2–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
-| NCHLT Speech II Corpus | Parliament recordings with Hansard text, English, 5.6 GB (2016) | Segment | Alignment with in-domain acoustic models (CSIR) | CC BY 3.0 ZA | https://repo.sadilar.org/items/5c608f14-7eba-4c83-8f56-36762f403124 |
-| AfriSpeech-Parliament | 1,805 South African clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Segment (16-second audio clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0; files only after a Hugging Face login | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| WorldSpeech (South Africa) | Sittings 2012-02 to 2026-03, about 52 hours in the ten official languages other than English | Sample (segments of 2–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| NCHLT Speech II Corpus | Parliament recordings with Hansard text, English, 5.6 GB (2016) | Sample (segments) | Alignment with in-domain acoustic models (CSIR) | CC BY 3.0 ZA | https://repo.sadilar.org/items/5c608f14-7eba-4c83-8f56-36762f403124 |
+| AfriSpeech-Parliament | 1,805 South African clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0; files only after a Hugging Face login | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
 | HOME Project speeches (South Africa) | Sittings 1999-06-14 to 2024-05-09, 309,716 utterances from the official Hansards | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/HISX4G |
 
 ### WorldSpeech

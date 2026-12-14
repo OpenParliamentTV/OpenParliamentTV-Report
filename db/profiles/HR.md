@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Undocumented sabor.hr JSON: start offset and clock start and end of each debate part |
 | **Per-Speech Timestamps Available** | No | Transcripts have no times; Parlametar gives only the sitting day |
 | **Video Format** | HLS (M3U8) | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | HLS segments download without restriction |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | The sabor.hr JSON gives each debate's HLS URL |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Third-party: Parlametar person ID |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | e-Doc links each debate's transcript and recording |
-| **Existing Aligned Corpus** | Yes | ParlaSpeech-HR, EuroSpeech (see Existing Corpora) |
+| **Existing Aligned Corpus** | Yes | ParlaSpeech-HR (see Existing Corpora) |
 
 ## Video Sources
 
@@ -119,7 +120,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | ParlaSpeech-HR 2.0 | 3,061 hours, 922,679 sentence segments of the ParlaMint 4.0 transcripts, audio from the YouTube channel | Word | ASR-based matching (commercial ASR, then a transformer ASR model) | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1914 |
 | ParlaSpeech 3.0 | Same segments as ParlaSpeech-HR 2.0, without audio; adds precise word- and grapheme-level alignment | Word | As ParlaSpeech-HR 2.0 | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1833 |
-| EuroSpeech (Croatia) | 7,485 aligned hours (5,616 with a CER below 20 %); recordings 2006-09 to 2024-11 | Segment (3–20 s) | ASR and CER matching | Other (Sabor legal notice, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Croatia) | 7,485 aligned hours (5,616 with a CER below 20 %); recordings 2006-09 to 2024-11 | Sample (segments of 3–20 s) | ASR and CER matching | Other (Sabor legal notice, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-HR 5.0 | 2003-12-22 to 2022-07-15 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 
 ### EuroSpeech and ParlaSpeech-HR

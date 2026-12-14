@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters in the recordings; agenda items change between the five-minute markers of the automatic transcript |
 | **Per-Speech Timestamps Available** | No | The automatic transcript gives the clock time every five minutes and the edited record only the start of the sitting; Parlameter's speech time is the start of the sitting. Against: each speech lies in a known five-minute window of the automatic transcript. |
 | **Video Format** | HLS (M3U8) | AES-128 encrypted |
+| **Video Hosting** | RTV Slovenija | RTV 365, the platform of the public broadcaster |
 | **Programmatic Video Download** | Yes | HLS with yt-dlp or ffmpeg, which handle the encryption |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | RTV's undocumented API, read by yt-dlp, lists a show's recordings and their HLS URLs |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Third-party: Parlameter person ID |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither the DZ session pages nor Parlameter link the recordings; RTV links no text |
-| **Existing Aligned Corpus** | Yes | ParlaSpeech-SI (ParlaSpeech 4.0) and EuroSpeech |
+| **Existing Aligned Corpus** | Yes | ParlaSpeech-SI (ParlaSpeech 4.0) |
 
 ## Video Sources
 
@@ -117,7 +118,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | siParl 4.0 | 1990–2022, plenary, working bodies and Council of the President | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1936 |
 | ParlaMint-SI (ParlaMint 5.0) | 2000-10-27 to 2022-05-13 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
-| EuroSpeech (Slovenia) | National Assembly plenary, 1,156 hours with a character error rate below 20 % | Segment (3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Act, Art. 46–51 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Slovenia) | National Assembly plenary, 1,156 hours with a character error rate below 20 % | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Act, Art. 46–51 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaSpeech-SI (ParlaSpeech 4.0) | From 2011-03, 4,080 hours with the ParlaMint-SI transcripts | Sentence | Not stated | CC BY-SA 4.0 | http://hdl.handle.net/11356/1885 |
 
 ## Integration Assessment

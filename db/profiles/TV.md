@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | |
 | **Video Format** | Facebook | |
+| **Video Hosting** | Facebook | |
 | **Programmatic Video Download** | No | Facebook-hosted, behind a login. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | The page's video list requires a login. |

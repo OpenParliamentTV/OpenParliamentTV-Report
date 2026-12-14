@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No record of the sittings with times |
 | **Per-Speech Timestamps Available** | No | As above |
 | **Video Format** | YouTube | Watan news editions on the State Committee for Television's channel |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No sitting recording; the Watan editions download with yt-dlp |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | The channel feed lists no sitting recording |

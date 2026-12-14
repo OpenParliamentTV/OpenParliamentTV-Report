@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Extractable | Start of the first intervention record on each bill. Against: the opening of an item (chair, committee report) has no record. |
 | **Per-Speech Timestamps Available** | Extractable | Start in seconds per deputy intervention, in the HTML of its record; no end time. The bulletins give clock times only at the opening, breaks and close. |
 | **Video Format** | MP4 | Original files on SharePoint (2024 files with the extension .m4v); HLS for the live stream. |
+| **Video Hosting** | Own | Files as sharing links of the parliament's SharePoint |
 | **Programmatic Video Download** | Yes | The sharing link with `download=1` redirects to the MP4, without login. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Sharing links in the server-rendered sitting pages; YouTube channel feed. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Deputy record ID per intervention in the sitting page, the same as in the deputy page URL. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | Each intervention record holds the speech's text and its start in the sitting recording. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -125,7 +126,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Tunisia, Arabic) | About 51 hours: 16 ARP YouTube recordings of sittings from 2023-11 to 2025-11 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Tunisia, Arabic) | About 51 hours: 16 ARP YouTube recordings of sittings from 2023-11 to 2025-11 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

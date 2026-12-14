@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | No source gives speech positions. |
 | **Video Format** | YouTube | Télé Congo recordings to 2025-04 and the National Assembly's clips. |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | No | No current sitting recording; the older Télé Congo recordings download with yt-dlp. |
 | **Video Download Format** | N/A | |
 | **Machine-Readable Video Access** | No | The channel feeds list no sitting recording from the last 12 months. |

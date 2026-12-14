@@ -31,7 +31,8 @@
 | **Per-Speech Video** | No | No speech positions in any source |
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or times in the recordings or sitting pages |
 | **Per-Speech Timestamps Available** | No | As above. Against: Vimeo's automatic English captions give times for the spoken text, without speaker names |
-| **Video Format** | HLS (M3U8) | Vimeo player, HLS renditions only |
+| **Video Format** | HLS (M3U8) | HLS renditions only |
+| **Video Hosting** | Vimeo, YouTube | Vimeo channel; the YouTube channel for sittings of the Twelfth Parliament |
 | **Programmatic Video Download** | Yes | yt-dlp on the Vimeo player URL. Against: Vimeo refuses automated requests for the Twelfth Parliament recordings; their YouTube copies download |
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Vimeo RSS feed of the newest uploads; the sitting pages embed the player URL |

@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The DOCX gives clock times only at the opening and close of a sitting |
 | **Video Format** | MP4 | |
+| **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | Direct MP4. Against: the Akamai bot check refuses plain HTTP clients; requests with a browser fingerprint pass without a browser. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The player's JSON returns each part's MP4 path; the IDs come from the server-rendered list |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | Per sitting: the proceedings list links each sitting's transcript record and its video parts |
-| **Existing Aligned Corpus** | Yes | EuroSpeech |
+| **Existing Aligned Corpus** | No | Against: EuroSpeech and WorldSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -102,12 +103,15 @@
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| EuroSpeech (Greece) | 2,395 hours with a character error rate below 20 %; segments seen are from sittings 2010-11 to 2022-02 | Segment (3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Greek Law 2121/1993, Art. 2(5) and 25(1)(b)) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| EuroSpeech (Greece) | 2,395 hours with a character error rate below 20 %; segments seen are from sittings 2010-11 to 2022-02 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Greek Law 2121/1993, Art. 2(5) and 25(1)(b)) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| WorldSpeech (Greece) | 35.9 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | Greek Parliament Proceedings (Dritsa et al.) | 1989-07 to 2020-07, 1,280,918 speeches | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/7005201 |
 | ParlaMint-GR (ParlaMint 5.0) | 2015-01-01 to 2022-02-01 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 

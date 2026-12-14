@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | |
 | **Per-Speech Timestamps Available** | No | The recordings have no chapters; the minutes give clock times only for the opening and the breaks. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for the recordings. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; `yt-dlp --flat-playlist` lists the playlists of sittings. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | The minutes give names only. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The sessions page links each sitting's minutes and recording; nothing per speech. |
-| **Existing Aligned Corpus** | Yes | WorldSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -92,7 +93,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Bahrain) | 272.5 hours; Shura Council sittings from 2018 and Council of Representatives sittings between 2021-12 and 2026-03 | Segment (3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Bahrain) | 272.5 hours; Shura Council sittings from 2018 and Council of Representatives sittings between 2021-12 and 2026-03 | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 ### WorldSpeech
 

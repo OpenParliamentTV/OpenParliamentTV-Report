@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Offset of each agenda item in the platform's session JSON. |
 | **Per-Speech Timestamps Available** | Yes | Start and end offset per speech in the session JSON; start and end time (UTC) per speech in the open data API. |
 | **Video Format** | HLS (M3U8), MP4 | |
+| **Video Hosting** | VideoSync | |
 | **Programmatic Video Download** | Yes | Direct MP4 per session or per speech. |
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The session JSON gives the HLS URL and the speech offsets. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | Yes | Person number (henkilönumero), also in the video data. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The video data links each agenda item to the minutes; speech records on both sides share person number and start time, but no speech ID. |
-| **Existing Aligned Corpus** | Yes | fi-parliament-asr, the Kielipankki plenary corpus and EuroSpeech (see Existing Corpora). |
+| **Existing Aligned Corpus** | Yes | The Kielipankki plenary corpus (see Existing Corpora). |
 
 ## Video Sources
 
@@ -107,9 +108,9 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| fi-parliament-asr (Aalto Finnish Parliament ASR Corpus, version 2) | 2008-09 to 2020, 3,130 hours | Sentence | Kaldi | CLARIN PUB +BY +PRIV +ND +OTHER | `https://www.kielipankki.fi/corpora/fi-parliament-asr/` |
+| fi-parliament-asr (Aalto Finnish Parliament ASR Corpus, version 2) | 2008-09 to 2020, 3,130 hours | Sample (sentence segments) | Kaldi | CLARIN PUB +BY +PRIV +ND +OTHER | `https://www.kielipankki.fi/corpora/fi-parliament-asr/` |
 | Plenary Sessions of the Parliament of Finland (Kielipankki, version 1.5) | 2008–2016 | Sentence | Automatic alignment (Aalto University) | CLARIN PUB +BY +PRIV (audio also +ND +OTHER) | `https://www.kielipankki.fi/corpora/eduskunta/` |
-| EuroSpeech (Finland) | Plenary sessions of the web broadcast archive (source list 2008–2024), 2,131 hours | Segment (3–20 s) | ASR and two-stage CER matching | Other (Finnish Copyright Act) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
+| EuroSpeech (Finland) | Plenary sessions of the web broadcast archive (source list 2008–2024), 2,131 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Finnish Copyright Act) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParliamentSampo | 1907-05 to 2025-12 | None (text only) | N/A | CC BY 4.0 | `https://parlamenttisampo.fi/` |
 | ParlaMint-FI (ParlaMint 5.0) | 2015-04 to 2022-01 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 

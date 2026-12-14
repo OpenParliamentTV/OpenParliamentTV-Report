@@ -32,6 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | No | No chapters or times in the video descriptions or the Order of Business. |
 | **Per-Speech Timestamps Available** | No | The Congressional Record gives clock times only at suspensions and resumptions. |
 | **Video Format** | YouTube | |
+| **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | YouTube channel feed. |
@@ -46,7 +47,7 @@
 | **Speaker Identifier** | No | Member codes exist on the member pages, not in the record. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
-| **Existing Aligned Corpus** | No | |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -90,6 +91,14 @@
 | Senate YouTube channel | `https://www.youtube.com/@senateofthephilippines` | Web |
 | Senate Legislative Records and Archives Service collections | `https://issuances-library.senate.gov.ph/lras-collections` | Web |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/PH` | API |
+| WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+
+## Existing Corpora and Aligned Data
+
+| Corpus | Coverage | Alignment Level | Tool | License | URL |
+|--------|----------|-----------------|------|---------|-----|
+| WorldSpeech (Philippines) | 219.0 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
 ## Integration Assessment
 
