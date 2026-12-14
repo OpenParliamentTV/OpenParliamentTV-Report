@@ -13,7 +13,8 @@ Every file here is generated or copied from the repository in which the report i
 | `/report/{CODE}/` | The profile of one parliament, e.g. `/report/DE/` |
 | `/findings/` | What holds across the national parliaments |
 | `/updates/` | The log of updates, newest first |
-| `/updates/{YYYY}/`, `/updates/{CODE}/`, `/updates/global/` | The updates of one year, those concerning one parliament, and those concerning none; an update has the address `/updates/{YYYY}/#{ID}` |
+| `/updates/{CODE}/`, `/updates/global/` | The updates concerning one parliament, and those concerning none |
+| `/updates/#{ID}` | One update |
 
 Every page holds its content in its HTML and can be read without scripts. [`sitemap.xml`](sitemap.xml) lists all pages, [`llms.txt`](llms.txt) says where the texts of the report are as Markdown and data, and `share/` holds the picture that a link to a page shows where it is posted.
 

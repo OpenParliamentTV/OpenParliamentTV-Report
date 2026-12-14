@@ -143,7 +143,7 @@ window.OPTV = (() => {
       if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);
       return resp.json();
     },
-    // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update on the page of its year (/updates/{YYYY}/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
+    // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update there (/updates/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
     updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
       let body = '';
       if (!brief) {
@@ -161,7 +161,7 @@ window.OPTV = (() => {
           <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
           <span class="update-codes">${codesHtml(entry, parliaments, page, selected)}</span>
         </div>
-        <${heading} class="update-title"><a href="${page}${entry.date.slice(0, 4)}/#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
+        <${heading} class="update-title"><a href="${page}#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
         ${body}
       </article>`;
     },

@@ -9,7 +9,7 @@ The report is updated continuously and is not a ranking of parliaments: the scor
 - [Intro](https://research.openparliament.tv/): why and how the report was made
 - [Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
 - [Findings](https://research.openparliament.tv/findings/): method, limits and what holds across the national parliaments
-- [Updates](https://research.openparliament.tv/updates/): the log of updates; by year at https://research.openparliament.tv/updates/{YYYY}/, by parliament at https://research.openparliament.tv/updates/{CODE}/
+- [Updates](https://research.openparliament.tv/updates/): the log of updates; those concerning one parliament at https://research.openparliament.tv/updates/{CODE}/; an update has the address https://research.openparliament.tv/updates/#{ID}
 
 ## Data
 
