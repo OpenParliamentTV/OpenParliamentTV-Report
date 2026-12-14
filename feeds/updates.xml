@@ -7,406 +7,406 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, as they are added to the Integration Feasibility Report of Open Parliament TV.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Wed, 09 Dec 2026 13:30:16 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 18:22:31 +0100</lastBuildDate>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Contract awarded for a new parliament website</title>
+<link>https://research.openparliament.tv/updates/2026/#2026-12-10-contract-awarded-for-a-new-parliament-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-12-10-contract-awarded-for-a-new-parliament-website</guid>
+<pubDate>Mon, 14 Dec 2026 18:22:31 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-10 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Secretariat awarded IT Odjel d.o.o. of Mostar the contract for building a new website of the Parliamentary Assembly, after an open tender published on 2026-11-03. The website parlament.ba holds the stenogram PDFs and the audio recordings of the sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.ba/data/dokumenti/javne-nabavke/101226%20odluka%20o%20izboru%20-%20web%20stranica%20psbih.pdf"&gt;Secretariat award decision&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>People's Majlis, Maldives: Majlis Dhivehi speech recognition corpus</title>
-<link>https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-12-06 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;A Hugging Face user (mohamedhussain87) published Majlis Dhivehi ASR (CC BY 4.0): about 32 hours of speech from 31 plenary sittings of the 20th People's Majlis, cut into clips of mostly 2 to 22 seconds, each with the spoken words in Thaana script. One whole sitting forms the test split.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/mohamedhussain87/majlis-dhivehi-asr"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-06 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;Majlis Dhivehi ASR (CC BY 4.0) was published on Hugging Face: about 32 hours of speech from 31 plenary sittings of the 20th People's Majlis, cut into clips of mostly 2 to 22 seconds, each with the spoken words in Thaana script. One whole sitting forms the test split.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/mohamedhussain87/majlis-dhivehi-asr"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Parliament of Papua New Guinea: Sign language interpretation of sittings introduced</title>
-<link>https://research.openparliament.tv/updates/#2026-11-24-sign-language-interpretation-of-sittings-introduced</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-24-sign-language-interpretation-of-sittings-introduced</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-24-sign-language-interpretation-of-sittings-introduced</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-24-sign-language-interpretation-of-sittings-introduced</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-24 · New · National Parliament of Papua New Guinea&lt;/p&gt;&lt;p&gt;Parliament introduced sign language interpretation of its sittings on 2026-11-24, with two interpreters, so that Deaf citizens can follow the debates. The report does not say whether the interpretation is shown in the live recordings on the Parliament's YouTube channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://thepngbulletin.com/news/parliament-makes-proceedings-accessible-to-deaf-community/"&gt;PNG Bulletin article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Assembly of the Republic of Portugal: Democrac_IA corpus of plenary debates by speech</title>
-<link>https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-11-23 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;A Hugging Face user (brunuu) published Democrac_IA, the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-23 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;Democrac_IA was published on Hugging Face: the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Bulgarian National Assembly: Speech recognition test set from plenary sittings</title>
-<link>https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-11-23 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;A Hugging Face user (sakelariev) published the Bulgarian Parliament Speech Benchmark (CC BY 4.0), a test set for comparing speech recognition systems: 2,968 windows (9.3 hours) of speech from 36 plenary sittings of 2012 to 2026, with the stenogram text as reference.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/sakelariev/bg-parliament-asr-bench"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-23 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The Bulgarian Parliament Speech Benchmark (CC BY 4.0) was published on Hugging Face, a test set for comparing speech recognition systems: 2,968 windows (9.3 hours) of speech from 36 plenary sittings of 2012 to 2026, with the stenogram text as reference.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/sakelariev/bg-parliament-asr-bench"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Grand National Assembly of Türkiye: Morfagen corpus of plenary journals since 1937</title>
-<link>https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-18 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Morfagen published on Hugging Face the plenary journals (tutanak dergisi) of the Grand National Assembly from 1937 to 2024, and of the Senate of the Republic and the other legislative bodies of 1960 to 1983, converted from the PDFs of tbmm.gov.tr to Markdown (CC BY-NC 4.0) for language model training: 34,427 records from 9,628 PDFs, one per document. The PDFs are a separate dataset.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/morfagen/Morfagen_TBMM_Tutanak"&gt;Morfagen dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>United States Congress: Congress.gov Public Forum 2026</title>
-<link>https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-24-congress-gov-public-forum-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-24-congress-gov-public-forum-2026</guid>
 <pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-09-24 · Event · United States Congress&lt;/p&gt;&lt;p&gt;The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate's Capitol Bells floor signals to a Library API or database.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/"&gt;Library of Congress blog announcement&lt;/a&gt;, &lt;a href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/"&gt;Congressional Data Coalition report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Congress of Brazil: Chamber's hacker lab LabHacker closes</title>
-<link>https://research.openparliament.tv/updates/#2026-09-24-chambers-hacker-lab-labhacker-closes</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-chambers-hacker-lab-labhacker-closes</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-24-chambers-hacker-lab-labhacker-closes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-24-chambers-hacker-lab-labhacker-closes</guid>
 <pubDate>Mon, 16 Nov 2026 23:33:40 +0100</pubDate>
 <category>Discontinued</category>
 <description>&lt;p&gt;2026-09-24 · Discontinued · National Congress of Brazil&lt;/p&gt;&lt;p&gt;The Chamber of Deputies' LabHacker, its unit since 2013 for collaborative projects of civic hackers, staff and members on legislative data transparency and public participation, took leave on its Facebook page as "the first innovation laboratory in a legislature in the world (2013-2026)".&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.facebook.com/LabHackerCD/"&gt;LabHacker Facebook post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>German Bundestag: GerParlDia-MM corpus of long-serving members' speeches</title>
-<link>https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</guid>
 <pubDate>Mon, 16 Nov 2026 16:13:33 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at LREC 2026 presents GerParlDia-MM: 2,136 Bundestag speeches from 1949 to 2025 by 75 long-serving members, with the transcripts aligned to their audio or video recordings from the Mediathek and the Parliamentary Archives. The project website publishes each speech's transcript with its Mediathek video ID or archive signature and the link to the plenary protocol; the recordings are not redistributed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.lrec-1.498/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://mobile-dialog-systeme.github.io/GerParlDia-MM/"&gt;project website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>UK Parliament: Committee transcription services framework put out to tender</title>
-<link>https://research.openparliament.tv/updates/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-18-committee-transcription-services-framework-put-out-to-tender</guid>
 <pubDate>Mon, 16 Nov 2026 16:02:17 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-09-18 · Planned · UK Parliament&lt;/p&gt;&lt;p&gt;The Corporate Officers of both Houses tendered a framework of up to four suppliers that transcribe Select Committee, Joint Committee and Private Bill Committee sittings for publication, as extra capacity for Parliament's own transcription teams, from 2027-04-19 to 2030-04-18. The notice names the risk that speech recognition does not reach the required accuracy without manual quality checks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.find-tender.service.gov.uk/Notice/088683-2026"&gt;Find a Tender tender notice&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Australia: Speech-level Hansard corpus of both chambers released</title>
-<link>https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</guid>
 <pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-13 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The Australian Parliamentary Speech project (Patrick Leslie, Marija Taflaga, Kenneth Benoit, Rohan Alexander, Keith Dowding) published the Hansard of both chambers from 1901 to 2026 on Zenodo as one CSV file per sitting day (CC BY-NC-ND 4.0). Each row is a speech, question, answer, interjection or non-speech item with the speaker, the Parliamentary Handbook identifier where matched, and the debate. The input XML files built from ParlInfo are a separate record (2026-11-09).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/24082347"&gt;Zenodo record of the speech-level CSV&lt;/a&gt;, &lt;a href="https://zenodo.org/records/24077637"&gt;Zenodo record of the input XML&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>United States Congress: Senate website update links live floor video</title>
-<link>https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-29-senate-website-update-links-live-floor-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-29-senate-website-update-links-live-floor-video</guid>
 <pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-10-29 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/"&gt;Congressional Data Coalition meeting recap&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>People's Assembly of Syria: Assembly streams its sittings live on Facebook</title>
-<link>https://research.openparliament.tv/updates/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</guid>
 <pubDate>Sun, 15 Nov 2026 20:11:54 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-07-12 · New · People's Assembly of Syria&lt;/p&gt;&lt;p&gt;The People's Assembly streamed its first sitting live on its official Facebook page and posted the link in its Telegram channel; it streamed the legislative sitting of 2026-11-09 the same way. The Facebook page shows the recordings only after login, so they cannot be retrieved without an account.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://t.me/syriapam/8838"&gt;Assembly Telegram post&lt;/a&gt;, &lt;a href="https://t.me/syriapam/9410"&gt;Assembly Telegram post of 2026-11-09&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>House of Representatives of Indonesia: Overheard RI publishes AI transcripts of DPR meetings</title>
-<link>https://research.openparliament.tv/updates/#2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings</guid>
 <pubDate>Sun, 15 Nov 2026 14:17:02 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-01 · New · House of Representatives of Indonesia&lt;/p&gt;&lt;p&gt;Overheard RI, a citizen project not affiliated with the DPR, transcribes selected open DPR meetings, plenary sittings included, from the official YouTube recordings with Whisper. It publishes the transcripts with a time per line and AI-written summaries that link each point to its second in the video; the transcripts have no speaker labels, and the summaries are labelled as unchecked AI drafts until a person checks them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://overheardri.github.io/cara-kerja.html"&gt;Overheard RI how-it-works page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Seychelles: SBC Act requires coverage of parliamentary proceedings</title>
-<link>https://research.openparliament.tv/updates/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</guid>
 <pubDate>Sat, 14 Nov 2026 20:25:03 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-07-09 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The President assented to the Seychelles Broadcasting Corporation Act 2026, which repeals the Act of 2011. It requires the Seychelles Broadcasting Corporation (SBC) to provide adequate coverage of parliamentary proceedings at no cost to the State.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://statehouse.gov.sc/news/7111/president-herminie-assents-to-the-seychelles-broadcasting-corporation-act-2026"&gt;State House news&lt;/a&gt;, &lt;a href="https://www.sbc.sc/wp-content/uploads/2026/07/Seychelles-Broadcasting-Corporation-SBC-Act-2026.pdf"&gt;SBC Act 2026 on the SBC website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Naoero, Nauru: Own Parliament website planned for 2026</title>
-<link>https://research.openparliament.tv/updates/#2026-07-own-parliament-website-planned-for-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-own-parliament-website-planned-for-2026</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-own-parliament-website-planned-for-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-own-parliament-website-planned-for-2026</guid>
 <pubDate>Sat, 14 Nov 2026 19:52:33 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-07 · Planned · Parliament of Naoero, Nauru&lt;/p&gt;&lt;p&gt;The CPA Benchmarks report on the Parliament (self-assessment of 2026-01) states that the Parliament plans to launch its own website in 2026 and to publish bills and Acts there, and recommends searchable digital Hansard on it; the newest Hansard online is of 2007. Plenary sittings are carried live on television (Naoero Media News) and Radio Naoero, with updates on the Parliament's Facebook page; committee meetings are private and not streamed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cpahq.org/media/eqcddpn4/cpa-benchmarks-outcomes-report-naoero-august-2026_reduced.pdf"&gt;CPA Benchmarks report&lt;/a&gt;, &lt;a href="https://www.cpahq.org/news/2026_01-benchmarks-nauru/"&gt;CPA news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Parliament of Papua New Guinea: New website with JSON document lists</title>
-<link>https://research.openparliament.tv/updates/#2026-07-22-new-website-with-json-document-lists</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-22-new-website-with-json-document-lists</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-22-new-website-with-json-document-lists</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-22-new-website-with-json-document-lists</guid>
 <pubDate>Sat, 14 Nov 2026 08:53:37 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-07-22 · Changed · National Parliament of Papua New Guinea&lt;/p&gt;&lt;p&gt;The National Parliament launched a new parliament.gov.pg, built in a UNDP project funded by the Australian Government. The Hansards (2012-08 to 2025-03), notice papers and minutes are listed by JSON from the parliament's document system and downloaded from it as PDF; the old site's Hansard file links no longer work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parliament.gov.pg/press-releases/#pr=national-parliament-launches-new-official-website-1785377350"&gt;Parliament press release&lt;/a&gt;, &lt;a href="https://www.undp.org/papua-new-guinea/news/australia-and-undp-support-png-parliament-launching-its-new-website"&gt;UNDP news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Burundi: Senate's E-SENAT citizen participation platform</title>
-<link>https://research.openparliament.tv/updates/#2026-06-23-senates-e-senat-citizen-participation-platform</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-23-senates-e-senat-citizen-participation-platform</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-23-senates-e-senat-citizen-participation-platform</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-23-senates-e-senat-citizen-participation-platform</guid>
 <pubDate>Sat, 14 Nov 2026 01:51:13 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-06-23 · New · Parliament of Burundi&lt;/p&gt;&lt;p&gt;The Senate's E-SENAT platform lists the bills before the Senate with their documents for comments by registered users and has a page for live streams of plenary sittings. The Senate trained senators and staff on the platform with UNDP on 2026-06-23 and 2026-06-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://web.archive.org/web/20260715074541/https://senat.bi/atelier-de-renforcement-de-capacites-des-senateurs-des-cadres-du-senat-et-du-personnel-des-unites-senatoriales-provinciales-sur-la-digitalisation-de-le-senat/"&gt;Senate news item&lt;/a&gt;, &lt;a href="https://web.archive.org/web/20260228061125/https://www.senat.bi/app/public/"&gt;E-SENAT home page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Azerbaijan: AI transcribes sitting speeches for the stenograms</title>
-<link>https://research.openparliament.tv/updates/#2026-07-10-ai-transcribes-sitting-speeches-for-the-stenograms</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-10-ai-transcribes-sitting-speeches-for-the-stenograms</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-10-ai-transcribes-sitting-speeches-for-the-stenograms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-10-ai-transcribes-sitting-speeches-for-the-stenograms</guid>
 <pubDate>Fri, 13 Nov 2026 22:55:26 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-07-10 · New · National Assembly of Azerbaijan&lt;/p&gt;&lt;p&gt;The Speaker told an IPU dialogue on digital governance that the parliament uses artificial intelligence to transcribe the speeches in plenary and committee sittings automatically, to make the stenograms more accurate. The statement gives no start date and names no publication beyond the stenograms.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://meclis.gov.az/news.php?id=6868&amp;amp;lang=az"&gt;Milli Majlis news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>People's Assembly of Syria: Rules of procedure make sittings public and broadcast</title>
-<link>https://research.openparliament.tv/updates/#2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast</guid>
 <pubDate>Fri, 13 Nov 2026 16:43:10 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-07-30 · Changed · People's Assembly of Syria&lt;/p&gt;&lt;p&gt;The People's Assembly adopted its rules of procedure of 231 articles. Sittings are public and are broadcast by the means the Assembly's bureau decides; a broadcast can be stopped on a reasoned request, and a secret sitting can be held for reasons of national security. A member said that the rules oblige the Assembly to broadcast all sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://aawsat.com/node/5301670"&gt;Asharq Al-Awsat report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>People's Assembly of Syria: Assembly digitises laws and minutes since 1919</title>
-<link>https://research.openparliament.tv/updates/#2026-06-08-assembly-digitises-laws-and-minutes-since-1919</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-08-assembly-digitises-laws-and-minutes-since-1919</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-08-assembly-digitises-laws-and-minutes-since-1919</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-08-assembly-digitises-laws-and-minutes-since-1919</guid>
 <pubDate>Fri, 13 Nov 2026 16:43:10 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-06-08 · Planned · People's Assembly of Syria&lt;/p&gt;&lt;p&gt;A source in the People's Assembly told Enab Baladi that the Assembly is archiving the laws, the minutes of sittings and the deliberations since 1919 in digital form. Staff moved to the documentation department re-type minutes, because parts of the earlier paper and electronic archive are missing. The article does not say whether the records will be published.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.enabbaladi.net/811661/"&gt;Enab Baladi article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Federal Parliament of Somalia: E-Parliament system with electronic voting to be installed</title>
-<link>https://research.openparliament.tv/updates/#2026-10-28-e-parliament-system-with-electronic-voting-to-be-installed</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-28-e-parliament-system-with-electronic-voting-to-be-installed</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-28-e-parliament-system-with-electronic-voting-to-be-installed</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-28-e-parliament-system-with-electronic-voting-to-be-installed</guid>
 <pubDate>Fri, 13 Nov 2026 16:27:42 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-10-28 · Planned · Federal Parliament of Somalia&lt;/p&gt;&lt;p&gt;The Speaker of the House of the People suspended its sittings for two weeks from 2026-10-31 to install an E-Parliament system. The system is to digitise the legislative workflow, attendance, electronic voting and access to information; the statement does not say what the House will publish.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.dawan.africa/news/somalia-parliament-suspends-sessions-for-two-weeks-to-install-e-parliament-system"&gt;Dawan Africa report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Nigeria: Hansard reporters' conference on records and AI</title>
-<link>https://research.openparliament.tv/updates/#2026-09-07-hansard-reporters-conference-on-records-and-ai</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-07-hansard-reporters-conference-on-records-and-ai</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-07-hansard-reporters-conference-on-records-and-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-07-hansard-reporters-conference-on-records-and-ai</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-09-07 · Event · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The Association of Hansard/Verbatim Reporters of Nigeria held its annual delegates conference at the National Assembly Library from 2026-09-07 to 2026-09-09, on the theme "Preserving Legislative History: The Role of Hansard Reporters and Modern Technology (AI)".&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://naltf.gov.ng/event/2026-annual-delegates-conference-of-the-association-of-hansard-verbatim-reporters-of-nigeria-ahvrn/"&gt;NALTF event page&lt;/a&gt;, &lt;a href="https://nilds.gov.ng/nilds-dg-commends-hansard-reporters-reaffirms-support-for-capacity-building/"&gt;NILDS news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Nigeria: Library digitises 4,425 Votes and Proceedings</title>
-<link>https://research.openparliament.tv/updates/#2026-07-14-library-digitises-4-425-votes-and-proceedings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-14-library-digitises-4-425-votes-and-proceedings</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-14-library-digitises-4-425-votes-and-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-14-library-digitises-4-425-votes-and-proceedings</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-07-14 · Planned · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The National Assembly Library reported the digitisation of 8,584 legislative materials, among them 4,425 Votes and Proceedings. The report does not say that they are online; the library's mobile app, announced for the same week, offers a bill tracker and an e-library of research papers and publications.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://naltf.gov.ng/national-assembly-library-celebrates-two-years-of-impact-unveils-digital-expansion-at-nass-open-week/"&gt;NALTF news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Nigeria: NTA Parliament free of charge on FreeTV</title>
-<link>https://research.openparliament.tv/updates/#2026-06-17-nta-parliament-free-of-charge-on-freetv</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-17-nta-parliament-free-of-charge-on-freetv</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-17-nta-parliament-free-of-charge-on-freetv</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-17-nta-parliament-free-of-charge-on-freetv</guid>
 <pubDate>Fri, 13 Nov 2026 15:14:21 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-06-17 · Changed · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The federal government launched FreeTV, a digital television platform of the National Broadcasting Commission and NIGCOMSAT without a subscription fee. Its channel list includes NTA Parliament, the state broadcaster's channel with live coverage of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://fmino.gov.ng/fg-launches-free-tv-platform-projects-major-boost-for-jobs-content-industry-economy/"&gt;Ministry of Information press release&lt;/a&gt;, &lt;a href="https://gazettengr.com/full-list-of-freetv-channels-nigerians-can-watch-without-paying-subscription-fee/"&gt;People's Gazette article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Namibia: National Assembly invites bids for livestreaming equipment</title>
-<link>https://research.openparliament.tv/updates/#2026-06-10-national-assembly-invites-bids-for-livestreaming-equipment</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-national-assembly-invites-bids-for-livestreaming-equipment</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-10-national-assembly-invites-bids-for-livestreaming-equipment</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-10-national-assembly-invites-bids-for-livestreaming-equipment</guid>
 <pubDate>Fri, 13 Nov 2026 14:37:30 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-06-10 · Planned · Parliament of Namibia&lt;/p&gt;&lt;p&gt;The National Assembly invited quotations for the supply and delivery of livestreaming equipment (G/RFQ/03-08/26/27). Two bids, of N$991,535.56 and N$1,618,919.91 without VAT, were opened on 2026-06-26.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.na/wp-content/uploads/2026/07/LIVESTREAMING-EQUIPMENT_0001.pdf"&gt;National Assembly bid opening record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Francophone parliamentary archives network meets in Rabat</title>
-<link>https://research.openparliament.tv/updates/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</guid>
 <pubDate>Fri, 13 Nov 2026 11:34:49 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-06-03 · Event&lt;/p&gt;&lt;p&gt;The Moroccan House of Representatives hosted the second session of RADAR, the network of documentation, archive and research services of francophone African parliaments, on 2026-06-03 and 2026-06-04. Workshops covered the digitisation of archive holdings and AI for documentation, and the session adopted a Rabat Call and a three-year action plan for the network.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.chambredesrepresentants.ma/ar/Radar3626"&gt;House news item of 2026-06-02&lt;/a&gt;, &lt;a href="https://www.chambredesrepresentants.ma/ar/RADAR04062026"&gt;House news item of 2026-06-04&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Jamaica: Relaunched parliament website to hold all debates</title>
-<link>https://research.openparliament.tv/updates/#2026-08-31-relaunched-parliament-website-to-hold-all-debates</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-31-relaunched-parliament-website-to-hold-all-debates</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-08-31-relaunched-parliament-website-to-hold-all-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-08-31-relaunched-parliament-website-to-hold-all-debates</guid>
 <pubDate>Fri, 13 Nov 2026 08:11:36 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-08-31 · Planned · Parliament of Jamaica&lt;/p&gt;&lt;p&gt;The Speaker announced the official launch of the overhauled website of the Houses of Parliament for 2026-10: it is to make every debate and every document of Parliament, past and present, available and to stream every parliamentary meeting live. In 2026-02 she had said that a web developer was procured and the site was due around 2026-05.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://jis.gov.jm/new-houses-of-parliament-website-to-be-launched-in-october/"&gt;JIS news article&lt;/a&gt;, &lt;a href="https://www.jamaicaobserver.com/2026/02/13/fixing-chaka-chaka/"&gt;Jamaica Observer report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Congress of Honduras: Sign language interpreter in Congress broadcasts</title>
-<link>https://research.openparliament.tv/updates/#2026-06-02-sign-language-interpreter-in-congress-broadcasts</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-02-sign-language-interpreter-in-congress-broadcasts</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-02-sign-language-interpreter-in-congress-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-02-sign-language-interpreter-in-congress-broadcasts</guid>
 <pubDate>Thu, 12 Nov 2026 23:58:08 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-06-02 · New · National Congress of Honduras&lt;/p&gt;&lt;p&gt;The Congress added an interpreter of Honduran Sign Language (LESHO) to its official television broadcasts of the sittings. Deaf viewers and the Asociación de Sordos de Honduras called the interpretation in the first broadcast deficient.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://congresonacional.hn/noticias/6a1f861b15140d59017bafa8"&gt;Congress news item&lt;/a&gt;, &lt;a href="https://criterio.hn/congreso-nacional-sesiona-vulnerando-derecho-a-la-informacion-de-comunidad-sorda/"&gt;Criterio.hn article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Palau National Congress: UNDP hands over joint Congress website before launch</title>
-<link>https://research.openparliament.tv/updates/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</guid>
 <pubDate>Thu, 12 Nov 2026 21:49:07 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-06-11 · Planned · Palau National Congress&lt;/p&gt;&lt;p&gt;UNDP handed over a joint website of the Senate and the House of Delegates, built under the Japan-funded SLIP II project, to the Olbiil Era Kelulau on 2026-05-26; the Congress was to announce the public launch later. The site was to list members, legislative schedules, committee activities and announcements.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.undp.org/pacific/press-releases/palaus-national-congress-takes-ownership-new-parliamentary-website"&gt;UNDP Pacific Office press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Belize: Website relaunched on Parliamentarism Day</title>
-<link>https://research.openparliament.tv/updates/#2026-06-30-website-relaunched-on-parliamentarism-day</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-30-website-relaunched-on-parliamentarism-day</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-30-website-relaunched-on-parliamentarism-day</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-30-website-relaunched-on-parliamentarism-day</guid>
 <pubDate>Thu, 12 Nov 2026 19:53:04 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-06-30 · Changed · National Assembly of Belize&lt;/p&gt;&lt;p&gt;The National Assembly launched its redesigned website on the International Day of Parliamentarism, announced as www.belizeparliament.com, which forwards to belizeparliament.bz. The Clerk's press release names parliamentary information and legislative resources but does not list the records or videos the site holds.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://belizeparliament.bz/wp-content/uploads/2026/06/PR-Parliamentarism-Day-2026.pdf"&gt;National Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Botswana: Speaker plans dedicated Parliament TV and radio channel</title>
-<link>https://research.openparliament.tv/updates/#2026-06-23-speaker-plans-dedicated-parliament-tv-and-radio-channel</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-23-speaker-plans-dedicated-parliament-tv-and-radio-channel</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-23-speaker-plans-dedicated-parliament-tv-and-radio-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-23-speaker-plans-dedicated-parliament-tv-and-radio-channel</guid>
 <pubDate>Thu, 12 Nov 2026 19:24:08 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-06-23 · Planned · National Assembly of Botswana&lt;/p&gt;&lt;p&gt;The Speaker said that all committee proceedings are broadcast on Btv's second channel and on online platforms, and that Parliament intends to have its own channel on television and radio.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://dailynews.gov.bw/news-detail/91995"&gt;BOPA report on the Speaker's address&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Benin: Debate transcribers trained on technological innovations</title>
-<link>https://research.openparliament.tv/updates/#2026-09-16-debate-transcribers-trained-on-technological-innovations</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-16-debate-transcribers-trained-on-technological-innovations</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-16-debate-transcribers-trained-on-technological-innovations</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-16-debate-transcribers-trained-on-technological-innovations</guid>
 <pubDate>Thu, 12 Nov 2026 16:28:05 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-09-16 · Event · Parliament of Benin&lt;/p&gt;&lt;p&gt;The National Assembly opened a training in Dangbo for its transcribers and revisers on writing quality and technological innovation in the transcription of debates, covering the guide for the verbatim record and digital tools. UNDP supported it through PARCPOGE.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://lanouvelletribune.info/2026/09/benin-les-agents-transcripteurs-et-reviseurs-du-parlement-en-formation/"&gt;La Nouvelle Tribune report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Bangladesh Parliament: e-Bangladesh Parliament to put sittings and votes online</title>
-<link>https://research.openparliament.tv/updates/#2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online</guid>
 <pubDate>Thu, 12 Nov 2026 16:05:45 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-11-03 · Planned · Bangladesh Parliament&lt;/p&gt;&lt;p&gt;The parliament's committee for the e-Parliament project held its first meeting, with UNDP representatives, and renamed the project e-Bangladesh Parliament. Committee member and Whip A B M Ashraf Uddin said that the sittings, the bills passed, the members' attendance and their voting records would be put online, together with a portal or app for comments on draft laws and for e-petitions.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://digibanglatech.news/194686"&gt;Digi Bangla Tech report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Bangladesh Parliament: Committee prepares full launch of Sangsad Television</title>
-<link>https://research.openparliament.tv/updates/#2026-09-09-committee-prepares-full-launch-of-sangsad-television</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-09-committee-prepares-full-launch-of-sangsad-television</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-09-committee-prepares-full-launch-of-sangsad-television</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-09-committee-prepares-full-launch-of-sangsad-television</guid>
 <pubDate>Thu, 12 Nov 2026 16:05:45 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-09-09 · Planned · Bangladesh Parliament&lt;/p&gt;&lt;p&gt;A programme management committee of members, formed to set the programmes of Sangsad Bangladesh Television and to put the channel into full operation, held its second meeting with the directors general of BTV and of Sangsad Bangladesh Television. It discussed the production and broadcasting of the programmes and the presentation of the parliamentary proceedings to the public, and recommended a seven-member committee for this; the statement names no date.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.bd/api/upload/b43ea62f-fa8d-4631-be5a-dcaabdd6108d.pdf"&gt;Parliament Secretariat press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Angola: TV Parlamento regulation bars retransmission of its content</title>
-<link>https://research.openparliament.tv/updates/#2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content</guid>
 <pubDate>Thu, 12 Nov 2026 14:09:13 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-06-02 · Changed · National Assembly of Angola&lt;/p&gt;&lt;p&gt;Resolution 14/26 regulates TV Parlamento, which carries the plenary sittings and the joint meetings of the specialised committees live or recorded. Content produced and broadcast by TV Parlamento is the exclusive property of the National Assembly and may not be retransmitted; licensed operators may carry the signal only with the authorisation of the President of the Assembly and must keep live content intact.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://angolex.com/paginas/resolucoes/regulamento-regime-organizacao-funcionamento-televisao-parlamentar-assembleia-nacional-tv-parlamento-14a-26a.html"&gt;Angolex text of Resolution 14/26&lt;/a&gt;, &lt;a href="https://angolex.com/paginas/tabelas-legislacoes/resolucoes.html"&gt;Angolex list of resolutions&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Angola: TV Parlamento channel goes on air</title>
-<link>https://research.openparliament.tv/updates/#2026-05-20-tv-parlamento-channel-goes-on-air</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-20-tv-parlamento-channel-goes-on-air</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-05-20-tv-parlamento-channel-goes-on-air</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-05-20-tv-parlamento-channel-goes-on-air</guid>
 <pubDate>Thu, 12 Nov 2026 14:09:13 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-05-20 · New · National Assembly of Angola&lt;/p&gt;&lt;p&gt;The National Assembly opened the studio of TV Parlamento and started its broadcasts on the pay-TV platforms ZAP and DStv Angola and on the Assembly's digital platforms and social media. Besides the plenary sittings, the channel carries the meetings of the specialised committees.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamento.ao/Noticia_72018"&gt;National Assembly news&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Caribbean workshop on digitising parliamentary records</title>
-<link>https://research.openparliament.tv/updates/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</guid>
 <pubDate>Thu, 12 Nov 2026 13:47:57 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-09-12 · Event&lt;/p&gt;&lt;p&gt;The House Democracy Partnership, POPVOX Foundation and ParlAmericas held a two-day workshop in Miami for Caribbean parliaments on AI and digital tools in parliamentary practice. Sessions covered the digitisation and OCR of legislative records, including Hansards and minutes, with the ParlLink platform of POPVOX Foundation's Digital Parliaments Project, data standards for legislative documents and a regional digital library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamericas.org/uploads/documents/Agenda-CaribbeanRegionalWorkshop-Miami-2026-09-11-13-en.pdf"&gt;ParlAmericas workshop agenda&lt;/a&gt;, &lt;a href="https://abstvradio.com/ab-participates-in-talks-on-tech-driven-improvements-to-parliamentary-practice/"&gt;ABS News report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Senegal: Inquiry committee hearings streamed live</title>
-<link>https://research.openparliament.tv/updates/#2026-10-05-inquiry-committee-hearings-streamed-live</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-05-inquiry-committee-hearings-streamed-live</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-05-inquiry-committee-hearings-streamed-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-05-inquiry-committee-hearings-streamed-live</guid>
 <pubDate>Thu, 12 Nov 2026 12:58:31 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-10-05 · New · National Assembly of Senegal&lt;/p&gt;&lt;p&gt;The National Assembly broadcast the hearings of its parliamentary inquiry committees live on its official platforms, starting with the committee on the programme "Un étudiant, un ordinateur". The press reported the live broadcast of committee hearings as a first.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.assemblee.sn/fr/actualite/communique-commission-denquete-parlementaire--debut-des-auditions-sur-le-programme--un-etudiant-un-ordinateur-"&gt;Assembly communiqué&lt;/a&gt;, &lt;a href="https://senego.com/retransmission-des-auditions-babacar-gaye-conteste-la-legalite-lassemblee-precise-les-regles_2010895.html"&gt;Senego article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Congress of the Philippines: Senate TV channel launches on IBC-13</title>
-<link>https://research.openparliament.tv/updates/#2026-10-27-senate-tv-channel-launches-on-ibc-13</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-27-senate-tv-channel-launches-on-ibc-13</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-27-senate-tv-channel-launches-on-ibc-13</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-27-senate-tv-channel-launches-on-ibc-13</guid>
 <pubDate>Thu, 12 Nov 2026 12:30:36 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-10-27 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The Senate and the state broadcaster IBC-13 launched Senate TV, a high-definition channel on IBC digital channel 13.3 that carries plenary debates, committee hearings and other proceedings without commentary, daily from 9 am to 9 pm. Cable distribution is to follow.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ibctv13.com/senate-tv-inilunsad-sa-ibc-13-layong-ihatid-ang-mga-pagdinig-at-gawain-ng-senado-sa-publiko/"&gt;IBC-13 article&lt;/a&gt;, &lt;a href="https://newsinfo.inquirer.net/2331315/senate-ibc-launch-senate-tv-channel"&gt;Inquirer article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Congress of the Philippines: Impeachment court publishes trial records online</title>
-<link>https://research.openparliament.tv/updates/#2026-07-06-impeachment-court-publishes-trial-records-online</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-06-impeachment-court-publishes-trial-records-online</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-06-impeachment-court-publishes-trial-records-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-06-impeachment-court-publishes-trial-records-online</guid>
 <pubDate>Thu, 12 Nov 2026 12:30:36 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-07-06 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;Francis Escudero, presiding officer of the Senate impeachment court, directed the Clerk of Court to publish the pleadings, motions and other filings in the trial of Vice President Sara Duterte on the Senate website as they are filed, and the journal of proceedings once the court approves it. The articles of impeachment and the answer with their annexes were already online.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cebudailynews.inquirer.net/744901/public-to-get-online-access-to-impeachment-trial-records"&gt;Philippine News Agency report in Cebu Daily News&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Cambodia: New National Assembly website and app in trial</title>
-<link>https://research.openparliament.tv/updates/#2026-10-19-new-national-assembly-website-and-app-in-trial</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-19-new-national-assembly-website-and-app-in-trial</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-19-new-national-assembly-website-and-app-in-trial</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-19-new-national-assembly-website-and-app-in-trial</guid>
 <pubDate>Thu, 12 Nov 2026 11:45:13 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-10-19 · Planned · Parliament of Cambodia&lt;/p&gt;&lt;p&gt;At a consultation workshop on the National Assembly's e-Parliament system, the Secretariat-General presented a mobile app and a new official website of the Assembly in trial operation, to be launched in full after improvements. The report gives no address of the new website and does not say whether it carries the sitting reports or videos.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.tvk.gov.kh/%e1%9e%af%e1%9e%80%e1%9e%a7%e1%9e%8f%e1%9f%92%e1%9e%8f%e1%9e%98%e1%9e%a2%e1%9e%93%e1%9e%bb%e1%9e%94%e1%9f%92%e1%9e%9a%e1%9e%92%e1%9e%b6%e1%9e%93%e1%9e%91%e1%9e%b8%e1%9f%a2-%e1%9e%9a%e1%9e%8a%e1%9f%92/"&gt;TVK report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Islamic Parliament of Iran: Virtual sittings aired at set times, not live</title>
-<link>https://research.openparliament.tv/updates/#2026-08-06-virtual-sittings-aired-at-set-times-not-live</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-06-virtual-sittings-aired-at-set-times-not-live</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-08-06-virtual-sittings-aired-at-set-times-not-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-08-06-virtual-sittings-aired-at-set-times-not-live</guid>
 <pubDate>Thu, 12 Nov 2026 11:11:14 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-08-06 · Changed · Islamic Parliament of Iran&lt;/p&gt;&lt;p&gt;The parliament held its plenary sittings as webinars during the war of 2026, without live broadcast. Its Presiding Board announced that the sittings of 2026-08-09 and 2026-08-10 would be aired in full from 12:00 on Radio Farhang and from 13:00 on IRIB's Khabar 2 channel. On 2026-09-03 a Board member said that the sittings are aired at set times, on Khabar 2 on the following day, and that ICANA publishes the full report of the debates in writing.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.icana.ir/news/422232/"&gt;ICANA report of the Presiding Board's announcement&lt;/a&gt;, &lt;a href="https://www.icana.ir/news/423799/"&gt;ICANA interview with a Presiding Board member&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of Fiji: Mobile broadcasting system for committee hearings outside Suva</title>
-<link>https://research.openparliament.tv/updates/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-02-mobile-broadcasting-system-for-committee-hearings-outside-suva</guid>
 <pubDate>Thu, 12 Nov 2026 09:37:50 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-02 · New · Parliament of Fiji&lt;/p&gt;&lt;p&gt;The parliament launched a mobile broadcasting system with which Parliament TV covers public consultations, committee hearings and site visits outside Suva. Gencom Technology supplied the kit after a UNDP tender, funded by Australia, Japan and New Zealand through the Fiji Parliament Support Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.fj/%f0%9d%90%8d%f0%9d%90%9e%f0%9d%90%b0-%f0%9d%90%8f%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%a5%f0%9d%90%a2%f0%9d%90%9a%f0%9d%90%a6%f0%9d%90%9e%f0%9d%90%a7%f0%9d%90%ad%f0%9d%90%9a%f0%9d%90%ab%f0%9d%90%b2/"&gt;Parliament of Fiji news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Kurultai of Kazakhstan: Rules of Procedure require stenograms and video online</title>
-<link>https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</guid>
 <pubDate>Sun, 08 Nov 2026 04:43:08 +0100</pubDate>
 <category>Changed</category>
 <description>&lt;p&gt;2026-09-10 · Changed · Kurultai of Kazakhstan&lt;/p&gt;&lt;p&gt;The Kuryltai adopted its Rules of Procedure, which provide for stenograms and video recordings of its sittings, hearings and government hours and for their publication on the Kuryltai website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://quryltai.kz/ru/multimedia-center/news/51"&gt;Kuryltai press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Parliament of South Africa: Tender to edit backlog of unrevised Hansards</title>
-<link>https://research.openparliament.tv/updates/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards</guid>
 <pubDate>Sat, 07 Nov 2026 20:05:24 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-10-29 · Planned · Parliament of South Africa&lt;/p&gt;&lt;p&gt;Parliament requested quotations for the final editing of a backlog of unrevised Hansards, about 25,000 audio minutes in all official spoken languages, to publish them as the Revised Hansard on its website. The request closed on 2026-11-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.za/storage/app/media/BidDocuments/2026/10-october/29-10-2026/RFQ_1108-2026.pdf"&gt;Parliament request for quotation&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Assembly of the Union of Myanmar: Pyithu Hluttaw publishes verbatim record of first session</title>
-<link>https://research.openparliament.tv/updates/#2026-11-03-pyithu-hluttaw-publishes-verbatim-record-of-first-session</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-03-pyithu-hluttaw-publishes-verbatim-record-of-first-session</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-11-03-pyithu-hluttaw-publishes-verbatim-record-of-first-session</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-11-03-pyithu-hluttaw-publishes-verbatim-record-of-first-session</guid>
 <pubDate>Sat, 07 Nov 2026 18:35:20 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-03 · New · Assembly of the Union of Myanmar&lt;/p&gt;&lt;p&gt;The House of Representatives posted the record book (မှတ်တမ်းစာအုပ်) of its first regular session, with the sittings from 2026-03-16 to 2026-04-08, as a 109-page PDF in its category for record books. It gives the spoken contributions under agenda item headings and the name or office of each speaker, which the summary records on the sitting pages do not.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.pyithu.hluttaw.mm/news/13900"&gt;Pyithu Hluttaw news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Assembly of the Union of Myanmar: Hluttaw AI initiative plans speech-to-text sitting records</title>
-<link>https://research.openparliament.tv/updates/#2026-07-16-hluttaw-ai-initiative-plans-speech-to-text-sitting-records</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-16-hluttaw-ai-initiative-plans-speech-to-text-sitting-records</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-07-16-hluttaw-ai-initiative-plans-speech-to-text-sitting-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-07-16-hluttaw-ai-initiative-plans-speech-to-text-sitting-records</guid>
 <pubDate>Sat, 07 Nov 2026 18:35:20 +0100</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2026-07-16 · Planned · Assembly of the Union of Myanmar&lt;/p&gt;&lt;p&gt;At a briefing for members on the "Myanmar Parliamentary Digital Transformation and AI initiative", the chair of the Hluttaws' Joint Coordinating Committee for parliamentary development named speech-to-text recording of the sittings, simultaneous interpretation and keyword search of archived files among the planned uses of AI, with the aim of an e-Parliament. The briefing gave no dates and named no contractor.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.pyithu.hluttaw.mm/news/13247"&gt;Pyithu Hluttaw news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>Congress of the Union of Mexico: Corpus of the Chamber's debates, 1917–2024</title>
-<link>https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</guid>
 <pubDate>Sat, 07 Nov 2026 14:44:39 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-09-02 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;Ana Medeles and Israel García Solares published on Zenodo (CC BY 4.0) the text of the Chamber of Deputies' Diario de los Debates from 1917 to 2024-04 (legislatures XXVII to LXV), scraped in 2026 from the HTML and PDF records on cronica.diputados.gob.mx and given as two CSV files with one row per line of the record. The scraping code is the GitHub repository solaresig/Diario-de-los-debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22261846"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>5 parliaments: ParlaSpeech 4.0 adds the Slovenian parliament</title>
-<link>https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
+<link>https://research.openparliament.tv/updates/2026/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/2026/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
 <pubDate>Sat, 07 Nov 2026 14:17:10 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-10-22 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1885"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Malaysia: Live transcriber for Dewan Rakyat sittings opens</title>
-<link>https://research.openparliament.tv/updates/#2026-10-06-live-transcriber-for-dewan-rakyat-sittings-opens</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-live-transcriber-for-dewan-rakyat-sittings-opens</guid>
-<pubDate>Sat, 07 Nov 2026 13:11:07 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-06 · New · Parliament of Malaysia&lt;/p&gt;&lt;p&gt;A former parliamentary journalist made his Dewan Rakyat Live Transcriber at nigelaw.com/parlimen public: it transcribes the sitting with AI while it runs and links each sentence to its timestamp in the parliament's YouTube live stream. The transcript is deleted at midnight. From 2026-11-03 it labels the speakers, recognised by voice, and also transcribes the press conferences in the parliament's media room.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.linkedin.com/posts/nigelaw_dewan-rakyat-live-transcriber-activity-7513055440470085632-nbF2"&gt;Nigel A. LinkedIn post&lt;/a&gt;, &lt;a href="https://www.linkedin.com/posts/nigelaw_live-ai-transcript-for-press-conferences-activity-7523202310496489472-Rv4s"&gt;Nigel A. LinkedIn post on speaker labels&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

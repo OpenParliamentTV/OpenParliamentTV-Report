@@ -1,0 +1,237 @@
+# Integration Feasibility Report
+
+> Research by Open Parliament TV on how parliaments publish the video and the written record of their plenary debates, and how feasible it is to bring the two together speech by speech. 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a log of 2,164 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
+
+The report is updated continuously and is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
+
+## Pages
+
+- [Intro](https://research.openparliament.tv/): why and how the report was made
+- [Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
+- [Findings](https://research.openparliament.tv/findings/): method, limits and what holds across the national parliaments
+- [Updates](https://research.openparliament.tv/updates/): the log of updates; by year at https://research.openparliament.tv/updates/{YYYY}/, by parliament at https://research.openparliament.tv/updates/{CODE}/
+
+## Data
+
+- [parliaments.json](https://research.openparliament.tv/db/parliaments.json): one record per parliament with its data availability fields and scores
+- [news.json](https://research.openparliament.tv/db/news.json): every update with date, type, parliaments, text and sources
+- [RSS feed](https://research.openparliament.tv/feeds/updates.xml): the updates that were added last
+
+## Profiles
+
+- [National Assembly of Afghanistan (AF)](https://research.openparliament.tv/db/profiles/AF.md): National, feasibility score 0/23, verified 2026-11-16
+- [Parliament of Albania (AL)](https://research.openparliament.tv/db/profiles/AL.md): National, feasibility score 9/23, verified 2026-11-07
+- [Parliament of Algeria (DZ)](https://research.openparliament.tv/db/profiles/DZ.md): National, feasibility score 7/23, verified 2026-11-15
+- [General Council of Andorra (AD)](https://research.openparliament.tv/db/profiles/AD.md): National, feasibility score 10/23, verified 2026-10-29
+- [National Assembly of Angola (AO)](https://research.openparliament.tv/db/profiles/AO.md): National, feasibility score 5/23, verified 2026-10-28
+- [Parliament of Antigua and Barbuda (AG)](https://research.openparliament.tv/db/profiles/AG.md): National, feasibility score 5/23, verified 2026-10-30
+- [Argentine National Congress (AR)](https://research.openparliament.tv/db/profiles/AR.md): National, feasibility score 17/23, verified 2026-11-07
+- [National Assembly of Armenia (AM)](https://research.openparliament.tv/db/profiles/AM.md): National, feasibility score 12/23, verified 2026-11-07
+- [Parliament of Australia (AU)](https://research.openparliament.tv/db/profiles/AU.md): National, feasibility score 16/23, verified 2026-11-05
+- [Austrian Parliament (AT)](https://research.openparliament.tv/db/profiles/AT.md): National, feasibility score 21/23, verified 2026-10-26
+- [National Assembly of Azerbaijan (AZ)](https://research.openparliament.tv/db/profiles/AZ.md): National, feasibility score 6/23, verified 2026-11-16
+- [Parliament of The Bahamas (BS)](https://research.openparliament.tv/db/profiles/BS.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Assembly of Bahrain (BH)](https://research.openparliament.tv/db/profiles/BH.md): National, feasibility score 8/23, verified 2026-10-29
+- [Bangladesh Parliament (BD)](https://research.openparliament.tv/db/profiles/BD.md): National, feasibility score 5/23, verified 2026-10-29
+- [Parliament of Barbados (BB)](https://research.openparliament.tv/db/profiles/BB.md): National, feasibility score 15/23, verified 2026-11-07
+- [National Assembly of Belarus (BY)](https://research.openparliament.tv/db/profiles/BY.md): National, feasibility score 1/23, verified 2026-10-30
+- [Belgian Federal Parliament (BE)](https://research.openparliament.tv/db/profiles/BE.md): National, feasibility score 16/23, verified 2026-10-29
+- [National Assembly of Belize (BZ)](https://research.openparliament.tv/db/profiles/BZ.md): National, feasibility score 5/23, verified 2026-10-28
+- [Parliament of Benin (BJ)](https://research.openparliament.tv/db/profiles/BJ.md): National, feasibility score 5/23, verified 2026-10-28
+- [Parliament of Bhutan (BT)](https://research.openparliament.tv/db/profiles/BT.md): National, feasibility score 5/23, verified 2026-10-29
+- [Plurinational Legislative Assembly of Bolivia (BO)](https://research.openparliament.tv/db/profiles/BO.md): National, feasibility score 8/23, verified 2026-10-29
+- [Parliamentary Assembly of Bosnia and Herzegovina (BA)](https://research.openparliament.tv/db/profiles/BA.md): National, feasibility score 13/23, verified 2026-10-29
+- [National Assembly of Botswana (BW)](https://research.openparliament.tv/db/profiles/BW.md): National, feasibility score 6/23, verified 2026-10-29
+- [National Congress of Brazil (BR)](https://research.openparliament.tv/db/profiles/BR.md): National, feasibility score 19/23, verified 2026-10-27
+- [Legislative Council of Brunei (BN)](https://research.openparliament.tv/db/profiles/BN.md): National, feasibility score 7/23, verified 2026-10-29
+- [Bulgarian National Assembly (BG)](https://research.openparliament.tv/db/profiles/BG.md): National, feasibility score 13/23, verified 2026-10-27
+- [People's Legislative Assembly of Burkina Faso (BF)](https://research.openparliament.tv/db/profiles/BF.md): National, feasibility score 8/23, verified 2026-10-30
+- [Parliament of Burundi (BI)](https://research.openparliament.tv/db/profiles/BI.md): National, feasibility score 4/23, verified 2026-11-16
+- [National Assembly of Cabo Verde (CV)](https://research.openparliament.tv/db/profiles/CV.md): National, feasibility score 5/23, verified 2026-10-29
+- [Parliament of Cambodia (KH)](https://research.openparliament.tv/db/profiles/KH.md): National, feasibility score 6/23, verified 2026-10-30
+- [Parliament of Cameroon (CM)](https://research.openparliament.tv/db/profiles/CM.md): National, feasibility score 1/23, verified 2026-10-30
+- [Parliament of Canada (CA)](https://research.openparliament.tv/db/profiles/CA.md): National, feasibility score 18/23, verified 2026-10-27
+- [National Assembly of the Central African Republic (CF)](https://research.openparliament.tv/db/profiles/CF.md): National, feasibility score 0/23, verified 2026-10-30
+- [Parliament of Chad (TD)](https://research.openparliament.tv/db/profiles/TD.md): National, feasibility score 4/23, verified 2026-10-30
+- [National Congress of Chile (CL)](https://research.openparliament.tv/db/profiles/CL.md): National, feasibility score 16/23, verified 2026-11-05
+- [National People's Congress of China (CN)](https://research.openparliament.tv/db/profiles/CN.md): National, feasibility score 9/23, verified 2026-10-28
+- [Congress of Colombia (CO)](https://research.openparliament.tv/db/profiles/CO.md): National, feasibility score 9/23, verified 2026-10-29
+- [Assembly of the Union of the Comoros (KM)](https://research.openparliament.tv/db/profiles/KM.md): National, feasibility score 4/23, verified 2026-10-30
+- [Legislative Assembly of Costa Rica (CR)](https://research.openparliament.tv/db/profiles/CR.md): National, feasibility score 11/23, verified 2026-11-07
+- [Croatian Parliament (HR)](https://research.openparliament.tv/db/profiles/HR.md): National, feasibility score 16/23, verified 2026-10-28
+- [National Assembly of the People's Power of Cuba (CU)](https://research.openparliament.tv/db/profiles/CU.md): National, feasibility score 6/23, verified 2026-10-30
+- [House of Representatives of Cyprus (CY)](https://research.openparliament.tv/db/profiles/CY.md): National, feasibility score 8/23, verified 2026-10-29
+- [Parliament of the Czech Republic (CZ)](https://research.openparliament.tv/db/profiles/CZ.md): National, feasibility score 17/23, verified 2026-10-27
+- [Parliament of Côte d'Ivoire (CI)](https://research.openparliament.tv/db/profiles/CI.md): National, feasibility score 5/23, verified 2026-10-29
+- [Parliament of the Democratic Republic of the Congo (CD)](https://research.openparliament.tv/db/profiles/CD.md): National, feasibility score 6/23, verified 2026-10-29
+- [Danish Parliament (DK)](https://research.openparliament.tv/db/profiles/DK.md): National, feasibility score 20/23, verified 2026-10-27
+- [National Assembly of Djibouti (DJ)](https://research.openparliament.tv/db/profiles/DJ.md): National, feasibility score 2/23, verified 2026-11-16
+- [House of Assembly of Dominica (DM)](https://research.openparliament.tv/db/profiles/DM.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Congress of the Dominican Republic (DO)](https://research.openparliament.tv/db/profiles/DO.md): National, feasibility score 12/23, verified 2026-10-28
+- [National Assembly of Ecuador (EC)](https://research.openparliament.tv/db/profiles/EC.md): National, feasibility score 11/23, verified 2026-11-07
+- [Parliament of Egypt (EG)](https://research.openparliament.tv/db/profiles/EG.md): National, feasibility score 3/23, verified 2026-11-15
+- [Legislative Assembly of El Salvador (SV)](https://research.openparliament.tv/db/profiles/SV.md): National, feasibility score 10/23, verified 2026-10-29
+- [Parliament of Equatorial Guinea (GQ)](https://research.openparliament.tv/db/profiles/GQ.md): National, feasibility score 2/23, verified 2026-10-30
+- [National Assembly of Eritrea (ER)](https://research.openparliament.tv/db/profiles/ER.md): National, feasibility score 0/23, verified 2026-10-30
+- [Estonian Parliament (EE)](https://research.openparliament.tv/db/profiles/EE.md): National, feasibility score 17/23, verified 2026-10-27
+- [Parliament of Eswatini (SZ)](https://research.openparliament.tv/db/profiles/SZ.md): National, feasibility score 3/23, verified 2026-11-15
+- [Federal Parliamentary Assembly of Ethiopia (ET)](https://research.openparliament.tv/db/profiles/ET.md): National, feasibility score 5/23, verified 2026-10-30
+- [European Parliament (EU)](https://research.openparliament.tv/db/profiles/EU.md): Supranational, feasibility score 18/23, verified 2026-10-27
+- [Congress of the Federated States of Micronesia (FM)](https://research.openparliament.tv/db/profiles/FM.md): National, feasibility score 5/23, verified 2026-10-29
+- [Parliament of Fiji (FJ)](https://research.openparliament.tv/db/profiles/FJ.md): National, feasibility score 7/23, verified 2026-11-15
+- [Parliament of Finland (FI)](https://research.openparliament.tv/db/profiles/FI.md): National, feasibility score 19/23, verified 2026-10-26
+- [Parliament of France (FR)](https://research.openparliament.tv/db/profiles/FR.md): National, feasibility score 19/23, verified 2026-10-27
+- [Parliament of Gabon (GA)](https://research.openparliament.tv/db/profiles/GA.md): National, feasibility score 5/23, verified 2026-10-30
+- [National Assembly of The Gambia (GM)](https://research.openparliament.tv/db/profiles/GM.md): National, feasibility score 8/23, verified 2026-11-08
+- [Parliament of Georgia (GE)](https://research.openparliament.tv/db/profiles/GE.md): National, feasibility score 7/23, verified 2026-10-29
+- [German Bundestag (DE)](https://research.openparliament.tv/db/profiles/DE.md): National, feasibility score 22/23, verified 2026-10-26
+- [Brandenburg State Parliament, Germany (DE-BB)](https://research.openparliament.tv/db/profiles/DE-BB.md): Regional, feasibility score 15/23, verified 2026-11-05
+- [Berlin House of Representatives, Germany (DE-BE)](https://research.openparliament.tv/db/profiles/DE-BE.md): Regional, feasibility score 15/23, verified 2026-10-28
+- [Landtag of Baden-Württemberg, Germany (DE-BW)](https://research.openparliament.tv/db/profiles/DE-BW.md): Regional, feasibility score 12/23, verified 2026-10-27
+- [Bavarian State Parliament, Germany (DE-BY)](https://research.openparliament.tv/db/profiles/DE-BY.md): Regional, feasibility score 15/23, verified 2026-10-27
+- [Bremen Parliament, Germany (DE-HB)](https://research.openparliament.tv/db/profiles/DE-HB.md): Regional, feasibility score 9/23, verified 2026-10-28
+- [Hesse State Parliament, Germany (DE-HE)](https://research.openparliament.tv/db/profiles/DE-HE.md): Regional, feasibility score 11/23, verified 2026-10-28
+- [Hamburg Parliament, Germany (DE-HH)](https://research.openparliament.tv/db/profiles/DE-HH.md): Regional, feasibility score 18/23, verified 2026-10-27
+- [Mecklenburg-Vorpommern State Parliament, Germany (DE-MV)](https://research.openparliament.tv/db/profiles/DE-MV.md): Regional, feasibility score 14/23, verified 2026-10-28
+- [Lower Saxony State Parliament, Germany (DE-NI)](https://research.openparliament.tv/db/profiles/DE-NI.md): Regional, feasibility score 19/23, verified 2026-10-26
+- [Landtag of North Rhine-Westphalia, Germany (DE-NW)](https://research.openparliament.tv/db/profiles/DE-NW.md): Regional, feasibility score 12/23, verified 2026-10-29
+- [Rhineland-Palatinate State Parliament, Germany (DE-RP)](https://research.openparliament.tv/db/profiles/DE-RP.md): Regional, feasibility score 14/23, verified 2026-10-27
+- [Schleswig-Holstein State Parliament, Germany (DE-SH)](https://research.openparliament.tv/db/profiles/DE-SH.md): Regional, feasibility score 12/23, verified 2026-10-27
+- [Saarland State Parliament, Germany (DE-SL)](https://research.openparliament.tv/db/profiles/DE-SL.md): Regional, feasibility score 14/23, verified 2026-10-28
+- [Saxony State Parliament, Germany (DE-SN)](https://research.openparliament.tv/db/profiles/DE-SN.md): Regional, feasibility score 13/23, verified 2026-10-28
+- [Saxony-Anhalt State Parliament, Germany (DE-ST)](https://research.openparliament.tv/db/profiles/DE-ST.md): Regional, feasibility score 15/23, verified 2026-11-05
+- [Thuringia State Parliament, Germany (DE-TH)](https://research.openparliament.tv/db/profiles/DE-TH.md): Regional, feasibility score 14/23, verified 2026-10-28
+- [Parliament of Ghana (GH)](https://research.openparliament.tv/db/profiles/GH.md): National, feasibility score 9/23, verified 2026-11-07
+- [Hellenic Parliament (GR)](https://research.openparliament.tv/db/profiles/GR.md): National, feasibility score 11/23, verified 2026-10-28
+- [Parliament of Grenada (GD)](https://research.openparliament.tv/db/profiles/GD.md): National, feasibility score 8/23, verified 2026-10-28
+- [Congress of the Republic of Guatemala (GT)](https://research.openparliament.tv/db/profiles/GT.md): National, feasibility score 9/23, verified 2026-10-29
+- [National Assembly of Guinea (GN)](https://research.openparliament.tv/db/profiles/GN.md): National, feasibility score 5/23, verified 2026-10-30
+- [Transitional National Council of Guinea-Bissau (GW)](https://research.openparliament.tv/db/profiles/GW.md): National, feasibility score 0/23, verified 2026-10-30
+- [National Assembly of Guyana (GY)](https://research.openparliament.tv/db/profiles/GY.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Assembly of Haiti (HT)](https://research.openparliament.tv/db/profiles/HT.md): National, feasibility score 0/23, verified 2026-10-30
+- [National Congress of Honduras (HN)](https://research.openparliament.tv/db/profiles/HN.md): National, feasibility score 5/23, verified 2026-10-30
+- [National Assembly of Hungary (HU)](https://research.openparliament.tv/db/profiles/HU.md): National, feasibility score 20/23, verified 2026-10-27
+- [Icelandic Parliament (IS)](https://research.openparliament.tv/db/profiles/IS.md): National, feasibility score 20/23, verified 2026-10-27
+- [Parliament of India (IN)](https://research.openparliament.tv/db/profiles/IN.md): National, feasibility score 15/23, verified 2026-10-28
+- [House of Representatives of Indonesia (ID)](https://research.openparliament.tv/db/profiles/ID.md): National, feasibility score 5/23, verified 2026-11-15
+- [Islamic Parliament of Iran (IR)](https://research.openparliament.tv/db/profiles/IR.md): National, feasibility score 6/23, verified 2026-11-15
+- [Council of Representatives of Iraq (IQ)](https://research.openparliament.tv/db/profiles/IQ.md): National, feasibility score 6/23, verified 2026-10-29
+- [Houses of the Oireachtas, Ireland (IE)](https://research.openparliament.tv/db/profiles/IE.md): National, feasibility score 14/23, verified 2026-10-27
+- [Knesset, Israel (IL)](https://research.openparliament.tv/db/profiles/IL.md): National, feasibility score 12/23, verified 2026-11-09
+- [Italian Parliament (IT)](https://research.openparliament.tv/db/profiles/IT.md): National, feasibility score 21/23, verified 2026-11-05
+- [Parliament of Jamaica (JM)](https://research.openparliament.tv/db/profiles/JM.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Diet of Japan (JP)](https://research.openparliament.tv/db/profiles/JP.md): National, feasibility score 18/23, verified 2026-11-05
+- [Jordanian National Assembly (JO)](https://research.openparliament.tv/db/profiles/JO.md): National, feasibility score 5/23, verified 2026-11-15
+- [Kurultai of Kazakhstan (KZ)](https://research.openparliament.tv/db/profiles/KZ.md): National, feasibility score 8/23, verified 2026-10-29
+- [Parliament of Kenya (KE)](https://research.openparliament.tv/db/profiles/KE.md): National, feasibility score 14/23, verified 2026-11-07
+- [House of Assembly of Kiribati (KI)](https://research.openparliament.tv/db/profiles/KI.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Assembly of Kuwait (KW)](https://research.openparliament.tv/db/profiles/KW.md): National, feasibility score 2/23, verified 2026-10-30
+- [Supreme Council of Kyrgyzstan (KG)](https://research.openparliament.tv/db/profiles/KG.md): National, feasibility score 7/23, verified 2026-10-30
+- [National Assembly of Laos (LA)](https://research.openparliament.tv/db/profiles/LA.md): National, feasibility score 6/23, verified 2026-10-29
+- [Saeima of Latvia (LV)](https://research.openparliament.tv/db/profiles/LV.md): National, feasibility score 14/23, verified 2026-10-28
+- [Lebanese Parliament (LB)](https://research.openparliament.tv/db/profiles/LB.md): National, feasibility score 5/23, verified 2026-11-15
+- [Parliament of Lesotho (LS)](https://research.openparliament.tv/db/profiles/LS.md): National, feasibility score 5/23, verified 2026-10-28
+- [Legislature of Liberia (LR)](https://research.openparliament.tv/db/profiles/LR.md): National, feasibility score 5/23, verified 2026-10-29
+- [Libyan House of Representatives (LY)](https://research.openparliament.tv/db/profiles/LY.md): National, feasibility score 5/23, verified 2026-10-30
+- [Landtag of Liechtenstein (LI)](https://research.openparliament.tv/db/profiles/LI.md): National, feasibility score 12/23, verified 2026-11-01
+- [Seimas of Lithuania (LT)](https://research.openparliament.tv/db/profiles/LT.md): National, feasibility score 15/23, verified 2026-10-28
+- [Chamber of Deputies of Luxembourg (LU)](https://research.openparliament.tv/db/profiles/LU.md): National, feasibility score 11/23, verified 2026-10-28
+- [Parliament of Madagascar (MG)](https://research.openparliament.tv/db/profiles/MG.md): National, feasibility score 3/23, verified 2026-10-30
+- [National Assembly of Malawi (MW)](https://research.openparliament.tv/db/profiles/MW.md): National, feasibility score 5/23, verified 2026-10-30
+- [Parliament of Malaysia (MY)](https://research.openparliament.tv/db/profiles/MY.md): National, feasibility score 16/23, verified 2026-11-07
+- [People's Majlis, Maldives (MV)](https://research.openparliament.tv/db/profiles/MV.md): National, feasibility score 8/23, verified 2026-10-29
+- [Transitional National Council of Mali (ML)](https://research.openparliament.tv/db/profiles/ML.md): National, feasibility score 3/23, verified 2026-10-30
+- [House of Representatives of Malta (MT)](https://research.openparliament.tv/db/profiles/MT.md): National, feasibility score 9/23, verified 2026-10-29
+- [Nitijela of the Marshall Islands (MH)](https://research.openparliament.tv/db/profiles/MH.md): National, feasibility score 3/23, verified 2026-10-30
+- [National Assembly of Mauritania (MR)](https://research.openparliament.tv/db/profiles/MR.md): National, feasibility score 7/23, verified 2026-10-30
+- [National Assembly of Mauritius (MU)](https://research.openparliament.tv/db/profiles/MU.md): National, feasibility score 11/23, verified 2026-10-29
+- [Congress of the Union of Mexico (MX)](https://research.openparliament.tv/db/profiles/MX.md): National, feasibility score 11/23, verified 2026-11-07
+- [Parliament of Moldova (MD)](https://research.openparliament.tv/db/profiles/MD.md): National, feasibility score 9/23, verified 2026-11-08
+- [National Council of Monaco (MC)](https://research.openparliament.tv/db/profiles/MC.md): National, feasibility score 8/23, verified 2026-10-28
+- [State Great Hural, Mongolia (MN)](https://research.openparliament.tv/db/profiles/MN.md): National, feasibility score 13/23, verified 2026-10-29
+- [Parliament of Montenegro (ME)](https://research.openparliament.tv/db/profiles/ME.md): National, feasibility score 15/23, verified 2026-10-28
+- [Parliament of Morocco (MA)](https://research.openparliament.tv/db/profiles/MA.md): National, feasibility score 6/23, verified 2026-10-29
+- [Assembly of the Republic of Mozambique (MZ)](https://research.openparliament.tv/db/profiles/MZ.md): National, feasibility score 5/23, verified 2026-10-30
+- [Assembly of the Union of Myanmar (MM)](https://research.openparliament.tv/db/profiles/MM.md): National, feasibility score 9/23, verified 2026-11-08
+- [Parliament of Namibia (NA)](https://research.openparliament.tv/db/profiles/NA.md): National, feasibility score 5/23, verified 2026-10-30
+- [Parliament of Naoero, Nauru (NR)](https://research.openparliament.tv/db/profiles/NR.md): National, feasibility score 0/23, verified 2026-10-30
+- [Federal Parliament of Nepal (NP)](https://research.openparliament.tv/db/profiles/NP.md): National, feasibility score 10/23, verified 2026-10-28
+- [States General of the Netherlands (NL)](https://research.openparliament.tv/db/profiles/NL.md): National, feasibility score 20/23, verified 2026-10-27
+- [New Zealand Parliament (NZ)](https://research.openparliament.tv/db/profiles/NZ.md): National, feasibility score 13/23, verified 2026-10-27
+- [National Assembly of Nicaragua (NI)](https://research.openparliament.tv/db/profiles/NI.md): National, feasibility score 10/23, verified 2026-10-29
+- [Advisory Council for the Refoundation of Niger (NE)](https://research.openparliament.tv/db/profiles/NE.md): National, feasibility score 3/23, verified 2026-10-30
+- [National Assembly of Nigeria (NG)](https://research.openparliament.tv/db/profiles/NG.md): National, feasibility score 5/23, verified 2026-11-15
+- [Supreme People's Assembly of North Korea (KP)](https://research.openparliament.tv/db/profiles/KP.md): National, feasibility score 5/23, verified 2026-11-15
+- [Assembly of the Republic of North Macedonia (MK)](https://research.openparliament.tv/db/profiles/MK.md): National, feasibility score 15/23, verified 2026-11-07
+- [Norwegian Parliament (NO)](https://research.openparliament.tv/db/profiles/NO.md): National, feasibility score 19/23, verified 2026-10-27
+- [Council of Oman (OM)](https://research.openparliament.tv/db/profiles/OM.md): National, feasibility score 8/23, verified 2026-10-28
+- [Parliament of Pakistan (PK)](https://research.openparliament.tv/db/profiles/PK.md): National, feasibility score 10/23, verified 2026-10-29
+- [Palau National Congress (PW)](https://research.openparliament.tv/db/profiles/PW.md): National, feasibility score 3/23, verified 2026-10-29
+- [Palestinian Legislative Council (PS)](https://research.openparliament.tv/db/profiles/PS.md): National, feasibility score 2/23, verified 2026-10-30
+- [National Assembly of Panama (PA)](https://research.openparliament.tv/db/profiles/PA.md): National, feasibility score 12/23, verified 2026-10-29
+- [National Parliament of Papua New Guinea (PG)](https://research.openparliament.tv/db/profiles/PG.md): National, feasibility score 3/23, verified 2026-11-15
+- [Congress of Paraguay (PY)](https://research.openparliament.tv/db/profiles/PY.md): National, feasibility score 8/23, verified 2026-10-28
+- [Congress of the Republic of Peru (PE)](https://research.openparliament.tv/db/profiles/PE.md): National, feasibility score 8/23, verified 2026-11-15
+- [Congress of the Philippines (PH)](https://research.openparliament.tv/db/profiles/PH.md): National, feasibility score 7/23, verified 2026-10-29
+- [Parliament of Poland (PL)](https://research.openparliament.tv/db/profiles/PL.md): National, feasibility score 20/23, verified 2026-10-27
+- [Assembly of the Republic of Portugal (PT)](https://research.openparliament.tv/db/profiles/PT.md): National, feasibility score 19/23, verified 2026-10-27
+- [Shura Council of Qatar (QA)](https://research.openparliament.tv/db/profiles/QA.md): National, feasibility score 4/23, verified 2026-10-30
+- [Parliament of the Republic of the Congo (CG)](https://research.openparliament.tv/db/profiles/CG.md): National, feasibility score 2/23, verified 2026-10-29
+- [Parliament of Romania (RO)](https://research.openparliament.tv/db/profiles/RO.md): National, feasibility score 13/23, verified 2026-10-28
+- [Federal Assembly of Russia (RU)](https://research.openparliament.tv/db/profiles/RU.md): National, feasibility score 10/23, verified 2026-10-27
+- [Parliament of Rwanda (RW)](https://research.openparliament.tv/db/profiles/RW.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Assembly of Saint Kitts and Nevis (KN)](https://research.openparliament.tv/db/profiles/KN.md): National, feasibility score 5/23, verified 2026-10-29
+- [Parliament of Saint Lucia (LC)](https://research.openparliament.tv/db/profiles/LC.md): National, feasibility score 8/23, verified 2026-10-29
+- [House of Assembly of Saint Vincent and the Grenadines (VC)](https://research.openparliament.tv/db/profiles/VC.md): National, feasibility score 5/23, verified 2026-11-07
+- [Legislative Assembly of Samoa (WS)](https://research.openparliament.tv/db/profiles/WS.md): National, feasibility score 6/23, verified 2026-11-15
+- [Great and General Council, San Marino (SM)](https://research.openparliament.tv/db/profiles/SM.md): National, feasibility score 15/23, verified 2026-10-28
+- [Shura Council of Saudi Arabia (SA)](https://research.openparliament.tv/db/profiles/SA.md): National, feasibility score 4/23, verified 2026-10-30
+- [National Assembly of Senegal (SN)](https://research.openparliament.tv/db/profiles/SN.md): National, feasibility score 6/23, verified 2026-10-28
+- [National Assembly of Serbia (RS)](https://research.openparliament.tv/db/profiles/RS.md): National, feasibility score 10/23, verified 2026-10-27
+- [National Assembly of Seychelles (SC)](https://research.openparliament.tv/db/profiles/SC.md): National, feasibility score 6/23, verified 2026-11-07
+- [Parliament of Sierra Leone (SL)](https://research.openparliament.tv/db/profiles/SL.md): National, feasibility score 5/23, verified 2026-11-15
+- [Parliament of Singapore (SG)](https://research.openparliament.tv/db/profiles/SG.md): National, feasibility score 16/23, verified 2026-10-28
+- [National Council of Slovakia (SK)](https://research.openparliament.tv/db/profiles/SK.md): National, feasibility score 11/23, verified 2026-10-27
+- [National Assembly of Slovenia (SI)](https://research.openparliament.tv/db/profiles/SI.md): National, feasibility score 15/23, verified 2026-11-07
+- [National Parliament of Solomon Islands (SB)](https://research.openparliament.tv/db/profiles/SB.md): National, feasibility score 5/23, verified 2026-10-30
+- [Federal Parliament of Somalia (SO)](https://research.openparliament.tv/db/profiles/SO.md): National, feasibility score 5/23, verified 2026-11-15
+- [Parliament of South Africa (ZA)](https://research.openparliament.tv/db/profiles/ZA.md): National, feasibility score 10/23, verified 2026-11-07
+- [National Assembly of South Korea (KR)](https://research.openparliament.tv/db/profiles/KR.md): National, feasibility score 17/23, verified 2026-10-27
+- [Transitional National Legislature of South Sudan (SS)](https://research.openparliament.tv/db/profiles/SS.md): National, feasibility score 2/23, verified 2026-11-16
+- [Spanish Parliament (ES)](https://research.openparliament.tv/db/profiles/ES.md): National, feasibility score 20/23, verified 2026-10-27
+- [Parliament of the Canary Islands, Spain (ES-CN)](https://research.openparliament.tv/db/profiles/ES-CN.md): Regional, feasibility score 15/23, verified 2026-10-27
+- [Parliament of Catalonia, Spain (ES-CT)](https://research.openparliament.tv/db/profiles/ES-CT.md): Regional, feasibility score 10/23, verified 2026-10-27
+- [Parliament of Galicia, Spain (ES-GA)](https://research.openparliament.tv/db/profiles/ES-GA.md): Regional, feasibility score 13/23, verified 2026-10-28
+- [Basque Parliament, Spain (ES-PV)](https://research.openparliament.tv/db/profiles/ES-PV.md): Regional, feasibility score 4/23, verified 2026-10-29
+- [Parliament of Sri Lanka (LK)](https://research.openparliament.tv/db/profiles/LK.md): National, feasibility score 11/23, verified 2026-10-29
+- [National Legislature of Sudan (SD)](https://research.openparliament.tv/db/profiles/SD.md): National, feasibility score 2/23, verified 2026-10-30
+- [National Assembly of Suriname (SR)](https://research.openparliament.tv/db/profiles/SR.md): National, feasibility score 4/23, verified 2026-11-15
+- [Swedish Riksdag (SE)](https://research.openparliament.tv/db/profiles/SE.md): National, feasibility score 20/23, verified 2026-10-26
+- [Swiss Federal Assembly (CH)](https://research.openparliament.tv/db/profiles/CH.md): National, feasibility score 20/23, verified 2026-11-05
+- [People's Assembly of Syria (SY)](https://research.openparliament.tv/db/profiles/SY.md): National, feasibility score 5/23, verified 2026-11-15
+- [National Assembly of São Tomé and Príncipe (ST)](https://research.openparliament.tv/db/profiles/ST.md): National, feasibility score 6/23, verified 2026-10-29
+- [Legislative Yuan, Taiwan (TW)](https://research.openparliament.tv/db/profiles/TW.md): National, feasibility score 19/23, verified 2026-11-05
+- [Supreme Council of Tajikistan (TJ)](https://research.openparliament.tv/db/profiles/TJ.md): National, feasibility score 4/23, verified 2026-10-30
+- [National Assembly of Tanzania (TZ)](https://research.openparliament.tv/db/profiles/TZ.md): National, feasibility score 9/23, verified 2026-10-28
+- [National Assembly of Thailand (TH)](https://research.openparliament.tv/db/profiles/TH.md): National, feasibility score 15/23, verified 2026-11-05
+- [National Parliament of Timor-Leste (TL)](https://research.openparliament.tv/db/profiles/TL.md): National, feasibility score 3/23, verified 2026-11-16
+- [Parliament of Togo (TG)](https://research.openparliament.tv/db/profiles/TG.md): National, feasibility score 5/23, verified 2026-10-30
+- [Legislative Assembly of Tonga (TO)](https://research.openparliament.tv/db/profiles/TO.md): National, feasibility score 8/23, verified 2026-10-30
+- [Parliament of Trinidad and Tobago (TT)](https://research.openparliament.tv/db/profiles/TT.md): National, feasibility score 10/23, verified 2026-10-29
+- [Parliament of Tunisia (TN)](https://research.openparliament.tv/db/profiles/TN.md): National, feasibility score 13/23, verified 2026-10-29
+- [Mejlis of Turkmenistan (TM)](https://research.openparliament.tv/db/profiles/TM.md): National, feasibility score 3/23, verified 2026-10-30
+- [Parliament of Tuvalu (TV)](https://research.openparliament.tv/db/profiles/TV.md): National, feasibility score 0/23, verified 2026-10-26
+- [Grand National Assembly of Türkiye (TR)](https://research.openparliament.tv/db/profiles/TR.md): National, feasibility score 10/23, verified 2026-11-07
+- [Parliament of Uganda (UG)](https://research.openparliament.tv/db/profiles/UG.md): National, feasibility score 10/23, verified 2026-11-07
+- [Verkhovna Rada of Ukraine (UA)](https://research.openparliament.tv/db/profiles/UA.md): National, feasibility score 11/23, verified 2026-10-27
+- [Federal National Council of the United Arab Emirates (AE)](https://research.openparliament.tv/db/profiles/AE.md): National, feasibility score 3/23, verified 2026-10-30
+- [UK Parliament (GB)](https://research.openparliament.tv/db/profiles/GB.md): National, feasibility score 17/23, verified 2026-10-27
+- [United States Congress (US)](https://research.openparliament.tv/db/profiles/US.md): National, feasibility score 17/23, verified 2026-10-27
+- [General Assembly of Uruguay (UY)](https://research.openparliament.tv/db/profiles/UY.md): National, feasibility score 11/23, verified 2026-10-29
+- [Oliy Majlis of Uzbekistan (UZ)](https://research.openparliament.tv/db/profiles/UZ.md): National, feasibility score 8/23, verified 2026-10-29
+- [Parliament of Vanuatu (VU)](https://research.openparliament.tv/db/profiles/VU.md): National, feasibility score 3/23, verified 2026-11-16
+- [National Assembly of Venezuela (VE)](https://research.openparliament.tv/db/profiles/VE.md): National, feasibility score 5/23, verified 2026-10-29
+- [National Assembly of Viet Nam (VN)](https://research.openparliament.tv/db/profiles/VN.md): National, feasibility score 5/23, verified 2026-11-07
+- [Parliament of Yemen (YE)](https://research.openparliament.tv/db/profiles/YE.md): National, feasibility score 2/23, verified 2026-11-16
+- [National Assembly of Zambia (ZM)](https://research.openparliament.tv/db/profiles/ZM.md): National, feasibility score 9/23, verified 2026-10-29
+- [Parliament of Zimbabwe (ZW)](https://research.openparliament.tv/db/profiles/ZW.md): National, feasibility score 7/23, verified 2026-11-15

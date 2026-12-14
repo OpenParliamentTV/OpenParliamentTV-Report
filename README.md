@@ -4,9 +4,22 @@ This repository holds the published site of the Integration Feasibility Report, 
 
 Every file here is generated or copied from the repository in which the report is written. A change made in this repository is overwritten by the next update of the report.
 
+## Pages
+
+| Address | Content |
+|---------|---------|
+| `/` | Intro: why and how the report was made |
+| `/report/` | The interactive report: all parliaments on a map and in a table, with filters |
+| `/report/{CODE}/` | The profile of one parliament, e.g. `/report/DE/` |
+| `/findings/` | What holds across the national parliaments |
+| `/updates/` | The log of updates, newest first |
+| `/updates/{YYYY}/`, `/updates/{CODE}/`, `/updates/global/` | The updates of one year, those concerning one parliament, and those concerning none; an update has the address `/updates/{YYYY}/#{ID}` |
+
+Every page holds its content in its HTML and can be read without scripts. [`sitemap.xml`](sitemap.xml) lists all pages, [`llms.txt`](llms.txt) says where the texts of the report are as Markdown and data, and `share/` holds the picture that a link to a page shows where it is posted.
+
 ## Data
 
-The site reads its data from the folder [`db/`](db/). The files are plain JSON and Markdown, and you can use them directly.
+The scripts of the site read its data from the folder [`db/`](db/). The files are plain JSON and Markdown, and you can use them directly.
 
 | File | Content |
 |------|---------|
@@ -30,14 +43,14 @@ Third-party files keep their own licences: the Open Sans fonts in `fonts/OpenSan
 
 The report is updated continuously. If you use it or its data, please cite it with the date you retrieved it:
 
-> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://research.openparliament.tv/report
+> Open Parliament TV. (2026). *Integration Feasibility Report*. Retrieved {date}, from https://research.openparliament.tv/report/
 
 ```bibtex
 @misc{optv_feasibility_report,
   author = {{Open Parliament TV}},
   title  = {Integration Feasibility Report},
   year   = {2026},
-  url    = {https://research.openparliament.tv/report},
+  url    = {https://research.openparliament.tv/report/},
   note   = {Accessed: {date}}
 }
 ```

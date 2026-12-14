@@ -1,10 +1,15 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter. The filters are part of the address (/updates/?code=DE-BY&type=New,Changed&q=api&from=2024&to=2025), so a filtered list can be linked, and #ID points to one entry.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter.
+   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{YYYY}/ those of a year, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament or a whole year is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025), and #ID points to one entry, whose own link is on the page of its year (/updates/{YYYY}/#{ID}).
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, fold, parliamentPicker } = OPTV;
+  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, codeFolder, fold, parliamentPicker } = OPTV;
+
+  // The Updates page and the folder its pages are in
+  const UPDATES_ROOT = `${root}updates/`;
+  const UPDATES_PATH = new URL(UPDATES_ROOT).pathname;
 
   const BATCH = 50;              // entries added to the page at a time
   const TYPE_NOTES = {
@@ -25,6 +30,9 @@
     counts: { types: {} },
     rendered: 0,
     lastGroup: null,
+    years: new Set(),  // the years that have updates, each with a page of its own
+    arrived: true,     // the list still holds the cards the page arrived with
+    canonical: '',     // the address of /updates/ for search engines, from the page
   };
 
   const el = id => document.getElementById(id);
@@ -71,29 +79,75 @@
     return entry.search;
   }
 
+  // The folder of the address below /updates/: a parliament, "global" or a year; '' on /updates/ itself
+  function addressFolder() {
+    if (!location.pathname.startsWith(UPDATES_PATH)) return '';
+    try {
+      return decodeURIComponent(location.pathname.slice(UPDATES_PATH.length).split('/')[0]);
+    } catch (err) {
+      return '';
+    }
+  }
+
   function readAddress() {
     const params = new URLSearchParams(location.search);
     const f = state.filters;
     f.q = (params.get('q') || '').trim();
     f.types = new Set((params.get('type') || '').split(',').filter(t => state.types.includes(t)));
-    const code = params.get('code') || '';
-    f.code = code === GLOBAL || state.parliaments[code] ? code : '';
+    f.code = '';
     f.from = fullDate(params.get('from'), false);
     f.to = fullDate(params.get('to'), true);
+    const folder = addressFolder();
+    if (folder === codeFolder(GLOBAL)) f.code = GLOBAL;
+    else if (state.parliaments[folder]) f.code = folder;
+    else if (state.years.has(folder)) [f.from, f.to] = dateSpan(folder);
     f.sort = params.get('sort') === 'old' ? 'old' : 'new';
+  }
+
+  // The year whose page shows what the filters show: no parliament is chosen and the dates span exactly that year
+  function yearOfFilters() {
+    const f = state.filters;
+    const year = f.from.slice(0, 4);
+    return !f.code && state.years.has(year) && f.from === `${year}-01-01` && f.to === `${year}-12-31` ? year : '';
   }
 
   function writeAddress() {
     const f = state.filters;
+    const year = yearOfFilters();
+    const folder = f.code ? `${codeFolder(f.code)}/` : year ? `${year}/` : '';
     const params = new URLSearchParams();
-    if (f.code) params.set('code', f.code);
     if (f.types.size) params.set('type', state.types.filter(t => f.types.has(t)).join(','));
     if (f.q) params.set('q', f.q);
-    if (f.from) params.set('from', f.from);
-    if (f.to) params.set('to', f.to);
+    if (f.from && !year) params.set('from', f.from);
+    if (f.to && !year) params.set('to', f.to);
     if (f.sort === 'old') params.set('sort', 'old');
     const query = params.toString().replace(/%2C/g, ',');
-    history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
+    history.replaceState(null, '', UPDATES_PATH + folder + (query ? `?${query}` : '') + location.hash);
+    renderHead(folder, year);
+  }
+
+  // Title, heading and address of the page for search engines, as the build writes them for the page of the folder (scripts/site_pages.py), and the year marked in the list of years
+  function renderHead(folder, year) {
+    const f = state.filters;
+    let title = 'Updates', heading = 'Updates on video, transcripts and open data of parliaments';
+    if (f.code === GLOBAL) {
+      title = 'Global updates';
+      heading = 'Updates that concern no single parliament';
+    } else if (f.code) {
+      title = `Updates: ${state.parliaments[f.code].label}`;
+      heading = `Updates concerning the ${state.parliaments[f.code].label}`;
+    } else if (year) {
+      title = `Updates ${year}`;
+      heading = `Updates of ${year} on video, transcripts and open data of parliaments`;
+    }
+    document.title = `${title} · Integration Feasibility Report — Open Parliament TV`;
+    el('updatesTitle').textContent = heading;
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical && state.canonical) canonical.href = state.canonical + folder;
+    document.querySelectorAll('.updates-years a').forEach(link => {
+      if (link.textContent === year) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
   }
 
   // One pass over all entries: those that pass every filter, and for the sidebar the number of entries per type that pass all the other filters, so each number says what choosing that type would show
@@ -152,10 +206,20 @@
   }
 
   function renderList() {
-    el('updatesList').innerHTML = '';
-    state.rendered = 0;
-    state.lastGroup = null;
-    renderMore();
+    const list = el('updatesList');
+    // The page arrived with its updates in place (scripts/site_pages.py): they stay if they are the first of what the filters show, and the list goes on after them
+    const there = state.arrived ? [...list.querySelectorAll('article.update')].map(node => node.id) : [];
+    state.arrived = false;
+    if (there.length && there.length <= state.filtered.length && there.every((id, i) => state.filtered[i].id === id)) {
+      state.rendered = there.length;
+      state.lastGroup = state.filtered[there.length - 1].date.slice(0, 7);
+      el('listSentinel').hidden = state.rendered >= state.filtered.length;
+    } else {
+      list.innerHTML = '';
+      state.rendered = 0;
+      state.lastGroup = null;
+      renderMore();
+    }
     el('emptyState').hidden = state.filtered.length > 0;
   }
 
@@ -186,7 +250,7 @@
     context.hidden = !p;
     if (p) {
       context.innerHTML = `<span>Updates concerning <strong>${escapeHtml(p.label)}</strong>.</span>`
-        + `<a class="btn-link" href="${root}report/#${encodeURIComponent(f.code)}"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
+        + `<a class="btn-link" href="${root}report/${encodeURIComponent(f.code)}/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
     }
   }
 
@@ -220,7 +284,7 @@
     }
     const n = value => `<strong>${value.toLocaleString('en-GB')}</strong>`;
     const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
-    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about videos, live streams, transcripts, proceedings and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries since <strong>${oldest}</strong>.`;
+    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about video technology, transcripts and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries since <strong>${oldest}</strong>.`;
   }
 
   function renderControls() {
@@ -345,6 +409,17 @@
       if (again) again.focus({ preventScroll: true });
     });
 
+    // A year of the list of years shows the updates of that year, of all parliaments; with a modifier key it opens as a link
+    document.querySelector('.updates-years').addEventListener('click', e => {
+      const link = e.target.closest('a');
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      f.code = '';
+      [f.from, f.to] = dateSpan(link.textContent);
+      update();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
     // A code badge on a card filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more"
     el('updatesList').addEventListener('click', e => {
       const badge = e.target.closest('a.update-code');
@@ -394,18 +469,24 @@
   }
 
   async function init() {
+    // The links written into the page are relative to its address, whose folder changes with the parliament or the year chosen: fix what they lead to
+    document.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) state.canonical = canonical.href.replace(/updates\/.*$/, 'updates/');
     try {
       const data = await loadJSON('news.json');
       state.entries = data.entries;
       state.parliaments = data.parliaments;
       state.types = data.types;
       state.monitoring = data.monitoring;
+      state.years = new Set(data.entries.map(entry => entry.date.slice(0, 4)));
     } catch (err) {
+      // The updates of the page are in place; what is missing is the data for the filters and for the updates that follow
       console.error('Failed to load the updates:', err);
-      el('loading').textContent = 'Failed to load the updates. Please reload the page.';
+      el('loading').textContent = 'The filters and further updates could not be loaded. Please reload the page.';
+      el('loading').hidden = false;
       return;
     }
-    el('loading').hidden = true;
     buildControls();
     renderAbout(state.monitoring);
     bindControls();

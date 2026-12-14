@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found · Integration Feasibility Report — Open Parliament TV</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32x32.png">
+  <link rel="stylesheet" href="/css/open-sans.css">
+  <link rel="stylesheet" href="/css/frametrail-webfont.css">
+  <link rel="stylesheet" href="/style.css">
+  <!-- The server shows this page under any address that does not exist, so its own addresses start at the root of the site. A parliament's code is written in capitals: /report/de/ leads to /report/DE/ -->
+  <script>
+    (() => {
+      const match = location.pathname.match(/^\/(report|updates)\/([^/]+)\/?$/);
+      if (!match || match[2] === match[2].toUpperCase()) return;
+      location.replace(`/${match[1]}/${match[2].toUpperCase()}/${location.search}${location.hash}`);
+    })();
+  </script>
+</head>
+<body>
+  <script src="/site.js"></script>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="header-brand" href="/">
+        <img class="brand-logo" src="/img/optv-mark-compact.png" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Open <b>Parliament TV</b></span>
+          <span class="brand-sep">/</span>
+          <span class="brand-subtitle">Integration Feasibility Report</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <a class="nav-link" href="/">
+          <span class="icon-info-circled" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Intro">Intro</span>
+        </a>
+        <a class="nav-link" href="/report/">
+          <span class="icon-chart-bar" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Report">Report</span>
+        </a>
+        <a class="nav-link" href="/findings/">
+          <span class="icon-lightbulb" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Findings">Findings</span>
+        </a>
+        <a class="nav-link" href="/updates/">
+          <span class="icon-clock-3" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Updates">Updates</span>
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="icon-menu-1" aria-hidden="true"></span>
+        </button>
+        <button class="darkmode-btn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span class="icon-adjust" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main app-layout">
+    <div class="content-area">
+      <section class="panel page-panel">
+        <h1>Page not found</h1>
+        <p>There is no page at this address. The report has these pages:</p>
+        <p><a class="btn-link btn-inline" href="/"><span class="icon-info-circled" aria-hidden="true"></span>Intro</a> <a class="btn-link btn-inline" href="/report/"><span class="icon-chart-bar" aria-hidden="true"></span>Report</a> <a class="btn-link btn-inline" href="/findings/"><span class="icon-lightbulb" aria-hidden="true"></span>Findings</a> <a class="btn-link btn-inline" href="/updates/"><span class="icon-clock-3" aria-hidden="true"></span>Updates</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <p><i>Integration Feasibility Report</i> by Open Parliament TV is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span></p>
+    <nav class="app-footer-links" aria-label="Feed and legal">
+      <a href="/feeds/updates.xml">RSS feed</a>
+      <a href="https://openparliament.tv/imprint/">Imprint</a>
+      <a href="https://openparliament.tv/data-policy/">Data Policy</a>
+      <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

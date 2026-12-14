@@ -448,6 +448,13 @@ body.darkmode .brand-logo {
   margin-top: 20px;
 }
 
+/* The section headings of the Intro text: second level in the outline, in the size of a third */
+.page-panel > h2 {
+  font-size: 16px;
+  line-height: inherit;
+  margin: 20px 0 15px;
+}
+
 .page-panel ul {
   padding-left: 20px;
 }
@@ -997,6 +1004,43 @@ select:focus {
   border: 1px solid var(--border-color);
 }
 
+/* The code of a parliament in the table is a link to its page and looks like the badge it is */
+.data-table a.type-badge {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* A heading that search engines and screen readers get, where the page shows what it is without one */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px !important;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The plain table of all parliaments, each linked to its page, is what the Report shows without scripts; with scripts (class js on <html>, site.js) the map and the table take its place, and without them nothing is loading */
+.js .static-table {
+  display: none;
+}
+
+html:not(.js) .main-content > .loading {
+  display: none;
+}
+
+.static-table td,
+.static-table th {
+  text-align: left;
+}
+
+.static-table .type-badge {
+  white-space: nowrap;
+}
+
 /* Column visibility for responsive */
 .col-rank, .col-country, .col-tier-ops {
   /* visible by default, hidden on smaller screens */
@@ -1534,9 +1578,25 @@ select:focus {
 }
 
 /* ===== Profile Overlay ===== */
+/* The profile of a parliament stands in place of the filters, the map and the table while <main> has the class profile-open: the page of a parliament (/report/{CODE}/) arrives with it, and app.js sets it when a profile is opened on the Report */
 .profile-overlay {
+  display: none;
   padding: 24px;
   min-height: 400px;
+}
+
+.profile-open > .profile-overlay {
+  display: block;
+}
+
+.profile-open > #filterBar,
+.profile-open > #contentArea {
+  display: none;
+}
+
+/* The name of the parliament takes the keyboard focus when a profile opens, without a ring */
+.profile-overlay-body h1:focus {
+  outline: none;
 }
 
 /* Back and close stay in reach below the fixed header while the profile scrolls */
@@ -2406,6 +2466,19 @@ button.chip-remove {
   margin: 0;
   font-size: 15px;
   line-height: 1.5;
+}
+
+/* The pages of the single years, as a row of links below the text */
+.updates-years {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin-top: 12px;
+}
+
+.updates-years a[aria-current] {
+  font-weight: 600;
+  text-decoration: none;
 }
 
 .updates-about strong {

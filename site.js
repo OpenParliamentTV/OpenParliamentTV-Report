@@ -3,6 +3,9 @@
    Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
    ================================================================ */
 
+// Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
+document.documentElement.classList.add('js');
+
 // What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page.
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
@@ -12,13 +15,16 @@ window.OPTV = (() => {
 
   const escapeHtml = text => String(text ?? '').replace(/[&<>"']/g, c => ESCAPES[c]);
 
-  // The parliaments of an update as code badges, each linked to the updates concerning it; a single one with its label:
+  // The folder of the updates concerning one parliament (/updates/{CODE}/), or concerning none (/updates/global/)
+  const codeFolder = code => (code === GLOBAL ? 'global' : encodeURIComponent(code));
+
+  // The parliaments of an update as code badges, each linked to the page of the updates concerning it; a single one with its label:
   // the name, followed by the country where the name does not say it ("People's Majlis, Maldives"), as the build writes it
   function codesHtml(entry, parliaments, page, selected) {
     const chip = (code) => {
       const p = parliaments[code];
       const title = code === GLOBAL ? 'Show only the updates that concern no single parliament' : `Show only the updates concerning ${p ? p.label : code}`;
-      return `<a class="type-badge update-code" href="${page}?code=${encodeURIComponent(code)}" data-code="${escapeHtml(code)}" title="${escapeHtml(title)}">${escapeHtml(code)}</a>`;
+      return `<a class="type-badge update-code" href="${page}${codeFolder(code)}/" data-code="${escapeHtml(code)}" title="${escapeHtml(title)}">${escapeHtml(code)}</a>`;
     };
     if (!entry.codes.length) return chip(GLOBAL);
     if (entry.codes.length === 1) {
@@ -128,6 +134,7 @@ window.OPTV = (() => {
   return {
     root,
     GLOBAL,
+    codeFolder,
     escapeHtml,
     fold,
     parliamentPicker,
@@ -136,8 +143,8 @@ window.OPTV = (() => {
       if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);
       return resp.json();
     },
-    // An update as a card, on the Updates page and in the latest updates of the Intro. page is the address of the Updates page from the page that shows the card ('' on the Updates page itself): the title links to the update there, a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
-    updateCard(entry, parliaments, { page = '', selected = '', heading = 'h3', brief = false } = {}) {
+    // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update on the page of its year (/updates/{YYYY}/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
+    updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
       let body = '';
       if (!brief) {
         const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
@@ -154,7 +161,7 @@ window.OPTV = (() => {
           <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
           <span class="update-codes">${codesHtml(entry, parliaments, page, selected)}</span>
         </div>
-        <${heading} class="update-title"><a href="${page}#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
+        <${heading} class="update-title"><a href="${page}${entry.date.slice(0, 4)}/#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
         ${body}
       </article>`;
     },
@@ -175,6 +182,14 @@ if (location.hostname === 'research.openparliament.tv') {
   script.src = `${u}matomo.js`;
   document.head.append(script);
 }
+
+// A page that changes its address and title without loading (a profile opened in the Report) counts as a visit of the new address
+OPTV.pageView = () => {
+  if (!window._paq) return;
+  window._paq.push(['setCustomUrl', location.href]);
+  window._paq.push(['setDocumentTitle', document.title]);
+  window._paq.push(['trackPageView']);
+};
 
 (() => {
   const DARKMODE_KEY = 'optv-darkmode';

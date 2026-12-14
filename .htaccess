@@ -4,13 +4,37 @@ Options -Indexes
 AddDefaultCharset utf-8
 AddType text/markdown .md
 
-# The data and the feed change with every update of the report: browsers and feed readers ask each time whether a file has changed
+# The web root is a clone of the public repository: nothing of its .git folder is served
+RedirectMatch 404 ^/\.git
+
+ErrorDocument 404 /404.html
+
+# A page has one address: /report/index.html is /report/
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L]
+</IfModule>
+
 <IfModule mod_headers.c>
-  <FilesMatch "\.(html|js|css|json|md|xml)$">
+  # The pages, the scripts, the data and the feed change with every update of the report: browsers and feed readers ask each time whether a file has changed
+  <FilesMatch "\.(html|js|css|json|md|xml|txt)$">
     Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # A font never changes under its name: a new version gets a new file name
+  <FilesMatch "\.(woff2|woff|ttf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # An image may be a day old. The share images change their address with their content (?v=), so link previews are never stale
+  <FilesMatch "\.(png|jpg|webp|svg|ico)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+  # The raw data, the profiles as Markdown and the files of the repository stay out of search results: the pages hold the same content. They can still be read and downloaded
+  <FilesMatch "(\.(json|md)|^LICENSE(-CODE)?)$">
+    Header set X-Robots-Tag "noindex"
   </FilesMatch>
 </IfModule>
 
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/markdown application/javascript application/json application/xml text/xml image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/markdown application/javascript application/json application/xml text/xml image/svg+xml
 </IfModule>

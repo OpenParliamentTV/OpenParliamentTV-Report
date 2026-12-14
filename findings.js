@@ -323,7 +323,7 @@
   let parliamentsByCode = {};
 
   // What every mark of one parliament carries (a code, a square of the map, a dot): the link to its profile, the parliament it stands for (data-p), which the tooltip and the mark read, and what the chart says about it (data-tip). tab: false keeps a mark out of the order of the Tab key, for marks that repeat what another chart or a list offers
-  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/#${encodeURIComponent(p.shortcode)}"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
+  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/${encodeURIComponent(p.shortcode)}/"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
 
   // A parliament as a code that links to its profile. A regional parliament, which only the list of corpora names, has a dashed outline
   function chip(code) {
@@ -1198,6 +1198,10 @@
       console.error('Failed to load the data:', error);
       el('findingsDate').hidden = true;
       el('findingsError').hidden = false;
+      // A chart that was not drawn says so in its place
+      document.querySelectorAll('[data-figure] .findings-figure-body').forEach(body => {
+        if (!body.children.length) body.innerHTML = '<p class="findings-fallback">This chart is drawn from the report\'s data, which could not be loaded.</p>';
+      });
     }
     // The charts change the height of the page: go to the place the visitor left, or to the linked place, and find the current section
     if (kept) window.scrollTo(0, kept.y);
