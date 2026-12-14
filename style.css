@@ -2621,6 +2621,15 @@ a.profile-btn {
   font-size: 15px;
 }
 
+/* Smaller screens: All updates takes the full width, the other buttons follow below it */
+@media (max-width: 1023px) {
+  .latest-updates + .btn-link {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+}
+
 /* Narrower than the sidebar needs: the text on what the updates come from stands above the cards; the types move to the filters as buttons */
 @media (max-width: 1023px) {
   .updates-layout {
@@ -4633,4 +4642,50 @@ body.darkmode .intro-warning {
   background: #2e2a1a;
   color: #e8dcae;
   border-color: #4a4128;
+}
+
+/* Phones: the page has no side padding, so the panels touch the edges of the screen and the contents get the width; the maps go edge to edge in their panels (the zoomed map that scrolls sideways fades out at the edges of the screen) */
+@media (max-width: 639px) {
+  .app-layout {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .panel {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-radius: 0;
+  }
+
+  .findings-toc {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  /* Report: the map has no padding at the sides; the filter bar, zoom buttons and so on keep theirs */
+  .map-container {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .map-container > :not(.fx-hex) {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  /* Findings: a figure fills the panel's width and its maps reach the edges */
+  .findings-figure {
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-radius: 0;
+  }
+
+  .findings-figure .fx-hex {
+    margin-left: -16px;
+    margin-right: -16px;
+  }
 }
