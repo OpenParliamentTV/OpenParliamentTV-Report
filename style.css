@@ -59,7 +59,7 @@
   --sidebar-width: 600px;
 }
 
-body.darkmode {
+html.darkmode {
   --primary-bg-color: #404149;
   --secondary-bg-color: #303139;
   --primary-fg-color: #efefef;
@@ -110,6 +110,11 @@ html, body {
   font-size: 15px;
 }
 
+/* The canvas has the colour of the mode from the first paint, even one before <body> is read */
+html {
+  background: var(--secondary-bg-color);
+}
+
 body {
   /* The track of a bar: a light tint of the text colour */
   --bar-track: color-mix(in srgb, var(--primary-fg-color) 18%, var(--primary-bg-color));
@@ -125,7 +130,54 @@ body {
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
   font-size: 15px;
   font-weight: 300;
+}
+
+/* Switching between light and dark mode fades the colours of the page and its panels, and only then: site.js sets the class theme-fade on <html> for the length of the fade. A page that arrives in dark mode is dark from its first paint (site.js sets the class darkmode in <head>) and never fades into it */
+html.theme-fade body {
   transition: background-color 0.4s, color 0.4s;
+}
+
+html.theme-fade .app-header,
+html.theme-fade .panel,
+html.theme-fade .criteria-card,
+html.theme-fade .data-table th,
+html.theme-fade .cite-block,
+html.theme-fade .profile-overlay-header {
+  transition: background-color 0.4s;
+}
+
+/* From one page of the site to the next, browsers that can (cross-document view transitions) keep the old page in view until the new one is drawn and then fade the one into the other. The header is a part of its own in the transition (.app-header): it stays in place and only its active menu item changes */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+/* Parts that a page script draws from data it loads first (data-await) stay invisible while they wait, with their room kept, and fade in once they are drawn (OPTV.ready in site.js), so the page does not build up in jumps. Without scripts they show at once */
+html.js [data-await] {
+  transition: opacity 0.25s ease-out, visibility 0s;
+}
+
+html.js [data-await]:not(.ready) {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* The footer waits with them, so it does not stand below a part that is still empty and drop when the part is drawn */
+html.js .app-footer {
+  transition: opacity 0.25s ease-out, visibility 0s;
+}
+
+html.js body:has([data-await]:not(.ready)) .app-footer {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-await],
+  html.js .app-footer {
+    transition: none;
+  }
 }
 
 /* Links in text are blue, bolder than their text and underlined; the underline darkens under the pointer.
@@ -177,7 +229,7 @@ hr {
   z-index: 100;
   background: var(--primary-bg-color);
   box-shadow: 0 0 4px var(--shadow-color);
-  transition: background-color 0.4s;
+  view-transition-name: site-header; /* stays in place from page to page (@view-transition above) */
 }
 
 .header-inner {
@@ -212,7 +264,7 @@ hr {
   flex-shrink: 0;
 }
 
-body.darkmode .brand-logo {
+html.darkmode .brand-logo {
   filter: brightness(2.8);
 }
 
@@ -429,7 +481,6 @@ body.darkmode .brand-logo {
   background: var(--primary-bg-color);
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
-  transition: background-color 0.4s;
 }
 
 /* Panels in the page layout keep 16px to the header and to each other */
@@ -694,7 +745,6 @@ body.darkmode .brand-logo {
   border-radius: var(--radius);
   padding: 10px;
   background: var(--secondary-bg-color);
-  transition: background-color 0.4s;
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -924,7 +974,6 @@ select:focus {
   letter-spacing: 0.3px;
   white-space: nowrap;
   user-select: none;
-  transition: background-color 0.4s;
 }
 
 .data-table th.sortable {
@@ -1231,7 +1280,6 @@ html:not(.js) .main-content > .loading {
   background: var(--secondary-bg-color);
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
-  transition: background-color 0.4s;
 }
 
 .cite-block-head {
@@ -1649,7 +1697,6 @@ html:not(.js) .main-content > .loading {
   padding: 12px 0;
   border-bottom: 1px solid var(--border-color);
   background: var(--primary-bg-color);
-  transition: background-color 0.4s;
 }
 
 .profile-overlay-header .detail-back {
@@ -2151,7 +2198,7 @@ html:not(.js) .main-content > .loading {
   outline: none;
 }
 
-body.darkmode .text-input {
+html.darkmode .text-input {
   color-scheme: dark;
 }
 
@@ -2209,8 +2256,10 @@ body.darkmode .text-input {
   container-type: inline-size;
 }
 
+/* As high as the bars and the names of the years below them (.years-bar-box, .years-label) before updates.js draws them, so the filters do not grow when it does */
 .years-cols {
   display: flex;
+  min-height: calc(var(--years-bars) + 4px + 10px + 1.2 * 12px);
 }
 
 .years-col {
@@ -2559,6 +2608,11 @@ button.chip-remove {
 .updates-count {
   display: none;
   margin: 0 0 8px;
+}
+
+/* Until updates.js has counted the updates, the line keeps its room */
+.updates-count:empty::before {
+  content: "\a0";
 }
 
 /* Cards in as many columns as fit */

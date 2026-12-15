@@ -27,15 +27,15 @@
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="Updates · Research — Open Parliament TV" href="../../feeds/updates.xml">
   <link rel="preload" href="../../fonts/OpenSans/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/OpenSans/open-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../fonts/FrameTrail/FrameTrail.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/open-sans.css">
   <link rel="stylesheet" href="../../css/frametrail-webfont.css">
   <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://openparliament.tv/#organization","name":"Open Parliament TV","url":"https://openparliament.tv/"},{"@type":"CollectionPage","@id":"https://research.openparliament.tv/updates/HT/#updates","name":"Updates concerning the National Assembly of Haiti","description":"2 updates on the video, transcripts and open data of the National Assembly of Haiti: launches, changes, shutdowns, plans and events since 2012.","url":"https://research.openparliament.tv/updates/HT/","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","publisher":{"@id":"https://openparliament.tv/#organization"},"isPartOf":{"@id":"https://research.openparliament.tv/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Open Parliament TV Research","item":"https://research.openparliament.tv/"},{"@type":"ListItem","position":2,"name":"Updates","item":"https://research.openparliament.tv/updates/"},{"@type":"ListItem","position":3,"name":"Updates concerning the National Assembly of Haiti","item":"https://research.openparliament.tv/updates/HT/"}]}]}</script>
 </head>
 <body>
-  <script src="../../site.js"></script>
-
   <header class="app-header">
     <div class="header-inner">
       <a class="header-brand" href="../../">
@@ -48,8 +48,7 @@
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Main">
         <a class="nav-link" href="../../">
-          <span class="icon-info-circled" aria-hidden="true"></span>
-          <span class="nav-label" data-label="Intro">Intro</span>
+          <span class="nav-label" data-label="Introduction">Introduction</span>
         </a>
         <a class="nav-link" href="../../report/">
           <span class="icon-chart-bar" aria-hidden="true"></span>
@@ -85,7 +84,7 @@
           <span class="icon-down-open" aria-hidden="true"></span>
         </button>
       </div>
-      <div class="filter-content" id="filterContent">
+      <div class="filter-content" id="filterContent" data-await>
         <div class="filter-row updates-filters">
           <div class="filter-group updates-search">
             <label class="score-slider-label" for="searchInput">Search</label>
@@ -152,15 +151,15 @@
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
         <h3>Types</h3>
-        <div class="facet" id="facetTypes"></div>
+        <div class="facet" id="facetTypes" data-await></div>
       </section>
     </aside>
     <section class="updates-panel">
       <p class="updates-context" id="updatesContext"><span>Updates concerning <strong>National Assembly of Haiti</strong>.</span><a class="btn-link" href="../../report/HT/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a></p>
-      <p class="updates-count" id="updatesCount"></p>
+      <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList"><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-17-chamber-restructuring-plans-website-and-archive-digitisation">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-17-chamber-restructuring-plans-website-and-archive-digitisation">
         <div class="update-meta">
           <time datetime="2023-07-17">2023-07-17</time>
           <span class="update-type update-type-planned">Planned</span>
@@ -179,6 +178,7 @@
         <p class="update-text">USAID&#39;s Parliamentary Strengthening Program, run by DAI from 2011-10, plans to continue and expand the parliament&#39;s media outreach through its website, a television programme, radio and its YouTube channel, and trains the parliament&#39;s IT staff to update the website themselves. An earlier USAID project had produced the website and the TV and radio programmes on the work of the parliament and had provided equipment and training for recording the sittings.</p>
         <p class="update-sources"><span class="update-sources-label">Sources:</span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="http://web.archive.org/web/20130216030213/http://haiti.usaid.gov/work/docs/governance/120523_parliamentary_strengthening_program.pdf" target="_blank" rel="noopener">USAID fact sheet</a></span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="http://web.archive.org/web/20130216060353/http://haiti.usaid.gov/media/releases/20111121_parliament.pdf" target="_blank" rel="noopener">USAID press release</a></span></p>
       </article></div></div>
+      <script>OPTV.relativeDates(document.getElementById('updatesList')); OPTV.ready(document.getElementById('updatesList'));</script>
       <div id="listSentinel" hidden></div>
     </section>
     </div>

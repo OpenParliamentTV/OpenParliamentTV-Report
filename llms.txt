@@ -6,7 +6,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 
 ## Pages
 
-- [Intro](https://research.openparliament.tv/): why and how the report was made
+- [Introduction](https://research.openparliament.tv/): why and how the report was made
 - [Integration Feasibility Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
 - [Findings](https://research.openparliament.tv/findings/): method, limits and what holds across the national parliaments
 - [Updates](https://research.openparliament.tv/updates/): the log of updates; those concerning one parliament at https://research.openparliament.tv/updates/{CODE}/; an update has the address https://research.openparliament.tv/updates/#{ID}

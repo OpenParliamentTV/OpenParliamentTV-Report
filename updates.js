@@ -499,8 +499,7 @@
   }
 
   async function init() {
-    // The updates of the current month show how long ago they were, from the first paint of the updates the page arrived with
-    relativeDates(el('updatesList'));
+    // The updates the page arrived with already show how long ago they were: the page does it as soon as their list is read, before it shows the list (scripts/pages/updates.html)
     // The links written into the page are relative to its address, whose folder changes with the parliament chosen: fix what they lead to
     document.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
     const canonical = document.querySelector('link[rel="canonical"]');
@@ -519,6 +518,7 @@
       console.error('Failed to load the updates:', err);
       el('loading').textContent = 'The filters and further updates could not be loaded. Please reload the page.';
       el('loading').hidden = false;
+      OPTV.ready();
       return;
     }
     buildControls();
@@ -527,6 +527,8 @@
     readAddress();
     update();
     showTarget();
+    // The filters and the counts waited for the data (data-await), with their room kept; the updates of the page showed at once
+    OPTV.ready();
   }
 
   document.addEventListener('DOMContentLoaded', init);

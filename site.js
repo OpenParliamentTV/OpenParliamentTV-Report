@@ -1,6 +1,6 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the fade-in of the parts a page draws from its data, the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded in <head>, before anything of the page is drawn: the saved dark mode is set on <html> before the first paint, so a page arrives dark and does not flash light when switching.
    ================================================================ */
 
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
@@ -210,6 +210,11 @@ if (location.hostname === 'research.openparliament.tv') {
   document.head.append(script);
 }
 
+// Parts that a page script draws from data it loads first, or changes as soon as it runs, carry the attribute data-await: they stay invisible while they wait, with their room kept, and fade in once drawn (style.css), so that a page does not build up in jumps. The page script calls OPTV.ready() when it has drawn them, or when its data could not be loaded, and OPTV.ready(part) for a part that is done before the others; they show at the latest HOLD_MAX (below) after the page is parsed, should the data be slow or a script fail
+OPTV.ready = (...parts) => {
+  (parts.length ? parts : document.querySelectorAll('[data-await]')).forEach(part => part.classList.add('ready'));
+};
+
 // A page that changes its address and title without loading (a profile opened in the Report) counts as a visit of the new address
 OPTV.pageView = () => {
   if (!window._paq) return;
@@ -254,18 +259,32 @@ OPTV.initCitation = (box) => {
 
 (() => {
   const DARKMODE_KEY = 'optv-darkmode';
+  // The colour of the browser's bar on phones: the background of the header (--primary-bg-color in style.css) in either mode
+  const THEME_COLOR = { light: '#ffffff', dark: '#404149' };
+  // The longest a part of a page waits for its data before it shows (data-await, OPTV.ready)
+  const HOLD_MAX = 2000;
   // Keep in sync with the menu breakpoint in style.css
   const MOBILE_MENU_QUERY = window.matchMedia('(max-width: 899px)');
+  const page = document.documentElement;
 
-  if (localStorage.getItem(DARKMODE_KEY) === 'true') {
-    document.body.classList.add('darkmode');
+  function setDarkMode(dark) {
+    page.classList.toggle('darkmode', dark);
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? THEME_COLOR.dark : THEME_COLOR.light);
   }
 
+  // Before the first paint: this script stands in <head>
+  if (localStorage.getItem(DARKMODE_KEY) === 'true') setDarkMode(true);
+
+  // The button fades the colours from one mode to the other: theme-fade on <html> turns on the fade of the colours (style.css) for as long as it takes, and at no other time do they fade
   function initDarkModeButton() {
     const btn = document.querySelector('.darkmode-btn');
+    let fading;
     btn.addEventListener('click', () => {
-      document.body.classList.toggle('darkmode');
-      localStorage.setItem(DARKMODE_KEY, document.body.classList.contains('darkmode'));
+      page.classList.add('theme-fade');
+      setDarkMode(!page.classList.contains('darkmode'));
+      localStorage.setItem(DARKMODE_KEY, page.classList.contains('darkmode'));
+      clearTimeout(fading);
+      fading = setTimeout(() => page.classList.remove('theme-fade'), 500);
     });
   }
 
@@ -293,9 +312,11 @@ OPTV.initCitation = (box) => {
       }
     });
     MOBILE_MENU_QUERY.addEventListener('change', () => setOpen(false));
+    // Leaving the page through the open menu: it closes first, so the picture of the page that fades into the next one (the view transition, style.css) shows it closed
+    window.addEventListener('pageswap', () => setOpen(false));
   }
 
-  // Latest updates (Intro): the newest entries of the Updates page as its cards, by title without text and sources, each linked to its place there. Their titles are h4, below the h3 of the sidebar section
+  // Latest updates (Intro): the newest entries of the Updates page as its cards, by title without text and sources, each linked to its place there. Their titles are h4, below the h3 of the sidebar section. The sidebar waits for them (data-await), so that its other sections do not move down when they arrive
   async function initLatestUpdates() {
     const list = document.getElementById('latestUpdates');
     if (!list) return;
@@ -308,6 +329,7 @@ OPTV.initCitation = (box) => {
       console.error('Failed to load the latest updates:', err);
       list.hidden = true;
     }
+    window.OPTV.ready();
   }
 
   // "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest
@@ -325,5 +347,6 @@ OPTV.initCitation = (box) => {
     initMenu();
     initLatestUpdates();
     initUpdateCards();
+    setTimeout(() => window.OPTV.ready(), HOLD_MAX);
   });
 })();

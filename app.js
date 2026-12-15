@@ -964,7 +964,7 @@ function pageBefore() {
   if (from.origin !== location.origin || !from.href.startsWith(OPTV.root) || history.length < 2) return null;
   const page = from.href.slice(OPTV.root.length).split(/[?#]/)[0].replace(/index\.html$/, '');
   if (page.startsWith('updates/')) return 'Updates';
-  return { '': 'Intro', 'findings/': 'Findings' }[page] || null;
+  return { '': 'Introduction', 'findings/': 'Findings' }[page] || null;
 }
 
 // Whether the open profile is the one a link from another page of this site led to
@@ -1296,8 +1296,12 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
   readHead();
 
+  // The filters, the map and the sidebar wait for the data (data-await) and show once drawn, or with the message that it could not be loaded
   const ok = await loadData();
-  if (!ok) return;
+  if (!ok) {
+    OPTV.ready();
+    return;
+  }
   // The heading of the Report, for search engines and screen readers; the page of a parliament arrives without it, its heading being the name of the parliament
   if (!document.getElementById('reportTitle')) {
     document.querySelector('main').insertAdjacentHTML('afterbegin', `<h1 class="visually-hidden" id="reportTitle" hidden>Integration Feasibility Report of ${state.data.length} parliaments</h1>`);
@@ -1330,6 +1334,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Initial render
   onFilterChange();
+  OPTV.ready();
 
   // The page of a parliament (/report/{CODE}/) shows its profile; closing it leads to the Report, and the back button to the page of this site that the link was on
   const linked = profileFromPath();

@@ -27,15 +27,15 @@
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="Updates · Research — Open Parliament TV" href="../../feeds/updates.xml">
   <link rel="preload" href="../../fonts/OpenSans/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/OpenSans/open-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../fonts/FrameTrail/FrameTrail.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/open-sans.css">
   <link rel="stylesheet" href="../../css/frametrail-webfont.css">
   <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://openparliament.tv/#organization","name":"Open Parliament TV","url":"https://openparliament.tv/"},{"@type":"CollectionPage","@id":"https://research.openparliament.tv/updates/GA/#updates","name":"Updates concerning the Parliament of Gabon","description":"4 updates on the video, transcripts and open data of the Parliament of Gabon: launches, changes, shutdowns, plans and events since 2021.","url":"https://research.openparliament.tv/updates/GA/","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","publisher":{"@id":"https://openparliament.tv/#organization"},"isPartOf":{"@id":"https://research.openparliament.tv/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Open Parliament TV Research","item":"https://research.openparliament.tv/"},{"@type":"ListItem","position":2,"name":"Updates","item":"https://research.openparliament.tv/updates/"},{"@type":"ListItem","position":3,"name":"Updates concerning the Parliament of Gabon","item":"https://research.openparliament.tv/updates/GA/"}]}]}</script>
 </head>
 <body>
-  <script src="../../site.js"></script>
-
   <header class="app-header">
     <div class="header-inner">
       <a class="header-brand" href="../../">
@@ -48,8 +48,7 @@
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Main">
         <a class="nav-link" href="../../">
-          <span class="icon-info-circled" aria-hidden="true"></span>
-          <span class="nav-label" data-label="Intro">Intro</span>
+          <span class="nav-label" data-label="Introduction">Introduction</span>
         </a>
         <a class="nav-link" href="../../report/">
           <span class="icon-chart-bar" aria-hidden="true"></span>
@@ -85,7 +84,7 @@
           <span class="icon-down-open" aria-hidden="true"></span>
         </button>
       </div>
-      <div class="filter-content" id="filterContent">
+      <div class="filter-content" id="filterContent" data-await>
         <div class="filter-row updates-filters">
           <div class="filter-group updates-search">
             <label class="score-slider-label" for="searchInput">Search</label>
@@ -152,15 +151,15 @@
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
         <h3>Types</h3>
-        <div class="facet" id="facetTypes"></div>
+        <div class="facet" id="facetTypes" data-await></div>
       </section>
     </aside>
     <section class="updates-panel">
       <p class="updates-context" id="updatesContext"><span>Updates concerning <strong>Parliament of Gabon</strong>.</span><a class="btn-link" href="../../report/GA/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a></p>
-      <p class="updates-count" id="updatesCount"></p>
+      <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList"><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-29-national-assembly-presents-redesigned-website-and-gtlan-platform">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-29-national-assembly-presents-redesigned-website-and-gtlan-platform">
         <div class="update-meta">
           <time datetime="2026-04-29">2026-04-29</time>
           <span class="update-type update-type-changed">Changed</span>
@@ -197,6 +196,7 @@
         <p class="update-text">The National Assembly resumed its sittings of oral questions to the government on 2021-04-27, but Gabon Télévision, which had traditionally carried these sittings live, did not broadcast them. A month later none of the sittings since the resumption had been broadcast; only the ministers gave summaries.</p>
         <p class="update-sources"><span class="update-sources-label">Sources:</span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="https://www.lunion-archives.org/web.11/dmdocuments/N13610-28-04-2021-003.pdf" target="_blank" rel="noopener">L&#39;Union report of the sitting</a></span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="https://www.lunion-archives.org/web.11/dmdocuments/N13613-03-05-2021-005.pdf" target="_blank" rel="noopener">L&#39;Union weekly review</a></span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="https://gabonmediatime.com/gabon-faustin-boukoubi-prive-le-peuple-des-questions-orales-au-gouvernement/" target="_blank" rel="noopener">Gabon Media Time article</a></span></p>
       </article></div></div>
+      <script>OPTV.relativeDates(document.getElementById('updatesList')); OPTV.ready(document.getElementById('updatesList'));</script>
       <div id="listSentinel" hidden></div>
     </section>
     </div>

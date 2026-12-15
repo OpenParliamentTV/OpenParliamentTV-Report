@@ -27,15 +27,16 @@
   <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
   <link rel="alternate" type="application/rss+xml" title="Updates · Research — Open Parliament TV" href="../../feeds/updates.xml">
   <link rel="preload" href="../../fonts/OpenSans/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/OpenSans/open-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../../fonts/FrameTrail/FrameTrail.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../../css/open-sans.css">
   <link rel="stylesheet" href="../../css/frametrail-webfont.css">
   <link rel="stylesheet" href="../../style.css">
+  <script src="../../site.js"></script>
+  <link rel="expect" href="#contentArea" blocking="render">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://openparliament.tv/#organization","name":"Open Parliament TV","url":"https://openparliament.tv/"},{"@type":"Report","@id":"https://research.openparliament.tv/report/EG/#profile","headline":"Parliament of Egypt","name":"Parliament of Egypt: profile in the Integration Feasibility Report","description":"Parliament profile of the Parliament of Egypt: how it publishes the video and the written record of its debates, with data access, speaker data and existing corpora.","url":"https://research.openparliament.tv/report/EG/","mainEntityOfPage":"https://research.openparliament.tv/report/EG/","dateModified":"2026-12-14","inLanguage":"en","license":"https://creativecommons.org/licenses/by/4.0/","image":"https://research.openparliament.tv/share/EG.jpg?v=5c0f9ae222","about":{"@type":"GovernmentOrganization","name":"Parliament of Egypt","areaServed":"Egypt","alternateName":["البرلمان"]},"author":{"@id":"https://openparliament.tv/#organization"},"publisher":{"@id":"https://openparliament.tv/#organization"},"isPartOf":{"@id":"https://research.openparliament.tv/report/#dataset"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Open Parliament TV Research","item":"https://research.openparliament.tv/"},{"@type":"ListItem","position":2,"name":"Integration Feasibility Report","item":"https://research.openparliament.tv/report/"},{"@type":"ListItem","position":3,"name":"Parliament of Egypt","item":"https://research.openparliament.tv/report/EG/"}]}]}</script>
 </head>
 <body>
-  <script src="../../site.js"></script>
-
   <header class="app-header">
     <div class="header-inner">
       <a class="header-brand" href="../../">
@@ -48,8 +49,7 @@
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Main">
         <a class="nav-link" href="../../">
-          <span class="icon-info-circled" aria-hidden="true"></span>
-          <span class="nav-label" data-label="Intro">Intro</span>
+          <span class="nav-label" data-label="Introduction">Introduction</span>
         </a>
         <a class="nav-link active" href="../../report/" aria-current="page">
           <span class="icon-chart-bar" aria-hidden="true"></span>
@@ -78,7 +78,7 @@
 
   <main class="app-main app-layout profile-open">
     
-    <section class="panel filter-bar" id="filterBar">
+    <section class="panel filter-bar" id="filterBar" data-await>
       <div class="filter-bar-top" id="filterBarTop">
         <button class="filter-toggle" id="filterToggle">
           Filters <span class="filter-count" id="filterCount"></span>
@@ -165,7 +165,7 @@
     </div></div><div class="profile-example-block"><h2>Example Speech</h2><div class="table-scroll"><table><thead><tr><th>Type</th><th>Link</th><th>Link Level</th><th>Notes</th></tr></thead><tbody><tr><td>Video</td><td><a href="https://www.youtube.com/watch?v=sG_IJCd1TDI" target="_blank" rel="noopener">https://www.youtube.com/watch?v=sG_IJCd1TDI</a></td><td>Speech</td><td>Hisham Badawi (Speaker), 2026-10-01, address at the opening of the second ordinary session of the third legislative term. Clip on the House's YouTube channel, which clips only the Speaker's addresses (see Video Sources).</td></tr><tr><td>Text</td><td><a href="https://www.parliament.gov.eg/News_Show.aspx?frm=5876" target="_blank" rel="noopener">https://www.parliament.gov.eg/News_Show.aspx?frm=5876</a></td><td>Speech</td><td>Same address, full text in a Parliament News Agency item on the House website. No record of the debates is online after 2022-03-07, and the House news gives only a summary of the Prime Minister's statement of 2026-04-21, so no ordinary speech could be paired.</td></tr></tbody></table></div></div></div><div class="profile-main-row profile-ai-note"><h2>Note on the use of AI</h2><p>When researching parliaments we are using different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered in the research profiles for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles, such as this one, and several text sections of the <a href="../../findings/">findings</a> have been written using AI. The information in each profile is verified. Whenever information is updated by an automated research workflow, the profile is flagged for re-verification and only published when all information has been verified again.</p></div></div></article></div>
     </div>
 
-    <div class="content-area" id="contentArea">
+    <div class="content-area" id="contentArea" data-await>
       <section class="main-content">
         <div class="loading" id="loading">Loading parliament data...</div>
         

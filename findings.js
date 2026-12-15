@@ -1208,6 +1208,8 @@
     else showHashTarget();
     track();
     initState();
+    // The page waited for its figures and charts (data-await on .findings-layout), so that the text does not move as they arrive: show it, at its place
+    OPTV.ready();
   }
 
   // The place in the page is restored here, once the charts are drawn
