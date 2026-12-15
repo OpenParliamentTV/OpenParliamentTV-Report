@@ -1,22 +1,22 @@
-# Open Parliament TV: Integration Feasibility Report
+# Open Parliament TV Research
 
-This repository holds the published site of the Integration Feasibility Report, <https://research.openparliament.tv>: profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), a page of findings that hold across all of them, and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
+This repository holds the published site of Open Parliament TV Research, <https://research.openparliament.tv>: the Integration Feasibility Report, with profiles of national, regional and supranational parliaments (how each publishes the video and the proceedings of its plenary sittings, and how feasible it is to bring both together in [Open Parliament TV](https://openparliament.tv)), a page of findings that hold across all of them, and a log of launches, changes, shutdowns, plans and events concerning parliamentary data.
 
-Every file here is generated or copied from the repository in which the report is written. A change made in this repository is overwritten by the next update of the report.
+Every file here is generated or copied from the repository in which the site is written. A change made in this repository is overwritten by the next update of the site.
 
 ## Pages
 
 | Address | Content |
 |---------|---------|
 | `/` | Intro: why and how the report was made |
-| `/report/` | The interactive report: all parliaments on a map and in a table, with filters |
+| `/report/` | The Integration Feasibility Report: all parliaments on a map and in a table, with filters |
 | `/report/{CODE}/` | The profile of one parliament, e.g. `/report/DE/` |
 | `/findings/` | What holds across the national parliaments |
 | `/updates/` | The log of updates, newest first |
 | `/updates/{CODE}/`, `/updates/global/` | The updates concerning one parliament, and those concerning none |
 | `/updates/#{ID}` | One update |
 
-Every page holds its content in its HTML and can be read without scripts. [`sitemap.xml`](sitemap.xml) lists all pages, [`llms.txt`](llms.txt) says where the texts of the report are as Markdown and data, and `share/` holds the picture that a link to a page shows where it is posted.
+Every page holds its content in its HTML and can be read without scripts. [`sitemap.xml`](sitemap.xml) lists all pages, [`llms.txt`](llms.txt) says where the texts of the site are as Markdown and data, and `share/` holds the picture that a link to a page shows where it is posted.
 
 ## Data
 
@@ -36,7 +36,7 @@ A parliament's code is its ISO 3166-1 code (`FI`), or its ISO 3166-2 code for a 
 
 ## Licence
 
-The data and the texts of the report (everything in `db/`, and the texts of the pages) are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). The code of the site (`*.html`, `*.js`, `*.css`) is licensed under the [MIT License](LICENSE-CODE).
+The data and the texts of the site (everything in `db/`, and the texts of the pages) are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). The code of the site (`*.html`, `*.js`, `*.css`) is licensed under the [MIT License](LICENSE-CODE).
 
 Third-party files keep their own licences: the Open Sans fonts in `fonts/OpenSans/` (SIL Open Font License 1.1). The hexagon maps in the data are drawn from the country shapes of world-atlas (ISC licence), which are made from Natural Earth data, in the public domain.
 

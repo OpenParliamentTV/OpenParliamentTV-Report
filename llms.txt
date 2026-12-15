@@ -1,13 +1,13 @@
-# Integration Feasibility Report
+# Open Parliament TV Research
 
-> Research by Open Parliament TV on how parliaments publish the video and the written record of their plenary debates, and how feasible it is to bring the two together speech by speech. 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a log of 2,164 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
+> Research by Open Parliament TV on how parliaments publish the video and the written record of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a log of 2,172 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
 
-The report is updated continuously and is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
+The site is updated continuously, and the Integration Feasibility Report is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
 
 ## Pages
 
 - [Intro](https://research.openparliament.tv/): why and how the report was made
-- [Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
+- [Integration Feasibility Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
 - [Findings](https://research.openparliament.tv/findings/): method, limits and what holds across the national parliaments
 - [Updates](https://research.openparliament.tv/updates/): the log of updates; those concerning one parliament at https://research.openparliament.tv/updates/{CODE}/; an update has the address https://research.openparliament.tv/updates/#{ID}
 

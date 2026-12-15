@@ -1,11 +1,11 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and date range. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter.
-   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025), and #ID points to one entry, whose own link is /updates/#{ID}.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter.
+   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, codeFolder, fold, parliamentPicker } = OPTV;
+  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -25,9 +25,10 @@
     entries: [],
     parliaments: {},
     types: [],
-    filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' },
+    years: [],         // every year from the oldest update to the newest
+    filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
     filtered: [],
-    counts: { types: {} },
+    counts: { types: {}, years: {}, months: {}, yearOnly: {} },
     rendered: 0,
     lastGroup: null,
     arrived: true,     // the list still holds the cards the page arrived with
@@ -38,23 +39,28 @@
 
   // ---------- Dates ----------
 
-  // An entry is dated to the day, the month or the year. First and last day of what its date covers, as YYYY-MM-DD
-  function dateSpan(date) {
-    if (date.length === 4) return [`${date}-01-01`, `${date}-12-31`];
-    if (date.length === 7) return [`${date}-01`, `${date}-${lastDay(date)}`];
-    return [date, date];
+  // An entry is dated to the day, the month or the year, so it lies in one year
+  const yearOf = entry => Number(entry.date.slice(0, 4));
+
+  // A from or to value of the address as a year: YYYY, or a date that starts with it, as older links have; 0 if it is none
+  function addressYear(value) {
+    return /^\d{4}(-\d{2}(-\d{2})?)?$/.test(value || '') ? Number(value.slice(0, 4)) : 0;
   }
 
-  function lastDay(month) {
-    const [y, m] = month.split('-').map(Number);
-    return String(new Date(Date.UTC(y, m, 0)).getUTCDate()).padStart(2, '0');
+  // Set the years shown, each limited to the years of the updates. A handle at its end of the slider filters nothing, so its year is ''
+  function setPeriod(from, to) {
+    const f = state.filters;
+    const oldest = state.years[0], newest = state.years[state.years.length - 1];
+    from = Math.min(Math.max(from || oldest, oldest), newest);
+    to = Math.max(Math.min(to || newest, newest), from);
+    f.from = from > oldest ? from : '';
+    f.to = to < newest ? to : '';
   }
 
-  // A from or to value of the address (YYYY, YYYY-MM or YYYY-MM-DD) as a full date, '' if it is none
-  function fullDate(value, end) {
-    if (!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(value || '')) return '';
-    const span = dateSpan(value);
-    return end ? span[1] : span[0];
+  // The first and the last year shown
+  function period() {
+    const f = state.filters;
+    return [f.from || state.years[0], f.to || state.years[state.years.length - 1]];
   }
 
   function monthHeading(key) {
@@ -94,8 +100,7 @@
     f.q = (params.get('q') || '').trim();
     f.types = new Set((params.get('type') || '').split(',').filter(t => state.types.includes(t)));
     f.code = '';
-    f.from = fullDate(params.get('from'), false);
-    f.to = fullDate(params.get('to'), true);
+    setPeriod(addressYear(params.get('from')), addressYear(params.get('to')));
     const folder = addressFolder();
     if (folder === codeFolder(GLOBAL)) f.code = GLOBAL;
     else if (state.parliaments[folder]) f.code = folder;
@@ -127,29 +132,31 @@
       title = `Updates: ${state.parliaments[f.code].label}`;
       heading = `Updates concerning the ${state.parliaments[f.code].label}`;
     }
-    document.title = `${title} · Integration Feasibility Report — Open Parliament TV`;
+    document.title = `${title} · Research — Open Parliament TV`;
     el('updatesTitle').textContent = heading;
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical && state.canonical) canonical.href = state.canonical + folder;
   }
 
-  // One pass over all entries: those that pass every filter, and for the sidebar the number of entries per type that pass all the other filters, so each number says what choosing that type would show
+  // One pass over all entries: those that pass every filter, and the number of entries per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars spread it over the twelve months
   function applyFilters() {
     const f = state.filters;
     const terms = fold(f.q).split(/\s+/).filter(Boolean);
-    const counts = { types: {} };
+    const counts = { types: {}, years: {}, months: {}, yearOnly: {} };
     const add = (bucket, key) => { bucket[key] = (bucket[key] || 0) + 1; };
     const result = [];
     for (const entry of state.entries) {
       if (!terms.every(term => haystack(entry).includes(term))) continue;
       const type = !f.types.size || f.types.has(entry.type);
       const code = !f.code || (f.code === GLOBAL ? !entry.codes.length : entry.codes.includes(f.code));
-      let date = true;
-      if (f.from || f.to) {
-        const [start, end] = dateSpan(entry.date);
-        date = !(f.from && end < f.from) && !(f.to && start > f.to);
-      }
+      const year = yearOf(entry);
+      const date = !(f.from && year < f.from) && !(f.to && year > f.to);
       if (code && date) add(counts.types, entry.type);
+      if (type && code) {
+        add(counts.years, year);
+        if (entry.date.length === 4) add(counts.yearOnly, year);
+        else add(counts.months, entry.date.slice(0, 7));
+      }
       if (type && code && date) result.push(entry);
     }
     state.counts = counts;
@@ -158,7 +165,7 @@
 
   function activeFilterCount() {
     const f = state.filters;
-    return (f.q ? 1 : 0) + f.types.size + (f.code ? 1 : 0) + (f.from ? 1 : 0) + (f.to ? 1 : 0);
+    return (f.q ? 1 : 0) + f.types.size + (f.code ? 1 : 0) + (f.from || f.to ? 1 : 0);
   }
 
   // ---------- Rendering ----------
@@ -184,6 +191,7 @@
       html += `<div class="updates-cell">${heading}${updateCard(entry, state.parliaments, { selected: state.filters.code })}</div>`;
     }
     el('updatesList').insertAdjacentHTML('beforeend', html);
+    relativeDates(el('updatesList'));
     state.rendered = end;
     el('listSentinel').hidden = state.rendered >= state.filtered.length;
   }
@@ -220,8 +228,10 @@
     if (f.code) chips.push(['code', '', parliamentLabel(f.code)]);
     state.types.filter(t => f.types.has(t)).forEach(t => chips.push(['type', t, t]));
     if (f.q) chips.push(['q', '', `“${f.q}”`]);
-    if (f.from) chips.push(['from', '', `from ${f.from}`]);
-    if (f.to) chips.push(['to', '', `to ${f.to}`]);
+    if (f.from || f.to) {
+      const [from, to] = period();
+      chips.push(['years', '', from === to ? `${from}` : !f.to ? `from ${from}` : !f.from ? `until ${to}` : `${from}–${to}`]);
+    }
     el('activeChips').innerHTML = chips.map(([key, value, label]) =>
       `<span class="active-chip">${escapeHtml(label)}<button type="button" class="chip-remove" data-key="${key}" data-value="${escapeHtml(value)}" aria-label="Remove filter ${escapeHtml(label)}">&times;</button></span>`
     ).join('');
@@ -258,6 +268,32 @@
     })).join('');
   }
 
+  // The slider of the years: a column per year with a bar per month, lighter outside the years shown, the part of the track between the two handles, and the handles. A bar is as high as the number of updates of its month, plus a twelfth of those dated to the year only, so that every update of a year shows in its column. A column's own year is chosen with a click (bindControls), and pointing at it gives the number of updates of the year
+  function renderYears() {
+    const [from, to] = period();
+    const n = state.years.length;
+    const c = state.counts;
+    const bars = state.years.map(year => {
+      const spread = (c.yearOnly[year] || 0) / 12;
+      return Array.from({ length: 12 }, (_, m) => (c.months[`${year}-${String(m + 1).padStart(2, '0')}`] || 0) + spread);
+    });
+    const max = Math.max(0, ...bars.flat());
+    el('yearsCols').innerHTML = state.years.map((year, i) => {
+      const count = c.years[year] || 0;
+      const months = bars[i].map(value => `<span class="years-month">${value ? `<span class="years-bar" style="height: ${value / max * 100}%"></span>` : ''}</span>`).join('');
+      return `<div class="years-col${year < from || year > to ? ' out' : ''}" data-year="${year}" title="${year}: ${count.toLocaleString('en-GB')} ${count === 1 ? 'update' : 'updates'}">
+        <span class="years-bar-box">${months}</span>
+        <span class="years-label">${year}</span>
+      </div>`;
+    }).join('');
+    const fill = el('yearsFill');
+    fill.style.left = `${(from - state.years[0]) / n * 100}%`;
+    fill.style.width = `${(to - from + 1) / n * 100}%`;
+    el('fromInput').value = from;
+    el('toInput').value = to;
+    el('yearsValue').textContent = from === to ? from : `${from} – ${to}`;
+  }
+
   // What the updates come from: the figures of the news scan registry (built by scripts/build_report.py) and the year of the oldest update
   function renderAbout(m) {
     const about = el('updatesAbout');
@@ -267,7 +303,7 @@
     }
     const n = value => `<strong>${value.toLocaleString('en-GB')}</strong>`;
     const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
-    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about video technology, transcripts and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries since <strong>${oldest}</strong>.`;
+    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about video technology, transcripts and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries. The archive dates back to <strong>${oldest}</strong>.`;
   }
 
   function renderControls() {
@@ -275,8 +311,6 @@
     el('searchInput').value = f.q;
     el('parliamentInput').value = pickerLabel(f.code);
     el('parliamentClear').hidden = !f.code;
-    el('fromInput').value = f.from;
-    el('toInput').value = f.to;
     el('sortSelect').value = f.sort;
     el('typeChips').querySelectorAll('button').forEach(btn => {
       const on = f.types.has(btn.dataset.type);
@@ -291,6 +325,7 @@
     if (controls) renderControls();
     renderSummary();
     renderFacets();
+    renderYears();
     renderList();
   }
 
@@ -344,12 +379,12 @@
       `<button type="button" class="type-chip update-type-${type.toLowerCase()}" data-type="${type}" aria-pressed="false">${type}</button>`
     ).join('');
 
-    const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
-    const newest = state.entries[0].date.slice(0, 4);
+    // The slider: both handles step through the years. The first stands on the left edge of its year's column and the second on the right edge, so the two are a column apart when they choose the same year; the styles place them by the number of years
     for (const input of [el('fromInput'), el('toInput')]) {
-      input.min = `${oldest}-01-01`;
-      input.max = `${newest}-12-31`;
+      input.min = state.years[0];
+      input.max = state.years[state.years.length - 1];
     }
+    el('years').style.setProperty('--years', state.years.length);
   }
 
   function bindControls() {
@@ -359,8 +394,30 @@
       clearTimeout(timer);
       timer = setTimeout(() => { f.q = e.target.value.trim(); update({ controls: false }); }, 200);
     });
-    el('fromInput').addEventListener('change', e => { f.from = fullDate(e.target.value, false); update({ controls: false }); });
-    el('toInput').addEventListener('change', e => { f.to = fullDate(e.target.value, true); update({ controls: false }); });
+    // A handle of the years: it stops at the other one. The slider follows at once, the list a moment later, and at once when the handle is let go
+    let yearsTimer;
+    [el('fromInput'), el('toInput')].forEach((input, isTo) => {
+      input.addEventListener('input', () => {
+        const [from, to] = period();
+        const year = Number(input.value);
+        if (isTo) setPeriod(from, Math.max(year, from));
+        else setPeriod(Math.min(year, to), to);
+        renderYears();
+        clearTimeout(yearsTimer);
+        yearsTimer = setTimeout(() => update({ controls: false }), 150);
+      });
+      input.addEventListener('change', () => { clearTimeout(yearsTimer); update({ controls: false }); });
+    });
+    // A click on a year's column shows that year alone, a click on the only year shown all years again
+    el('yearsCols').addEventListener('click', e => {
+      const col = e.target.closest('.years-col');
+      if (!col) return;
+      const year = Number(col.dataset.year);
+      const [from, to] = period();
+      if (from === year && to === year) setPeriod(0, 0);
+      else setPeriod(year, year);
+      update({ controls: false });
+    });
     el('sortSelect').addEventListener('change', e => { f.sort = e.target.value; update(); });
     el('typeChips').addEventListener('click', e => {
       const btn = e.target.closest('button[data-type]');
@@ -372,6 +429,7 @@
       const btn = e.target.closest('.chip-remove');
       if (!btn) return;
       if (btn.dataset.key === 'type') f.types.delete(btn.dataset.value);
+      else if (btn.dataset.key === 'years') setPeriod(0, 0);
       else f[btn.dataset.key] = '';
       update();
     });
@@ -423,7 +481,7 @@
     }, { rootMargin: '600px' }).observe(el('listSentinel'));
 
     window.addEventListener('hashchange', showTarget);
-    window.addEventListener('popstate', () => { readAddress(); applyFilters(); renderControls(); renderSummary(); renderFacets(); renderList(); showTarget(); });
+    window.addEventListener('popstate', () => { readAddress(); applyFilters(); renderControls(); renderSummary(); renderFacets(); renderYears(); renderList(); showTarget(); });
   }
 
   // The entry named after # in the address: add the entries before it to the list, scroll to it and mark it
@@ -441,6 +499,8 @@
   }
 
   async function init() {
+    // The updates of the current month show how long ago they were, from the first paint of the updates the page arrived with
+    relativeDates(el('updatesList'));
     // The links written into the page are relative to its address, whose folder changes with the parliament chosen: fix what they lead to
     document.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
     const canonical = document.querySelector('link[rel="canonical"]');
@@ -450,6 +510,9 @@
       state.entries = data.entries;
       state.parliaments = data.parliaments;
       state.types = data.types;
+      const years = data.entries.map(yearOf);
+      const oldest = Math.min(...years), newest = Math.max(...years);
+      state.years = Array.from({ length: newest - oldest + 1 }, (_, i) => oldest + i);
       state.monitoring = data.monitoring;
     } catch (err) {
       // The updates of the page are in place; what is missing is the data for the filters and for the updates that follow

@@ -288,7 +288,7 @@
 
   function linkLabel(figure) {
     const shown = figure.members.length;
-    return shown === 1 ? 'Show this parliament in the Report' : `Show these ${number(shown)} parliaments in the Report`;
+    return shown === 1 ? 'Show this parliament in the Integration Feasibility Report' : `Show these ${number(shown)} parliaments in the Integration Feasibility Report`;
   }
 
   // text as a link to the Report if the figure has one, as it is if not

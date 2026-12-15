@@ -1,12 +1,12 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite box of the Intro page. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded at the start of <body>, so the saved dark mode applies before the first paint and pages do not flash white when switching.
    ================================================================ */
 
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
 document.documentElement.classList.add('js');
 
-// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page.
+// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago").
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
   const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -38,6 +38,32 @@ window.OPTV = (() => {
     return codes.slice(0, MAX_CODES - 1).map(chip).join('')
       + `<button type="button" class="type-badge update-more" aria-expanded="false">+${rest.length} more</button>`
       + `<span class="update-codes-rest" hidden>${rest.map(chip).join('')}</span>`;
+  }
+
+  // The date of an update as the time since then: "today", "2d ago", "3w ago", "2mo ago", "1y ago", in calendar days from today in the reader's time zone. Only a date to the day, and not one in the future; with all false only a date of the current month (the Updates page), with all true any date (the latest updates of the Intro). null where the date stays as it is
+  function relativeDate(date, { all = false } = {}) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(date);
+    if (!m) return null;
+    const now = new Date();
+    if (!all && (Number(m[1]) !== now.getFullYear() || Number(m[2]) !== now.getMonth() + 1)) return null;
+    const days = Math.round((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))) / 86400000);
+    if (days < 0) return null;
+    if (days === 0) return 'today';
+    if (days < 7) return `${days}d ago`;
+    if (days < 30) return `${Math.floor(days / 7)}w ago`;
+    if (days < 365) return `${Math.floor(days / 30)}mo ago`;
+    return `${Math.floor(days / 365)}y ago`;
+  }
+
+  // The dates of the update cards in box that have not been seen yet, as relative dates where relativeDate gives one; the date itself stays in datetime and shows on pointing. Done here and not in updateCard, so that the cards stay those the build writes (the build cannot know the day they are read)
+  function relativeDates(box, options) {
+    box.querySelectorAll('.update-meta time[datetime]:not([data-relative])').forEach((time) => {
+      time.dataset.relative = '';
+      const text = relativeDate(time.dateTime, options);
+      if (!text) return;
+      time.title = time.dateTime;
+      time.textContent = text;
+    });
   }
 
   // Text without accents and capitals, for a search that does not depend on them
@@ -138,6 +164,7 @@ window.OPTV = (() => {
     escapeHtml,
     fold,
     parliamentPicker,
+    relativeDates,
     async loadJSON(name) {
       const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
       if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);
@@ -191,6 +218,40 @@ OPTV.pageView = () => {
   window._paq.push(['trackPageView']);
 };
 
+// How to cite (the tab of the Report sidebar, drawn by app.js): today's date as the retrieval date in the elements of box marked data-cite-date, and the Copy buttons of the citation and the BibTeX
+OPTV.initCitation = (box) => {
+  const today = new Date();
+  const pad = (n) => String(n).padStart(2, '0');
+  const dates = {
+    long: today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
+    iso: `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`,
+  };
+  box.querySelectorAll('[data-cite-date]').forEach((el) => {
+    el.textContent = dates[el.dataset.citeDate];
+  });
+
+  box.querySelectorAll('[data-copy-target]').forEach((btn) => {
+    const label = btn.textContent;
+    let timer;
+    btn.addEventListener('click', async () => {
+      const target = document.getElementById(btn.dataset.copyTarget);
+      try {
+        await navigator.clipboard.writeText(target.innerText.trim());
+        btn.textContent = 'Copied';
+        clearTimeout(timer);
+        timer = setTimeout(() => { btn.textContent = label; }, 1500);
+      } catch {
+        // No clipboard access (file:// or denied): select the text for Ctrl+C
+        const range = document.createRange();
+        range.selectNodeContents(target);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+    });
+  });
+};
+
 (() => {
   const DARKMODE_KEY = 'optv-darkmode';
   // Keep in sync with the menu breakpoint in style.css
@@ -234,40 +295,6 @@ OPTV.pageView = () => {
     MOBILE_MENU_QUERY.addEventListener('change', () => setOpen(false));
   }
 
-  // How to cite (Intro): fill in today's date as the retrieval date, and copy a citation with its Copy button
-  function initCitation() {
-    const today = new Date();
-    const pad = (n) => String(n).padStart(2, '0');
-    const dates = {
-      long: today.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }),
-      iso: `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`,
-    };
-    document.querySelectorAll('[data-cite-date]').forEach((el) => {
-      el.textContent = dates[el.dataset.citeDate];
-    });
-
-    document.querySelectorAll('[data-copy-target]').forEach((btn) => {
-      const label = btn.textContent;
-      let timer;
-      btn.addEventListener('click', async () => {
-        const target = document.getElementById(btn.dataset.copyTarget);
-        try {
-          await navigator.clipboard.writeText(target.innerText.trim());
-          btn.textContent = 'Copied';
-          clearTimeout(timer);
-          timer = setTimeout(() => { btn.textContent = label; }, 1500);
-        } catch {
-          // No clipboard access (file:// or denied): select the text for Ctrl+C
-          const range = document.createRange();
-          range.selectNodeContents(target);
-          const selection = window.getSelection();
-          selection.removeAllRanges();
-          selection.addRange(range);
-        }
-      });
-    });
-  }
-
   // Latest updates (Intro): the newest entries of the Updates page as its cards, by title without text and sources, each linked to its place there. Their titles are h4, below the h3 of the sidebar section
   async function initLatestUpdates() {
     const list = document.getElementById('latestUpdates');
@@ -276,6 +303,7 @@ OPTV.pageView = () => {
     try {
       const { entries, parliaments } = await loadJSON('news-latest.json');
       list.innerHTML = entries.map(entry => updateCard(entry, parliaments, { page: `${root}updates/`, heading: 'h4', brief: true })).join('');
+      window.OPTV.relativeDates(list, { all: true });
     } catch (err) {
       console.error('Failed to load the latest updates:', err);
       list.hidden = true;
@@ -295,7 +323,6 @@ OPTV.pageView = () => {
   document.addEventListener('DOMContentLoaded', () => {
     initDarkModeButton();
     initMenu();
-    initCitation();
     initLatestUpdates();
     initUpdateCards();
   });

@@ -15,7 +15,7 @@ const REPORT_ROOT = OPTV.root + 'report/';
 const REPORT_PATH = new URL(REPORT_ROOT).pathname;
 const profileHref = code => `${REPORT_ROOT}${encodeURIComponent(code)}/`;
 // The title of the Report page, as the build writes it (scripts/site_pages.py)
-const REPORT_TITLE = 'Report · Integration Feasibility Report — Open Parliament TV';
+const REPORT_TITLE = 'Integration Feasibility Report · Research — Open Parliament TV';
 
 // OPTV implementation of a parliament: its adapter in OpenParliamentTV-Tools
 const OPTV_TOOLS_URL = 'https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/';
@@ -61,6 +61,7 @@ const state = {
   sortColumn: 'score',
   sortDirection: 'desc',
   selectedParliament: null,
+  sidebarTab: 'score', // the tab of the sidebar's overview: the score or how to cite; it stays chosen while a parliament is shown in its place
   profileOverlayOpen: false,
   profileCode: null,
   returnScrollY: 0, // scroll position to return to when the profile closes
@@ -653,6 +654,12 @@ function hideTooltip(tooltip) {
 
 // ─── Section 7: Sidebar Stats ───
 
+// The tabs of the sidebar's overview, shown while no parliament is chosen
+const SIDEBAR_TABS = [
+  { id: 'score', label: 'Feasibility Score' },
+  { id: 'cite', label: 'How to Cite' },
+];
+
 function renderSidebarStats() {
   if (state.selectedParliament) {
     const p = state.data.find(x => x.shortcode === state.selectedParliament);
@@ -660,10 +667,16 @@ function renderSidebarStats() {
   }
 
   const container = document.getElementById('sidebarContent');
+  const tabs = SIDEBAR_TABS.map(tab => {
+    const selected = tab.id === state.sidebarTab;
+    return `<button class="sidebar-tab${selected ? ' active' : ''}" type="button" role="tab" id="sidebarTab-${tab.id}" data-tab="${tab.id}" aria-controls="sidebarPanel-${tab.id}" aria-selected="${selected}" tabindex="${selected ? 0 : -1}">${tab.label}</button>`;
+  }).join('');
+  const panel = (id, html) => `<div class="sidebar-tab-panel" role="tabpanel" id="sidebarPanel-${id}" aria-labelledby="sidebarTab-${id}"${id === state.sidebarTab ? '' : ' hidden'}>${html}</div>`;
 
   container.innerHTML = `
-    <h3>Integration Feasibility Score</h3>
-    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers. The score describes how feasible it is to import a parliament's current debates into Open Parliament TV (<a href="${OPTV.root}findings/#method">more info</a>): </p>
+    <div class="sidebar-tabs" role="tablist" aria-label="About the report">${tabs}</div>
+    ${panel('score', `
+    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers. The score describes how feasible it is to import a parliament's current debates into Open Parliament TV. It is not a ranking of parliaments (<a href="${OPTV.root}findings/#method">more info</a>): </p>
 
     <table class="sidebar-table">
       <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th></tr></thead>
@@ -682,7 +695,59 @@ function renderSidebarStats() {
       <div class="score-legend-row"><span class="score-legend-badge" style="background:${scoreColorHex(6, 23)}">5–8</span> Difficult — major blockers</div>
       <div class="score-legend-row"><span class="score-legend-badge" style="background:${scoreColorHex(2, 23)}">0–4</span> Not currently viable</div>
     </div>
+    `)}
+    ${panel('cite', `
+    <p class="sidebar-desc">The report is updated continuously. Its data and texts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a>. If you use it or its data, please cite it with the date you retrieved it:</p>
+    <div class="cite-block">
+      <div class="cite-block-head">
+        <span class="cite-block-label">Citation</span>
+        <button class="cite-copy" type="button" data-copy-target="citeText">Copy</button>
+      </div>
+      <p class="cite-text" id="citeText">Open Parliament TV. (2026). <i>Integration Feasibility Report</i>. Retrieved <span data-cite-date="long"></span>, from <a href="https://research.openparliament.tv/report/">https://research.openparliament.tv/report/</a></p>
+    </div>
+    <div class="cite-block">
+      <div class="cite-block-head">
+        <span class="cite-block-label">BibTeX</span>
+        <button class="cite-copy" type="button" data-copy-target="citeBibtex">Copy</button>
+      </div>
+      <pre class="cite-bibtex" id="citeBibtex">@misc{optv_feasibility_report,
+  author = {{Open Parliament TV}},
+  title  = {Integration Feasibility Report},
+  year   = {2026},
+  url    = {https://research.openparliament.tv/report/},
+  note   = {Accessed: <span data-cite-date="iso"></span>}
+}</pre>
+    </div>
+    `)}
   `;
+
+  OPTV.initCitation(container);
+  initSidebarTabs(container);
+}
+
+// The tabs of the sidebar's overview, as the tabs pattern of WAI-ARIA: a click or Enter chooses a tab, the arrow keys, Home and End move to another and choose it
+function initSidebarTabs(container) {
+  const tabs = [...container.querySelectorAll('.sidebar-tab')];
+  const choose = (tab, focus) => {
+    state.sidebarTab = tab.dataset.tab;
+    tabs.forEach(t => {
+      const selected = t === tab;
+      t.classList.toggle('active', selected);
+      t.setAttribute('aria-selected', selected);
+      t.tabIndex = selected ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !selected;
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => choose(tab, false));
+    tab.addEventListener('keydown', event => {
+      const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[event.key];
+      if (next === undefined) return;
+      event.preventDefault();
+      choose(tabs[(next + tabs.length) % tabs.length], true);
+    });
+  });
 }
 
 function renderCriteriaCategory(cat, items) {
@@ -1235,7 +1300,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   if (!ok) return;
   // The heading of the Report, for search engines and screen readers; the page of a parliament arrives without it, its heading being the name of the parliament
   if (!document.getElementById('reportTitle')) {
-    document.querySelector('main').insertAdjacentHTML('afterbegin', `<h1 class="visually-hidden" id="reportTitle" hidden>Report: integration feasibility of ${state.data.length} parliaments</h1>`);
+    document.querySelector('main').insertAdjacentHTML('afterbegin', `<h1 class="visually-hidden" id="reportTitle" hidden>Integration Feasibility Report of ${state.data.length} parliaments</h1>`);
   }
   initMap();
 

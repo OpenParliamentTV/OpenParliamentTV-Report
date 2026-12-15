@@ -460,6 +460,7 @@ body.darkmode .brand-logo {
 }
 
 /* The screenshot of the report above the Intro text, linking to the report */
+/* The screenshot of the Integration Feasibility Report in the Intro sidebar, a link to the report */
 .intro-image {
   display: block;
   margin: 20px 0;
@@ -471,6 +472,11 @@ body.darkmode .brand-logo {
   height: auto;
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
+}
+
+/* In the Intro sidebar, below its heading, which keeps its own space, and above the Open report button */
+.sidebar-section .intro-image {
+  margin: 0 0 12px;
 }
 
 /* The last element adds no margin, so the bottom gap equals the top gap */
@@ -495,7 +501,7 @@ body.darkmode .brand-logo {
   --sidebar-width: 520px;
 }
 
-/* Footer: the licence of the report, on every page */
+/* Footer: the licence of the content of the site, on every page */
 .app-footer {
   max-width: 1500px;
   margin: 0 auto;
@@ -606,18 +612,22 @@ body.darkmode .brand-logo {
   width: 100%;
 }
 
-/* Tab bar */
-.criteria-tabs {
+/* Tab bar: of the filters, and of the overview in the Report sidebar (score, how to cite) */
+.criteria-tabs,
+.sidebar-tabs {
   display: flex;
+  flex-wrap: wrap; /* tabs that do not fit beside each other take a second row, at any width */
   gap: 0;
+  row-gap: 10px; /* between the rows of tabs that wrap */
   border-bottom: 2px solid var(--border-color);
 }
 
-.criteria-tab {
+.criteria-tab,
+.sidebar-tab {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 14px;
+  padding: 0px 14px 6px 14px;
   border: none;
   background: none;
   color: var(--primary-fg-color);
@@ -632,11 +642,13 @@ body.darkmode .brand-logo {
   position: relative;
 }
 
-.criteria-tab:hover {
+.criteria-tab:hover,
+.sidebar-tab:hover {
   border-bottom-color: var(--primary-fg-color);
 }
 
-.criteria-tab.active {
+.criteria-tab.active,
+.sidebar-tab.active {
   font-weight: 500;
   border-bottom-color: var(--primary-fg-color);
 }
@@ -741,9 +753,6 @@ select:focus {
 @media (max-width: 600px) {
   .criteria-columns {
     grid-template-columns: 1fr;
-  }
-  .criteria-tabs {
-    flex-wrap: wrap;
   }
 }
 
@@ -1188,7 +1197,34 @@ html:not(.js) .main-content > .loading {
   vertical-align: baseline;
 }
 
-/* How to cite (Intro sidebar): citation and BibTeX, each with a Copy button */
+/* The sidebar's content is a container, so that its tabs can follow its width */
+#sidebarContent {
+  container: sidebar / inline-size;
+}
+
+/* In a narrow sidebar (beside the map, and on phones) the tabs share its width evenly, however many there are; a label longer than its share takes two lines. Where the sidebar spans a tablet's width, they keep their own width */
+@container sidebar (max-width: 560px) {
+  .sidebar-tab {
+    flex: 1 1 0;
+    min-width: 0;
+    justify-content: center;
+    padding-left: 6px;
+    padding-right: 6px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+
+/* The panels of the tabs of the Report sidebar's overview */
+.sidebar-tab-panel {
+  padding-top: 12px;
+}
+
+.sidebar-tab-panel > :last-child {
+  margin-bottom: 0;
+}
+
+/* How to cite (a tab of the Report sidebar): citation and BibTeX, each with a Copy button */
 .cite-block {
   padding: 8px 12px 12px;
   margin: 0 0 10px;
@@ -1770,6 +1806,11 @@ html:not(.js) .main-content > .loading {
   padding-top: 0;
 }
 
+/* The note on the use of AI: in the column of the sections, below them (render_profile.py) */
+.profile-ai-note {
+  grid-column: 1;
+}
+
 .profile-main-row-2col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1780,8 +1821,9 @@ html:not(.js) .main-content > .loading {
   min-width: 0;
 }
 
-/* Sticky below the header and the profile's Back/close bar */
+/* Sticky below the header and the profile's Back/close bar, beside the sections and the note on the use of AI below them */
 .profile-sidebar {
+  grid-row: span 2;
   position: sticky;
   top: calc(var(--header-height) + var(--profile-bar-height) + 16px);
   max-height: calc(100vh - var(--header-height) - var(--profile-bar-height) - 32px);
@@ -1821,13 +1863,13 @@ html:not(.js) .main-content > .loading {
   font-size: 15px;
 }
 
-.profile-summary-card .detail-summary {
-  margin-bottom: 0;
+/* The space of a heading's top margin after the Summary and the Feasibility Score: before the Example Speech beside the sections, and before the first section in the one-column layout */
+.profile-summary-block {
+  margin-bottom: 24px;
 }
 
-.profile-summary-card h4 {
-  margin: 0 0 6px 0;
-  font-size: 15px;
+.profile-summary-card .detail-summary {
+  margin-bottom: 0;
 }
 
 /* Verified tick in front of a profile's Verified date (sidebar detail and
@@ -1870,6 +1912,10 @@ html:not(.js) .main-content > .loading {
 
   .profile-example-block {
     order: 1;
+  }
+
+  .profile-ai-note {
+    order: 2;
   }
 
   .profile-main-row-2col {
@@ -2136,6 +2182,222 @@ body.darkmode .text-input {
 .updates-search .text-input {
   flex: 1;
   min-width: 0;
+}
+
+/* The years of the updates: a column per year, with a bar per month for the number of updates and the year below it, and on the baseline of the bars a track with two handles for the first and the last year shown. The handles are two range inputs laid over the track; only their thumbs take the pointer, so a click beside them reaches the column below */
+.years-filter {
+  flex: 1 1 100%;
+  flex-wrap: nowrap;
+  gap: 16px;
+}
+
+.score-slider-label .years-value {
+  min-width: 6.4em; /* "2010 – 2026": the slider keeps its width while a handle moves */
+  font-weight: 300;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+
+.years {
+  --years: 1; /* the number of years, set by updates.js */
+  --years-thumb: 16px;
+  --years-bars: 30px; /* the height of the highest bar */
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  margin: 0 calc(var(--years-thumb) / 2); /* a handle at the end of the track stands half outside it */
+  container-type: inline-size;
+}
+
+.years-cols {
+  display: flex;
+}
+
+.years-col {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.years-bar-box {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: var(--years-bars);
+  padding: 0 clamp(0px, 4%, 3px); /* sets the years apart, where a column has the room */
+}
+
+.years-month {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+/* A bar leaves 2px of its month free as the gap to the next one, but is at least 2px wide: where a month is narrower than 4px the gap shrinks, and below 2px the bars touch */
+.years-bar {
+  width: max(100% - 2px, min(100%, 2px));
+  min-height: 2px;
+  border-radius: 1px 1px 0 0;
+  background: var(--primary-fg-color);
+}
+
+.years-col.out .years-bar {
+  background: var(--bar-track);
+}
+
+.years-label {
+  width: 100%;
+  margin-top: 4px; /* the track */
+  padding-top: 10px; /* the lower half of a handle */
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.years-col:not(.out) .years-label {
+  font-weight: 400;
+}
+
+.years-col:hover .years-label {
+  text-decoration: underline;
+}
+
+/* A line below the track where a year starts */
+.years-col + .years-col .years-label {
+  border-left: 1px solid var(--border-color);
+}
+
+/* Columns too narrow for a year each: every second year is named, counted from the newest, and the lines, which would cross the names, are left out */
+@container (max-width: 600px) {
+  .years-col:nth-last-child(even) .years-label {
+    visibility: hidden;
+  }
+
+  .years-col + .years-col .years-label {
+    border-left: 0;
+  }
+}
+
+.years-track {
+  position: absolute;
+  top: var(--years-bars);
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--border-color);
+  pointer-events: none;
+}
+
+.years-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 2px;
+  background: var(--primary-fg-color);
+}
+
+/* A handle steps from year to year, one column each. The first stands on the left edge of its year's column, so its input ends a column before the end of the track; the second stands on the right edge, so its input starts a column after the start. A thumb runs from half its width inside its input to half its width before the end, so each input is a thumb wider than its way */
+.years-handle {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  top: calc(var(--years-bars) + 2px - var(--years-thumb) / 2);
+  left: calc(var(--years-thumb) / -2);
+  width: calc(100% / var(--years) * (var(--years) - 1) + var(--years-thumb));
+  height: var(--years-thumb);
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  outline: none;
+  pointer-events: none;
+}
+
+.years-to {
+  left: calc(100% / var(--years) - var(--years-thumb) / 2);
+}
+
+.years-handle::-webkit-slider-runnable-track {
+  -webkit-appearance: none;
+  appearance: none;
+  height: var(--years-thumb);
+  background: transparent;
+}
+
+.years-handle::-moz-range-track {
+  height: var(--years-thumb);
+  background: transparent;
+}
+
+.years-handle::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: var(--years-thumb);
+  height: var(--years-thumb);
+  border-radius: 50%;
+  background: var(--primary-bg-color);
+  border: 2px solid var(--primary-fg-color);
+  box-shadow: 0 1px 3px rgba(0,0,0,.3);
+  cursor: ew-resize;
+  pointer-events: auto;
+}
+
+.years-handle::-moz-range-thumb {
+  box-sizing: border-box;
+  width: var(--years-thumb);
+  height: var(--years-thumb);
+  border-radius: 50%;
+  background: var(--primary-bg-color);
+  border: 2px solid var(--primary-fg-color);
+  box-shadow: 0 1px 3px rgba(0,0,0,.3);
+  cursor: ew-resize;
+  pointer-events: auto;
+}
+
+.years-handle:focus-visible::-webkit-slider-thumb {
+  background: var(--primary-fg-color);
+  box-shadow: 0 0 0 3px var(--bar-track);
+}
+
+.years-handle:focus-visible::-moz-range-thumb {
+  background: var(--primary-fg-color);
+  box-shadow: 0 0 0 3px var(--bar-track);
+}
+
+/* Touch screens: a handle takes the finger on a larger area than it shows, a clear ring around the circle */
+@media (pointer: coarse) {
+  .years {
+    --years-thumb: 28px;
+  }
+
+  .years-handle::-webkit-slider-thumb {
+    border: 6px solid transparent;
+    background-clip: padding-box;
+    box-shadow: inset 0 0 0 2px var(--primary-fg-color);
+  }
+
+  .years-handle::-moz-range-thumb {
+    border: 6px solid transparent;
+    background-clip: padding-box;
+    box-shadow: inset 0 0 0 2px var(--primary-fg-color);
+  }
+
+  .years-handle:focus-visible::-webkit-slider-thumb {
+    box-shadow: inset 0 0 0 2px var(--primary-fg-color);
+  }
+
+  .years-handle:focus-visible::-moz-range-thumb {
+    box-shadow: inset 0 0 0 2px var(--primary-fg-color);
+  }
 }
 
 /* Parliament picker: a text field with a list below it that the typed words filter */
@@ -2534,6 +2796,7 @@ a.update-code:hover {
 
 .update-parliament {
   margin-left: 2px;
+  font-weight: 400;
 }
 
 .update-title {
@@ -2621,11 +2884,15 @@ a.profile-btn {
   font-size: 15px;
 }
 
-/* Smaller screens: All updates takes the full width, the other buttons follow below it */
+/* Smaller screens: All updates and Open report (Intro sidebar) take the full width; the other buttons follow below All updates */
 @media (max-width: 1023px) {
-  .latest-updates + .btn-link {
+  .latest-updates + .btn-link,
+  .intro-image + .btn-link {
     display: flex;
     justify-content: center;
+  }
+
+  .latest-updates + .btn-link {
     margin-bottom: 8px;
   }
 }
@@ -2684,22 +2951,23 @@ a.profile-btn {
     display: block;
   }
 
-  /* Each filter takes a line of its own; the parliament picker and the date fields share it with their labels */
+  /* Each filter takes a line of its own; the parliament picker shares it with its label, the slider of the years stands below its label */
   .updates-filters .filter-group {
     flex: 1 1 100%;
     min-width: 0;
     flex-wrap: nowrap;
   }
 
+  .years-filter {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
   .combo {
     flex: 1 1 0;
     min-width: 0;
     width: auto;
-  }
-
-  .updates-filters .text-input[type="date"] {
-    flex: 1 1 0;
-    min-width: 0;
   }
 
   .filter-group-right {
@@ -4630,20 +4898,6 @@ a.findings-chip.fx-marked {
 }
 
 /* Notice on the Intro page: a pale yellow like a Bootstrap warning, much lighter than the yellow of the score */
-.intro-warning {
-  background: #fff8e1;
-  color: #5c4a14;
-  border: 1px solid #f1e3b0;
-  border-radius: 6px;
-  padding: .75em 1em;
-}
-.intro-warning a { color: inherit; }
-body.darkmode .intro-warning {
-  background: #2e2a1a;
-  color: #e8dcae;
-  border-color: #4a4128;
-}
-
 /* Phones: the page has no side padding, so the panels touch the edges of the screen and the contents get the width; the maps go edge to edge in their panels (the zoomed map that scrolls sideways fades out at the edges of the screen) */
 @media (max-width: 639px) {
   .app-layout {
@@ -4660,6 +4914,12 @@ body.darkmode .intro-warning {
   .findings-toc {
     margin-left: 0;
     margin-right: 0;
+  }
+
+  /* Updates: the cards and the texts between them are not in a panel, so they keep the side space the page no longer has */
+  .updates-panel {
+    padding-left: 16px;
+    padding-right: 16px;
   }
 
   /* Report: the map has no padding at the sides; the filter bar, zoom buttons and so on keep theirs */
@@ -4687,5 +4947,17 @@ body.darkmode .intro-warning {
   .findings-figure .fx-hex {
     margin-left: -16px;
     margin-right: -16px;
+  }
+}
+
+/* Phones: the label of the field that follows one parliament takes a line of its own, so that the field below it keeps its width and its list opens at that width */
+@media (max-width: 639px) {
+  .findings-mark label {
+    flex-basis: 100%;
+  }
+
+  .findings-mark .combo {
+    flex: 1 1 100%;
+    width: auto;
   }
 }
