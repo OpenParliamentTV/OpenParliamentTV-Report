@@ -223,7 +223,7 @@ OPTV.pageView = () => {
   window._paq.push(['trackPageView']);
 };
 
-// How to cite (the tab of the Report sidebar, drawn by app.js): today's date as the retrieval date in the elements of box marked data-cite-date, and the Copy buttons of the citation and the BibTeX
+// How to cite (the tab of the Report sidebar, drawn by app.js, and of a profile beside its Example Speech, which the build writes): today's date as the retrieval date in the elements of box marked data-cite-date, and the Copy buttons of the citation and the BibTeX
 OPTV.initCitation = (box) => {
   const today = new Date();
   const pad = (n) => String(n).padStart(2, '0');

@@ -52,7 +52,6 @@ const state = {
   filteredData: [],
   hexmap: null, // the hexagon maps of the data: the fine map of the world and the map of each world region
   mapRegion: '', // the world region the map shows; none is the world
-  mapTarget: '', // the region the map is on its way to (from one region to another it goes by way of the world)
   mapFocus: '',  // the country a tap on the world went to: the map of its region shows it
   mapAt: null,   // the place in the middle of a region's map that is wider than its box, in the units of the drawing; null until the map is placed
   filters: { type: '', min: 0, values: {} }, // values: filter id → the values that pass (filters.js)
@@ -64,6 +63,7 @@ const state = {
   sidebarTab: 'score', // the tab of the sidebar's overview: the score or how to cite; it stays chosen while a parliament is shown in its place
   profileOverlayOpen: false,
   profileCode: null,
+  profileTab: 'cite', // the tab of a profile's Example Speech block: how to cite or the example speech; it stays chosen from one profile to the next
   returnScrollY: 0, // scroll position to return to when the profile closes
   cameFrom: null, // the page of this site that a link to a profile was followed from (its name), or null
 };
@@ -347,7 +347,6 @@ const MAP_PIN_TOUCH = 7;   // on a touch screen and on a phone
 const MAP_PIN_HIT = 10;    // and the radius there within which a finger hits the dot
 const MAP_STILL = window.matchMedia('(prefers-reduced-motion: reduce)');
 const MAP_COARSE = window.matchMedia('(pointer: coarse)');
-let mapRun = 0;
 
 const mapGrid = () => (state.mapRegion ? state.hexmap.regions[state.mapRegion] : state.hexmap.world);
 const mapTouch = () => MAP_COARSE.matches || PHONE_LAYOUT.matches;
@@ -410,7 +409,7 @@ function renderMap() {
   container.className = `fx-geo fx-hex hex-report${state.mapRegion ? '' : ' fx-hex-fine'}`;
   const least = state.mapRegion ? `;--least:${HEXMAP.least(view).toFixed(0)}px` : '';
   container.innerHTML = `<svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%${least}" data-shows="${escapeHtml(state.mapRegion)}" focusable="false">${land}${countries}${pins}</svg>`;
-  document.querySelectorAll('#mapZoom .fx-zoom-button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.zoomRegion === state.mapTarget)));
+  document.querySelectorAll('#mapZoom .fx-zoom-button').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.zoomRegion === state.mapRegion)));
   fitMap();
   markSelectedOnMap();
 }
@@ -491,29 +490,26 @@ function markSelectedOnMap() {
   if (mark) outlineOnMap(mark, 'hex-selected');
 }
 
-// The map goes to a world region, or back to the world: the new drawing is made, and the countries move from their
-// old places into their new shapes (HEXMAP.move). From one region to another it goes by way of the world. focus is
-// the country that the map of the region shows first, where it is wider than its box
+// The map goes to a world region, or back to the world: the new drawing is made, and between the world and a region
+// the countries move from their old places into their new shapes (HEXMAP.move); from one region to another the view
+// slides the way the new region lies on the world (HEXMAP.slide). focus is the country that the map of the region
+// shows first, where it is wider than its box
 function zoomMap(region, focus = '') {
-  if (region === state.mapTarget) return;
-  state.mapTarget = region;
-  const run = (mapRun += 1);
-  const step = (to, duration) => {
-    const before = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
-    const old = before && !MAP_STILL.matches ? HEXMAP.snapshot(before) : null;
-    state.mapRegion = to;
-    state.mapFocus = focus;
-    state.mapAt = null;
-    renderMap();
-    if (old) HEXMAP.move(document.querySelector('#hexMap > svg'), old, duration);
-  };
-  if (state.mapRegion && region && state.mapRegion !== region && !MAP_STILL.matches) {
-    step('', 450);
-    setTimeout(() => {
-      if (mapRun === run) step(region, 600);
-    }, 520);
+  if (region === state.mapRegion) return;
+  const from = state.mapRegion;
+  const before = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
+  const old = before && !MAP_STILL.matches ? HEXMAP.snapshot(before) : null;
+  state.mapRegion = region;
+  state.mapFocus = focus;
+  state.mapAt = null;
+  renderMap();
+  if (!old) return;
+  const svg = document.querySelector('#hexMap > svg');
+  if (from && region) {
+    const regionOf = code => state.data.find(p => p.shortcode === code)?.region;
+    HEXMAP.slide(svg, old, HEXMAP.heading(state.hexmap.world.hexes, regionOf, from, region), 420);
   } else {
-    step(region, 600);
+    HEXMAP.move(svg, old, 600);
   }
 }
 
@@ -544,7 +540,7 @@ function initMap() {
   const tooltip = document.getElementById('mapTooltip');
   const regions = (state.hexmap && state.hexmap.regions) || {};
   document.getElementById('mapZoom').innerHTML = ['', ...Object.keys(regions)]
-    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${region === state.mapTarget}">${escapeHtml(region || 'World')}</button>`).join('');
+    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${region === state.mapRegion}">${escapeHtml(region || 'World')}</button>`).join('');
   document.getElementById('mapZoom').addEventListener('click', event => {
     const button = event.target.closest('.fx-zoom-button');
     if (button) zoomMap(button.dataset.zoomRegion);
@@ -722,14 +718,14 @@ function renderSidebarStats() {
   `;
 
   OPTV.initCitation(container);
-  initSidebarTabs(container);
+  initTabs(container.querySelector('[role="tablist"]'), tab => { state.sidebarTab = tab; });
 }
 
-// The tabs of the sidebar's overview, as the tabs pattern of WAI-ARIA: a click or Enter chooses a tab, the arrow keys, Home and End move to another and choose it
-function initSidebarTabs(container) {
-  const tabs = [...container.querySelectorAll('.sidebar-tab')];
+// Tabs as the tabs pattern of WAI-ARIA (of the sidebar's overview, and of the Example Speech of a profile): a click or Enter chooses a tab, the arrow keys, Home and End move to another and choose it. onChoose gets the data-tab of the chosen tab. Returns a function that chooses a tab by its data-tab
+function initTabs(tablist, onChoose) {
+  const tabs = [...tablist.querySelectorAll('[role="tab"]')];
   const choose = (tab, focus) => {
-    state.sidebarTab = tab.dataset.tab;
+    onChoose(tab.dataset.tab);
     tabs.forEach(t => {
       const selected = t === tab;
       t.classList.toggle('active', selected);
@@ -748,6 +744,10 @@ function initSidebarTabs(container) {
       choose(tabs[(next + tabs.length) % tabs.length], true);
     });
   });
+  return id => {
+    const tab = tabs.find(t => t.dataset.tab === id);
+    if (tab) choose(tab, false);
+  };
 }
 
 function renderCriteriaCategory(cat, items) {
@@ -1087,10 +1087,20 @@ async function showProfileOverlay(p, moved = false) {
   }
 }
 
+// The profiles whose tabs and citation run already: a profile that is shown again keeps them
+const profilesStarted = new WeakSet();
+
 function profileShown(p, moved) {
   const body = document.getElementById('profileOverlayBody');
   // The links of the profile are written for the address of its page, which is the address now: fix what they lead to
   body.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
+  const article = body.querySelector('article[data-profile]');
+  if (article && !profilesStarted.has(article)) {
+    profilesStarted.add(article);
+    OPTV.initCitation(article);
+    const tablist = article.querySelector('.profile-tabs');
+    if (tablist) initTabs(tablist, tab => { state.profileTab = tab; })(state.profileTab);
+  }
   setHead(profileHeads[p.shortcode]);
   if (!moved) return;
   window.scrollTo(0, 0);

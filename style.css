@@ -1062,8 +1062,9 @@ select:focus {
   text-decoration: none;
 }
 
-/* A heading that search engines and screen readers get, where the page shows what it is without one */
-.visually-hidden {
+/* A heading that search engines and screen readers get, where the page shows what it is without one (with scripts, also the headings of the tab panels of a profile's How to Cite and Example Speech, which the tabs name) */
+.visually-hidden,
+html.js .profile-tab-heading {
   position: absolute !important;
   width: 1px;
   height: 1px;
@@ -1913,6 +1914,39 @@ html:not(.js) .main-content > .loading {
   margin-bottom: 0;
 }
 
+/* How to cite a profile and its Example Speech, as two tabs (render_profile.py): the tabs follow the width of the block as in the Report sidebar (#sidebarContent) */
+.profile-example-block {
+  container: sidebar / inline-size;
+}
+
+.profile-overlay-body .sidebar-desc,
+.profile-overlay-body .cite-text {
+  line-height: 1.5;
+}
+
+.profile-overlay-body .sidebar-desc {
+  margin: 0 0 10px;
+}
+
+.profile-overlay-body .cite-text {
+  margin: 0;
+}
+
+/* Without scripts the tabs are hidden, the panels follow each other under their headings (also the one that is hidden for the tabs: [hidden] is display: none !important), and the Copy buttons, which need scripts, are hidden */
+html:not(.js) .profile-tabs,
+html:not(.js) .profile-example-block .cite-copy {
+  display: none;
+}
+
+html:not(.js) .profile-example-block [role="tabpanel"] {
+  display: block !important;
+  padding-top: 0;
+}
+
+html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 {
+  margin-top: 24px;
+}
+
 /* Verified tick in front of a profile's Verified date (sidebar detail and
    profile page): a main color circle with the tick cut out, as tall as the text */
 .verified-tick {
@@ -1942,7 +1976,7 @@ html:not(.js) .main-content > .loading {
     grid-template-columns: 1fr;
   }
 
-  /* One column: the Summary comes first, Example Speech last */
+  /* One column: the Summary comes first, the tabs of How to Cite and Example Speech last */
   .profile-sidebar {
     display: contents;
   }

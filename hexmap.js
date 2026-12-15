@@ -1,6 +1,6 @@
 /* ================================================================
    Hexagon maps — hexmap.js
-   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right, a hexagon being [column, row]. Here are the geometry of the hexagons (where one lies, the outline of several), the size of the country codes on a map, the least size of a hexagon on the map of a world region and the sideways move of a map that is wider than its box for it, and the move from one state of a map to another (the world and a world region are two drawings). Each page draws its own maps with these. Loaded before findings.js and app.js.
+   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of hexagons with a corner at the top, every second row half a hexagon to the right, a hexagon being [column, row]. Here are the geometry of the hexagons (where one lies, the outline of several), the size of the country codes on a map, the least size of a hexagon on the map of a world region and the sideways move of a map that is wider than its box for it, and the move from one state of a map to another (the world and a world region are two drawings): between the world and a region the countries move into their new shapes, from one region to another the view slides the way the new region lies. Each page draws its own maps with these. Loaded before findings.js and app.js.
    ================================================================ */
 
 const HEXMAP = (() => {
@@ -183,22 +183,29 @@ const HEXMAP = (() => {
     };
   }
 
-  // The move from one state of a map to another, the world and a world region, which are two drawings: every country that is on both starts at its old place and size and moves and grows into its new shape; the others fade in, while the old drawing fades out above the new one; and the map changes its height
-  function move(svg, old, duration) {
+  const EASING = 'cubic-bezier(0.4, 0, 0.2, 1)';
+
+  // What every change of a map's state shares: the old drawing lies above the new one while it goes, where it stood in the window (its box may have been moved under it: a map wider than its box), and the map changes its height, cut at its edge meanwhile. Returns the old drawing, to be animated away; it is removed when its animation ends
+  function handOver(svg, old, duration) {
     const wrapper = svg.parentElement;
-    const origin = wrapper.getBoundingClientRect();
-    // Pixels for one unit of the new drawing
-    const unit = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
-    const easing = 'cubic-bezier(0.4, 0, 0.2, 1)';
-    const late = { duration, easing: 'ease-in' };
     old.svg.setAttribute('class', 'fx-hex-ghost');
     old.svg.setAttribute('aria-hidden', 'true');
-    // The old drawing stands where it stood in the window: its box may have been moved under it (a map wider than its box)
     Object.assign(old.svg.style, { left: `${old.left + wrapper.scrollLeft}px`, width: `${old.width}px`, height: `${old.height}px` });
     wrapper.append(old.svg);
-    old.svg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: duration * 0.5, easing: 'ease-out', fill: 'forwards' }).finished.then(() => old.svg.remove(), () => old.svg.remove());
     wrapper.classList.add('fx-hex-moving');
-    wrapper.animate([{ height: `${old.height}px` }, { height: `${svg.clientHeight}px` }], { duration, easing }).finished.then(() => wrapper.classList.remove('fx-hex-moving'), () => {});
+    wrapper.animate([{ height: `${old.height}px` }, { height: `${svg.clientHeight}px` }], { duration, easing: EASING }).finished.then(() => wrapper.classList.remove('fx-hex-moving'), () => {});
+    return old.svg;
+  }
+
+  // The move between the world and a world region, which are two drawings: every country that is on both starts at its old place and size and moves and grows into its new shape; the others fade in, while the old drawing fades out above the new one; and the map changes its height
+  function move(svg, old, duration) {
+    const origin = svg.parentElement.getBoundingClientRect();
+    // Pixels for one unit of the new drawing
+    const unit = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
+    const easing = EASING;
+    const late = { duration, easing: 'ease-in' };
+    const ghost = handOver(svg, old, duration);
+    ghost.animate([{ opacity: 1 }, { opacity: 0 }], { duration: duration * 0.5, easing: 'ease-out', fill: 'forwards' }).finished.then(() => ghost.remove(), () => ghost.remove());
     svg.querySelectorAll('[data-p]').forEach(mark => {
       const was = old.boxes.get(mark.dataset.p);
       // A country that is new on the map comes in late, as does a mark that is no country (a dot)
@@ -216,6 +223,37 @@ const HEXMAP = (() => {
     svg.querySelectorAll('.fx-geo-land, .fx-geo-outline').forEach(node => node.animate([{ opacity: 0 }, { opacity: 0, offset: 0.6 }, { opacity: 1 }], late));
   }
 
+  // The move from one world region to another, which have no country in common: the view goes the way the new region lies on the world (heading). The old drawing leaves the other way and is gone within the first third; the new one comes in a short way from that side and fades in as the old one goes, so that the two are hardly ever seen together. Both move as a whole, which the browser does without drawing the map anew in every frame
+  const SLIDE = 40; // how far the drawings move, in pixels
+
+  function slide(svg, old, [x, y], duration) {
+    const shift = sign => `translate(${(sign * x * SLIDE).toFixed(1)}px, ${(sign * y * SLIDE).toFixed(1)}px)`;
+    const ghost = handOver(svg, old, duration);
+    ghost.animate([{ opacity: 1 }, { opacity: 0 }], { duration: duration * 0.35, easing: 'linear', fill: 'forwards' });
+    ghost.animate([{ transform: 'none' }, { transform: shift(-1) }], { duration: duration * 0.5, easing: 'cubic-bezier(0.4, 0, 1, 1)', fill: 'forwards' }).finished.then(() => ghost.remove(), () => ghost.remove());
+    svg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: duration * 0.75, delay: duration * 0.25, easing: 'linear', fill: 'backwards' });
+    svg.animate([{ transform: shift(1) }, { transform: 'none' }], { duration, easing: 'cubic-bezier(0, 0, 0.2, 1)' });
+  }
+
+  // Where one world region lies from another on the map of the world, as a direction [x, y] of length 1 (y downwards), from the middle of the countries of the one to the middle of those of the other; [0, 0] where it cannot be told. Each country counts once, whatever its size, so that Russia does not draw Europe to the east and Asia lies to the right of it. hexes are those of the world (code: cells), regionOf gives the world region of a code
+  function heading(hexes, regionOf, from, to) {
+    const sums = { [from]: [0, 0, 0], [to]: [0, 0, 0] };
+    for (const [code, cells] of Object.entries(hexes)) {
+      const sum = sums[regionOf(code)];
+      if (!sum || !cells.length) continue;
+      const centres = cells.map(middle);
+      sum[0] += centres.reduce((total, [x]) => total + x, 0) / cells.length;
+      sum[1] += centres.reduce((total, [, y]) => total + y, 0) / cells.length;
+      sum[2] += 1;
+    }
+    const [a, b] = [sums[from], sums[to]];
+    if (!a[2] || !b[2]) return [0, 0];
+    const dx = b[0] / b[2] - a[0] / a[2];
+    const dy = b[1] / b[2] - a[1] / a[2];
+    const length = Math.hypot(dx, dy);
+    return length ? [dx / length, dy / length] : [0, 0];
+  }
+
   // The country codes of the hexagon maps show where the map is drawn large enough to read them, and on a map that is zoomed in they stay at a size for reading; and the box of each map learns whether the map is wider than it. The old drawing of a move is left out: it would decide for the new one
   function fit() {
     document.querySelectorAll('.fx-hex > svg:not(.fx-hex-ghost)').forEach(svg => {
@@ -227,5 +265,5 @@ const HEXMAP = (() => {
     });
   }
 
-  return { HEX, HEX_CAP, HEX_PITCH, FONT, middle, neighbours, outline, pieces, bounds, viewBox, share, least, centreOf, centre, across, pan, snapshot, move, fit };
+  return { HEX, HEX_CAP, HEX_PITCH, FONT, middle, neighbours, outline, pieces, bounds, viewBox, share, least, centreOf, centre, across, pan, snapshot, move, slide, heading, fit };
 })();

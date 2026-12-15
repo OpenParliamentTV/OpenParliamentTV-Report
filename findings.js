@@ -16,6 +16,8 @@
   const PUBLISHED = location.hostname === 'research.openparliament.tv';
 
   const el = id => document.getElementById(id);
+  // The elements that match selector within any of roots (the page, or some of its figures)
+  const within = (roots, selector) => roots.flatMap(root => [...root.querySelectorAll(selector)]);
   const number = value => value.toLocaleString('en-GB');
 
   // ----- Contents list and current section -----
@@ -357,8 +359,8 @@
   }
 
   // The counts on the bars, by the room they have: a count stays in its part if it fits, without its link icon if that is what it takes (fx-n-slim); if not it moves into the free room at the start of the next part (fx-n-out); if there is none it is left out (fx-n-off), and the bar shows its counts as text below
-  function fitCounts() {
-    document.querySelectorAll('.fx-meter').forEach(bar => {
+  function fitCounts(roots = [document]) {
+    within(roots, '.fx-meter').forEach(bar => {
       const parts = [...bar.children];
       parts.forEach(part => part.classList.remove('fx-n-slim', 'fx-n-out', 'fx-n-off'));
       const sizes = parts.map(part => {
@@ -431,15 +433,13 @@
 
   // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone: at the same size of a hexagon a country has more of them there, so the region shows its shape
   const zoomed = {};
-  // The region a map is on its way to, which its buttons show as chosen: from one region to another the map goes by way of the world
-  const zoomTarget = {};
   // On a touch screen and on a phone a hexagon of a region's map keeps a least size (hexmap.js, style.css), so the map is wider than its box and moves sideways in it. Where each map stands, by its name: the place in the middle of its box, in the units of the drawing; none until the map is placed. And the country that a tap on the world went to, which the map of its region shows first
   const panned = {};
   const zoomFocus = {};
 
   // The buttons that zoom the maps of one name: the world and each world region that has a map
   const zoomBar = zoom => `<div class="fx-zoom" role="group" aria-label="Zoom the map to a world region" data-zoom="${escapeHtml(zoom)}">${['', ...pageData.regions.filter(region => hexmap.regions?.[region])]
-    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${(zoomTarget[zoom] ?? zoomed[zoom] ?? '') === region}">${escapeHtml(region || 'World')}</button>`).join('')}</div>`;
+    .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${(zoomed[zoom] ?? '') === region}">${escapeHtml(region || 'World')}</button>`).join('')}</div>`;
 
   // zoom names a map of the world that the buttons of that name can zoom to a world region (several maps can share a name and its buttons); bar: false leaves the buttons to the caller (zoomBar)
   function hexMap(markOf, { label = '', hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
@@ -501,28 +501,32 @@
     });
   }
 
-  // A zoom button shows its world region, or the world, on every map of its name. From one region to another the map first goes back to the world and then into the new region, so that the reader sees where it lies
+  // A zoom button shows its world region, or the world, on every map of its name. Between the world and a region the countries move into their new shapes; from one region to another the view slides the way the new region lies on the world, so that the reader sees where it lies
   function initZoom() {
     const still = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const runs = {};
     const bars = zoom => [...document.querySelectorAll(`.fx-zoom[data-zoom="${CSS.escape(zoom)}"]`)];
     const maps = zoom => [...document.querySelectorAll(`svg[data-zoom="${CSS.escape(zoom)}"]:not(.fx-hex-ghost)`)];
 
-    // One step: the charts are drawn again with the maps of this name on the given region, the buttons keep their place in the window and the focus, and the maps move from the old state to the new one (HEXMAP.move). focus is the country that the map of the region shows first, where it is wider than its box
-    function show(zoom, region, duration, focus = '') {
+    // The figures with the maps of this name are drawn again with them on the given region, the buttons keep their place in the window and the focus, and the maps move from the old state to the new one (HEXMAP.move, HEXMAP.slide). focus is the country that the map of the region shows first, where it is wider than its box
+    function show(zoom, region, focus = '') {
+      const from = zoomed[zoom] || '';
       // What the maps show now: where and how large each country is drawn
       const old = still.matches ? [] : maps(zoom).map(HEXMAP.snapshot);
+      const figures = [...new Set([...bars(zoom), ...maps(zoom)].map(node => node.closest('[data-figure]')).filter(Boolean))];
       const before = bars(zoom)[0]?.getBoundingClientRect().top;
       const focused = document.activeElement?.closest?.('.fx-zoom')?.dataset.zoom === zoom;
       zoomed[zoom] = region;
       zoomFocus[zoom] = focus;
       delete panned[zoom];
-      redraw();
+      redraw(figures.length ? figures : undefined);
       const bar = bars(zoom)[0];
       if (bar && before !== undefined) window.scrollBy(0, bar.getBoundingClientRect().top - before);
-      if (focused) [...bar.children].find(button => button.dataset.zoomRegion === (zoomTarget[zoom] ?? region))?.focus({ preventScroll: true });
+      if (focused) [...bar.children].find(button => button.dataset.zoomRegion === region)?.focus({ preventScroll: true });
+      const way = from && region ? HEXMAP.heading(hexmap.world?.hexes || {}, code => parliamentsByCode[code]?.region, from, region) : null;
       maps(zoom).forEach((svg, i) => {
-        if (old[i]) HEXMAP.move(svg, old[i], duration);
+        if (!old[i]) return;
+        if (way) HEXMAP.slide(svg, old[i], way, 420);
+        else HEXMAP.move(svg, old[i], 600);
       });
     }
 
@@ -561,17 +565,8 @@
         if (!region) return;
         event.preventDefault();
       }
-      if ((zoomTarget[zoom] ?? zoomed[zoom] ?? '') === region) return;
-      zoomTarget[zoom] = region;
-      const run = (runs[zoom] = (runs[zoom] || 0) + 1);
-      if (zoomed[zoom] && region && zoomed[zoom] !== region && !still.matches) {
-        show(zoom, '', 450);
-        setTimeout(() => {
-          if (runs[zoom] === run) show(zoom, region, 600, focus);
-        }, 520);
-      } else {
-        show(zoom, region, 600, focus);
-      }
+      if ((zoomed[zoom] ?? '') === region) return;
+      show(zoom, region, focus);
     });
   }
 
@@ -999,11 +994,12 @@
   // The reader can pick one parliament and follow it through the page: its country, dot and code carry a blinking ring in the signal colour in every chart (--fx-mark in style.css: a bright yellow with a dark edge, which shows on every fill in both colour modes), and a pointer in that colour stands under the part of a bar that counts it. The choice is kept in the address (?mark=DE)
   let pageData = null;
 
-  function applyMark() {
-    document.querySelectorAll('.fx-marked').forEach(node => node.classList.remove('fx-marked'));
-    document.querySelectorAll('.fx-geo-outline-mark').forEach(node => node.remove());
+  // roots: the page, or the figures that were drawn again
+  function applyMark(roots = [document]) {
+    within(roots, '.fx-marked').forEach(node => node.classList.remove('fx-marked'));
+    within(roots, '.fx-geo-outline-mark').forEach(node => node.remove());
     if (marked) {
-      document.querySelectorAll(`[data-p="${CSS.escape(marked)}"]`).forEach(node => {
+      within(roots, `[data-p="${CSS.escape(marked)}"]`).forEach(node => {
         node.classList.add('fx-marked');
         outlineCountry(node, 'mark');
       });
@@ -1026,12 +1022,13 @@
     redraw();
   }
 
-  // Draw every chart again, with what is marked and zoomed
-  function redraw() {
-    renderCharts(pageData);
-    fillCodes();
-    applyMark();
-    fitCounts();
+  // Draw the charts again, with what is marked and zoomed: every chart, or only the given figures (a zoom changes only the figure of its maps; the codes in the text stay as they are)
+  function redraw(figures) {
+    const roots = figures || [document];
+    renderCharts(pageData, figures);
+    if (!figures) fillCodes();
+    applyMark(roots);
+    fitCounts(roots);
     fitMaps();
     placeMaps();
   }
@@ -1058,11 +1055,9 @@
   }
 
   // ----- Coming back to the page -----
-  // A visitor who follows a link from here (a country to its profile, a count to the Report) and comes back finds the page as it was: the place in the text, the world regions the maps were zoomed to and where the maps were moved to in their boxes. All are kept in the entry of the browser's history, since the charts are drawn only after the data has loaded and the browser cannot restore the place by itself. A map on its way to another region has no place there yet
+  // A visitor who follows a link from here (a country to its profile, a count to the Report) and comes back finds the page as it was: the place in the text, the world regions the maps were zoomed to and where the maps were moved to in their boxes. All are kept in the entry of the browser's history, since the charts are drawn only after the data has loaded and the browser cannot restore the place by itself
   function keepState() {
-    const target = { ...zoomed, ...zoomTarget };
-    const places = Object.fromEntries(Object.entries(panned).filter(([zoom]) => target[zoom] === zoomed[zoom]));
-    history.replaceState({ ...history.state, findings: { y: Math.round(window.scrollY), zoomed: target, panned: places } }, '');
+    history.replaceState({ ...history.state, findings: { y: Math.round(window.scrollY), zoomed: { ...zoomed }, panned: { ...panned } } }, '');
   }
 
   let keepTimer = 0;
@@ -1141,7 +1136,7 @@
     time.textContent = new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   }
 
-  function renderCharts(data) {
+  function renderCharts(data, figures = document.querySelectorAll('[data-figure]')) {
     const charts = {
       reach: () => renderReach(),
       ladder: () => renderLadder(),
@@ -1153,7 +1148,7 @@
       regions: () => renderRegions(data),
       corpora: () => renderCorpora(data),
     };
-    document.querySelectorAll('[data-figure]').forEach(figure => {
+    figures.forEach(figure => {
       const chart = charts[figure.dataset.figure];
       if (chart) figure.querySelector('.findings-figure-body').innerHTML = chart();
     });
@@ -1188,12 +1183,16 @@
       fitCounts();
       fitMaps();
       placeMaps();
-      new ResizeObserver(() => {
+      // The counts and the maps follow the width of the text, not its height, which changes in every frame while a map moves between the world and a region
+      let width = 0;
+      new ResizeObserver(([entry]) => {
+        if (entry.contentRect.width === width) return;
+        width = entry.contentRect.width;
         fitCounts();
         fitMaps();
         placeMaps();
       }).observe(el('findingsBody'));
-      document.fonts?.ready.then(fitCounts);
+      document.fonts?.ready.then(() => fitCounts());
     } catch (error) {
       console.error('Failed to load the data:', error);
       el('findingsDate').hidden = true;
