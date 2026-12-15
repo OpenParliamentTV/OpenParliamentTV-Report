@@ -323,29 +323,30 @@ html.darkmode .brand-logo {
   flex-shrink: 0;
 }
 
-/* The active item and the one under the pointer get a rounded background in the secondary background colour, as in the contents list of the Findings page, as high as the buttons, with the same gap above it as below it to the header line. Behind the text (z-index -1, within the header's stacking context) */
+/* A line along the bottom of the item, as in the menu of the OPTV website: in the border colour under the pointer, in the text colour on the active item */
 .nav-link::after {
   content: '';
   position: absolute;
-  top: 8px;
-  bottom: 8px;
-  left: 2px;
-  right: 2px;
-  border-radius: var(--radius);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
   background: transparent;
-  z-index: -1;
 }
 
-.nav-link:hover::after,
+.nav-link:hover::after {
+  background: var(--border-color);
+}
+
 .nav-link.active::after {
-  background: var(--secondary-bg-color);
+  background: var(--primary-fg-color);
 }
 
 .nav-link.active {
   font-weight: 400;
 }
 
-/* The label reserves the width of its bold form, so the items do not shift when the active one turns bold */
+/* The label reserves the width of its bold form (a hidden copy of its text, data-label, without height), so the items do not shift when the active one turns bold */
 .nav-label::after {
   content: attr(data-label);
   display: block;
@@ -353,13 +354,6 @@ html.darkmode .brand-logo {
   overflow: hidden;
   visibility: hidden;
   font-weight: 400;
-}
-
-/* The active item looks pressed: a faint outline, lighter than the buttons' border, and a faint inset shadow */
-.nav-link.active::after {
-  box-shadow:
-    inset 0 0 0 1px color-mix(in srgb, var(--border-color) 70%, transparent),
-    inset 0 1px 2px color-mix(in srgb, var(--shadow-color) 60%, transparent);
 }
 
 .header-actions {
@@ -2022,7 +2016,6 @@ html:not(.js) .main-content > .loading {
 
   .nav-link.active {
     border-left-color: var(--primary-fg-color);
-    background: var(--secondary-bg-color);
   }
 
   .header-actions {
