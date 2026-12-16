@@ -25,7 +25,7 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.(woff2|woff|ttf)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
-  # An image may be a day old. The share images change their address with their content (?v=), so link previews are never stale
+  # An image may be a day old. The share images and the picture of the Report on the Intro page change their address with their content (?v=), so link previews and the Intro page are never stale
   <FilesMatch "\.(png|jpg|webp|svg|ico)$">
     Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
