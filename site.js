@@ -342,11 +342,22 @@ OPTV.initCitation = (box) => {
     });
   }
 
+  // E-mail links: the address stands in the page only in two parts, data-mail and data-domain of the link, so that neither the page nor its repository holds it in one piece for address harvesters, and the script puts it together only when the link is clicked. Without scripts the link goes to its href, a page that gives the address in another way (the imprint of openparliament.tv)
+  function initMailLinks() {
+    document.addEventListener('click', (e) => {
+      const link = e.target.closest('a[data-mail][data-domain]');
+      if (!link) return;
+      e.preventDefault();
+      window.location.href = 'mailto:' + link.dataset.mail + '@' + link.dataset.domain;
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initDarkModeButton();
     initMenu();
     initLatestUpdates();
     initUpdateCards();
+    initMailLinks();
     setTimeout(() => window.OPTV.ready(), HOLD_MAX);
   });
 })();
