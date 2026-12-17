@@ -474,11 +474,11 @@
     ['Ecosystem & Operations', 'slate', 'Tools and operation'],
   ];
 
-  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are two kinds, both in the data (scripts/hexgrid-*.txt): the fine map of the world, with many small hexagons and no room for codes, and the map of each world region, which a map of the world can be zoomed to and whose hexagons have room for a code. The hexagons come with the data: rows of hexagons with a corner at the top, every second row half a hexagon to the right. The hexagons of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
+  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are two kinds, both in the data (scripts/hexgrid-*.txt): the fine map of the world, with many small hexagons and no room for codes, and the map of each world region, which a map of the world can be zoomed to: it is drawn in cells a third as wide as a hexagon that has room for a code, so that a country shows its shape, and a small country is one such hexagon. The cells come with the data: rows of hexagons with a corner at the top, every second row half a cell to the right. The cells of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
   // The geometry of the hexagons, the move between two states of a map and the fitting of the country codes are in hexmap.js, which the Report page shares
-  const { HEX, middle: hexMiddle, outline: hexOutline, pieces: hexPieces, bounds: hexBounds, viewBox, fit: fitMaps } = HEXMAP;
+  const { HEX, middle: hexMiddle, outline: hexOutline, shape: hexShape, heart: hexHeart, bounds: hexBounds, viewBox, fit: fitMaps } = HEXMAP;
 
-  // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone: at the same size of a hexagon a country has more of them there, so the region shows its shape
+  // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone and in smaller cells, so the region shows the shapes of its countries
   const zoomed = {};
   // On a touch screen and on a phone a hexagon of a region's map keeps a least size (hexmap.js, style.css), so the map is wider than its box and moves sideways in it. Where each map stands, by its name: the place in the middle of its box, in the units of the drawing; none until the map is placed. And the country that a tap on the world went to, which the map of its region shows first
   const panned = {};
@@ -496,24 +496,23 @@
     const grid = region ? hexmap.regions?.[region] : hexmap.world;
     const hexesOf = p => grid?.hexes[p.shortcode] || [];
     const landCells = grid?.land || [];
-    const national = parliaments.filter(p => isNational(p) && hexesOf(p).length);
+    const step = HEXMAP.cell(grid);
+    const national = HEXMAP.plainLast(parliaments.filter(p => isNational(p) && hexesOf(p).length), hexesOf, step);
     if (!national.length) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
-    // What the drawing shows: every hexagon of the map without the empty columns and rows at its edges, with a little room around them
-    const view = hexBounds([...national.flatMap(hexesOf), ...landCells], HEX * (region ? 0.6 : 1.4));
+    // What the drawing shows: every cell of the map without the empty columns and rows at its edges, with a little room around them
+    const view = hexBounds([...national.flatMap(hexesOf), ...landCells], HEX * (region ? 0.6 : 1.4), step);
     // The maps of the regions are drawn with hexagons of one size, at which the widest region fills the width (HEXMAP.share), so a narrow region is narrower than the full width; on a narrow screen it takes the full width (style.css), and on a touch screen or a phone it is at least as wide as hexagons of the least size take (--least)
     const fit = region ? HEXMAP.share(hexmap.regions, region) : 1;
     const least = region ? `;--least:${HEXMAP.least(view).toFixed(0)}px` : '';
     const striped = fill => /fx-tone-mid|fx-step-3/.test(fill);
-    const land = landCells.length ? `<path class="fx-geo-land" d="${hexOutline(landCells)}"></path>` : '';
+    const land = landCells.length ? `<path class="fx-geo-land" d="${hexOutline(landCells, step)}"></path>` : '';
     const shapes = national.map(p => {
       const { fill, tip } = markOf(p);
       const hexes = hexesOf(p);
-      // The code stands on the hexagon nearest to the middle of the country, or of its largest piece if it is in several (islands); on stripes it has a rim in the colour of the page
-      const middles = hexPieces(hexes)[0].map(hexMiddle);
-      const centre = [0, 1].map(axis => middles.reduce((sum, middle) => sum + middle[axis], 0) / middles.length);
-      const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
+      // The code stands on the heart of the country (hexmap.js); on stripes it has a rim in the colour of the page
+      const [x, y] = hexMiddle(hexHeart(hexes), step);
       const text = `<text class="fx-hex-code${striped(fill) ? ' fx-hex-code-rim' : ''}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em">${escapeHtml(p.shortcode)}</text>`;
-      return `<a class="${fill}" ${markAttrs(p, tip, tab(p))}><path class="fx-geo-shape ${fill}"${striped(fill) ? ` style="fill:url(#fx-stripes-${hue})"` : ''} d="${hexOutline(hexes)}"></path>${text}</a>`;
+      return `<a class="${fill}" ${markAttrs(p, tip, tab(p))}><path class="fx-geo-shape ${fill}"${striped(fill) ? ` style="fill:url(#fx-stripes-${hue})"` : ''} d="${hexShape(hexes, step)}"></path>${text}</a>`;
     }).join('');
     return `${zoom && bar ? zoomBar(zoom) : ''}<div class="fx-geo fx-hex${grid && !region ? ' fx-hex-fine' : ''} fx-hue-${hue}" role="group" aria-label="${escapeHtml(region ? `${label}: ${region}` : label)}"><svg viewBox="${viewBox(view)}" style="--fit:${(fit * 100).toFixed(1)}%${least}"${zoom ? ` data-zoom="${escapeHtml(zoom)}" data-shows="${escapeHtml(region)}"` : ''} focusable="false">${land}${shapes}</svg></div>`;
   }
@@ -524,10 +523,11 @@
       if (!svg.clientWidth) return;
       const zoom = svg.dataset.zoom;
       if (panned[zoom] === undefined) {
-        const hexes = hexmap.regions?.[svg.dataset.shows]?.hexes || {};
+        const grid = hexmap.regions?.[svg.dataset.shows];
+        const hexes = grid?.hexes || {};
         const country = [zoomFocus[zoom], marked].find(code => hexes[code]);
         const view = svg.viewBox.baseVal;
-        panned[zoom] = country ? HEXMAP.across(hexes[country]) : view.x + view.width / 2;
+        panned[zoom] = country ? HEXMAP.across(hexes[country], HEXMAP.cell(grid)) : view.x + view.width / 2;
       }
       HEXMAP.centre(svg, panned[zoom]);
     });

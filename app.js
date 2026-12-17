@@ -338,6 +338,7 @@ function truncate(str, len) {
 // ─── Section 6: Map View ───
 // The map is a hexagon map (hexmap.js; the maps come with the data, drawn in scripts/hexgrid*.txt): the fine map of the
 // world, or, zoomed in with the buttons above it, the map of one world region, on which the countries carry their codes.
+// The map of a region is drawn in cells a third as wide as a hexagon that holds a code, so that a country shows its shape; a small country is one such hexagon.
 // A country has the colour of its national parliament's score if that parliament passes the filters, and a neutral
 // fill if not. The regional parliaments and the European Parliament have no country of their own on the map: on the
 // map of their world region they are dots at their seats, in the colour of their score; the map of the world does
@@ -361,23 +362,23 @@ function renderMap() {
     container.innerHTML = '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
     return;
   }
-  const { HEX, middle, outline, pieces, bounds, viewBox } = HEXMAP;
+  const { HEX, middle, outline, shape, heart, bounds, viewBox } = HEXMAP;
   const grid = mapGrid();
+  const step = HEXMAP.cell(grid);
   const shown = new Set(state.filteredData.map(p => p.shortcode));
   const byCode = Object.fromEntries(state.data.map(p => [p.shortcode, p]));
-  const national = state.data.filter(p => p.type === 'National' && grid.hexes[p.shortcode]);
-  const view = bounds([...national.flatMap(p => grid.hexes[p.shortcode]), ...grid.land], HEX * (state.mapRegion ? 0.6 : 1.4));
+  const national = HEXMAP.plainLast(state.data.filter(p => p.type === 'National' && grid.hexes[p.shortcode]), p => grid.hexes[p.shortcode], step);
+  const view = bounds([...national.flatMap(p => grid.hexes[p.shortcode]), ...grid.land], HEX * (state.mapRegion ? 0.6 : 1.4), step);
   // The maps of the regions are drawn with hexagons of one size, at which the widest region fills the width
   // (HEXMAP.share), so a narrow region does not fill it; on a narrow screen it does (style.css), and on a touch
   // screen or a phone it is at least as wide as hexagons of the least size take (--least)
   const fit = state.mapRegion ? HEXMAP.share(state.hexmap.regions, state.mapRegion) : 1;
 
-  const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land)}"></path>` : '';
+  const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land, step)}"></path>` : '';
   const countries = national.map(p => {
     const hexes = grid.hexes[p.shortcode];
-    const middles = pieces(hexes)[0].map(middle);
-    const centre = [0, 1].map(axis => middles.reduce((sum, spot) => sum + spot[axis], 0) / middles.length);
-    const [x, y] = middles.reduce((best, spot) => (Math.hypot(spot[0] - centre[0], spot[1] - centre[1]) < Math.hypot(best[0] - centre[0], best[1] - centre[1]) ? spot : best));
+    // The code stands on the heart of the country (hexmap.js)
+    const [x, y] = middle(heart(hexes), step);
     const on = shown.has(p.shortcode);
     const fill = on ? ` style="fill:${scoreColor(p.feasibility.total, p.feasibility.max)}"` : '';
     const code = `<text class="fx-hex-code" x="${x.toFixed(1)}" y="${y.toFixed(1)}" dy="0.36em">${escapeHtml(p.shortcode)}</text>`;
@@ -386,21 +387,21 @@ function renderMap() {
       ? ` href="${profileHref(p.shortcode)}" data-p="${escapeHtml(p.shortcode)}" aria-label="${escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`)}"`
       : ' aria-hidden="true"';
     const tag = on ? 'a' : 'g';
-    return `<${tag} class="hex-country${on ? '' : ' hex-off'}"${attrs}><path class="fx-geo-shape"${fill} d="${outline(hexes)}"></path>${code}</${tag}>`;
+    return `<${tag} class="hex-country${on ? '' : ' hex-off'}"${attrs}><path class="fx-geo-shape"${fill} d="${shape(hexes, step)}"></path>${code}</${tag}>`;
   }).join('');
 
   // The dots, on the map of a world region only (on the world they would lie on top of each other): every parliament
   // that is no national parliament and passes the filters, at its seat. A dot whose place lies outside its country
-  // on this map (the map is drawn by hand in places) stands on the country's nearest hexagon
+  // on this map (the map is drawn by hand in places) stands on the country's nearest cell
   const pins = state.filteredData.filter(p => state.mapRegion && p.type !== 'National' && grid.pins && grid.pins[p.shortcode]).map(p => {
     let [x, y] = grid.pins[p.shortcode].map(value => value * HEX);
-    const home = (grid.hexes[p.shortcode.split('-')[0]] || []).map(middle);
+    const home = (grid.hexes[p.shortcode.split('-')[0]] || []).map(spot => middle(spot, step));
     if (home.length) {
       const [hx, hy] = home.reduce((best, spot) => (Math.hypot(spot[0] - x, spot[1] - y) < Math.hypot(best[0] - x, best[1] - y) ? spot : best));
       const away = Math.hypot(hx - x, hy - y);
-      if (away > HEX * 0.5) {
-        x = hx + (x - hx) / away * HEX * 0.3;
-        y = hy + (y - hy) / away * HEX * 0.3;
+      if (away > step * 0.5) {
+        x = hx + (x - hx) / away * step * 0.3;
+        y = hy + (y - hy) / away * step * 0.3;
       }
     }
     const label = escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`);
@@ -455,7 +456,7 @@ function placeMap(svg) {
     const hexes = mapGrid().hexes;
     const country = [state.mapFocus, (state.selectedParliament || '').split('-')[0]].find(code => hexes[code]);
     const view = svg.viewBox.baseVal;
-    state.mapAt = country ? HEXMAP.across(hexes[country]) : view.x + view.width / 2;
+    state.mapAt = country ? HEXMAP.across(hexes[country], HEXMAP.cell(mapGrid())) : view.x + view.width / 2;
   }
   HEXMAP.centre(svg, state.mapAt);
 }
