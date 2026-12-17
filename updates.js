@@ -12,6 +12,7 @@
   const UPDATES_PATH = new URL(UPDATES_ROOT).pathname;
 
   const BATCH = 50;              // entries added to the page at a time
+  const MID_YEAR_MONTH = 5;      // the bar (June, counted from 0) that takes the updates dated to the year only
   const TYPE_NOTES = {
     New: 'A service, tool, corpus or archive became available',
     Changed: 'A relaunch, a move, or a change of format, access, licence or vendor',
@@ -138,7 +139,7 @@
     if (canonical && state.canonical) canonical.href = state.canonical + folder;
   }
 
-  // One pass over all entries: those that pass every filter, and the number of entries per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars spread it over the twelve months
+  // One pass over all entries: those that pass every filter, and the number of entries per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars add it to the middle of the year (MID_YEAR_MONTH)
   function applyFilters() {
     const f = state.filters;
     const terms = fold(f.q).split(/\s+/).filter(Boolean);
@@ -268,14 +269,14 @@
     })).join('');
   }
 
-  // The slider of the years: a column per year with a bar per month, lighter outside the years shown, the part of the track between the two handles, and the handles. A bar is as high as the number of updates of its month, plus a twelfth of those dated to the year only, so that every update of a year shows in its column. A column's own year is chosen with a click (bindControls), and pointing at it gives the number of updates of the year
+  // The slider of the years: a column per year with a bar per month, lighter outside the years shown, the part of the track between the two handles, and the handles. A bar is as high as the number of updates of its month; the updates dated to the year only are added to the bar of June, the middle of the year, so that every update of a year shows in its column as a bar (spread over the twelve months, they made a thin broken line). A column's own year is chosen with a click (bindControls), and pointing at it gives the number of updates of the year
   function renderYears() {
     const [from, to] = period();
     const n = state.years.length;
     const c = state.counts;
     const bars = state.years.map(year => {
-      const spread = (c.yearOnly[year] || 0) / 12;
-      return Array.from({ length: 12 }, (_, m) => (c.months[`${year}-${String(m + 1).padStart(2, '0')}`] || 0) + spread);
+      const yearOnly = c.yearOnly[year] || 0;
+      return Array.from({ length: 12 }, (_, m) => (c.months[`${year}-${String(m + 1).padStart(2, '0')}`] || 0) + (m === MID_YEAR_MONTH ? yearOnly : 0));
     });
     const max = Math.max(0, ...bars.flat());
     el('yearsCols').innerHTML = state.years.map((year, i) => {
