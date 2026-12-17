@@ -89,7 +89,7 @@
 - **Access:** REST API with a public API key
 - **Per-speech segmentation:** Extractable from the protocol text at the speaker labels
 - **Speaker metadata:** Ordered speaker list per debate with party or government office; no IDs
-- **Notes:** Documented in OpenAPI and a PDF manual dated 2026-09-01; the public key published on the page is valid until the end of 2026. `/plenarprotokoll` returns one record per debate and sitting with electoral period, sitting number, date, page range and the protocol PDF; with `f.volltext_anzeigen=true` it adds the text of each attached PDF, the verbatim protocol as one string with page headers, agenda calls ("lfd. Nr.") and speaker labels inline. `/aktivitaet` returns the same records with their speakers. A protocol's text is available about a week after the sitting; filters on the update date list new records.
+- **Notes:** Documented in OpenAPI and a PDF manual, whose change history lists the changes made to the API during the beta phase; the public key published on the page is valid until the end of 2026. `/plenarprotokoll` returns one record per debate and sitting with electoral period, sitting number, date, page range and the protocol PDF; with `f.volltext_anzeigen=true` it adds the text of each attached PDF, the verbatim protocol as one string with page headers, agenda calls ("lfd. Nr.") and speaker labels inline. `/aktivitaet` returns the same records with their speakers. A protocol's text is available about a week after the sitting; filters on the update date list new records.
 
 ### PARDOK open data XML and protocol PDFs
 
@@ -117,7 +117,7 @@
 | PARDOK API | `https://pardok.parlament-berlin.de/api/v1` | API |
 | PARDOK API manual | `https://pardok.parlament-berlin.de/portala/local/OpenData_Dokumentation.pdf` | Docs |
 | Open data page | `https://www.parlament-berlin.de/dokumente/open-data` | Data portal |
-| Open data XML, 19th electoral period | `https://www.parlament-berlin.de/opendata/pardok-wp19.xml` | Data portal |
+| Open data XML, 20th electoral period | `https://www.parlament-berlin.de/opendata/pardok-wp20.xml` | Data portal |
 | XML export documentation | `https://www.parlament-berlin.de/media/download/4322` | Docs |
 | abgeordnetenwatch.de API (Berlin) | `https://www.abgeordnetenwatch.de/api/v2/parliaments/2` | API |
 | Abgeordnetenhaus First Said | `https://github.com/tifa365/abgeordnetenhaus_first_said` | Tool |
