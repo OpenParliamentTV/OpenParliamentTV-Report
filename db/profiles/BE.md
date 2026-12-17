@@ -88,12 +88,14 @@
 | Federal Parliament API by Thundr (legislatures 52–55, data to 2023-08) | `https://parlement.thundr.be` | API |
 | Federal-Parliament-Scraper (no commits since 2023-08) | `https://github.com/Parliament-in-Data/Federal-Parliament-Scraper` | Tool |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-BE 5.0 | 2014-06-19 to 2022-07-13, plenary and committee meetings | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/ZY3RV7 |
 
 ## Integration Assessment
 

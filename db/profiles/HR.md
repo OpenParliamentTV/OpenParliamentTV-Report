@@ -113,6 +113,10 @@
 | ParlaSpeech-HR 2.0 | `https://www.clarin.si/repository/xmlui/handle/11356/1914` | Corpus |
 | ParlaSpeech 3.0 | `https://www.clarin.si/repository/xmlui/handle/11356/1833` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | `https://doi.org/10.7802/2824` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
+| CROCorp (Zenodo) | `https://zenodo.org/records/6521373` | Corpus |
+| ParlaMeter-hr 1.0 (CLARIN.SI) | `http://hdl.handle.net/11356/1209` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
@@ -122,6 +126,10 @@
 | ParlaSpeech 3.0 | Same segments as ParlaSpeech-HR 2.0, without audio; adds precise word- and grapheme-level alignment | Word | As ParlaSpeech-HR 2.0 | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1833 |
 | EuroSpeech (Croatia) | 7,485 aligned hours (5,616 with a CER below 20 %); recordings 2006-09 to 2024-11 | Sample (segments of 3–20 s) | ASR and CER matching | Other (Sabor legal notice, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-HR 5.0 | 2003-12-22 to 2022-07-15 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
+| ParlLawSpeech 1.0.0 | 2003–2020, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7802/2824 |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/VOPK0E |
+| CROCorp 1.1.0 | 2003–2020, more than 500,000 speeches, with member and party data | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/6521373 |
+| ParlaMeter-hr 1.0 | 2016-11-15 to 2018-11-21, with speaker metadata and linguistic annotation | None (text only) | N/A | CC BY-SA 4.0 | http://hdl.handle.net/11356/1209 |
 
 ### EuroSpeech and ParlaSpeech-HR
 

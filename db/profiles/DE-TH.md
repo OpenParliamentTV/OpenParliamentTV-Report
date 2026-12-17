@@ -101,14 +101,16 @@
 | SpeakGer | `https://github.com/K-RLange/SpeakGer` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer | All 16 Landtage and the Bundestag, 1949–2023, per speech with speaker ID | None (text only) | N/A | CC BY 4.0 | https://github.com/K-RLange/SpeakGer |
-| StateParl | All 16 Landtage from 2000; Thüringen to 2026-03-26 on the website (citable release 2000–2023), per paragraph | None (text only) | N/A | Dataset at GESIS; API on request | https://stateparl.de |
+| StateParl | All 16 Landtage from 2000; Thüringen to 2026-03-26 on the website (GESIS release v3.0.0 to 2025-12), per paragraph and per speech | None (text only) | N/A | Dataset at GESIS; API on request | https://stateparl.de |
 | GerParCor | Thüringen 1990-10-25 to 2021-11-19, 761 sittings | None (text only) | N/A | AGPL-3.0 | https://github.com/texttechnologylab/GerParCor |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 ## Integration Assessment
 

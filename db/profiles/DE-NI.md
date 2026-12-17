@@ -99,6 +99,7 @@
 | SpeakGer code | `https://github.com/K-RLange/SpeakGer` | Tool |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 | OPTV DE-NI adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/DE-NI` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -107,7 +108,8 @@
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer (version 2) | WP 8–18 | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
 | GerParCor | 1982-06-22 to 2021-09-15 | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
-| StateParl | All 16 Landtage from 2000; Niedersachsen to 2026-01-29 on the website (GESIS release v3.0.0 to 2025-12), per paragraph | None (text only) | N/A | Free access with registration (GESIS) | `https://stateparl.de` |
+| StateParl | All 16 Landtage from 2000; Niedersachsen to 2026-01-29 on the website (GESIS release v3.0.0 to 2025-12), per paragraph and per speech | None (text only) | N/A | Free access with registration (GESIS) | `https://stateparl.de` |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | `https://zenodo.org/records/3835540` |
 
 ## Integration Assessment
 

@@ -104,6 +104,8 @@
 | yt-dlp (parliamentlive.tv extractor) | `https://github.com/yt-dlp/yt-dlp` | Tool |
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | Parliamentary copyright | `https://www.parliament.uk/site-information/copyright-parliament/` | Docs |
 | Open Parliament Licence | `https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/` | Docs |
@@ -116,6 +118,8 @@
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-GB 5.0 | Commons and Lords, 2015-01-05 to 2022-07-21 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | EuroSpeech (United Kingdom) | House of Commons and Westminster Hall recordings, 5,212 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (PRU terms for the audio, Open Government Licence for the transcripts, per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| ParlSpeech V2 | House of Commons, 1988-11-22 to 2019-12-17 | None (text only) | N/A | CC0 1.0 | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/ZY3RV7 |
 
 ## Integration Assessment
 

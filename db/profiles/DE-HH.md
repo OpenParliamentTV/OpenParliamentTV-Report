@@ -99,6 +99,7 @@
 | StateParl | `https://stateparl.de` | Corpus |
 | StateParl data set | `https://doi.org/10.7802/3062` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 | OPTV DE-HH adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/DE-HH` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -108,6 +109,7 @@
 | SpeakGer (version 2) | 1966-04 to 2022-06 | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
 | StateParl (version 3.0.0) | 2000 to 2024-12 | None (text only) | N/A | Free access with registration (GESIS) | `https://doi.org/10.7802/3062` |
 | GerParCor Reloaded | 1997-10-08 to 2023-05-24, 618 sittings | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | `https://zenodo.org/records/3835540` |
 
 SpeakGer links each speaker to a Wikidata entry in its member table, which can help to resolve `people[].wid` for sittings up to 2022-06.
 

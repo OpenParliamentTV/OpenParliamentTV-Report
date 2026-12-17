@@ -89,6 +89,9 @@
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | `https://doi.org/10.7802/2824` | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -98,6 +101,9 @@
 | ParlaMint-AT (ParlaMint 5.0) | Nationalrat, 1996-01 to 2022-10 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
 | WorldSpeech (Austria) | 1,077.5 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | GerParCor | Nationalrat, 1918-10-21 to 2021-05-17, per sitting | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
+| ParlLawSpeech 1.0.0 | Nationalrat, 1996–2019, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | `https://doi.org/10.7802/2824` |
+| ParlSpeech V2 | Nationalrat, 1996-01-15 to 2018-12-13 | None (text only) | N/A | CC0 1.0 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/ZY3RV7` |
 
 ### ParlaMint-AT
 

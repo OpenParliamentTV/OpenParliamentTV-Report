@@ -83,6 +83,7 @@
 | YouTube channel live recordings | https://www.youtube.com/channel/UC16VW_MkPM-9zu_E3wYweOw/streams | Web |
 | openpatata-scrapers (former website, last commit 2017-09) | https://github.com/openpatata/openpatata-scrapers | Tool |
 | WorldSpeech | https://huggingface.co/datasets/disco-eth/WorldSpeech | Corpus |
+| ParlEE Plenary Speeches V3 (Harvard Dataverse) | https://doi.org/10.7910/DVN/IETNNB | Corpus |
 | WorldSpeech paper | https://arxiv.org/abs/2605.09167 | Docs |
 | Disclaimer (data protection) | https://www.parliament.cy/el/contact/disclaimer | Docs |
 | data.gov.cy publisher page (no datasets) | https://data.gov.cy/el/group/4 | Data portal |
@@ -92,6 +93,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | WorldSpeech (Cyprus) | 394.4 hours of plenary sittings, 2019-06 to 2026-02 | Sample (segments of 10–20 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/IETNNB |
 
 ### WorldSpeech
 

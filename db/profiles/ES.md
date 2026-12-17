@@ -109,6 +109,9 @@
 | ParlaIbero-ES (Harvard Dataverse) | https://doi.org/10.7910/DVN/OKHGAB | Corpus |
 | ParlaMint-ES build scripts (ECPC, last commit 2024-07) | https://github.com/calzada/PARLAMINT-ES-MC | Tool |
 | WorldSpeech | https://huggingface.co/datasets/disco-eth/WorldSpeech | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | https://doi.org/10.7802/2824 | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN | Corpus |
+| ParlEE Plenary Speeches V3 (Harvard Dataverse) | https://doi.org/10.7910/DVN/IETNNB | Corpus |
 | WorldSpeech paper | https://arxiv.org/abs/2605.09167 | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -118,6 +121,9 @@
 | ParlaMint-ES 5.0 | 2015-01 to 2023-02 (10th to 14th legislature), plenary | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 | WorldSpeech (Spain) | 2,097.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 | ParlaIbero-ES | 1977-07 to 2025-12, plenary, one row per speech with member ID and party | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/OKHGAB |
+| ParlLawSpeech 1.0.0 | Congress of Deputies, 1996–2023, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7802/2824 |
+| ParlSpeech V2 | Congress of Deputies, 1996-03-27 to 2018-12-20 | None (text only) | N/A | CC0 1.0 | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/IETNNB |
 
 ## Integration Assessment
 

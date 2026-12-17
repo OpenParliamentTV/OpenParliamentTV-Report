@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://research.openparliament.tv/share/findings.jpg?v=b5046aaaf5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Open Parliament TV Research. Findings: the page, with figures and maps on where parliaments publish recordings and a written record of their debates">
+  <meta property="og:image:alt" content="Open Parliament TV Research. Findings: the page, with figures and maps on where parliaments publish recordings and proceedings of their debates">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Findings from the Integration Feasibility Report">
@@ -91,6 +91,10 @@
           <span class="icon-list-bullet" aria-hidden="true"></span>
           <span class="nav-label" data-label="Findings">Findings</span>
         </a>
+        <a class="nav-link" href="../background/">
+          <span class="icon-book-open" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Background">Background</span>
+        </a>
         <a class="nav-link" href="../updates/">
           <span class="icon-clock-3" aria-hidden="true"></span>
           <span class="nav-label" data-label="Updates">Updates</span>
@@ -108,7 +112,7 @@
     </div>
   </header>
 
-  <!-- The figures in the text (data-fig, data-codes), the rings and squares next to them (data-stat) and the charts (data-figure) are filled in by findings.js from db/parliaments.json. They count the national parliaments unless data-in names another group (all, regional, or a world region); the list of corpora also names the regional parliaments of each corpus, marked as such. The values written here are those of the day the text was written and show only when the data cannot be loaded; a chart then says that it could not be drawn. The contents list (sidebar on wide screens, a bar under the header on narrow ones) is built by findings.js from the sections -->
+  <!-- The figures in the text (data-fig, data-codes), the rings and squares next to them (data-stat) and the charts (data-figure) are filled in by findings.js from db/parliaments.json. They count the national parliaments unless data-in names another group (all, regional, or a world region). The values written here are those of the day the text was written and show only when the data cannot be loaded; a chart then says that it could not be drawn. The contents list (sidebar on wide screens, a bar under the header on narrow ones) is built by findings.js from the sections -->
   <main class="app-main app-layout">
     <div class="findings-layout" data-await>
     <nav class="panel findings-toc" id="findingsToc" aria-label="Contents" hidden>
@@ -149,25 +153,29 @@
         <h3>Parliaments covered</h3>
         <ul>
           <li><b>National parliaments:</b> the findings on this page cover the <span class="fig" data-fig="n">195</span> national parliaments in the report: <span class="fig" data-fig="n" data-in="Africa">54</span> in Africa, <span class="fig" data-fig="n" data-in="Americas">35</span> in the Americas, <span class="fig" data-fig="n" data-in="Asia">49</span> in Asia, <span class="fig" data-fig="n" data-in="Europe">43</span> in Europe and <span class="fig" data-fig="n" data-in="Oceania">14</span> in Oceania. These are the parliaments of all 193 countries in the <a href="https://data.ipu.org/" target="_blank" rel="noopener">Parline</a> database of the <a href="https://www.ipu.org/" target="_blank" rel="noopener">Inter-Parliamentary Union</a>, plus Taiwan and Palestine. </li>
-          <li><b>Regional parliaments and the European Parliament:</b> while the <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> also contains profiles of selected regional parliaments and of the European Parliament, these <b>are not included</b> in the findings on this page. We cherry-picked them for evaluation, their data is not representative, and they do not allow general statements about regional parliaments. Only the list of corpora in <a href="#resources">section 11</a> names the regional parliaments a corpus covers, for completeness. </li>
+          <li><b>Regional parliaments and the European Parliament:</b> while the <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> also contains profiles of selected regional parliaments and of the European Parliament, these <b>are not included</b> in the findings on this page. We cherry-picked them for evaluation, their data is not representative, and they do not allow general statements about regional parliaments. Only the <a href="../background/#corpora">list of corpora on the Background page</a> names the regional parliaments a corpus covers, for completeness, and the same page names <a href="../background/#services">related projects at other levels</a>. </li>
           <li><b>Chambers and committees:</b> parliaments with two chambers have one profile. It assesses the sources of one chamber, usually the lower house, and notes the differences in the other. Committees are not assessed.</li>
+        </ul>
+        <h3>Terms</h3>
+        <ul>
+          <li><b>Proceedings:</b> by proceedings we mean, here and in the profiles, the written record of the plenary debates: a verbatim report (such as Hansard or a stenogram) or minutes that record each contribution. Minutes that record only the business and the decisions of a session do not count, even where they are called proceedings (as in "Votes and Proceedings").</li>
+          <li><b>Session:</b> a session is one meeting of the plenary, from its opening to its close, usually on a single day. This is how the profiles, the Integration Feasibility Report and our data model use the word, as in the field "Per-Session Video" (see <a href="../background/#model">Structural differences between parliaments</a> on the Background page). In the profiles it is also called a sitting. Many parliaments also use "session" for a longer period of many meetings, such as an ordinary session or a parliamentary year. On this page we call such a period a session period.</li>
         </ul>
         <h3>Integration Feasibility Score</h3>
         <ul>
           <li><b>Criteria:</b> the score has <b>14 criteria with a total of 23 points</b> in three groups: whether the required data can be produced (11 points), how much work the adapter is (9 points), and other factors that affect operation (3 points). The <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> page shows the criteria and the points of each parliament, and every criterion can be used there as a filter.</li>
-          <li><b>Not scored:</b> terms of use and copyright are not scored because they require a legal assessment. Each profile links to the terms. Research corpora are not scored because they help with historical data but not with current sittings. The size of the archive, the layout of the chamber and the style of debate are not scored either.</li>
+          <li><b>Not scored:</b> terms of use and copyright are not scored because they require a legal assessment. Each profile links to the terms. Research corpora are not scored because they help with historical data but not with current sessions. The size of the archive, the layout of the chamber and the style of debate are not scored either.</li>
           <li><b>Up-to-date sources:</b> a source only counts if it published new data in the twelve months before the profile was verified. Each profile shows its verification date. When the sources of a profile change, we verify it again and recalculate the score. The <a class="btn-link btn-inline" href="../updates/"><span class="icon-clock-3" aria-hidden="true"></span>Updates</a> page lists the changes that led to this.</li>
         </ul>
         <figure class="findings-figure" data-figure="criteria">
-          <figcaption>The 14 criteria of the feasibility score by topic. Each bar shows how many national parliaments reach full points, part of the points or none. Under each criterion stands what full points require.</figcaption>
+          <figcaption>The 14 criteria of the feasibility score by topic </figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>Nearly all parliaments get the points for having video and for video that can be listed and downloaded automatically. The points for speeches that can be addressed in the video, for links between text and video and for documented interfaces are the rarest.</p>
         <h3>Use of AI</h3>
-        <p>When researching parliaments we are using different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered in the research profiles for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a>) and several text sections of the findings on this page have been drafted using AI. The information in each profile is verified. Whenever information is updated by an automated research workflow, the profile is flagged for re-verification and only published when all information has been verified again.</p>
+        <p>When researching parliaments we are using different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered in the research profiles for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a>) and several text sections of the findings on this page and of the <a href="../background/">background</a> have been drafted using AI. The information in each profile is verified. Whenever information is updated by an automated research workflow, the profile is flagged for re-verification and only published when all information has been verified again.</p>
         <h3>Biases</h3>
         <ul>
-          <li><b>Data model:</b> the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank" rel="noopener">model uses a single speech as its main unit</a> and requires a legislative term, a numbered sitting and an agenda item for each speech. This is the structure in which the German Bundestag publishes its debates, and we developed the model from it. Parliaments that publish in a similar structure get high scores. Parliaments with a different structure, or with debates that consist of short exchanges, get fewer points even if they publish the same amount of data.</li>
+          <li><b>Data model:</b> the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank" rel="noopener">model uses a single speech as its main unit</a> and requires a legislative term, a numbered session and an agenda item for each speech. This is the structure in which the German Bundestag publishes its debates, and we developed the model from it. Parliaments that publish in a similar structure get high scores. Parliaments with a different structure, or with debates that consist of short exchanges, get fewer points even if they publish the same amount of data.</li>
           <li><b>Languages:</b> up to two points depend on a parliament's languages. A single language scores higher than several, and languages with good support in language technology score higher than others. Multilingual parliaments and parliaments with less-resourced languages therefore get fewer points, although this has nothing to do with how they publish their data.</li>
           <li><b>Geographical bias:</b> we assessed all sources from Germany or the Netherlands. In some cases we used VPNs to access otherwise inaccessible websites. A website that we could not reach counts as unavailable, even if it works in its own country. Data that is only available in print, on request or after registration is not covered.</li>
         </ul>
@@ -177,20 +185,21 @@
 
       <section class="findings-section" id="availability" data-part="What parliaments publish" data-toc="Video and text">
         <h2><span class="findings-num">2</span> <span class="findings-icon fx-hue-video"><span class="icon-videocam" aria-hidden="true"></span></span> <span>Availability of video and text</span></h2>
-        <p class="findings-lead"><span class="fig" data-fig="video.yes">165</span> of the <span class="fig" data-fig="n">195</span> national parliaments publish recordings of their plenary debates. <span class="fig" data-fig="record.data">47</span> publish the written record of these debates as data, in a machine-readable form. In most countries you can watch a debate online, but you cannot search its text or link to a specific passage.</p>
+        <p class="findings-lead"><span class="fig" data-fig="video.yes">165</span> of the <span class="fig" data-fig="n">195</span> national parliaments publish recordings of their plenary debates. <span class="fig" data-fig="record.data">47</span> publish the proceedings of these debates as data, in a machine-readable form. In most countries you can watch a debate online, but you cannot search its text or link to a specific passage.</p>
         <div class="findings-stats">
           <div class="fx-stat fx-hue-video" data-stat="video.yes"><p class="fx-stat-value"><b data-fig="video.yes">165</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish recordings of their plenary debates</p></div>
-          <div class="fx-stat fx-hue-record" data-stat="record.data"><p class="fx-stat-value"><b data-fig="record.data">47</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish the written record as data</p></div>
+          <div class="fx-stat fx-hue-record" data-stat="record.data"><p class="fx-stat-value"><b data-fig="record.data">47</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish their proceedings as data</p></div>
         </div>
         <figure class="findings-figure" data-figure="reach">
-          <figcaption>Where recordings and a written record of the debates are published.</figcaption>
+          <figcaption>Where recordings and proceedings of the debates are published</figcaption>
           <div class="findings-figure-body"></div>
         </figure>
         <figure class="findings-figure" data-figure="ladder">
-          <figcaption>Video and written record at the level of the sitting, the agenda item and the speech. Both sides use the same scale, the <span data-fig="n">195</span> national parliaments, so the bars narrow towards the speech.</figcaption>
+          <figcaption>Video and proceedings at the level of the session, the agenda item and the speech</figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>Almost all parliaments with video publish it per sitting. Far fewer provide it per agenda item or per speech. Most parliaments also publish a written record, but usually as a PDF or web page for reading and only rarely as data. A number in an outlined box with a small stack symbol is a link, in the text and on the bars of the charts: it opens the Report page with the list of the parliaments that the number counts. A country on a map, a dot or a country code stands for one parliament and opens its profile.</p>
+        <p>Both sides use the same scale, the <span data-fig="n">195</span> national parliaments, so the bars narrow towards the speech.</p>
+        <p>Almost all parliaments with video publish it per session. Far fewer provide it per agenda item or per speech. Most parliaments also publish proceedings, but usually as a PDF or web page for reading and only rarely as data. </p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <p>For most kinds of data the profiles use three values:</p>
@@ -199,53 +208,53 @@
             <li><b>Available with extra work</b> (called "extractable" in the profiles): the data exists only in pages or documents made for reading (HTML, JavaScript, PDF, DOC) and has to be scraped or parsed.</li>
             <li><b>Not available:</b> the data is not published, or only behind a login.</li>
           </ul>
-          <p>We count a parliament as publishing video if recordings of plenary sittings with debate from the last twelve months are online. Ceremonial sittings (the opening of a session, an address by the head of state, an oath) and news clips are not enough. The twelve-month rule applies to all sources: we describe a source that has stopped publishing, but we do not count it. Third-party sources count in the same way as official ones if they are up to date.</p>
-          <p>The profiles have no separate value for text per agenda item, which is why the chart shows only two levels for the written record.</p>
+          <p>We count a parliament as publishing video if recordings of plenary sessions with debate from the last twelve months are online. Ceremonial sessions (the opening of a session period, an address by the head of state, an oath) and news clips are not enough. The twelve-month rule applies to all sources: we describe a source that has stopped publishing, but we do not count it. Third-party sources count in the same way as official ones if they are up to date and publish data that the parliament does not; services that only summarise, answer questions about or search the official documents do not count.</p>
+          <p>The profiles have no separate value for text per agenda item, which is why the chart shows only two levels for the proceedings.</p>
         </details>
       </section>
 
-      <section class="findings-section" id="record" data-part="What parliaments publish" data-toc="Record formats">
-        <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-record"><span class="icon-doc-text" aria-hidden="true"></span></span> <span>Formats of the written record</span></h2>
-        <p class="findings-lead"><span class="fig" data-fig="record.pdf">40</span> national parliaments publish the record of their debates only as PDF, and <span class="fig" data-fig="record.pages">20</span> as web pages or word-processor files. <span class="fig" data-fig="record.data">47</span> publish it as data, for example as XML or JSON. <span class="fig" data-fig="record.none">88</span> publish no current record of their debates, or none that we could reach.</p>
+      <section class="findings-section" id="record" data-part="What parliaments publish" data-toc="Proceedings formats">
+        <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-record"><span class="icon-doc-text" aria-hidden="true"></span></span> <span>Proceedings formats</span></h2>
+        <p class="findings-lead"><span class="fig" data-fig="record.pdf">40</span> national parliaments publish their proceedings only as PDF, and <span class="fig" data-fig="record.pages">20</span> as web pages or word-processor files. <span class="fig" data-fig="record.data">47</span> publish them as data, for example as XML or JSON. <span class="fig" data-fig="record.none">88</span> publish no current proceedings, or none that we could reach.</p>
         <div class="findings-stats">
-          <div class="fx-stat fx-hue-record" data-stat="record.pdf"><p class="fx-stat-value"><b data-fig="record.pdf">40</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish the record only as PDF</p></div>
-          <div class="fx-stat fx-hue-record" data-stat="record.none"><p class="fx-stat-value"><b data-fig="record.none">88</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish no current record of their debates</p></div>
-          <div class="fx-stat fx-hue-record" data-stat="record.data"><p class="fx-stat-value"><b data-fig="record.data">47</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish the record as data</p></div>
+          <div class="fx-stat fx-hue-record" data-stat="record.pdf"><p class="fx-stat-value"><b data-fig="record.pdf">40</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish their proceedings only as PDF</p></div>
+          <div class="fx-stat fx-hue-record" data-stat="record.none"><p class="fx-stat-value"><b data-fig="record.none">88</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish no current proceedings</p></div>
+          <div class="fx-stat fx-hue-record" data-stat="record.data"><p class="fx-stat-value"><b data-fig="record.data">47</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish their proceedings as data</p></div>
         </div>
         <figure class="findings-figure" data-figure="formats">
-          <figcaption>National parliaments by the format in which they publish the record of their debates. Where a parliament publishes several formats, the one that is easiest to read by program counts.</figcaption>
+          <figcaption>National parliaments by the format in which they publish their proceedings </figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>Of the parliaments that publish the record as data, <span class="fig" data-fig="standard.own">39</span> use their own format and <span class="fig" data-fig="standard.recognised">3</span> use a recognised standard (<span class="findings-codes" data-codes="standard.recognised">CL, DK, IE</span>). To read the debates of several parliaments you need a separate parser for each of them.</p>
+        <p>Of the parliaments that publish their proceedings as data, <span class="fig" data-fig="standard.own">39</span> use their own format and <span class="fig" data-fig="standard.recognised">3</span> use a recognised standard (<span class="findings-codes" data-codes="standard.recognised">CL, DK, IE</span>). To read the debates of several parliaments you need a separate parser for each of them.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <p>The four groups of the chart are the levels of the score's criterion for the format of the record. A record counts if it covers a sitting of the last twelve months. Press reports, order papers and lists of decisions are not a record of the debates, and neither is a record that stopped more than a year ago or exists only on paper. A record on a server that we could not reach is counted as no current record as well. Word-processor files are grouped with web pages, because both give the text without an analysis of the page layout.</p>
-          <p>A PDF does not become structured data because its speaker headings are consistent. To get one record per speech from it, a parser has to deal with columns, page headers, speaker lines, interjections and agenda headings. Such a parser only works for one parliament and has to be adapted whenever the layout changes. In the profiles, text per speech is "directly available" only if the data contains one record per speech (<span class="fig" data-fig="text.records">31</span> parliaments). If the speeches have to be parsed from a document or page that covers the whole sitting, it is "available with extra work" (<span class="fig" data-fig="text.parsed">72</span>), even when every contribution is clearly marked.</p>
+          <p>The four groups of the chart are the levels of the score's criterion for the proceedings format. Proceedings count if they cover a session of the last twelve months. Press reports, order papers and lists of decisions are not proceedings in this sense, and neither are proceedings that stopped more than a year ago or exist only on paper. Proceedings on a server that we could not reach count as no current proceedings as well. Word-processor files are grouped with web pages, because both give the text without an analysis of the page layout.</p>
+          <p>A PDF does not become structured data because its speaker headings are consistent. To get one record per speech from it, a parser has to deal with columns, page headers, speaker lines, interjections and agenda headings. Such a parser only works for one parliament and has to be adapted whenever the layout changes. In the profiles, text per speech is "directly available" only if the data contains one record per speech (<span class="fig" data-fig="text.records">31</span> parliaments). If the speeches have to be parsed from a document or page that covers the whole session, it is "available with extra work" (<span class="fig" data-fig="text.parsed">72</span>), even when every contribution is clearly marked.</p>
           <p>Speaker data is similar. <span class="fig" data-fig="speaker.name">55</span> parliaments provide the speaker's name as a data field, <span class="fig" data-fig="speaker.id">49</span> a persistent ID for each speaker, and <span class="fig" data-fig="speaker.wikidata">2</span> a Wikidata ID (<span class="findings-codes" data-codes="speaker.wikidata">CH, HU</span>). Without an ID, speakers have to be matched by name against a list of members, which fails on spelling variants, titles and identical names.</p>
-          <p>Researchers mostly use the <a href="https://clarin-eric.github.io/parla-clarin/" target="_blank" rel="noopener">TEI schema</a> of the <a href="https://www.clarin.eu/parlamint" target="_blank" rel="noopener">ParlaMint</a> corpora. The records are converted into this schema by research groups. No parliament publishes in it.</p>
+          <p>Researchers mostly use the <a href="https://clarin-eric.github.io/parla-clarin/" target="_blank" rel="noopener">TEI schema</a> of the <a href="https://www.clarin.eu/parlamint" target="_blank" rel="noopener">ParlaMint</a> corpora. The proceedings are converted into this schema by research groups. No parliament publishes in it.</p>
         </details>
       </section>
 
       <section class="findings-section" id="patterns" data-part="What parliaments publish" data-toc="Single speeches">
         <h2><span class="findings-num">4</span> <span class="findings-icon fx-hue-video"><span class="icon-clock" aria-hidden="true"></span></span> <span>Single speeches in the video</span></h2>
-        <p class="findings-lead">To show a single speech, a platform needs to know where the speech starts and ends in the recording. <span class="fig" data-fig="speech.clip">28</span> national parliaments provide a separate video for each speech. Another <span class="fig" data-fig="speech.times">30</span> publish the start time of each speech within the recording of the sitting. <span class="fig" data-fig="speech.none">107</span> publish recordings of whole sittings without any information on the speeches.</p>
+        <p class="findings-lead">To show a single speech, a platform needs to know where the speech starts and ends in the recording. <span class="fig" data-fig="speech.clip">28</span> national parliaments provide a separate video for each speech. Another <span class="fig" data-fig="speech.times">30</span> publish the start time of each speech within the recording of the session. <span class="fig" data-fig="speech.none">107</span> publish recordings of whole sessions without any information on the speeches.</p>
         <div class="findings-stats">
           <div class="fx-stat fx-hue-video" data-stat="speech.clip"><p class="fx-stat-value"><b data-fig="speech.clip">28</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">provide a separate video for each speech</p></div>
           <div class="fx-stat fx-hue-video" data-stat="speech.times"><p class="fx-stat-value"><b data-fig="speech.times">30</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish the start time of each speech in the recording</p></div>
           <div class="fx-stat fx-hue-video" data-stat="speech.none"><p class="fx-stat-value"><b data-fig="speech.none">107</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">publish recordings without any speech times</p></div>
         </div>
         <figure class="findings-figure" data-figure="patterns">
-          <figcaption>All national parliaments by how single speeches can be addressed in their video. Click a country to open the parliament's profile, or the number of a group to see the group in the Integration Feasibility Report.</figcaption>
+          <figcaption>All national parliaments by how single speeches can be addressed in their video </figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>How much work is left depends on the group. If there is a video per speech, the video can be used as it is. If there are speech times, each speech can be addressed as a time range in the recording of the sitting. The times either come as data or have to be scraped from a web page or PDF. If there are no speech times, the speeches have to be located in the recording first, and there is currently no general tool for this (see <a href="#joining">section 8</a>).</p>
+        <p>How much work is left depends on the group. If there is a video per speech, the video can be used as it is. If there are speech times, each speech can be addressed as a time range in the recording of the session. The times either come as data or have to be scraped from a web page or PDF. If there are no speech times, the speeches have to be located in the recording first, and there is currently no general tool for this (see <a href="../background/#joining">Matching, alignment and segmentation</a> on the Background page).</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <ul>
             <li><b>A video per speech:</b> each speech has its own URL, and the server returns only this speech. This can be a separate file or clip, or a time range that the parliament's server cuts out of the recording. A media fragment (<code>#t=120,596</code>) or a start position in the player is not enough for this group, because the server still delivers the whole recording.</li>
             <li><b>Speech times in structured data:</b> the start of each speech is available in a machine-readable source, for example the transcript XML, an open data API, the data loaded by the parliament's player, or the chapters of a YouTube video. Speeches are addressed with a media fragment on the session video.</li>
-            <li><b>Speech times in web pages:</b> the times have to be scraped from the HTML or JavaScript of a page, or taken from the clock times printed in the record.</li>
-            <li><b>Recordings without speech times:</b> no source has a time per speech. Many records give the time only at the opening, at breaks and at the close, or every five or ten minutes. That is too coarse to locate a speech.</li>
+            <li><b>Speech times in web pages:</b> the times have to be scraped from the HTML or JavaScript of a page, or taken from the clock times printed in the proceedings.</li>
+            <li><b>Recordings without speech times:</b> no source has a time per speech. The proceedings of many parliaments give the time only at the opening, at breaks and at the close, or every five or ten minutes. That is too coarse to locate a speech.</li>
             <li><b>No current video:</b> there are no recordings of debates from the last twelve months, or they are only on a platform that requires a login.</li>
           </ul>
           <p>Clock times count as speech times if every speech has one and we know at what time the recording starts. A few parliaments publish an audio file per speech in addition to the session video. These files can be used to align the sentences of a speech with its audio, but they do not tell us where the speech is in the video.</p>
@@ -255,36 +264,32 @@
 
       <section class="findings-section" id="silos" data-part="What parliaments publish" data-toc="Text-video links">
         <h2><span class="findings-num">5</span> <span class="findings-icon fx-hue-link"><span class="icon-unlink" aria-hidden="true"></span></span> <span>Links between text and video</span></h2>
-        <p class="findings-lead">In most national parliaments the written record and the video recordings are produced by different departments in different systems, and the published data does not connect them. <span class="fig" data-fig="join.linked">21</span> parliaments link text and video for each speech. For another <span class="fig" data-fig="join.matchable">30</span>, the published data allows the speeches of the record and of the video to be matched. For <span class="fig" data-fig="join.none">144</span>, nothing connects text and video at the level of the speech.</p>
+        <p class="findings-lead">In most national parliaments the proceedings and the video recordings are produced by different departments in different systems, and the published data does not connect them. <span class="fig" data-fig="join.linked">21</span> parliaments link text and video for each speech. For another <span class="fig" data-fig="join.matchable">30</span>, the published data allows the speeches of the proceedings and of the video to be matched. For <span class="fig" data-fig="join.none">144</span>, nothing connects text and video at the level of the speech.</p>
         <figure class="findings-figure" data-figure="silos">
-          <figcaption>Speeches in the text, speeches in the video, and what joins them. The national parliaments stand side by side on one line, and each bar covers those it is true for. The bars overlap where a parliament publishes speeches on both sides.</figcaption>
+          <figcaption>National parliaments by how text and video are connected for each speech</figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>If there is no link, text and video have to be matched using the date of the sitting, the speaker names, the order of the speeches or the times. In our experience this matching takes more effort than downloading and parsing the data, even for parliaments whose text and video are both well structured.</p>
+        <p>If there is no link, text and video have to be matched using the date of the session, the speaker names, the order of the speeches or the times. In our experience this matching takes more effort than downloading and parsing the data, even for parliaments whose text and video are both well structured.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <p>Links per speech come in several forms:</p>
           <ul>
             <li><b>One interface for both:</b> a single response contains the text of a speech and the URL of its video (Sweden).</li>
-            <li><b>A shared ID:</b> the record and the video system use the same ID for a speech (Switzerland, Austria).</li>
-            <li><b>A record with both links:</b> the open data entry of an intervention links its video and its page in the printed record (Spain, Portugal, Canada).</li>
-            <li><b>A page with both:</b> the web page of a speech or sitting shows the text together with its position in the video (Slovakia, Denmark, Estonia).</li>
-            <li><b>A transcript with times:</b> the transcript file contains the start of each intervention in the video of the sitting (France).</li>
+            <li><b>A shared ID:</b> the proceedings and the video system use the same ID for a speech (Switzerland, Austria).</li>
+            <li><b>A record with both links:</b> the open data entry of an intervention links its video and its page in the printed proceedings (Spain, Portugal, Canada).</li>
+            <li><b>A page with both:</b> the web page of a speech or session shows the text together with its position in the video (Slovakia, Denmark, Estonia).</li>
+            <li><b>A transcript with times:</b> the transcript file contains the start of each intervention in the video of the session (France).</li>
           </ul>
           <p>Some video systems include an automatic transcript that is synchronised with the recording, while the official record is a separate PDF (Barbados, Thailand). In these cases the video is linked to a machine transcript, and the official record still has to be matched.</p>
-          <p>Speeches can be matched if the record gives each speech a time that maps to a position in the video, if text and video are linked per agenda item, or if both sides have one record per speech, so that the two sequences can be compared. A link per sitting is not enough: knowing which recording belongs to which record does not locate a single speech. A video with a speaker index does not count as a link to the text either, because the start time of a speech does not tell us which paragraph of the record belongs to it.</p>
+          <p>Speeches can be matched if the proceedings give each speech a time that maps to a position in the video, if text and video are linked per agenda item, or if both sides have one record per speech, so that the two sequences can be compared. A link per session is not enough: knowing that a recording and the proceedings cover the same session does not locate a single speech. A video with a speaker index does not count as a link to the text either, because the start time of a speech does not tell us which paragraph of the proceedings belongs to it.</p>
         </details>
       </section>
 
       <section class="findings-section" id="documentation" data-part="What parliaments publish" data-toc="Documentation">
         <h2><span class="findings-num">6</span> <span class="findings-icon fx-hue-link"><span class="icon-book-open" aria-hidden="true"></span></span> <span>Documentation of interfaces</span></h2>
         <p class="findings-lead">Most of the data we can access comes from interfaces that the parliament has not documented, such as the requests of a video player, URL patterns or the source code of a page. <span class="fig" data-fig="api.video">3</span> national parliaments document an interface for their video (<span class="findings-codes" data-codes="api.video">DE, ES, PL</span>). For <span class="fig" data-fig="crit.C4.full">2</span> of them, all the data an import needs is available through documented interfaces (<span class="findings-codes" data-codes="crit.C4.full">DE, ES</span>).</p>
-        <div class="findings-stats">
-          <div class="fx-stat fx-hue-link" data-stat="api.video"><p class="fx-stat-value"><b data-fig="api.video">3</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">document an interface for their video</p></div>
-          <div class="fx-stat fx-hue-link" data-stat="crit.C4.full"><p class="fx-stat-value"><b data-fig="crit.C4.full">2</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">offer all data an import needs through documented interfaces</p></div>
-        </div>
         <figure class="findings-figure" data-figure="steps">
-          <figcaption>From video that exists to interfaces that are documented: national parliaments at each step.</figcaption>
+          <figcaption>National parliaments by how far their data can be reached through documented interfaces</figcaption>
           <div class="findings-figure-body"></div>
         </figure>
         <p>Almost every parliament with video publishes it in a way that a program can list and download. <span class="fig" data-fig="api.any">35</span> offer an official API for at least a part of their data, and very few document everything an import needs. Undocumented interfaces can change or disappear with any redesign of the website, usually without notice.</p>
@@ -311,160 +316,19 @@
           <div class="fx-stat fx-hue-video" data-stat="video.external"><p class="fx-stat-value"><b data-fig="video.external">5</b> <span class="fx-stat-of">of <span data-fig="video.yes">165</span></span></p><p class="fx-stat-label">national parliaments with video host it on another external platform</p></div>
         </div>
         <figure class="findings-figure" data-figure="regions">
-          <figcaption>Every national parliament by its feasibility score, world region and video hosting. Each dot stands for one parliament.</figcaption>
+          <figcaption>Every national parliament by its feasibility score, world region and video hosting </figcaption>
           <div class="findings-figure-body"></div>
         </figure>
         <p>A YouTube channel provides a list of recordings and a way to download them, which is enough for <span class="fig" data-fig="twin.score">5</span> points. <span class="fig" data-fig="twin.n">36</span> national parliaments have exactly this profile: session recordings on YouTube, on another platform or as a stream, without speech times, one working language, no usable text. This is the largest group of parliaments with identical points on all 14 criteria. Parliaments with higher scores run at least part of their own infrastructure. <span class="fig" data-fig="band.high" data-in="Europe">11</span> of the <span class="fig" data-fig="band.high">11</span> national parliaments with 20 or more points are in Europe. <a href="#method">Section 1</a> discusses how far this is a result of our scoring.</p>
         <p>With a YouTube channel, the recordings are stored by a company under its terms of service. The same applies to the <span class="fig" data-fig="video.external">5</span> national parliaments on another external platform (<span class="findings-codes" data-codes="video.external">GY, IR, LI, SG, SI</span>): a channel on Vimeo or on the Iranian platform Aparat, or the website of a broadcaster. There, the company or the broadcaster decides how long the recordings stay online. A few parliaments publish video only on Facebook. There, video lists and most videos require a login, so we treat these parliaments as having no usable video.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <p>Each profile names the host of the video: the parliament itself, a video service, a public platform, or a broadcaster or other body. A platform counts as the parliament's own if the recordings are published on the parliament's pages, also when a video service delivers them for the parliament. If a parliament has its own video platform and also uploads to YouTube, the profile assesses the parliament's platform. YouTube is assessed only if an import would have to use it. A YouTube channel gets the point for listing and downloading video. It gets no points for a directly usable video format or for documented infrastructure, and one of two points for detecting new sittings, because the channel feed only contains a title and a date.</p>
+          <p>Each profile names the host of the video: the parliament itself, a video service, a public platform, or a broadcaster or other body. A platform counts as the parliament's own if the recordings are published on the parliament's pages, also when a video service delivers them for the parliament. If a parliament has its own video platform and also uploads to YouTube, the profile assesses the parliament's platform. YouTube is assessed only if an import would have to use it. A YouTube channel gets the point for listing and downloading video. It gets no points for a directly usable video format or for documented infrastructure, and one of two points for detecting new sessions, because the channel feed only contains a title and a date.</p>
           <p>The regions include national parliaments only. We count Turkey, Cyprus, Israel, the South Caucasus and Kazakhstan as Asia and Russia as Europe.</p>
         </details>
       </section>
 
-      <!-- ===== Part 2: Joining text and video ===== -->
-
-      <section class="findings-section" id="joining" data-part="Joining text and video" data-toc="Matching and alignment">
-        <h2><span class="findings-num">8</span> <span class="findings-icon fx-hue-link"><span class="icon-puzzle" aria-hidden="true"></span></span> <span>Matching, alignment and segmentation</span></h2>
-        <p class="findings-lead">The word "alignment" is used for three different tasks. Record matching finds out which text belongs to which video. Forced alignment determines the second at which each sentence starts. Speech segmentation splits a continuous recording into speeches. There are working methods for the first two tasks. For speech segmentation there is no general solution yet, and this is the task that the <span class="fig" data-fig="speech.none">107</span> national parliaments without speech times would require.</p>
-        <figure class="findings-figure findings-ops" aria-label="The three tasks">
-          <div class="findings-op">
-            <svg viewBox="0 0 160 70" role="img" aria-label="Three texts connected to three video clips"><g class="fx-ink-record" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="6" width="44" height="14" rx="2"/><rect x="4" y="28" width="44" height="14" rx="2"/><rect x="4" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><rect x="10" y="11" width="30" height="1.5"/><rect x="10" y="15" width="20" height="1.5"/><rect x="10" y="33" width="30" height="1.5"/><rect x="10" y="37" width="24" height="1.5"/><rect x="10" y="55" width="30" height="1.5"/><rect x="10" y="59" width="16" height="1.5"/></g></g><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="112" y="6" width="44" height="14" rx="2"/><rect x="112" y="28" width="44" height="14" rx="2"/><rect x="112" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><path d="M129 9v8l8-4z"/><path d="M129 31v8l8-4z"/><path d="M129 53v8l8-4z"/></g></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M48 13H112M48 35H112M48 57H112" stroke-dasharray="3 3"/></g></svg>
-            <h3>Record matching</h3>
-            <p><b>Which text belongs to which video?</b> The speeches in the record and the video clips are two lists. They are paired using speaker, order and duration. The result is a list of pairs without times.</p>
-            <p class="findings-op-state">Solved with a shared ID or sequence alignment</p>
-          </div>
-          <div class="findings-op">
-            <svg viewBox="0 0 160 70" role="img" aria-label="One text whose sentences are placed on the timeline of its audio"><g class="fx-ink-record" fill="currentColor"><rect x="20" y="7" width="34" height="2.5"/><rect x="62" y="7" width="42" height="2.5"/><rect x="112" y="7" width="26" height="2.5"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V46M62 12V46M112 12V46" stroke-dasharray="3 3"/></g><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="46" width="152" height="16" rx="2"/><path d="M12 54h4l3-5 4 10 4-8 3 5 4-6 4 9 4-7 3 4 4-6 4 8 4-9 4 7 3-4 4 6 4-8 4 7 4-5 3 3 4-6 4 8 4-7 4 5 3-4 4 6 4-7 4 5 3-3 4 4 4-5 4 4h4"/></g></svg>
-            <h3>Forced alignment</h3>
-            <p><b>When does each sentence start?</b> The text of one speech is aligned with the audio of the same speech. The result is a start time for every sentence.</p>
-            <p class="findings-op-state">Solved, requires the audio and text of one speech</p>
-          </div>
-          <div class="findings-op">
-            <svg viewBox="0 0 160 70" role="img" aria-label="One long recording with unknown cut points"><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="26" width="152" height="18" rx="2"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M42 18V52M79 18V52M121 18V52" stroke-dasharray="3 3"/></g><g fill="currentColor" font-size="13" font-family="inherit" text-anchor="middle"><text x="42" y="14">?</text><text x="79" y="14">?</text><text x="121" y="14">?</text></g></svg>
-            <h3>Speech segmentation</h3>
-            <p><b>Where does each speech start and end?</b> The recording of a whole sitting has to be split into speeches before they can be matched with the record.</p>
-            <p class="findings-op-state findings-op-open">Unsolved, no general tool available</p>
-          </div>
-        </figure>
-        <p>The tasks build on each other. Records have to be matched first, because forced alignment needs to know which audio belongs to which text. Both methods require that the speeches are already separated, either by the parliament or by a tool.</p>
-        <details class="findings-detail" open>
-          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <p><b>List of speeches.</b> Record and video often differ in what they treat as a speech. The record may split a contribution that the video has as one clip, or contain interjections for which there is no clip. One of the two therefore has to serve as the list to which the other is attached. In our adapters this is the record if it has more structure (Germany), the video list if the video system has an entry for each speaker (Sweden, Spain), or a record with clock times that is mapped onto the recording of the day (the Netherlands, Denmark, Poland).</p>
-          <p><b>Pairing.</b> If both sides use the same ID, pairing is a simple lookup. Otherwise we align the two lists as sequences with an algorithm of the Needleman-Wunsch type, which allows gaps on both sides, using speaker names and the order of the speeches. To detect wrong pairs we check the number of characters per second of video. Spoken German has about 16. A text paired with the wrong clip produces values in the hundreds.</p>
-          <p><b>Clock time and video time.</b> Records give the time of day, while positions in a video are counted from the start of the file. Recordings often start several minutes before the sitting, and a sitting can be split over several files. To convert between the two we need the time of day at which each file starts. This is rarely published.</p>
-          <p><b>Segmentation.</b> To find speeches in a recording without speech times, a tool would have to detect speaker changes in the audio or read the name captions in the video image, and then match the segments with the record. Automatic transcription has made this easier. We do not know of a general tool that has been tested on parliamentary recordings. Errors of such a tool would attribute text to the wrong speaker.</p>
-        </details>
-      </section>
-
-      <section class="findings-section" id="pipeline" data-part="Joining text and video" data-toc="Import pipeline">
-        <h2><span class="findings-num">9</span> <span class="findings-icon fx-hue-link"><span class="icon-flow-cascade" aria-hidden="true"></span></span> <span>The Open Parliament TV import pipeline</span></h2>
-        <p class="findings-lead">Each parliament needs its own code for three steps: fetching the data, parsing it, and merging text with video. The result of these steps is one file per sitting in a format that is the same for all parliaments. All further steps work on this file and are shared.</p>
-        <figure class="findings-figure findings-flow" aria-label="The import pipeline">
-          <div class="findings-flow-step findings-flow-source">
-            <h3>Parliament</h3>
-            <p><span class="icon-videocam fx-ink-video" aria-hidden="true"></span> Video recordings<br><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Written record<br><span class="icon-users" aria-hidden="true"></span> Members</p>
-          </div>
-          <div class="findings-flow-group">
-            <div class="findings-flow-steps">
-              <div class="findings-flow-step">
-                <h3><span class="icon-cog" aria-hidden="true"></span> 1 · Per parliament</h3>
-                <p>Fetch, parse, merge text with video</p>
-              </div>
-              <div class="findings-flow-step findings-flow-file">
-                <h3><span class="icon-doc-text" aria-hidden="true"></span> Common format</h3>
-                <p>One file per sitting, one entry per speech</p>
-              </div>
-              <div class="findings-flow-step">
-                <h3><span class="icon-cogs" aria-hidden="true"></span> 2 · Enrich</h3>
-                <p>Link speakers to Wikidata, align sentences, recognise entities</p>
-              </div>
-              <div class="findings-flow-step">
-                <h3><span class="icon-upload" aria-hidden="true"></span> 3 · Publish</h3>
-                <p>Validate, commit to the data repository</p>
-              </div>
-            </div>
-            <p class="findings-flow-caption">Step 1 is written separately for each parliament. Steps 2 and 3 are shared. <b>Tools</b> runs the steps. The <b>Conductor</b> queues and schedules the jobs and shows their logs.</p>
-          </div>
-          <div class="findings-flow-step findings-flow-source">
-            <h3><span class="icon-database" aria-hidden="true"></span> Data repository</h3>
-            <p>One public repository per parliament</p>
-          </div>
-          <div class="findings-flow-step findings-flow-source">
-            <h3><span class="icon-play-circled" aria-hidden="true"></span> Platform</h3>
-            <p>Search, player, citations</p>
-          </div>
-        </figure>
-        <p>We split this into two programs. <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools" target="_blank" rel="noopener">Tools</a> contains the pipeline, with one adapter per parliament and the shared stages. The <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Conductor" target="_blank" rel="noopener">Conductor</a> is a web application that runs Tools: it queues jobs, runs them on a schedule, shows their logs and publishes the results. The Conductor does not deal with any parliament-specific formats. These are handled in the adapters.</p>
-        <p>The results are committed as files to a public repository per parliament, and the platform imports them from there. This means the data in the common format is available as open data as well. At the moment <span class="fig" data-fig="status.operational" data-in="all">1</span> parliament runs in production and <span class="fig" data-fig="status.development" data-in="all">22</span> are in development, including <span class="fig" data-fig="status.development" data-in="regional">9</span> German state parliaments.</p>
-        <details class="findings-detail" open>
-          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <ul>
-            <li><b>Stage 1 (per parliament):</b> download the record and the video metadata, convert the parliament's formats to intermediate JSON, and merge both into one entry per speech.</li>
-            <li><b>Stage 2 (shared):</b> link speakers and parliamentary groups to Wikidata, align each sentence of a speech with its audio, and recognise the entities mentioned in the text.</li>
-            <li><b>Stage 3 (shared):</b> validate the file against the schema and publish it to the parliament's data repository.</li>
-          </ul>
-          <p>Each stage only adds what is missing. If a source already has Wikidata IDs, entity linking is skipped. If it already has sentence times, alignment is skipped. Because of this, the same pipeline can import last week's sitting and a corpus covering several decades.</p>
-          <p>The common format has few required fields: parliament, legislative term, number of the sitting, title of the agenda item, start time of the speech, URL of the video and of its page on the parliament's website, and the name of the speaker. Video is required because the platform is based on it. Text is optional in the format, although it is the main purpose of the platform. It is marked either as official record or as machine transcript, and the platform prefers the official record. The video of a speech is always imported. Its text is imported only if the match between text and video passed the plausibility check.</p>
-          <p>The format, the pipeline and the differences between the implemented parliaments are documented in the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank" rel="noopener">Architecture repository</a>: <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/PIPELINE.md" target="_blank" rel="noopener">pipeline</a>, <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/STAGE2-FORMAT.md" target="_blank" rel="noopener">common format</a> and <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/DATA-STRUCTURES.md" target="_blank" rel="noopener">data structures of each parliament</a>. The requirements for a new adapter are described in <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/blob/main/docs/ADDING-A-PARLIAMENT.md" target="_blank" rel="noopener">Adding a parliament</a>.</p>
-        </details>
-      </section>
-
-      <!-- ===== Part 3: Background ===== -->
-
-      <section class="findings-section" id="model" data-part="Background" data-toc="Structural differences">
-        <h2><span class="findings-num">10</span> <span class="findings-icon fx-hue-link"><span class="icon-cubes" aria-hidden="true"></span></span> <span>Structural differences between parliaments</span></h2>
-        <p class="findings-lead">A common format defines the fields, but the terms behind the fields differ between parliaments. A session, a legislative term or an agenda item can be different things in different parliaments. Our model was developed for the German Bundestag and contains assumptions that do not apply elsewhere.</p>
-        <figure class="findings-figure">
-          <figcaption>Meaning of "session" in the parliaments implemented so far</figcaption>
-          <div class="table-scroll">
-            <table>
-              <thead><tr><th>A session is</th><th>Parliaments</th><th>Effect on the model</th></tr></thead>
-              <tbody>
-                <tr><td>a calendar day</td><td>Germany, Austria, Spain, Sweden, Norway, Finland</td><td>Matches the model: date and session number refer to the same unit</td></tr>
-                <tr><td>one of several sittings per day</td><td>France</td><td>The date does not identify a session</td></tr>
-                <tr><td>a numbered sitting</td><td>Italy, Denmark, the Netherlands, Portugal</td><td>Sessions are identified by their number</td></tr>
-                <tr><td>a sitting that lasts one or more days</td><td>Poland</td><td>One session has several recordings, one per day</td></tr>
-                <tr><td>a meeting within a session period</td><td>Taiwan</td><td>Additional level between term and sitting</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </figure>
-        <p>Legislative terms differ as well. Most parliaments number their terms consecutively. Denmark, Finland, the Netherlands and Sweden name them by year. Several parliaments have an additional level such as the parliamentary year, in which the numbering of sittings restarts. We only noticed these differences when we started to implement further parliaments.</p>
-        <details class="findings-detail" open>
-          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <ul>
-            <li><b>Video per speech:</b> the position of a speech in a recording can be given as a separate file, a clip cut by the server, a media fragment on the URL of the session video, or an offset in the metadata. We store the offsets and let the player jump to them. This has proved more robust than cutting the video during import.</li>
-            <li><b>IDs:</b> an ID composed of fixed-width numbers for term, sitting and speech breaks as soon as a parliament numbers its terms by year or has five-digit sitting numbers. It is better to keep each source ID (speech, video, text) unchanged at its own level and to add a global ID.</li>
-            <li><b>Agenda items:</b> depending on the source, an agenda item is a heading for a type of business or a single item, and some items continue over several sittings. We use two fields: a type from a small shared vocabulary and the parliament's own term.</li>
-            <li><b>Languages:</b> <span class="fig" data-fig="multilingual">56</span> national parliaments work in more than one language. Speeches then need one text per language and a marker for the original language.</li>
-            <li><b>Corrections:</b> many parliaments publish a preliminary record within hours and the corrected version weeks or months later. Imports therefore have to be repeatable, and a later import must not overwrite a more complete file with a less complete one.</li>
-            <li><b>Debate style:</b> the model is based on speeches. In Westminster-style chambers members give way, intervene and ask supplementary questions, so a debate can consist of dozens of contributions shorter than 30 seconds. This data can be imported like any other. How to present many very short clips is a question for the platform's interface.</li>
-          </ul>
-          <p>The differences between the implemented parliaments and the resulting changes to the model are listed in the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/DATA-STRUCTURES.md" target="_blank" rel="noopener">data structures document</a>.</p>
-        </details>
-      </section>
-
-      <section class="findings-section" id="resources" data-part="Background" data-toc="Existing resources">
-        <h2><span class="findings-num">11</span> <span class="findings-icon fx-hue-record"><span class="icon-graduation-cap" aria-hidden="true"></span></span> <span>Existing corpora, services and platforms</span></h2>
-        <p class="findings-lead">For <span class="fig" data-fig="corpus.any">95</span> national parliaments the profile lists at least one research corpus based on the written record. For <span class="fig" data-fig="corpus.aligned">14</span> it lists a corpus that aligns the record with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each sitting. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
-        <div class="findings-stats">
-          <div class="fx-stat fx-hue-record" data-stat="corpus.any"><p class="fx-stat-value"><b data-fig="corpus.any">95</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have at least one research corpus based on their record</p></div>
-          <div class="fx-stat fx-hue-link" data-stat="corpus.aligned"><p class="fx-stat-value"><b data-fig="corpus.aligned">14</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have a corpus that aligns the record with the recordings</p></div>
-        </div>
-        <figure class="findings-figure" data-figure="corpora">
-          <figcaption>Corpora that cover several parliaments, with the parliaments whose profiles list them. A code with a dashed outline is a regional parliament, such as a German state parliament. Regional parliaments are not part of the findings (see <a href="#method">section 1</a>), but this list names them for completeness, because some corpora cover mostly regional parliaments. The number of a corpus counts all the parliaments it covers. A grey number after its codes counts those that the report has no profile of, such as historical parliaments or the parliaments of territories and cities. Click a code to open the profile, which describes the corpus.</figcaption>
-          <div class="findings-figure-body"></div>
-        </figure>
-        <details class="findings-detail" open>
-          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
-          <p><b>Corpora.</b> The text corpora contain speeches with speakers in one schema for all countries. <a href="https://www.clarin.eu/parlamint" target="_blank" rel="noopener">ParlaMint</a> adds linguistic annotation and, for some countries, Wikidata IDs for speakers. Corpora that align the record, such as <a href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener">ParlaSpeech</a>, give each speech, sentence or word of the sittings they cover its time in the recording. The datasets for speech recognition (<a href="https://huggingface.co/datasets/disco-eth/EuroSpeech" target="_blank" rel="noopener">EuroSpeech</a>, <a href="https://huggingface.co/datasets/disco-eth/WorldSpeech" target="_blank" rel="noopener">WorldSpeech</a>, <a href="https://huggingface.co/datasets/intronhealth/afrispeech-parliament" target="_blank" rel="noopener">AfriSpeech-Parliament</a>) hold only selected segments of a few seconds, matched with the transcript. Many segments name their source recording and their start and end time, which shows that the text can be aligned with the video, but the segments do not place the speeches of the record in time. We therefore do not count these datasets as aligned. The chart only shows corpora listed in the profiles, so a corpus may cover more parliaments than shown.</p>
-          <p><b>Third-party services.</b> In some countries civic organisations publish data that the parliament does not offer. <a href="https://github.com/danesjenovdan/parlameter" target="_blank" rel="noopener">Parlameter</a> provides the speeches of several parliaments in south-eastern Europe through one API. <a href="https://api.openparldata.ch/documentation" target="_blank" rel="noopener">OpenParlData.ch</a> provides sittings, agenda items and votes of Swiss parliaments at all levels in one schema. <a href="https://www.abgeordnetenwatch.de/api" target="_blank" rel="noopener">abgeordnetenwatch.de</a> provides data on the members of the German parliaments. We count these services like official sources as long as they are up to date. Their continued operation depends on funding.</p>
-          <p><b>Vendors.</b> Some parliaments use the video platform or the documentation system of the same vendor. An adapter for one of them can partly be reused for the others. The installations are operated separately and differ in the data they contain. Moldova and North Macedonia, for example, use the same service (NextSense), which holds sittings with their agenda, documents and stenograms, and in one of the two also the video.</p>
-          <p>General video platforms and video services (YouTube, Vimeo, JW Player, Kaltura) are used by many more parliaments. They make it easy to list and download recordings but contain no data about the sitting.</p>
-        </details>
-      </section>
+      <div class="findings-box findings-next"><span class="icon-book-open" aria-hidden="true"></span><p>How Open Parliament TV joins text and video, and what else exists in this field (research corpora, document standards, related projects and services), is described on the <a class="btn-link btn-inline" href="../background/"><span class="icon-book-open" aria-hidden="true"></span>Background</a> page.</p></div>
     </article>
     </div>
   </main>

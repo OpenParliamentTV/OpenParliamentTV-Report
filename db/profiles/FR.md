@@ -114,6 +114,7 @@
 | NosDéputés.fr API (Regards Citoyens, data to 2024-06) | `https://www.nosdeputes.fr/deputes/json` | API |
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | Sénat video portal | `https://videos.senat.fr/` | Web |
 | Sénat open data, comptes rendus | `https://data.senat.fr/la-base-comptes-rendus/` | Data portal |
 
@@ -123,6 +124,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | EuroSpeech (France) | Sénat plenary sittings, 5,477 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Licence Ouverte | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-FR 5.0 | National Assembly, 15th legislature (2017-06 to 2022-03) | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/ZY3RV7 |
 
 ## Integration Assessment
 

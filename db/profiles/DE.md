@@ -111,6 +111,9 @@
 | Open Discourse data | `https://doi.org/10.7910/DVN/FIKIBO` | Corpus |
 | SpeakGer data set | `https://berd-platform.de/records/g3225-rba63` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | `https://doi.org/10.7802/2824` | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | abgeordnetenwatch.de API | `https://www.abgeordnetenwatch.de/api` | API |
 | Bundesrat Mediathek | `https://www.bundesrat.de/DE/service/mediathek/mediathek-node.html` | Web |
 
@@ -124,6 +127,9 @@
 | Open Discourse | 1949-09-12 to 2022-12-16, no updates since | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/FIKIBO` |
 | SpeakGer (version 2) | Bundestag WP 1–20, to 2023, per speech, speakers linked to Wikidata | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
 | GerParCor | Bundestag 1949-09-07 to 2021-09-07 and Bundesrat 1949-09-07 to 2021-10-08, per sitting | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
+| ParlLawSpeech 1.0.0 | Bundestag, 2009–2021, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | `https://doi.org/10.7802/2824` |
+| ParlSpeech V2 | Bundestag, 1991-03-12 to 2018-12-14 | None (text only) | N/A | CC0 1.0 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/ZY3RV7` |
 
 ### EuroSpeech
 

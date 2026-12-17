@@ -108,6 +108,8 @@
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | ParlaSpeech 4.0 | `http://hdl.handle.net/11356/1885` | Corpus |
+| ParlEE Plenary Speeches V3 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/IETNNB` | Corpus |
+| ParlaMeter-sl 1.0 (CLARIN.SI) | `http://hdl.handle.net/11356/1208` | Corpus |
 | ParlaSpeech documentation | `https://clarinsi.github.io/parlaspeech/` | Docs |
 | National Council website | `https://www.ds-rs.si/en` | Web |
 | National Council YouTube channel | `https://www.youtube.com/channel/UCHZMFuV0JworHCa9H0pZfOg` | Web |
@@ -120,6 +122,8 @@
 | ParlaMint-SI (ParlaMint 5.0) | 2000-10-27 to 2022-05-13 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | EuroSpeech (Slovenia) | National Assembly plenary, 1,156 hours with a character error rate below 20 % | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Act, Art. 46–51 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaSpeech-SI (ParlaSpeech 4.0) | From 2011-03, 4,080 hours with the ParlaMint-SI transcripts | Sentence | Not stated | CC BY-SA 4.0 | http://hdl.handle.net/11356/1885 |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/IETNNB |
+| ParlaMeter-sl 1.0 | 2014-08-01 to 2018-06-22, with speaker metadata and linguistic annotation | None (text only) | N/A | CC BY-SA 4.0 | http://hdl.handle.net/11356/1208 |
 
 ## Integration Assessment
 

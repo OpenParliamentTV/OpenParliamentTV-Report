@@ -1998,8 +1998,8 @@ html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 
   }
 }
 
-/* Menu collapses behind the Menu button (keep in sync with MOBILE_MENU_QUERY in site.js) */
-@media (max-width: 899px) {
+/* Menu collapses behind the Menu button (keep in sync with MOBILE_MENU_QUERY in site.js) below the width at which brand, all menu items and the buttons fit side by side (1099px with the five items) with some room to spare; a new menu item moves it up */
+@media (max-width: 1139px) {
   .menu-toggle {
     display: inline-flex;
   }
@@ -3170,6 +3170,52 @@ a.profile-btn {
   margin-top: -1px;
 }
 
+/* The link at the end of a section's heading that copies the address of the section (findings.js): faint until pointed at, then a check mark and a note for a moment */
+.findings-copy-link {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: -1px 0 0 auto;
+  border-radius: 50%;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  opacity: 0.5;
+  transition: opacity 0.15s, background-color 0.15s;
+}
+
+.findings-copy-link:hover,
+.findings-copy-link:focus-visible,
+.findings-copy-link.copied {
+  background: var(--secondary-bg-color);
+  opacity: 1;
+}
+
+.findings-copy-done {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 2;
+  padding: 4px 8px;
+  border-radius: var(--radius);
+  background: var(--primary-fg-color);
+  color: var(--primary-bg-color);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.findings-copy-done:empty {
+  display: none;
+}
+
 .findings-body h3 {
   font-weight: 500;
 }
@@ -3350,6 +3396,34 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
 }
 
 .findings-figure .table-scroll {
+  margin: 0;
+}
+
+/* A note under the table or chart of a figure */
+.findings-figure > .findings-note {
+  margin: 12px 0 0;
+}
+
+/* A box that says what a section covers, in the neutral slate of the page's palette */
+.findings-box {
+  display: flex;
+  gap: 10px;
+  max-width: var(--findings-measure);
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+  font-size: 15px;
+}
+
+.findings-box > [class^="icon-"] {
+  flex: none;
+  line-height: 1.6;
+  opacity: 0.7;
+}
+
+.findings-box > p {
   margin: 0;
 }
 
@@ -3835,9 +3909,8 @@ a.fx-seg:focus-visible > .fx-n {
   animation: fx-mark-blink 1.4s ease-in-out infinite;
 }
 
-/* The mark of the marked parliament on a dot, a column and a code: rings in the dark edge, the signal colour and the dark edge again (--mark-rings), which blink */
+/* The mark of the marked parliament on a dot and a code: rings in the dark edge, the signal colour and the dark edge again (--mark-rings), which blink */
 .fx-dot.fx-marked,
-.fx-strip-col.fx-marked,
 a.findings-chip.fx-marked {
   z-index: 2;
   outline: none;
@@ -3849,12 +3922,6 @@ a.findings-chip.fx-marked {
   --mark-rings: 0 0 0 1.5px var(--fx-mark-edge), 0 0 0 4.5px var(--fx-mark), 0 0 0 6px var(--fx-mark-edge);
   --mark-rings-off: 0 0 0 1.5px transparent, 0 0 0 4.5px transparent, 0 0 0 6px transparent;
   position: relative;
-}
-
-.fx-strip-col.fx-marked {
-  --mark-rings: 0 0 0 1px var(--fx-mark-edge), 0 0 0 3.5px var(--fx-mark), 0 0 0 4.5px var(--fx-mark-edge);
-  --mark-rings-off: 0 0 0 1px transparent, 0 0 0 3.5px transparent, 0 0 0 4.5px transparent;
-  border-radius: 2px;
 }
 
 a.findings-chip.fx-marked {
@@ -3883,7 +3950,6 @@ a.findings-chip.fx-marked {
 @media (prefers-reduced-motion: reduce) {
   .fx-geo .fx-geo-outline-mark,
   .fx-dot.fx-marked,
-  .fx-strip-col.fx-marked,
   a.findings-chip.fx-marked,
   .fx-holds-mark::before,
   .fx-holds-mark::after {
@@ -4217,69 +4283,6 @@ a.findings-chip.fx-marked {
   opacity: 0.7;
 }
 
-/* Speeches in the text, in the video, and what joins them: three bars on the line of all parliaments. One column of the grid is one parliament */
-.fx-strip {
-  position: relative;
-  display: grid;
-  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
-  grid-template-rows: auto 22px auto 22px auto 22px auto;
-  row-gap: 4px;
-}
-
-/* The name of a bar stands above its start, over the columns, so that its count stays a link */
-.findings-body .fx-strip-label {
-  position: relative;
-  z-index: 3;
-  margin: 8px 0 0;
-  background: var(--primary-bg-color);
-  font-size: 13px;
-  line-height: 1.6;
-}
-
-.fx-strip-and {
-  margin-left: 12px;
-  white-space: nowrap;
-}
-
-.fx-strip-bar {
-  border-radius: 3px;
-}
-
-/* A column is a link to its parliament: it lies over the three bars and shows when it is pointed at or marked */
-.fx-strip-col {
-  z-index: 1;
-}
-
-.fx-strip-col:hover,
-.fx-strip-col:focus-visible {
-  outline: 2px solid var(--primary-fg-color);
-  outline-offset: 1px;
-  border-radius: 2px;
-}
-
-/* The four groups of the line, as brackets under it */
-.findings-body .fx-strip-group {
-  margin: 6px 1px 0;
-  padding-top: 5px;
-  border-top: 2px solid var(--primary-fg-color);
-  font-size: 13px;
-  line-height: 1.6;
-  white-space: nowrap;
-}
-
-.fx-strip-group-1 {
-  text-align: center;
-}
-
-.findings-body .fx-strip-groups {
-  display: none;
-  margin: 8px 0 0;
-}
-
-.fx-strip-group-3 {
-  text-align: right;
-}
-
 /* Every parliament as a dot at its score: a row of stacks per region, with the region's name before it and its counts by hosting after it */
 .fx-dots-chart {
   display: grid;
@@ -4439,7 +4442,7 @@ a.findings-chip.fx-marked {
   vertical-align: 0;
 }
 
-/* Rows of a label and a bar with its counts: the criteria of the score by topic, and the steps to documented interfaces */
+/* Rows of a label and a bar with its counts: the criteria of the score by topic, and the steps to documented interfaces, which add rules of their own (fx-steps) */
 .fx-meters .fx-row {
   grid-template-columns: minmax(160px, 300px) minmax(0, 1fr);
   gap: 4px 20px;
@@ -4481,8 +4484,51 @@ a.findings-chip.fx-marked {
   font-size: 14px;
 }
 
-.findings-body .fx-note-below {
-  margin: 14px 0 0;
+/* The steps to documented interfaces (findings.js, renderSteps): a funnel of bars on one scale. A row is its label, its bar and, below the bar, a filled shape that narrows from the end of the solid part of the bar to the end of the solid part of the next. The shape fills what the label leaves of the height of the row, so the rows have no gap */
+.fx-steps {
+  gap: 0;
+}
+
+.fx-steps .fx-row {
+  grid-template-rows: auto minmax(22px, 1fr);
+  row-gap: 0;
+  align-items: start;
+}
+
+.findings-body .fx-steps .fx-label {
+  grid-row: 1 / span 2;
+  grid-column: 1;
+  padding-bottom: 16px;
+}
+
+/* The bar above the shape, so that the pointer of the marked parliament shows on it */
+.fx-steps .fx-meter-box {
+  position: relative;
+  z-index: 1;
+}
+
+.fx-steps .fx-row:last-child .fx-label {
+  padding-bottom: 0;
+}
+
+.fx-steps .fx-label > .fx-key {
+  margin-right: 7px;
+}
+
+.fx-steps .fx-sub {
+  margin-top: 3px;
+}
+
+.fx-steps .fx-meter-box,
+.fx-step-link {
+  grid-column: 2;
+}
+
+/* The solid part of a bar ends at its share of the width without the gaps between the parts */
+.fx-step-link {
+  align-self: stretch;
+  background: var(--hue-tint);
+  clip-path: polygon(0 0, calc((100% - var(--from-gaps)) * var(--from)) 0, calc((100% - var(--to-gaps)) * var(--to)) 100%, 0 100%);
 }
 
 /* Every parliament by the way its video can be addressed, in a column per region */
@@ -4491,6 +4537,11 @@ a.findings-chip.fx-marked {
   margin-top: 20px;
   padding-top: 20px;
   border-top: 1px solid var(--border-color);
+}
+
+/* The groups of a bar, listed right below it (text and video by their connection) */
+.fx-meter-box + .fx-join {
+  margin-top: 22px;
 }
 
 .fx-regions {
@@ -4513,6 +4564,77 @@ a.findings-chip.fx-marked {
   font-size: 15px;
   text-transform: none;
   letter-spacing: 0;
+}
+
+/* A list of projects on the Background page, written in the page: one entry per project, with the years it ran and its status on the left and its name, what it covers and one sentence on the right. The status has a key like the charts: solid for active, striped for not updated, the neutral track for ended. The lists are sorted by the year a project started */
+.findings-body .fx-projects {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.findings-body .fx-project {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 2px 20px;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.findings-body .fx-project p {
+  margin: 0;
+}
+
+.fx-project-when {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 14px;
+}
+
+.fx-period {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.fx-period-none {
+  font-weight: 400;
+  opacity: 0.7;
+}
+
+.fx-status {
+  font-size: 13px;
+}
+
+.fx-project-scope {
+  margin-left: 6px;
+  font-size: 13px;
+  font-weight: 400;
+  opacity: 0.75;
+}
+
+.fx-project-name + p {
+  font-size: 15px;
+}
+
+@container (max-width: 560px) {
+  .findings-body .fx-project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fx-project-when {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2px 14px;
+    align-items: baseline;
+  }
+}
+
+/* The box that ends the Findings page and leads on to the Background page */
+.findings-next {
+  margin: 44px 0 0;
 }
 
 /* The three operations of joining text and video, side by side */
@@ -4774,6 +4896,40 @@ a.findings-chip.fx-marked {
     grid-template-columns: minmax(0, 1fr);
   }
 
+  /* The steps: the label below its bar, over the shape that leads to the next bar, so that nothing else stands between two bars */
+  .fx-steps .fx-row {
+    grid-template-rows: auto auto;
+  }
+
+  .fx-steps .fx-meter-box,
+  .fx-step-link {
+    grid-column: 1;
+  }
+
+  .fx-steps .fx-meter-box {
+    grid-row: 1;
+  }
+
+  .findings-body .fx-steps .fx-label,
+  .fx-step-link {
+    grid-row: 2;
+  }
+
+  .findings-body .fx-steps .fx-label {
+    position: relative;
+    z-index: 1;
+    padding: 14px 8px 12px;
+  }
+
+  /* The pointer of the marked parliament stays above the label */
+  .fx-steps .fx-meter-box {
+    z-index: 2;
+  }
+
+  .fx-steps .fx-row:last-child .fx-label {
+    padding-bottom: 0;
+  }
+
   /* One level after the other, each with its video and its written record, both from left to right */
   .fx-mirror {
     grid-template-columns: minmax(0, 1fr);
@@ -4802,15 +4958,6 @@ a.findings-chip.fx-marked {
 
   .fx-mirror-right {
     order: calc(var(--level) * 3 + 2);
-  }
-
-  /* The brackets of the four groups keep their lines; their counts stand in a line of text below */
-  .fx-strip-group > span {
-    display: none;
-  }
-
-  .findings-body .fx-strip-groups {
-    display: flex;
   }
 
   .fx-mirror-left,

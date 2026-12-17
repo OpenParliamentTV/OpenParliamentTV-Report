@@ -87,6 +87,7 @@
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | SVKCorp | `https://zenodo.org/records/7020534` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
 | Copyright Act 185/2015 | `https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/185/` | Docs |
 | Visegrad+ Parliament API code (API offline) | `https://github.com/KohoVolit/api.parldata.eu` | Tool |
 | Visegrad+ scraper for NR SR (last updated 2017) | `https://github.com/KohoVolit/scraper-sk_nrsr` | Tool |
@@ -102,6 +103,7 @@
 | EuroSpeech (Slovakia) | MediaPortál recordings, 2,863 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Slovak Copyright Act § 5 e) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | SloPal | 2001–2024, 330,000 speaker-segmented transcripts | None (text only) | N/A | CC BY 4.0 | https://huggingface.co/datasets/NaiveNeuron/SloPal |
 | SVKCorp | 1994–2020, 375,024 speeches | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/7020534 |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/VOPK0E |
 
 ### SloPalSpeech
 

@@ -26,9 +26,9 @@
 
 | Field | Value | Notes |
 |-------|-------|-------|
-| **Per-Session Video** | Yes | PTV Parliament recordings of the sittings on YouTube; also follows from the per-speech clips. |
+| **Per-Session Video** | Yes | Follows from the per-speech clips; PTV Parliament recordings of some sittings on YouTube. |
 | **Per-Agenda-Item Video** | Yes | Follows from the per-speech clips. |
-| **Per-Speech Video** | Yes | One YouTube clip per contribution on the National Assembly's channel, from 2024-11. Against: some clips hold several speakers (e.g. a calling attention notice), and long speeches can be split into two clips. |
+| **Per-Speech Video** | Yes | One YouTube clip per contribution on the National Assembly's channel, from 2025-04. Against: some clips hold several speakers (e.g. a calling attention notice), and long speeches can be split into two clips. |
 | **Per-Agenda-Item Timestamps Available** | No | The debate PDFs give a clock time only for the opening; the PTV recordings have no chapters. |
 | **Per-Speech Timestamps Available** | No | Clips are separate uploads without a position in a sitting recording. |
 | **Video Format** | YouTube | |
@@ -54,11 +54,11 @@
 ### National Assembly YouTube channel
 
 - **URL:** https://www.youtube.com/@NaofPakistan
-- **Coverage:** Speaker clips 2024-11 to present; sitting recordings in parts 2024-06 to 2025-05
+- **Coverage:** Clips of selected speeches 2019 to 2025-03, one clip per contribution 2025-04 to present; sitting recordings in parts 2024-06 to 2025-06
 - **Granularity:** Per-speech (clips)
 - **Format:** YouTube
 - **Access:** Public; downloadable with yt-dlp; channel RSS feed of the newest uploads
-- **Notes:** The National Assembly website links this channel. During or on the day of each sitting it uploads one clip per contribution, titled with role and name ("MNA Mr. Ali Muhammad Khan expresses his views during National Assembly Session"). Question-hour clips name the member and the answering minister, and procedural business such as oaths, fateha and adopted motions gets clips too. Titles give no sitting number, and descriptions carry only hashtags. Event videos (conferences, the Speaker's addresses) are mixed in, and the Live tab holds events only, no sittings. The feed (`https://www.youtube.com/feeds/videos.xml?channel_id=UC7dleA9qEsOY3SIyPmZhK4g`) lists the 15 newest uploads.
+- **Notes:** The National Assembly website links this channel. On the day of each sitting, or the morning after, it uploads one clip per contribution, titled with role and name ("MNA Mr. Ali Muhammad Khan expresses his views during National Assembly Session"). Question-hour clips name the member and the answering minister, and procedural business such as oaths, fateha and adopted motions gets clips too. The upload order does not always follow the order of the speeches: in the sitting of 2026-10-14, a speech given before Khawaja Muhammad Asif's was uploaded the next morning. Titles and descriptions give no sitting number or date. Event videos (conferences, the Speaker's addresses) are mixed in, and the Live tab holds events only, no sittings. The feed (`https://www.youtube.com/feeds/videos.xml?channel_id=UC7dleA9qEsOY3SIyPmZhK4g`) lists the 15 newest uploads.
 
 ### PTV Parliament YouTube channel
 
@@ -67,7 +67,7 @@
 - **Granularity:** Per-session (live recordings, often in parts)
 - **Format:** YouTube
 - **Access:** Public; downloadable with yt-dlp
-- **Notes:** The parliament channel of the state broadcaster PTV streams sittings of both houses live and keeps the recordings on its Live tab, titled with house and date (e.g. "QUAMI ASSEMBLY KA IJLAS" or "SENATE KA IJLAS" with the date in brackets). A sitting is often split into several parts, some only seconds long. Some sittings are missing (e.g. the National Assembly sittings of 2026-08). The PTV website refuses all requests (Cloudflare block).
+- **Notes:** The parliament channel of the state broadcaster PTV streams sittings of both houses live and keeps the recordings on its Live tab, titled with house and date (e.g. "QUAMI ASSEMBLY KA IJLAS" or "SENATE KA IJLAS" with the date in brackets). A sitting is often split into several parts, some only seconds long. From 2026-02 the Live tab holds only some sittings (none of the sessions of 2026-08 and 2026-10). The PTV website refuses all requests (Cloudflare block).
 
 ## Proceedings Sources
 
@@ -80,7 +80,7 @@
 - **Access:** Web download; the page loads the list of sittings per session as HTML (`/en/includes/getdebates.php`)
 - **Per-speech segmentation:** Extractable via the bold speaker labels (name, or role with the name in parentheses, e.g. "Mr. Speaker:", "وزیر برائے دفاع (خواجہ محمد آصف):")
 - **Speaker metadata:** Name and role; no party, no ID
-- **Notes:** One verbatim PDF per sitting, listed by tenure, parliamentary year and session. Each contribution is printed in the language spoken, often switching between Urdu and English within a speech, and the written answers to questions are appended. Clock time is given only for the opening of the sitting.
+- **Notes:** One verbatim PDF per sitting, listed by tenure, parliamentary year and session. Each contribution is printed in the language spoken, often switching between Urdu and English within a speech, and the written answers to questions are appended. Clock time is given only for the opening of the sitting. The PDFs appear one to four weeks after the sitting.
 
 ## Resource URLs
 
@@ -106,7 +106,7 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| WorldSpeech (Pakistan, Urdu) | Senate sittings from the Senate and PTV Parliament channels; the Urdu configuration (73.1 hours) also holds Khyber Pakhtunkhwa and Balochistan assembly recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| WorldSpeech (Pakistan, Urdu) | Senate sittings from the Senate's YouTube channel; the Urdu configuration (73.1 hours) also holds Khyber Pakhtunkhwa and Balochistan assembly recordings | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
 
 Each segment gives the source YouTube URL and its start and end in the recording. The National Assembly is not covered; the English configuration for Pakistan comes from the Punjab provincial assembly.
 
@@ -114,26 +114,26 @@ Each segment gives the source YouTube URL and its start and end in the recording
 
 ### Video Path
 
-Per-speech video file: Pattern 1. `media.videoFileURI` would be the MP4 of a speech's YouTube clip on the National Assembly's channel, downloaded with yt-dlp. The clips are found through the channel feed or a yt-dlp listing of the Videos tab and assigned to a sitting by upload date, because their titles give no sitting number. A contribution that shares a joint clip with other speakers exists on its own only in the PTV recording, which has no speech positions and misses some sittings.
+Per-speech video file: Pattern 1. `media.videoFileURI` would be the MP4 of a speech's YouTube clip on the National Assembly's channel, downloaded with yt-dlp. The clips are found through the channel feed or a yt-dlp listing of the Videos tab and assigned to a sitting by upload date (the day of the sitting or the morning after), because their titles give no sitting number. A contribution that shares a joint clip with other speakers exists on its own only in the PTV Parliament recordings, which have no speech positions and do not cover all sittings (see Video Sources).
 
 ### Text-Video Joining Strategy
 
-Clips and debate PDFs share only the sitting date and the speaker. Within a sitting, the speeches parsed from the PDF are matched to the clips by speaker name and order (Needleman-Wunsch on the speaker sequences, clips in upload order). Clip titles give role and name in English, while the labels of Urdu contributions give them in Urdu, so the match needs the members' names in both scripts.
+Clips and debate PDFs share only the sitting date and the speaker. Within a sitting, the speeches parsed from the PDF are matched to the clips by speaker name (Needleman-Wunsch on the speaker sequences); the upload order of the clips gives the order of the speeches only approximately (see Video Sources). Clip titles give role and name in English, while the labels of Urdu contributions give them in Urdu, so the match needs the members' names in both scripts.
 
 ### Blockers and Gaps
 
-- `textContents` requires parsing the debate PDFs. The text layer of the Urdu passages has a scrambled character order (e.g. "انجب رکیپس" for "جناب سپیکر" with both pdftotext and pdfium), so Urdu text needs OCR or a repair step; English passages extract correctly.
+- `textContents` requires parsing the debate PDFs. The text layer of the Urdu passages has a scrambled character order (e.g. "انجب رکیپس" for "جناب سپیکر" with pdftotext), so Urdu text needs OCR or a repair step; English passages extract correctly.
 - `people[].label` and `people[].context` come from the PDF labels and clip titles; Urdu labels have the same text-layer problem.
 - `dateStart` per speech is only approximate: the PDFs give the opening time only, the clips their upload time.
 - `agendaItem.officialTitle` and `agendaItem.title` come only from the headings in the PDFs.
 - `electoralPeriod.number` and `session.number` come from the HTML lists of the Debates page (tenure dates, session names such as "30th Session").
 - `media.sourcePage`: the National Assembly has no page per speech; the clip's YouTube page is the closest.
 - `people[].faction` needs a join by name with the members page.
-- The text lags the video by about two weeks (see Proceedings Sources).
+- The text follows the clips by one to four weeks (see Proceedings Sources).
 
 ### Effort Estimate
 
-**High**: Per-speech clips exist, but they have to be downloaded with yt-dlp and matched by speaker name and order to speeches parsed from PDF, whose Urdu passages need OCR or a text-layer repair. Sitting metadata comes from HTML lists and parties from the members page; no source is documented.
+**High**: Per-speech clips exist, but they have to be downloaded with yt-dlp and matched by speaker name to speeches parsed from PDF, whose Urdu passages need OCR or a text-layer repair. Sitting metadata comes from HTML lists and parties from the members page; no source is documented.
 
 ### Feasibility Score Breakdown
 
@@ -149,7 +149,7 @@ Clips and debate PDFs share only the sitting date and the speaker. Within a sitt
 | B2 | Per-speech text | 1 | Speaker labels in the sitting PDFs |
 | B3 | Speaker metadata quality | 1 | Name in clip titles and PDF labels; party only via the members page |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 1 | Speaker sequences of clips and debate PDF per sitting; no links |
+| C1 | Text-video integration | 1 | Speaker sequences of clips and debate PDF per sitting; no links. Against: the clips' upload order departs from the order of the speeches |
 | C2 | API completeness | 0 | No API |
 | C3 | Structured session metadata | 0 | Tenure and session names only in HTML lists; agenda items only in PDFs |
 | C4 | Infrastructure documentation | 0 | Video path depends on yt-dlp; text from PDF |
@@ -172,8 +172,8 @@ The parliament-level assessment describes this chamber.
 
 ### Senate
 
-The Senate streams its sittings on its YouTube channel, which keeps one recording per sitting day, titled with session number and day; PTV Parliament streams them as well. Its Debates page lists all un-edited debate PDFs from 1973-08 to present in one HTML table with parliamentary year, session and date. The PDFs give clock times only at the start of each reporter's turn, not per speech. This is session video without speech positions (Pattern 5) and PDF-only proceedings; WorldSpeech covers Senate recordings (see Existing Corpora).
+The Senate streams its sittings on its YouTube channel, which keeps one recording per sitting day, titled with session number and day; the PTV Parliament recordings cover Senate sittings as well (see Video Sources). Its Debates page lists all un-edited debate PDFs from 1973-08 to present in one HTML table with parliamentary year, session and date. The PDFs give clock times only at the start of each reporter's turn (about every ten minutes), not per speech. This is session video without speech positions (Pattern 5) and PDF-only proceedings; WorldSpeech covers Senate recordings (see Existing Corpora).
 
 ## Notes
 
-The National Assembly website's video archive (https://www.na.gov.pk/en/video_archieve.php) holds only event clips of 2022 and 2023, no sittings.
+The National Assembly website's video archive (https://www.na.gov.pk/en/video_archieve.php) holds a few clips, mostly silent recordings of events of 2022, and no sitting recordings.

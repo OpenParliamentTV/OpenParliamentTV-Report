@@ -99,6 +99,7 @@
 | parliament-civic-oversight (stenogram download and parsing) | `https://github.com/kamend/parliament-civic-oversight` | Tool |
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| ParlEE Plenary Speeches V4 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/TLKVWY` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -107,6 +108,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-BG (ParlaMint 5.0) | 2014-10-27 to 2022-07-29 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | EuroSpeech (Bulgaria) | 2,200 hours; the card states no period, segments seen are from sittings 2011-06 to 2022-11 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (the dataset card cites a president.bg copyright policy that references CC BY 2.5 BG) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/TLKVWY |
 
 ### EuroSpeech
 

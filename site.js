@@ -1,6 +1,6 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Updates), the fade-in of the parts a page draws from its data, the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded in <head>, before anything of the page is drawn: the saved dark mode is set on <html> before the first paint, so a page arrives dark and does not flash light when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Background, Updates), the fade-in of the parts a page draws from its data, the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded in <head>, before anything of the page is drawn: the saved dark mode is set on <html> before the first paint, so a page arrives dark and does not flash light when switching.
    ================================================================ */
 
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
@@ -264,7 +264,7 @@ OPTV.initCitation = (box) => {
   // The longest a part of a page waits for its data before it shows (data-await, OPTV.ready)
   const HOLD_MAX = 2000;
   // Keep in sync with the menu breakpoint in style.css
-  const MOBILE_MENU_QUERY = window.matchMedia('(max-width: 899px)');
+  const MOBILE_MENU_QUERY = window.matchMedia('(max-width: 1139px)');
   const page = document.documentElement;
 
   function setDarkMode(dark) {

@@ -105,6 +105,8 @@
 | Europarl-ST paper | `https://arxiv.org/abs/1911.03167` | Docs |
 | EU Debates | `https://huggingface.co/datasets/coastalcph/eu_debates` | Corpus |
 | Europarl Parallel Corpus | `https://www.statmt.org/europarl/` | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | `https://doi.org/10.7802/2824` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
 | OPTV EU adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/EU` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -115,6 +117,8 @@
 | Europarl-ST | Debates 2008–2012, 9 languages | Sample (segments) | MLLP (UPV) | CC BY-NC 4.0 | https://arxiv.org/abs/1911.03167 |
 | EU Debates | 2009–2023, about 87,000 speeches | None (text only) | N/A | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/coastalcph/eu_debates |
 | Europarl Parallel Corpus v7 | 1996–2011, 21 languages | None (text only) | N/A | No known restrictions | https://www.statmt.org/europarl/ |
+| ParlLawSpeech 1.0.0 | 1999–2024, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7802/2824 |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/VOPK0E |
 
 ### VoxPopuli and Europarl-ST
 

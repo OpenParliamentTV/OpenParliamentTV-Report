@@ -127,6 +127,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | EuroSpeech (Italy) | Senate sittings, 4,813 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-IT 5.0 | Senate plenary, 2013-03 to 2022-09, 1,388 sittings | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/IETNNB |
 
 ### EuroSpeech and ParlaMint-IT
 

@@ -109,6 +109,7 @@
 | SpeakGer code | `https://github.com/K-RLange/SpeakGer` | Tool |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 | abgeordnetenwatch.de API | `https://www.abgeordnetenwatch.de/api` | API |
 | OPTV DE-RP adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/DE-RP` | Tool |
 
@@ -117,8 +118,9 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer (version 2) | 1947-06 to 2023-03 | None (text only) | N/A | CC BY 4.0 | `https://berd-platform.de/records/g3225-rba63` |
-| StateParl (version 3.0.0) | 2000 to 2025-12, per paragraph | None (text only) | N/A | Free access with registration (GESIS) | `https://doi.org/10.7802/3062` |
+| StateParl (version 3.0.0) | 2000 to 2025-12, per paragraph and per speech | None (text only) | N/A | Free access with registration (GESIS) | `https://doi.org/10.7802/3062` |
 | GerParCor (2022 release) | 1947-07 to 2021-09 | None (text only) | N/A | AGPL-3.0 | `https://github.com/texttechnologylab/GerParCor` |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | `https://zenodo.org/records/3835540` |
 
 ## Integration Assessment
 

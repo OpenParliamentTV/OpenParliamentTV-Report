@@ -88,14 +88,16 @@
 | SpeakGer | `https://github.com/K-RLange/SpeakGer` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer | Bundestag and all 16 Landtage, 1949–2023, per speech | None (text only) | N/A | CC BY 4.0 | https://github.com/K-RLange/SpeakGer |
-| StateParl | All 16 Landtage from 2000; Bremen to 2026-01-28 on the website (citable release 2000–2023), per paragraph | None (text only) | N/A | Dataset at GESIS; API on request | https://stateparl.de |
+| StateParl | All 16 Landtage from 2000; Bremen to 2026-01-28 on the website (GESIS release v3.0.0 to 2025-12), per paragraph and per speech | None (text only) | N/A | Dataset at GESIS; API on request | https://stateparl.de |
 | GerParCor | Bremen 1933-02-01 to 2023-03-22 (1,086 sittings, 2024 release), per sitting | None (text only) | N/A | AGPL-3.0 | https://github.com/texttechnologylab/GerParCor |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 SpeakGer links each speaker to Wikidata, which can help to resolve `people[].wid` for speakers up to 2023.
 

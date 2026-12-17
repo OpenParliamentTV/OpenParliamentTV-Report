@@ -97,6 +97,7 @@
 | SpeakGer | `https://github.com/K-RLange/SpeakGer` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 | abgeordnetenwatch.de API | `https://www.abgeordnetenwatch.de/api` | API |
 | Redefreiheit Sachsen-Anhalt | `https://redefreiheit-sachsen-anhalt.de/` | Web |
 
@@ -105,8 +106,9 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer | Electoral periods 1–8 (to 2023), per speech | None (text only) | N/A | CC BY 4.0 | https://github.com/K-RLange/SpeakGer |
-| StateParl | 2000–2025 (dataset version 3.0.0), per paragraph | None (text only) | N/A | Free access with registration (GESIS) | https://stateparl.de |
+| StateParl | 2000–2025 (dataset version 3.0.0), per paragraph and per speech | None (text only) | N/A | Free access with registration (GESIS) | https://stateparl.de |
 | GerParCor | 1990-10-28 to 2021-09-17, 607 sittings | None (text only) | N/A | AGPL-3.0 | https://github.com/texttechnologylab/GerParCor |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 ## Integration Assessment
 

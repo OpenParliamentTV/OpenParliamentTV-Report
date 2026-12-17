@@ -87,14 +87,16 @@
 | SpeakGer | `https://github.com/K-RLange/SpeakGer` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://gerparcor.texttechnologylab.org` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer | Bundestag and all 16 Landtage, 1949–2023, per speech | None (text only) | N/A | CC BY 4.0 | https://github.com/K-RLange/SpeakGer |
-| StateParl | All 16 Landtage from 2000, Nordrhein-Westfalen to 2026-01-30 on the website (GESIS release 2000–2023), per paragraph | None (text only) | N/A | GESIS release; API on request | https://stateparl.de |
+| StateParl | All 16 Landtage from 2000, Nordrhein-Westfalen to 2026-01-30 on the website (GESIS release v3.0.0 to 2025-12), per paragraph and per speech | None (text only) | N/A | GESIS release; API on request | https://stateparl.de |
 | GerParCor Reloaded | Nordrhein-Westfalen 1947-12 to 2023-06, per sitting | None (text only) | N/A | AGPL-3.0 | https://gerparcor.texttechnologylab.org |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 SpeakGer links each speaker to Wikidata and abgeordnetenwatch.de, which can help to resolve `people[].wid` for speakers up to 2023.
 

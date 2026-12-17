@@ -114,6 +114,7 @@
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | ParlaIbero-PT (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VRPUFU` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | OPTV PT adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/PT` | Tool |
 | centraldedados/parlamento (no commits since 2019) | `https://github.com/centraldedados/parlamento` | Tool |
 | centraldedados/parlamento-deputados (no commits since 2018) | `https://github.com/centraldedados/parlamento-deputados` | Tool |
@@ -127,6 +128,7 @@
 | EuroSpeech (Portugal) | Sittings from 2005, 5,096 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (per parliament) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-PT 5.0 | 2015-01 to 2024-03, 248,577 speeches | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 | ParlaIbero-PT | 1976-06-03 to 2025-12-12, 4,939 plenary sittings of the Diário (I Série), one row per intervention with member ID and party | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7910/DVN/VRPUFU |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/ZY3RV7 |
 
 ### FalAR and EuroSpeech
 

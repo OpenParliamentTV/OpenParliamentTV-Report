@@ -109,6 +109,8 @@
 | Parlamonitor source code | `https://github.com/k-monitor/parlament` | Tool |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| ParlLawSpeech 1.0.0 (GESIS) | `https://doi.org/10.7802/2824` | Corpus |
+| ParlEE Plenary Speeches V1 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/ZY3RV7` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -118,6 +120,8 @@
 | Parlamonitor (K-Monitor) | 2026-05-09 to present (term 43) | Sentence | Whisper large-v3-turbo | Unknown (code AGPL-3.0) | https://parlamonitor.k-monitor.hu/api/docs |
 | WorldSpeech (Hungary) | 1,350.1 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-HU (ParlaMint 5.0) | 2014-05 to 2023-07 | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
+| ParlLawSpeech 1.0.0 | 1994–2022, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7802/2824 |
+| ParlEE Plenary Speeches V1 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/ZY3RV7 |
 
 ParlaMint-HU has no Wikidata IDs for its speakers.
 

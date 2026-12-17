@@ -96,6 +96,7 @@
 | SpeakGer | `https://github.com/K-RLange/SpeakGer` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://gerparcor.texttechnologylab.org` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 | OPTV DE-BY adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/DE-BY` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -103,8 +104,9 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer | Bundestag and all 16 Landtage, 1949–2023, per speech | None (text only) | N/A | CC BY 4.0 | https://github.com/K-RLange/SpeakGer |
-| StateParl | All 16 Landtage from 2000; Bayern to 2026-03-24 on the website (GESIS release v3.0.0 to 2025-12), per paragraph | None (text only) | N/A | Free access with registration (GESIS) | https://stateparl.de |
+| StateParl | All 16 Landtage from 2000; Bayern to 2026-03-24 on the website (GESIS release v3.0.0 to 2025-12), per paragraph and per speech | None (text only) | N/A | Free access with registration (GESIS) | https://stateparl.de |
 | GerParCor | Bayern 1946-12 to 2021-10 (2,221 sittings, 2022 release); 2,435 Bayern documents in GerParCor Reloaded; per sitting | None (text only) | N/A | AGPL-3.0 | https://gerparcor.texttechnologylab.org |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 SpeakGer links its speakers to Wikidata, which can help to resolve `people[].wid` for speakers up to 2023.
 

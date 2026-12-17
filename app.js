@@ -964,7 +964,7 @@ function pageBefore() {
   if (from.origin !== location.origin || !from.href.startsWith(OPTV.root) || history.length < 2) return null;
   const page = from.href.slice(OPTV.root.length).split(/[?#]/)[0].replace(/index\.html$/, '');
   if (page.startsWith('updates/')) return 'Updates';
-  return { '': 'Introduction', 'findings/': 'Findings' }[page] || null;
+  return { '': 'Introduction', 'findings/': 'Findings', 'background/': 'Background' }[page] || null;
 }
 
 // Whether the open profile is the one a link from another page of this site led to

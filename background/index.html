@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Background · Research — Open Parliament TV</title>
+  <meta name="description" content="Background to the report: how Open Parliament TV joins video and proceedings, and the corpora, standards, projects and communities of parliamentary data.">
+  <link rel="canonical" href="https://research.openparliament.tv/background/">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Open Parliament TV">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Background to the Integration Feasibility Report">
+  <meta property="og:description" content="Background to the report: how Open Parliament TV joins video and proceedings, and the corpora, standards, projects and communities of parliamentary data.">
+  <meta property="og:url" content="https://research.openparliament.tv/background/">
+  <meta property="og:image" content="https://research.openparliament.tv/share/background.jpg?v=a1ea20016b">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Open Parliament TV Research. Background: the page, with the import pipeline that joins the video and the proceedings of a parliament">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@OpenParlTV">
+  <meta name="twitter:title" content="Background to the Integration Feasibility Report">
+  <meta name="twitter:description" content="Background to the report: how Open Parliament TV joins video and proceedings, and the corpora, standards, projects and communities of parliamentary data.">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/background.jpg?v=a1ea20016b">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="Updates · Research — Open Parliament TV" href="../feeds/updates.xml">
+  <link rel="preload" href="../fonts/OpenSans/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/OpenSans/open-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/FrameTrail/FrameTrail.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../css/open-sans.css">
+  <link rel="stylesheet" href="../css/frametrail-webfont.css">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../site.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://openparliament.tv/#organization",
+      "name": "Open Parliament TV",
+      "url": "https://openparliament.tv/"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://research.openparliament.tv/background/#article",
+      "headline": "Background to the Integration Feasibility Report",
+      "description": "Background to the report: how Open Parliament TV joins video and proceedings, and the corpora, standards, projects and communities of parliamentary data.",
+      "url": "https://research.openparliament.tv/background/",
+      "mainEntityOfPage": "https://research.openparliament.tv/background/",
+      "dateModified": "2026-12-16",
+      "inLanguage": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "image": "https://research.openparliament.tv/share/background.jpg",
+      "author": {
+        "@id": "https://openparliament.tv/#organization"
+      },
+      "publisher": {
+        "@id": "https://openparliament.tv/#organization"
+      },
+      "isPartOf": {
+        "@id": "https://research.openparliament.tv/#website"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="header-brand" href="../">
+        <img class="brand-logo" src="../img/optv-mark-compact.png" alt="">
+        <span class="brand-text">
+          <span class="brand-name">Open <b>Parliament TV</b></span>
+          <span class="brand-sep">/</span>
+          <span class="brand-subtitle">Research</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <a class="nav-link" href="../">
+          <span class="nav-label" data-label="Introduction">Introduction</span>
+        </a>
+        <a class="nav-link" href="../report/">
+          <span class="icon-chart-bar" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Integration Feasibility Report">Integration Feasibility Report</span>
+        </a>
+        <a class="nav-link" href="../findings/">
+          <span class="icon-list-bullet" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Findings">Findings</span>
+        </a>
+        <a class="nav-link active" href="../background/" aria-current="page">
+          <span class="icon-book-open" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Background">Background</span>
+        </a>
+        <a class="nav-link" href="../updates/">
+          <span class="icon-clock-3" aria-hidden="true"></span>
+          <span class="nav-label" data-label="Updates">Updates</span>
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="icon-menu-1" aria-hidden="true"></span>
+        </button>
+        <button class="darkmode-btn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">
+          <span class="icon-adjust" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- The page is built like the Findings page and run by the same script, findings.js: the contents list (sidebar on wide screens, a bar under the header on narrow ones) is built from the sections, and the counts in the text (data-fig), the pictures next to them (data-stat) and the list of corpora (data-figure) are filled in from db/parliaments.json. The counts are of the national parliaments unless data-in names another group; the list of corpora also names the regional parliaments of each corpus, marked as such. The values written here are those of the day the text was written and show only when the data cannot be loaded. The lists of projects (fx-projects) are written here by hand: each entry has its period, its status (active: solid key; not updated: striped; ended: empty) and one sentence, sorted by the year the project started, entries without a published start date last -->
+  <main class="app-main app-layout">
+    <div class="findings-layout" data-await>
+    <nav class="panel findings-toc" id="findingsToc" aria-label="Contents" hidden>
+      <button class="findings-toc-toggle" id="tocToggle" type="button" aria-controls="tocList" aria-expanded="false">
+        <span class="findings-toc-current" id="tocCurrent">Contents</span>
+        <span class="icon-down-open" aria-hidden="true"></span>
+      </button>
+      <div class="findings-progress" aria-hidden="true"><span id="tocProgress"></span></div>
+      <div class="findings-toc-list" id="tocList"></div>
+    </nav>
+
+    <article class="panel page-panel findings-body" id="findingsBody">
+      <header class="findings-head">
+        <h1>Background: the import pipeline and the field of parliamentary data</h1>
+        <p class="findings-lead">This page holds the background to the <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> and its <a class="btn-link btn-inline" href="../findings/"><span class="icon-list-bullet" aria-hidden="true"></span>Findings</a>. The first part describes how <b>Open Parliament TV</b> imports the video and the proceedings of a parliament and joins the two. The second part describes the field around this work: <b>research corpora, document standards, other projects that join text and video, services built on parliamentary data</b> and the communities behind them.</p>
+        <p class="findings-lead" id="findingsDate">The counts and the list of corpora are calculated from the current parliament profiles (data of <b><time id="findingsUpdated" datetime="2026-12-16">16 December 2026</time></b>). The periods and the status of the projects are those of December 2026.</p>
+        <p class="findings-note findings-error" id="findingsError" hidden>The current data could not be loaded. The counts in the text are those of 16 December 2026, and the list of corpora is missing. Please reload the page.</p>
+      </header>
+
+      <!-- ===== Part 1: How Open Parliament TV works ===== -->
+
+      <section class="findings-section" id="pipeline" data-part="How Open Parliament TV works" data-toc="Import pipeline">
+        <h2><span class="findings-num">1</span> <span class="findings-icon fx-hue-link"><span class="icon-flow-cascade" aria-hidden="true"></span></span> <span>The Open Parliament TV import pipeline</span></h2>
+        <p class="findings-lead">Each parliament needs its own code for three steps: fetching the data, parsing it, and merging text with video. The result of these steps is one file per session in a format that is the same for all parliaments. All further steps work on this file and are shared.</p>
+        <figure class="findings-figure findings-flow" aria-label="The import pipeline">
+          <div class="findings-flow-step findings-flow-source">
+            <h3>Parliament</h3>
+            <p><span class="icon-videocam fx-ink-video" aria-hidden="true"></span> Video recordings<br><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Proceedings<br><span class="icon-users" aria-hidden="true"></span> Members</p>
+          </div>
+          <div class="findings-flow-group">
+            <div class="findings-flow-steps">
+              <div class="findings-flow-step">
+                <h3><span class="icon-cog" aria-hidden="true"></span> 1 · Per parliament</h3>
+                <p>Fetch, parse, merge text with video</p>
+              </div>
+              <div class="findings-flow-step findings-flow-file">
+                <h3><span class="icon-doc-text" aria-hidden="true"></span> Common format</h3>
+                <p>One file per session, one entry per speech</p>
+              </div>
+              <div class="findings-flow-step">
+                <h3><span class="icon-cogs" aria-hidden="true"></span> 2 · Enrich</h3>
+                <p>Link speakers to Wikidata, align sentences, recognise entities</p>
+              </div>
+              <div class="findings-flow-step">
+                <h3><span class="icon-upload" aria-hidden="true"></span> 3 · Publish</h3>
+                <p>Validate, commit to the data repository</p>
+              </div>
+            </div>
+            <p class="findings-flow-caption">Step 1 is written separately for each parliament. Steps 2 and 3 are shared. <b>Tools</b> runs the steps. The <b>Conductor</b> queues and schedules the jobs and shows their logs.</p>
+          </div>
+          <div class="findings-flow-step findings-flow-source">
+            <h3><span class="icon-database" aria-hidden="true"></span> Data repository</h3>
+            <p>One public repository per parliament</p>
+          </div>
+          <div class="findings-flow-step findings-flow-source">
+            <h3><span class="icon-play-circled" aria-hidden="true"></span> Platform</h3>
+            <p>Search, player, citations</p>
+          </div>
+        </figure>
+        <p>We split this into two programs. <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools" target="_blank" rel="noopener">Tools</a> contains the pipeline, with one adapter per parliament and the shared stages. The <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Conductor" target="_blank" rel="noopener">Conductor</a> is a web application that runs Tools: it queues jobs, runs them on a schedule, shows their logs and publishes the results. The Conductor does not deal with any parliament-specific formats. These are handled in the adapters.</p>
+        <p>The results are committed as files to a public repository per parliament, and the platform imports them from there. This means the data in the common format is available as open data as well. At the moment <span class="fig" data-fig="status.operational" data-in="all">1</span> parliament runs in production and <span class="fig" data-fig="status.development" data-in="all">22</span> are in development, including <span class="fig" data-fig="status.development" data-in="regional">9</span> German state parliaments.</p>
+        <details class="findings-detail" open>
+          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
+          <ul>
+            <li><b>Stage 1 (per parliament):</b> download the proceedings and the video metadata, convert the parliament's formats to intermediate JSON, and merge both into one entry per speech.</li>
+            <li><b>Stage 2 (shared):</b> link speakers and parliamentary groups to Wikidata, align each sentence of a speech with its audio, and recognise the entities mentioned in the text.</li>
+            <li><b>Stage 3 (shared):</b> validate the file against the schema and publish it to the parliament's data repository.</li>
+          </ul>
+          <p>Each stage only adds what is missing. If a source already has Wikidata IDs, entity linking is skipped. If it already has sentence times, alignment is skipped. Because of this, the same pipeline can import last week's session and a corpus covering several decades.</p>
+          <p>The common format has few required fields: parliament, legislative term, number of the session, title of the agenda item, start time of the speech, URL of the video and of its page on the parliament's website, and the name of the speaker. Video is required because the platform is based on it. Text is optional in the format, although it is the main purpose of the platform. It is marked either as official record or as machine transcript, and the platform prefers the official record. The video of a speech is always imported. Its text is imported only if the match between text and video passed the plausibility check.</p>
+          <p>The format, the pipeline and the differences between the implemented parliaments are documented in the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank" rel="noopener">Architecture repository</a>: <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/PIPELINE.md" target="_blank" rel="noopener">pipeline</a>, <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/STAGE2-FORMAT.md" target="_blank" rel="noopener">common format</a> and <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/DATA-STRUCTURES.md" target="_blank" rel="noopener">data structures of each parliament</a>. The requirements for a new adapter are described in <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/blob/main/docs/ADDING-A-PARLIAMENT.md" target="_blank" rel="noopener">Adding a parliament</a>.</p>
+        </details>
+      </section>
+
+      <section class="findings-section" id="joining" data-part="How Open Parliament TV works" data-toc="Matching and alignment">
+        <h2><span class="findings-num">2</span> <span class="findings-icon fx-hue-link"><span class="icon-puzzle" aria-hidden="true"></span></span> <span>Matching, alignment and segmentation</span></h2>
+        <p class="findings-lead">The word "alignment" is used for three different tasks. Record matching finds out which text belongs to which video. Forced alignment determines the second at which each sentence starts. Speech segmentation splits a continuous recording into speeches. There are working methods for the first two tasks. For speech segmentation there is no general solution yet, and this is the task that the <span class="fig" data-fig="speech.none">107</span> national parliaments without speech times would require.</p>
+        <figure class="findings-figure findings-ops" aria-label="The three tasks">
+          <div class="findings-op">
+            <svg viewBox="0 0 160 70" role="img" aria-label="Three texts connected to three video clips"><g class="fx-ink-record" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="6" width="44" height="14" rx="2"/><rect x="4" y="28" width="44" height="14" rx="2"/><rect x="4" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><rect x="10" y="11" width="30" height="1.5"/><rect x="10" y="15" width="20" height="1.5"/><rect x="10" y="33" width="30" height="1.5"/><rect x="10" y="37" width="24" height="1.5"/><rect x="10" y="55" width="30" height="1.5"/><rect x="10" y="59" width="16" height="1.5"/></g></g><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="112" y="6" width="44" height="14" rx="2"/><rect x="112" y="28" width="44" height="14" rx="2"/><rect x="112" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><path d="M129 9v8l8-4z"/><path d="M129 31v8l8-4z"/><path d="M129 53v8l8-4z"/></g></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M48 13H112M48 35H112M48 57H112" stroke-dasharray="3 3"/></g></svg>
+            <h3>Record matching</h3>
+            <p><b>Which text belongs to which video?</b> The speeches in the proceedings and the video clips are two lists. They are paired using speaker, order and duration. The result is a list of pairs without times.</p>
+            <p class="findings-op-state">Solved with a shared ID or sequence alignment</p>
+          </div>
+          <div class="findings-op">
+            <svg viewBox="0 0 160 70" role="img" aria-label="One text whose sentences are placed on the timeline of its audio"><g class="fx-ink-record" fill="currentColor"><rect x="20" y="7" width="34" height="2.5"/><rect x="62" y="7" width="42" height="2.5"/><rect x="112" y="7" width="26" height="2.5"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V46M62 12V46M112 12V46" stroke-dasharray="3 3"/></g><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="46" width="152" height="16" rx="2"/><path d="M12 54h4l3-5 4 10 4-8 3 5 4-6 4 9 4-7 3 4 4-6 4 8 4-9 4 7 3-4 4 6 4-8 4 7 4-5 3 3 4-6 4 8 4-7 4 5 3-4 4 6 4-7 4 5 3-3 4 4 4-5 4 4h4"/></g></svg>
+            <h3>Forced alignment</h3>
+            <p><b>When does each sentence start?</b> The text of one speech is aligned with the audio of the same speech. The result is a start time for every sentence.</p>
+            <p class="findings-op-state">Solved, requires the audio and text of one speech</p>
+          </div>
+          <div class="findings-op">
+            <svg viewBox="0 0 160 70" role="img" aria-label="One long recording with unknown cut points"><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="26" width="152" height="18" rx="2"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M42 18V52M79 18V52M121 18V52" stroke-dasharray="3 3"/></g><g fill="currentColor" font-size="13" font-family="inherit" text-anchor="middle"><text x="42" y="14">?</text><text x="79" y="14">?</text><text x="121" y="14">?</text></g></svg>
+            <h3>Speech segmentation</h3>
+            <p><b>Where does each speech start and end?</b> The recording of a whole session has to be split into speeches before they can be matched with the proceedings.</p>
+            <p class="findings-op-state findings-op-open">Unsolved, <br>no general tool available</p>
+          </div>
+        </figure>
+        <p>The tasks build on each other. Records have to be matched first, because forced alignment needs to know which audio belongs to which text. Both methods require that the speeches are already separated, either by the parliament or by a tool.</p>
+        <details class="findings-detail" open>
+          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
+          <p><b>List of speeches.</b> Proceedings and video often differ in what they treat as a speech. The proceedings may split a contribution that the video has as one clip, or contain interjections for which there is no clip. One of the two therefore has to serve as the list to which the other is attached. In our adapters this is the proceedings if they have more structure (Germany), the video list if the video system has an entry for each speaker (Sweden, Spain), or the proceedings with their clock times mapped onto the recording of the day (the Netherlands, Denmark, Poland).</p>
+          <p><b>Pairing.</b> If both sides use the same ID, pairing is a simple lookup. Otherwise we align the two lists as sequences with an algorithm of the Needleman-Wunsch type, which allows gaps on both sides, using speaker names and the order of the speeches. To detect wrong pairs we check the number of characters per second of video. Spoken German has about 16. A text paired with the wrong clip produces values in the hundreds.</p>
+          <p><b>Clock time and video time.</b> Proceedings give the time of day, while positions in a video are counted from the start of the file. Recordings often start several minutes before the session, and a session can be split over several files. To convert between the two we need the time of day at which each file starts. This is rarely published.</p>
+          <p><b>Segmentation.</b> To find speeches in a recording without speech times, a tool would have to detect speaker changes in the audio or read the name captions in the video image, and then match the segments with the proceedings. Automatic transcription has made this easier. We do not know of a general tool that has been tested on parliamentary recordings. Errors of such a tool would attribute text to the wrong speaker.</p>
+        </details>
+      </section>
+
+      <section class="findings-section" id="model" data-part="How Open Parliament TV works" data-toc="Structural differences">
+        <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-link"><span class="icon-cubes" aria-hidden="true"></span></span> <span>Structural differences between parliaments</span></h2>
+        <p class="findings-lead">A session, a legislative term or an agenda item can be different things in different parliaments. Our model was initially developed using German Bundestag data and contains assumptions that do not apply elsewhere.</p>
+        <p>Between the parliament and the speech, our data model has three levels: the legislative term, the session and the agenda item. A session is the unit of one file: one meeting of the plenary with its speeches, numbered within the term. Which unit of a parliament this is differs, as the table shows. Where a parliament uses the word session for a longer period, such as an ordinary session of several months, the sessions of the model are the meetings within it (see the terms in the <a href="../findings/#method">Method section of the Findings</a>).</p>
+        <figure class="findings-figure">
+          <figcaption>Meaning of "session" in different parliaments</figcaption>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>A session is</th><th>Parliaments</th><th>Effect on the model</th></tr></thead>
+              <tbody>
+                <tr><td>a calendar day*</td><td>Germany, Spain, Italy, Portugal, the Netherlands, Denmark, Sweden, Norway, Finland</td><td>Matches the model: date and session number refer to the same unit (e.g. the Bundestag's session 108 of the 21st term, on 12 November 2026)</td></tr>
+                <tr><td>often one of several meetings per day</td><td>France, Austria</td><td>The date does not identify a session (e.g. the Nationalrat's sessions 259, 260 and 261, all on 17 April 2024)</td></tr>
+                <tr><td>a meeting that lasts one or more days</td><td>Poland</td><td>One session has several recordings, one per day (e.g. the Sejm's session 68, on 5 and 6 November 2026)</td></tr>
+                <tr><td>a meeting within a session period</td><td>Taiwan</td><td>Additional level between term and session (e.g. meeting 11 of session period 5 of the 11th term, stored as session 5011)</td></tr>
+                <tr><td>a calendar day without a number</td><td>European Parliament</td><td>The date takes the place of the session number (e.g. the session of 8 October 2025, stored as session 20251008)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="findings-note">* A calendar day is the rule, not a strict limit: a session that runs past midnight spans two calendar days, but it remains one session. On a few days a parliament also holds a second session.</p>
+        </figure>
+        <p><b>Legislative terms</b> differ as well. Most parliaments number their terms consecutively. Denmark, Finland, the Netherlands and Sweden name them by year. Several parliaments have an additional level between the term and the session: a session period such as the parliamentary year (the <i>riksmöte</i> in Sweden, the <i>samling</i> in Denmark), in which the numbering of sessions restarts. Our model has no level for it yet. </p>
+        <p><b>Corrections:</b> many parliaments publish a preliminary version of the proceedings within hours and the corrected version weeks or months later. Imports therefore have to be repeatable, and a later import must not overwrite a more complete file with a less complete one.</p>
+        <p><b>Debate style:</b> the model is based on speeches. In Westminster-style chambers members give way, intervene and ask supplementary questions, so a debate can consist of dozens of contributions shorter than 30 seconds. This data can be imported like any other. How to present many very short clips is a question for the platform's interface.</p>
+        <p>The differences between the implemented parliaments and the resulting changes to the model are listed in the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/DATA-STRUCTURES.md" target="_blank" rel="noopener">data structures document</a>.</p>
+      </section>
+
+      <!-- ===== Part 2: The field ===== -->
+
+      <section class="findings-section" id="corpora" data-part="The field" data-toc="Research corpora">
+        <h2><span class="findings-num">4</span> <span class="findings-icon fx-hue-record"><span class="icon-graduation-cap" aria-hidden="true"></span></span> <span>Research corpora</span></h2>
+        <div class="findings-box"><span class="icon-info-circled" aria-hidden="true"></span><p>The sections from here on name projects from two decades. Each entry in their lists gives the years in which a project ran and its status in December 2026: <b>active</b>, <b>ended</b>, or still available but <b>not updated</b>. The lists are sorted by the year in which a project started.</p></div>
+        <p class="findings-lead">For <span class="fig" data-fig="corpus.any">95</span> national parliaments the profile lists at least one research corpus based on the proceedings. For <span class="fig" data-fig="corpus.aligned">14</span> it lists a corpus that aligns the proceedings with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each session. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
+        <div class="findings-stats">
+          <div class="fx-stat fx-hue-record" data-stat="corpus.any"><p class="fx-stat-value"><b data-fig="corpus.any">95</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have at least one research corpus based on their proceedings</p></div>
+          <div class="fx-stat fx-hue-link" data-stat="corpus.aligned"><p class="fx-stat-value"><b data-fig="corpus.aligned">14</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have a corpus that aligns the proceedings with the recordings</p></div>
+        </div>
+        <figure class="findings-figure" data-figure="corpora">
+          <div class="findings-figure-body"></div>
+        </figure>
+        <p>The list shows the corpora that span several parliaments, each with the year of its publication. It counts the national parliaments and also names the regional parliaments a corpus covers, which are not part of the findings (see the <a href="../findings/#method">Method section of the Findings</a>). It only shows corpora listed in the profiles, so a corpus may cover more parliaments than shown.</p>
+        <p><b>Text corpora.</b> The text corpora contain speeches with speakers in one schema for all countries. The oldest in the list were published in 2019 and 2020, the newest in 2026. <a href="https://www.clarin.eu/parlamint" target="_blank" rel="noopener">ParlaMint</a> adds linguistic annotation and, for some countries, Wikidata IDs for speakers. <a href="https://doi.org/10.7910/DVN/L4OAKN" target="_blank" rel="noopener">ParlSpeech</a> and <a href="https://parllawspeech.org/" target="_blank" rel="noopener">ParlLawSpeech</a>, built for political science, hold the full texts of the speeches with speaker and party; ParlLawSpeech also links them to the bills and laws they concern.</p>
+        <p><b>Aligned corpora.</b> Corpora that align the proceedings give each speech, sentence or word of the sessions they cover its time in the recording. <a href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener">ParlaSpeech</a>, published from 2022, does this for the transcripts of ParlaMint.</p>
+        <p><b>Datasets for speech recognition.</b> These datasets appeared in 2025 and 2026 (<a href="https://huggingface.co/datasets/disco-eth/EuroSpeech" target="_blank" rel="noopener">EuroSpeech</a>, <a href="https://huggingface.co/datasets/disco-eth/WorldSpeech" target="_blank" rel="noopener">WorldSpeech</a>, <a href="https://huggingface.co/datasets/intronhealth/afrispeech-parliament" target="_blank" rel="noopener">AfriSpeech-Parliament</a>). They hold only selected segments of a few seconds, matched with the transcript. Many segments name their source recording and their start and end time, which shows that the text can be aligned with the video, but the segments do not place the speeches of the proceedings in time. We therefore do not count these datasets as aligned.</p>
+        <p><b>Tools on a corpus.</b> Since 2026 ParlaIbero also offers an <a href="http://explora.parlaibero.es/" target="_blank" rel="noopener">explorer</a> that searches and reads one country's corpus in the browser, and a <a href="https://tools.parlaibero.es/" target="_blank" rel="noopener">server</a> through which AI assistants can query the corpora.</p>
+        <h3>Corpora of one parliament</h3>
+        <p>Many corpora hold the proceedings of a single parliament. The two below, both of the German Bundestag, stand as examples. The parliament profiles in the <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> list the corpora of each parliament.</p>
+        <ul class="fx-projects" aria-label="Corpora of one parliament">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2017</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://doi.org/10.5281/zenodo.3735140" target="_blank" rel="noopener">GermaParl</a> <span class="fx-project-scope">German Bundestag</span></p>
+              <p>Research corpus of the plenary protocols from 1949 to 2025, from the PolMine project.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2020</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-mid" aria-hidden="true"></span>Not updated</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://opendiscourse.de" target="_blank" rel="noopener">Open Discourse</a> <span class="fx-project-scope">German Bundestag</span></p>
+              <p>Made the plenary speeches from 1949 to 2022 searchable and published them as open data. No data has been added since.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="findings-section" id="standards" data-part="The field" data-toc="Formats and standards">
+        <h2><span class="findings-num">5</span> <span class="findings-icon fx-hue-record"><span class="icon-doc-text" aria-hidden="true"></span></span> <span>Document formats and standards</span></h2>
+        <p class="findings-lead">Several standards describe parliamentary data, yet almost every parliament that publishes its proceedings as data uses a format of its own (see <a href="../findings/#record">Proceedings formats in the Findings</a>). The standards come from three sides: international bodies and parliaments, research, and civic tech.</p>
+        <p>The standards of the institutions and of research are maintained today. The two specifications from civic tech, Popolo and OParl, have not changed for years.</p>
+        <ul class="fx-projects" aria-label="Document formats and standards">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2012 at OASIS</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.oasis-open.org/standard/akn-v1-0/" target="_blank" rel="noopener">Akoma Ntoso</a> <span class="fx-project-scope">Parliamentary and legal documents</span></p>
+              <p>XML vocabulary developed in the 2000s in the UN's Africa i-Parliaments programme. The UN handed it to OASIS in 2012, and it became an OASIS standard in 2018.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2013</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-mid" aria-hidden="true"></span>Not updated</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.popoloproject.com/specs/" target="_blank" rel="noopener">Popolo</a> <span class="fx-project-scope">People, organisations and memberships</span></p>
+              <p>Specification from civic tech, first published by Open North. Most of its changes date from 2013 to 2015, and few have followed since 2017.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2016</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-mid" aria-hidden="true"></span>Not updated</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://oparl.org/" target="_blank" rel="noopener">OParl</a> <span class="fx-project-scope">Council information systems of German municipalities</span></p>
+              <p>API standard for the data of local councils. Version 1.0 dates from 2016 and version 1.1 from 2018; none has followed.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2017</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://ukparliament.github.io/ontologies/" target="_blank" rel="noopener">UK Parliament ontologies</a> <span class="fx-project-scope">UK Parliament</span></p>
+              <p>Formal models of the parliament's own work, for house membership, the laying of papers and the reporting of oral contributions to proceedings, published by its library and digital staff. Its data service was built on them as a graph database queried with SPARQL. </p>
+              <p>Since 2019 the modellers have reported on their work in <a href="https://ukparliament.github.io/ontologies/meta/weeknotes/" target="_blank" rel="noopener">weekly notes</a>.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2019</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://clarin-eric.github.io/parla-clarin/" target="_blank" rel="noopener">Parla-CLARIN</a> <span class="fx-project-scope">Corpora of parliamentary proceedings</span></p>
+              <p>Recommendations for encoding parliamentary corpora in TEI, which came out of the ParlaCLARIN and ParlaFormat workshops. ParlaMint is based on them.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2020</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://interoperable-europe.ec.europa.eu/collection/semic-support-centre/solution/common-structured-format-eu-legislative-documents" target="_blank" rel="noopener">AKN4EU</a> <span class="fx-project-scope">EU institutions</span></p>
+              <p>Customisation of Akoma Ntoso that the EU institutions adopted for exchanging their legislative documents.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="findings-section" id="text-video" data-part="The field" data-toc="Text and video projects">
+        <h2><span class="findings-num">6</span> <span class="findings-icon fx-hue-link"><span class="icon-link" aria-hidden="true"></span></span> <span>Projects that join text and video</span></h2>
+        <p class="findings-lead">Open Parliament TV is not the first project to bring the proceedings and the video of debates together. The first projects, in the 2000s, used what existed then: the closed captions of a broadcast, or volunteers who marked each speech by hand. Both have ended.</p>
+        <p>From the mid-2010s the transcript has been made from the recording itself by speech recognition. Three of the seven projects below started in 2026.</p>
+        <ul class="fx-projects" aria-label="Projects that join text and video">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">2006–2010</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-none" aria-hidden="true"></span>Ended</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://en.wikipedia.org/wiki/Metavid" target="_blank" rel="noopener">Metavid</a> <span class="fx-project-scope">US House and Senate</span></p>
+              <p>Archived the floor proceedings from the C-SPAN broadcast and made clips searchable through their closed captions. The House opened its own video site in 2010 and the Senate in 2011; the project is inactive.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">2008</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-none" aria-hidden="true"></span>Ended</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.mysociety.org/2008/06/01/video-recordings-of-the-house-of-commons-on-theyworkforyoucom/" target="_blank" rel="noopener">TheyWorkForYou video</a> <span class="fx-project-scope">UK House of Commons</span></p>
+              <p>Added video of the debates and asked volunteers to mark where each Hansard speech starts; within four days they had timed a fifth of the 33,838 speeches. The video was in Flash format and is no longer hosted.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2014</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://mediaparl.ch/" target="_blank" rel="noopener">mediaparl</a> <span class="fx-project-scope">Swiss cantonal and municipal parliaments</span></p>
+              <p>A commercial product that turns the debates into written minutes by speech recognition and detects speakers and agenda items in the recordings.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2015</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://calmatters.digitaldemocracy.org/" target="_blank" rel="noopener">CalMatters Digital Democracy</a> <span class="fx-project-scope">California State Legislature</span></p>
+              <p>Makes transcripts of the hearings and floor sessions from the video, with speakers proposed by facial recognition and confirmed by editors. It started at a university in 2015, and the news organisation CalMatters relaunched it in 2024.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://luisreinoso.dev/asamblea-abierta/" target="_blank" rel="noopener">Asamblea Abierta</a> <span class="fx-project-scope">National Assembly of Ecuador</span></p>
+              <p>A volunteer project that transcribes the Assembly's videos on YouTube with Whisper, reads the speakers' names from the on-screen captions and publishes the transcripts with times and speakers as open data.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://gehoord.de/beraadslagingen" target="_blank" rel="noopener">gehoord.de</a> <span class="fx-project-scope">Dutch Tweede Kamer and Eerste Kamer</span></p>
+              <p>Builds a running transcript of each debate from the chambers' live subtitles and links each line to its moment in the video.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active, in test</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://brusselslive.eu/en" target="_blank" rel="noopener">Brussels Live</a> <span class="fx-project-scope">European Parliament</span></p>
+              <p>Transcribes the plenary and committee meetings live, translates them into all 24 official languages and links each sentence to its moment in the official video. The service is in a test phase.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="findings-section" id="services" data-part="The field" data-toc="Services">
+        <h2><span class="findings-num">7</span> <span class="findings-icon fx-hue-record"><span class="icon-database" aria-hidden="true"></span></span> <span>Services built on parliamentary data</span></h2>
+        <p class="findings-lead">In many countries, organisations outside the parliament publish its proceedings in a form that the parliament does not offer. Some of these services have run for two decades or more. Others have stopped, because their continued operation depends on funding.</p>
+        <p>In the profiles we count such a service like an official source as long as it is up to date and publishes data that the parliament does not.</p>
+        <h3>Across several parliaments</h3>
+        <p>These services publish the data of several parliaments in one schema.</p>
+        <ul class="fx-projects" aria-label="Services across several parliaments">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">from 2014</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-none" aria-hidden="true"></span>Ended</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://github.com/KohoVolit/api.parldata.eu" target="_blank" rel="noopener">Visegrad+ Parliament API</a> <span class="fx-project-scope">Czechia, Slovakia, Hungary, Poland and the Balkans</span></p>
+              <p>Served speeches, votes and members in one schema, built by the Czech organisation KohoVolit. Its code was last changed in 2016, and the API no longer returns data.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2016</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://github.com/danesjenovdan/parlameter" target="_blank" rel="noopener">Parlameter</a> <span class="fx-project-scope">Parliaments in south-eastern Europe</span></p>
+              <p>Provides the speeches of several parliaments through one API. The Slovenian organisation Danes je nov dan launched it for the National Assembly of Slovenia.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2025</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://api.openparldata.ch/documentation" target="_blank" rel="noopener">OpenParlData.ch</a> <span class="fx-project-scope">Swiss parliaments at all levels</span></p>
+              <p>Provides sessions, agenda items and votes in one schema and, where the source has them, the speeches. The API opened for testing in 2025 and has been stable since 2026.</p>
+            </div>
+          </li>
+        </ul>
+        <h3>Built on the proceedings of one parliament</h3>
+        <p>These services republish the proceedings of one parliament, often with a link to each contribution or with an API.</p>
+        <ul class="fx-projects" aria-label="Services built on the proceedings of one parliament">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 1995</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://pmg.org.za/hansards/" target="_blank" rel="noopener">Parliamentary Monitoring Group</a> <span class="fx-project-scope">South Africa</span></p>
+              <p>Offers the Hansard since 2000 through a documented API, which opened in 2015.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2004</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.theyworkforyou.com/debates/" target="_blank" rel="noopener">TheyWorkForYou</a> <span class="fx-project-scope">UK Parliament</span></p>
+              <p>Run by mySociety. Publishes Hansard with each speaker's picture, party and role next to every contribution, gives every speech a permanent link and makes Hansard searchable back to the 1930s.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2005</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://mzalendo.com/democracy-tools/hansard/" target="_blank" rel="noopener">Mzalendo</a> <span class="fx-project-scope">Kenya</span></p>
+              <p>Publishes the Hansard of both chambers from the sittings of 2022 as web pages with a link to each contribution. Mzalendo has monitored the parliament since 2005.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2010</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://openparliament.ca/debates/" target="_blank" rel="noopener">openparliament.ca</a> <span class="fx-project-scope">Canadian House of Commons</span></p>
+              <p>Publishes the debates with the speaker's picture and party next to every contribution and a permanent link to each, with an API.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.datacp.ar/congreso/que-dijo" target="_blank" rel="noopener">Data CP</a> <span class="fx-project-scope">Argentina</span></p>
+              <p>The Congress monitor of Data CP, a platform of the political science degree of the University of Buenos Aires, publishes the interventions of deputies and senators since 2011 with their full text, through a documented API. It opened in October 2026.</p>
+            </div>
+          </li>
+        </ul>
+        <h3>AI layers over parliamentary documents</h3>
+        <p>Newer services put a language model on top of a parliament's documents. We are not tracking these systematically yet, so these are a German language selection. The profiles do not count them as sources.</p>
+        <ul class="fx-projects" aria-label="AI layers over parliamentary documents">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2024</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.parlament.fyi/" target="_blank" rel="noopener">parlament.fyi</a> <span class="fx-project-scope">Austrian Nationalrat</span></p>
+              <p>Summarises the decisions and speeches from the parliament's open data and sends alerts on people and topics.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://parlament.ai/" target="_blank" rel="noopener">ParlamentAI</a> <span class="fx-project-scope">German Bundestag and Bavarian Landtag</span></p>
+              <p>Answers questions about the documents of both parliaments, among them the plenary protocols, which it imports in full, and opens the cited passage of the original document next to each answer.</p>
+            </div>
+          </li>
+        </ul>
+        <p>For the German Bundestag alone, several more services work with language models: <a href="https://plenarklar.de/" target="_blank" rel="noopener">PlenarKlar</a> and <a href="https://www.bundestag-im-o-ton.de/" target="_blank" rel="noopener">Bundestag im O-Ton</a> summarise its debates, <a href="https://plenarprotokolle.digital/" target="_blank" rel="noopener">plenarprotokolle.digital</a> lets AI assistants read its archive of the plenary protocols since 1949, and the <a href="https://bundestagszusammenfasser.de/" target="_blank" rel="noopener">Bundestagszusammenfasser</a>, which follows every bill through its stages, uses AI to read the committee agendas.</p>
+        <h3>Local government</h3>
+        <p>The same task, video with its transcript, appears in local government.</p>
+        <ul class="fx-projects" aria-label="Services for local government">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2013</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://chicago.councilmatic.org/" target="_blank" rel="noopener">Councilmatic</a> <span class="fx-project-scope">Chicago and other US cities</span></p>
+              <p>Publishes the legislation, meetings and members of city councils. First built for Philadelphia in 2011, it has run in Chicago since 2013.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2023</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.localview.net/" target="_blank" rel="noopener">LocalView</a> <span class="fx-project-scope">US local governments</span></p>
+              <p>Collects videos of public meetings from YouTube with their transcripts: its first release held 139,616 videos from 1,012 places.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period fx-period-none">Start year not known</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://civicsearch.org/" target="_blank" rel="noopener">CivicSearch</a> <span class="fx-project-scope">US and Canadian towns and cities</span></p>
+              <p>Makes the transcripts of council meetings searchable by place, period and topic. It was first built on the LocalView data.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="findings-section" id="communities" data-part="The field" data-toc="Communities">
+        <h2><span class="findings-num">8</span> <span class="findings-icon fx-hue-slate"><span class="icon-users" aria-hidden="true"></span></span> <span>Communities and institutions</span></h2>
+        <p class="findings-lead">Many of the resources above grew out of long-running communities: the parliaments' own international bodies, civil society, and research infrastructures.</p>
+        <p>They work at different speeds. The institutions report every few years and continue. Research projects end with their funding, and their formats and data pass on to a successor. The declaration of the civic organisations dates from 2012, and its website is no longer online.</p>
+        <ul class="fx-projects" aria-label="Communities and institutions">
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2008</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.ipu.org/resources/publications/reports/2026-11/world-e-parliament-report-2026" target="_blank" rel="noopener">World e-Parliament Reports</a> <span class="fx-project-scope">Inter-Parliamentary Union</span></p>
+              <p>Surveys of how parliaments use technology, published every few years. Since 2018 the Inter-Parliamentary Union also runs the <a href="https://www.ipu.org/impact/democracy-and-strong-parliaments/centre-innovation-in-parliament" target="_blank" rel="noopener">Centre for Innovation in Parliament</a>.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2011</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.opengovpartnership.org/documents/memorandum-on-parliamentary-engagement/" target="_blank" rel="noopener">Open Government Partnership</a> <span class="fx-project-scope">Governments and civil society</span></p>
+              <p>Lets parliaments co-create open parliament plans with civil society. Its memorandum on parliamentary engagement dates from 2021.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">2012</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-mid" aria-hidden="true"></span>Website offline</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://web.archive.org/web/20250225114841/https://openingparliament.org/static/pdfs/english.pdf" target="_blank" rel="noopener">Declaration on Parliamentary Openness</a> <span class="fx-project-scope">Parliamentary monitoring organisations</span></p>
+              <p>Drafted by parliamentary monitoring organisations from 38 countries. Its website, OpeningParliament.org, is no longer online; the link leads to an archived copy.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">2014–2016</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-none" aria-hidden="true"></span>Ended</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.slaw.ca/2014/12/01/digging-into-linked-parliamentary-data-project/" target="_blank" rel="noopener">DiLiPaD</a> <span class="fx-project-scope">UK, Canada and the Netherlands</span></p>
+              <p>The research project Digging into Linked Parliamentary Data encoded the proceedings of three parliaments in a common format as one joint dataset.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2018</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://www.clarin.eu/ParlaCLARIN-V" target="_blank" rel="noopener">ParlaCLARIN workshops</a> <span class="fx-project-scope">CLARIN</span></p>
+              <p><a href="https://www.clarin.eu/" target="_blank" rel="noopener">CLARIN</a>, the European research infrastructure for language resources, holds a workshop on parliamentary corpora every two years; the fifth took place in 2026. Parla-CLARIN and ParlaMint came out of this work.</p>
+            </div>
+          </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">2020–2023</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-none" aria-hidden="true"></span>Ended</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://opted.eu/" target="_blank" rel="noopener">OPTED</a> <span class="fx-project-scope">European research institutions</span></p>
+              <p>The EU-funded Observatory for Political Texts in European Democracies, coordinated at the University of Vienna with 17 research institutions, was a design study for a European infrastructure for the analysis of political texts. Its work on parliamentary texts produced <a href="https://parllawspeech.org/" target="_blank" rel="noopener">ParlLawSpeech</a>, which links the speeches, bills and laws of seven national parliaments and the European Parliament.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </article>
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span></p>
+    <!-- The RSS feed of the updates is built by scripts/build_report.py. Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
+    <nav class="app-footer-links" aria-label="Feed and legal">
+      <a href="../feeds/updates.xml">RSS feed</a>
+      <a href="https://openparliament.tv/imprint/">Imprint</a>
+      <a href="https://openparliament.tv/data-policy/">Data Policy</a>
+      <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>
+    </nav>
+  </footer>
+
+  <script src="../criteria.js"></script>
+  <script src="../filters.js"></script>
+  <script src="../hexmap.js"></script>
+  <script src="../findings.js"></script>
+</body>
+</html>

@@ -111,6 +111,7 @@
 | ParlaSpeech-RS (Hugging Face) | `https://huggingface.co/datasets/classla/ParlaSpeech-RS` | Corpus |
 | ParlaSpeech documentation | `https://clarinsi.github.io/parlaspeech/` | Docs |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| SRBCorp (Zenodo) | `https://zenodo.org/records/6521649` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -120,6 +121,7 @@
 | ParlaSpeech-RS (1.0, enriched in ParlaSpeech 3.0) | 2013–2022, 900 hours, 291k sentences | Word | ASR-based word alignment; Kaldi MFA in 3.0 | CC BY-SA 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/1834 |
 | EuroSpeech (Serbia) | 1,856 hours with a character error rate below 20 % | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Serbian Law on Copyright and Related Rights, Art. 6(2) (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-RS (ParlaMint 5.0) | 1997-12 to 2022-07 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
+| SRBCorp 1.1.0 | 1997–2020, more than 300,000 speeches, with member and party data | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/6521649 |
 
 ### ParlaSpeech-RS
 

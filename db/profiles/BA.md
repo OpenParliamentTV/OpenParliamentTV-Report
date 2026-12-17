@@ -114,6 +114,7 @@
 | Parlameter code | `https://github.com/danesjenovdan/parlameter` | Tool |
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| BiHCorp (Zenodo) | `https://zenodo.org/records/6517698` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -122,6 +123,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | EuroSpeech (Bosnia and Herzegovina) | House of Representatives plenary, 2008-01 to 2024-10, 691 hours with a character error rate below 20 %; segments timed in the parlament.ba sitting MP3 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Copyright and Related Rights Law, Art. 44 and 47 (per the dataset card) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-BA 5.0 | 1998-11 to 2022-07, no Wikidata IDs | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
+| BiHCorp 1.1.0 | 1998–2018, more than 127,000 speeches, with member and party data | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/6517698 |
 
 ## Integration Assessment
 

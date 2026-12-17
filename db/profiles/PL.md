@@ -117,6 +117,7 @@
 | WorldSpeech (Poland) | 2,731.9 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-PL 5.0 | 2015-11-12 to 2022-06-30; Sejm terms 8–9, Senate terms 9–10 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | Polish Parliamentary Corpus (PPC) | Sejm and Senate, 1919 to the 2023–2027 term | None (text only) | N/A | Public domain (data), CC BY (annotations) | https://clip.ipipan.waw.pl/PPC |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/TLKVWY |
 
 ### ParlaSpeech-PL
 

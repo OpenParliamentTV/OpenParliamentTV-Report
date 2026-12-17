@@ -125,14 +125,16 @@
 | SpeakGer | `https://berd-platform.de/records/g3225-rba63` | Corpus |
 | StateParl | `https://stateparl.de` | Corpus |
 | GerParCor | `https://github.com/texttechnologylab/GerParCor` | Corpus |
+| RegioParl (Zenodo) | `https://zenodo.org/records/3835540` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | SpeakGer (version 2) | 1951-01 to 2023-06, per speech | None (text only) | N/A | CC BY 4.0 | https://berd-platform.de/records/g3225-rba63 |
-| StateParl (version 3.0.0) | 2000 to 2025-12, per paragraph; Berlin to 2026-03-26 on the website | None (text only) | N/A | Free access with registration (GESIS) | https://doi.org/10.7802/3062 |
+| StateParl (version 3.0.0) | 2000 to 2025-12, per paragraph and per speech; Berlin to 2026-03-26 on the website | None (text only) | N/A | Free access with registration (GESIS) | https://doi.org/10.7802/3062 |
 | GerParCor Reloaded | 1947-10-30 to 2023-06-29, 615 sittings | None (text only) | N/A | AGPL-3.0 | https://github.com/texttechnologylab/GerParCor |
+| RegioParl v0.1.0 | 2000 to early 2012, some Landtage from earlier years, linguistically annotated | None (text only) | N/A | CC BY 4.0 | https://zenodo.org/records/3835540 |
 
 SpeakGer links each speaker to Wikidata and abgeordnetenwatch.de, which can help to resolve `people[].wid` for speakers up to 2023.
 

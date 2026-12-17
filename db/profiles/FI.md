@@ -102,6 +102,7 @@
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
 | OPTV FI adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/FI` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -113,6 +114,7 @@
 | EuroSpeech (Finland) | Plenary sessions of the web broadcast archive (source list 2008–2024), 2,131 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Finnish Copyright Act) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParliamentSampo | 1907-05 to 2025-12 | None (text only) | N/A | CC BY 4.0 | `https://parlamenttisampo.fi/` |
 | ParlaMint-FI (ParlaMint 5.0) | 2015-04 to 2022-01 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/VOPK0E` |
 
 ### fi-parliament-asr and the Kielipankki plenary corpus
 

@@ -90,6 +90,8 @@
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| ParlEE Plenary Speeches V3 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/IETNNB` | Corpus |
 | OPTV SE adapter | `https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/SE` | Tool |
 
 ## Existing Corpora and Aligned Data
@@ -100,6 +102,8 @@
 | RixVox-v2 | 1966–2024, about 23,000 hours (release 2025-05) | Sentence | CTC forced alignment (PyTorch) | ODC-BY 1.0 | `https://huggingface.co/datasets/KBLab/rixvox-v2` |
 | EuroSpeech (Sweden) | Debates 2001/02 to 2024/25, 3,819 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Swedish law 2022:818, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParlaMint-SE (ParlaMint 5.0) | 2015-09 to 2022-05 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
+| ParlSpeech V2 | 1990-10-02 to 2018-12-21 | None (text only) | N/A | CC0 1.0 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/IETNNB` |
 
 ### RixVox and RixVox-v2
 

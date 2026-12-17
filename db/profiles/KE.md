@@ -20,7 +20,7 @@
 | Type | Link | Link Level | Notes |
 |------|------|------------|-------|
 | Video | https://www.youtube.com/watch?v=nbzwIYIBhjM&t=5737s | Session | Hon. Samwel Chepkonga (Ainabkoi, UDA) moves the motion on the Privileges and Immunities (Africa Finance Corporation) Order, 2026, National Assembly, 2026-10-15. Video of the afternoon sitting; the speech starts at 01:35:37, an offset that no source provides. |
-| Text | https://mzalendo.com/democracy-tools/hansard/document/3219/#chunk-915528 | Speech | Same speech on mzalendo.com, a third-party rendering of the official Hansard PDF (printed page 18). |
+| Text | https://mzalendo.com/democracy-tools/hansard/document/3219/#chunk-915528 | Speech | Same speech on mzalendo.com, a third-party rendering of the official Hansard PDF. |
 
 ## Data Availability Overview
 
@@ -29,24 +29,24 @@
 | **Per-Session Video** | Yes | YouTube, one video per sitting, both chambers. |
 | **Per-Agenda-Item Video** | No | |
 | **Per-Speech Video** | No | |
-| **Per-Agenda-Item Timestamps Available** | No | No chapters on YouTube; no offsets in the PDFs, on mzalendo.com or in Bunge Hub. |
-| **Per-Speech Timestamps Available** | No | The PDFs give only the sitting's start and end time. |
+| **Per-Agenda-Item Timestamps Available** | No | No chapters on YouTube; no offsets in the PDFs or on mzalendo.com. Against: Bunge Hub (third-party) gives start times of some agenda sections, for a minority of sittings. |
+| **Per-Speech Timestamps Available** | No | The PDFs give only the sitting's start and end. |
 | **Video Format** | YouTube | |
 | **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists MP4 formats for plenary videos. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
-| **Machine-Readable Video Access** | Yes | Channel RSS feed; DSpace items carry the sitting's YouTube URL from 2024-03. |
+| **Machine-Readable Video Access** | Yes | Channel RSS feed; the Hansard listings link each sitting's video (see Proceedings Sources). |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: Bunge Hub JSON per sitting, from an undocumented endpoint. The official Hansard is PDF; mzalendo.com is HTML. |
+| **Machine-Readable Proceedings Access** | Yes | Third-party: Bunge Hub JSON per sitting, from an undocumented endpoint. Against: a Cloudflare challenge refuses plain HTTP clients, so an adapter needs a browser that passes it. |
 | **Proceedings Format** | PDF, HTML, JSON | HTML from mzalendo.com, JSON from Bunge Hub (both third-party). |
 | **Proceedings Standard** | Parliament-specific | Bunge Hub's own JSON schema. |
-| **Per-Speech Proceedings Text** | Yes | Third-party: one Bunge Hub JSON object per contribution. Against: Bunge Hub is a preview and runs about two months behind the official Hansard. |
+| **Per-Speech Proceedings Text** | Yes | Third-party: one Bunge Hub JSON object per contribution. |
 | **Per-Speech Identifier** | Yes | Third-party: mzalendo.com contribution IDs. The official PDFs and Bunge Hub have none. |
-| **Speaker Name** | Yes | Third-party: speaker field of each Bunge Hub contribution. In the PDFs, a speaker marker. |
-| **Speaker Party / Faction** | Yes | Third-party: Bunge Hub gives the party in the National Assembly speaker field and in its member records for both chambers. Senate markers in the PDFs give the name only. |
-| **Speaker Identifier** | Yes | Third-party: Bunge Hub member IDs; mzalendo.com links fewer than half of the contributions to member pages. |
+| **Speaker Name** | Yes | Third-party: speaker field of each Bunge Hub contribution. |
+| **Speaker Party / Faction** | Yes | Third-party: Bunge Hub gives the party in the National Assembly speaker field and in its member records for both chambers. |
+| **Speaker Identifier** | Yes | Third-party: Bunge Hub member IDs; mzalendo.com links each member's contribution to the member's page. |
 | **Speaker Wikidata ID** | No | |
-| **Text-Video Cross-References** | Partial | DSpace items link each sitting's PDF to its YouTube video (from 2024-03); no per-speech links. |
+| **Text-Video Cross-References** | Partial | The Hansard listings (from 2022) and DSpace (from 2024) link each sitting's PDF to its YouTube video; no per-speech links. |
 | **Existing Aligned Corpus** | No | Against: AfriSpeech-Parliament and WorldSpeech hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
@@ -55,10 +55,10 @@
 
 - **URL:** https://www.youtube.com/@ParliamentofKenyaChannel
 - **Coverage:** Plenary live streams from 2017-05 (National Assembly) and 2018-05 (Senate) to present
-- **Granularity:** Per-session (one video per sitting; morning and afternoon sittings are separate videos)
+- **Granularity:** Per-session (one video per sitting; a day's morning, afternoon and evening sittings are separate videos)
 - **Format:** YouTube
 - **Access:** Public; downloadable with yt-dlp; channel RSS feed of the newest uploads
-- **Notes:** Both chambers and committee meetings share the channel, so plenary videos have to be identified by title (e.g. "THE NATIONAL ASSEMBLY PROCEEDINGS THURSDAY, NOVEMBER 05, 2026"; the wording varies). Videos have no chapters. Descriptions link the sitting's Order Paper. The live proceedings pages on parliament.go.ke embed this channel; no other video archive exists there.
+- **Notes:** Both chambers and committee meetings share the channel; plenary titles name the House and the date in varying wording (e.g. "The Senate Plenary, Thursday 3rd December 2026. Afternoon Session"); from 2022 the Hansard listings name the video of each sitting (see Proceedings Sources). Videos have no chapters; descriptions link the sitting's Order Paper. The live proceedings pages on parliament.go.ke embed this channel; no other video archive exists there.
 
 ## Proceedings Sources
 
@@ -68,10 +68,10 @@
 - **Coverage:** 11th Parliament (2013) to present (both chambers)
 - **Format:** PDF
 - **Standard:** None
-- **Access:** Web listing per Parliament; direct PDF download
+- **Access:** Web listing; direct PDF download
 - **Per-speech segmentation:** Extractable via PDF parsing. Agenda headings are set in capitals; each contribution begins with a speaker marker.
 - **Speaker metadata:** National Assembly: name, constituency and party ("Hon. Samwel Chepkonga (Ainabkoi, UDA):"). Senate: name only. Presiding officers: role and name.
-- **Notes:** New sittings appear here weeks before they reach DSpace, Mzalendo or Bunge Hub. The PDF header gives the Parliament and, for the National Assembly, a running Hansard number; the Senate header gives the session only.
+- **Notes:** From 2022 (National Assembly from 2022-01, Senate from 2022-09), each listing row also links the sitting's YouTube video. The PDF header gives the Parliament and the session; the National Assembly header also gives a running number ("Vol. V No. 118").
 
 ### Hansard repositories (DSpace)
 
@@ -82,7 +82,7 @@
 - **Access:** DSpace 8.2 REST API (`/server/api/`), no authentication; search sorted by date
 - **Per-speech segmentation:** Extractable (same PDFs as on parliament.go.ke)
 - **Speaker metadata:** As in the PDFs
-- **Notes:** One item per sitting, with date, title, Parliament and session. From 2024-03, items also carry the YouTube URL of the sitting. Items are added several weeks after the sitting. The REST API follows the DSpace documentation; the parliament does not document its own metadata conventions.
+- **Notes:** One item per sitting, with date, title, Parliament and session. Items from 2024 (regularly from 2024-04) also carry the YouTube URL of the sitting. Items are added in batches, weeks to months after the sitting. The REST API follows the DSpace documentation; the parliament does not document its own metadata conventions.
 
 ### Mzalendo Hansard (mzalendo.com, third-party)
 
@@ -92,8 +92,8 @@
 - **Standard:** None
 - **Access:** Web page per sitting; RSS feed of new sittings; no API
 - **Per-speech segmentation:** Extractable via HTML scraping; each contribution is a separate element with a stable ID.
-- **Speaker metadata:** Name as printed in the Hansard; links to Mzalendo member pages (with county and party) for fewer than half of the contributions.
-- **Notes:** Run by Mzalendo Trust. Each transcript is rendered from the official PDF on parliament.go.ke. No video links. robots.txt disallows query strings under the Hansard path. The data policy and terms of service are drafts.
+- **Speaker metadata:** Name as printed in the Hansard; each member's contribution links to the member's Mzalendo page (with county and party); presiding officers are not linked.
+- **Notes:** Run by Mzalendo Trust. Each transcript is rendered from the official PDF on parliament.go.ke. No video links. Each member page of its Bunge AI-Watch section offers the member's contributions as CSV (ID, sitting date, text, link to the contribution), without the presiding officers' contributions. robots.txt disallows query strings under the Hansard path, these CSV downloads included. The data policy and terms of service are drafts.
 
 ### Bunge Hub (bunge-hub.mwananchi.tech, third-party)
 
@@ -101,10 +101,10 @@
 - **Coverage:** 2022-09-08 to present (both chambers)
 - **Format:** HTML, JSON
 - **Standard:** Parliament-specific (the site's own JSON schema)
-- **Access:** Web page per sitting; the same data as JSON from the site's undocumented data endpoint
+- **Access:** Web page per sitting; the same data as JSON from the site's undocumented data endpoint; a Cloudflare challenge refuses plain HTTP clients, a browser passes it
 - **Per-speech segmentation:** Yes: one JSON object per contribution, grouped under the agenda headings
 - **Speaker metadata:** Name as printed in the Hansard (National Assembly with constituency and party); member records with ID and party for most speakers of both chambers
-- **Notes:** Run by Mwananchi Tech, online as a preview since 2026-05. The odnelazm pipeline parses each sitting from mzalendo.com into a database that the site reads. Appending `.data` to a sitting page URL returns the sitting record in React Router's turbo-stream encoding, a JSON array whose objects refer to other entries by index. Contributions have no IDs, some speaker and text boundaries are wrong, and the records hold no sitting number and no video link.
+- **Notes:** Run by Mwananchi Tech. Its msingi pipeline (formerly odnelazm) parses each sitting from the official PDF, or from mzalendo.com where Parliament's copy is missing, and takes the sitting's YouTube video from the Hansard listing. Appending `.data` to a page URL returns its data as JSON in React Router's turbo-stream encoding (objects refer to other entries by index); the sitting list gives each sitting's ID, date, House, session, PDF and YouTube URL. Some sitting records also give start times of agenda sections in the video, aligned with YouTube's automatic captions. Contributions have no IDs, some speaker and text boundaries are wrong, and no record holds a sitting number.
 
 ### Mzalendo legacy API (info.mzalendo.com, third-party)
 
@@ -113,9 +113,9 @@
 - **Format:** JSON
 - **Standard:** Pombola-specific
 - **Access:** REST API
-- **Per-speech segmentation:** Paragraph-level entries; one speech can span several entries.
-- **Speaker metadata:** Name, title and Mzalendo speaker ID (empty in the 2025 entries)
-- **Notes:** Not counted for Data Availability values or scores, because it has no data after 2025-07.
+- **Per-speech segmentation:** Paragraph-level entries; one speech can span several.
+- **Speaker metadata:** Name, title and Mzalendo speaker ID
+- **Notes:** Not counted for values or scores (no data after 2025-07).
 
 ## Resource URLs
 
@@ -136,50 +136,47 @@
 | Mzalendo Hansard | `https://mzalendo.com/democracy-tools/hansard/` | Web |
 | Mzalendo Hansard RSS feed | `https://mzalendo.com/feeds/hansard.xml` | API |
 | Mzalendo legacy Hansard API (no updates since 2025-07) | `https://info.mzalendo.com/api/v0.1/` | API |
-| Bunge Hub (preview) | `https://bunge-hub.mwananchi.tech` | Web |
-| odnelazm, Mzalendo Hansard scraper and ingest pipeline | `https://github.com/mwananchi-tech/odnelazm` | Tool |
-| Pombola, the platform of the legacy Mzalendo site (archived 2026-08) | `https://github.com/mysociety/pombola` | Tool |
-| Kenya Parliament Members scraper (last commit 2018-01) | `https://github.com/mysociety/kenya-parliament-members` | Tool |
-| connectedAFRICA National Assembly Hansard collection (no updates since 2022-11) | `https://data.connectedafrica.net/datasets/19` | Data portal |
+| Bunge Hub | `https://bunge-hub.mwananchi.tech` | Web |
+| msingi (formerly odnelazm), Hansard parser and ingest pipeline behind Bunge Hub | `https://github.com/mwananchi-tech/msingi` | Tool |
 | AfriSpeech-Parliament | `https://huggingface.co/datasets/intronhealth/afrispeech-parliament` | Corpus |
-| IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/KE` | API |
-| Parliament of Kenya on Wikidata | `https://www.wikidata.org/wiki/Q14468380` | Web |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
+| IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/KE` | API |
+| Parliament of Kenya on Wikidata | `https://www.wikidata.org/wiki/Q14468380` | Web |
 
 ## Existing Corpora and Aligned Data
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
-| AfriSpeech-Parliament | 3,892 Kenyan clips of 8,068 from four parliaments (version of 2025-04-11); test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
+| AfriSpeech-Parliament | 3,892 Kenyan clips; test split only | Sample (16-second clips with manual transcripts) | Manual transcription | CC BY-NC-SA 4.0 | https://huggingface.co/datasets/intronhealth/afrispeech-parliament |
 | WorldSpeech (Kenya) | 427.4 hours in English and Swahili (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 
-The clips come from the parliaments' YouTube channels, but the dataset gives no video IDs, offsets, dates or Hansard links, so the clips cannot be mapped to sittings or speeches. The audio files can be downloaded only after a Hugging Face login and an access request that the publisher approves.
+The AfriSpeech-Parliament clips come from the parliaments' YouTube channels, but the dataset gives no video IDs, offsets, dates or Hansard links, so they cannot be mapped to sittings or speeches. Its audio files need a Hugging Face login and an access request that the publisher approves.
 
 ## Integration Assessment
 
 ### Video Path
 
-Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), Pattern 5: session video only, no speech boundary data. The video of a sitting is found through DSpace (from 2024-03) or by matching chamber, date and sitting in the video titles. No source gives per-speech time ranges, so `media.videoFileURI` needs a speech segmentation pipeline, which does not exist in the OPTV toolchain.
+Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), Pattern 5: session video only, no speech boundary data. The video of a sitting is the YouTube video that the Hansard listing names (from 2022), and `media.videoFileURI` adds a media fragment per speech. No source gives per-speech time ranges, so the fragments need a speech segmentation pipeline, which does not exist in the OPTV toolchain.
 
 ### Text-Video Joining Strategy
 
-Text and video are joined per sitting: through the DSpace item from 2024-03, otherwise by chamber, date and morning or afternoon sitting. Within a sitting, the Hansard and Bunge Hub give the order of contributions but no times. A segmentation step could align this sequence with the YouTube auto-captions (see Notes) to find where each contribution starts. Forced alignment per speech can follow once each speech has its own audio segment.
+Text and video are joined per sitting through the Hansard listing (from 2022) or the DSpace item (from 2024). Within a sitting, the Hansard and Bunge Hub give the order of contributions but no times. A segmentation step could align this sequence with the YouTube auto-captions (see Notes), as Bunge Hub does for some agenda sections, to find where each contribution starts; forced alignment per speech can follow.
 
 ### Blockers and Gaps
 
-- No per-speech or per-agenda-item timestamps in any source; `media.videoFileURI` needs a speech segmentation pipeline.
+- No per-speech timestamps in any source, and agenda section times only for some sittings in Bunge Hub; `media.videoFileURI` needs a speech segmentation pipeline.
 - The video path depends on yt-dlp extraction from YouTube.
-- `textContents`: per-contribution records come only from Bunge Hub, a third-party preview site, through an undocumented endpoint, about two months after the sitting. Current sittings need PDF parsing or scraping of mzalendo.com.
-- `session.number`: no source gives a sitting number. The National Assembly PDFs give the annual session and a running Hansard number, the Senate PDFs the session only.
+- `textContents`: per-contribution records come only from Bunge Hub, a third-party site, through an undocumented endpoint behind a Cloudflare challenge. Without it, the text needs PDF parsing or scraping of mzalendo.com.
+- `session.number`: no source gives a sitting number. The National Assembly PDFs give the session and a running Hansard number, the Senate PDFs the session only.
 - `dateStart`: only the sitting's start time is available.
 - `people[].faction`: for the Senate only from third-party member records (Bunge Hub, Mzalendo).
-- DSpace lags the website by several weeks; current sittings have to come from parliament.go.ke.
+- Current sittings have to come from parliament.go.ke, because DSpace adds them weeks to months later.
 - Some contributions are in Swahili, so the language has to be detected per contribution.
 
 ### Effort Estimate
 
-**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. The video path depends on yt-dlp. Structured text comes only from a third-party preview site that lags the official Hansard, so current sittings need a PDF parser.
+**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. Structured text comes only from a third-party site behind a Cloudflare challenge; without it, the text needs a PDF parser.
 
 ### Feasibility Score Breakdown
 
@@ -188,21 +185,21 @@ Text and video are joined per sitting: through the DSpace item from 2024-03, oth
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube session videos for both chambers |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech timestamps in any source |
-| A3 | Programmatic video access | 1 | Channel RSS feed and DSpace give video URLs; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed and the Hansard listings give video URLs; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Third-party Bunge Hub JSON in its own schema, undocumented; official text is PDF |
+| B1 | Proceedings format | 3 | Third-party Bunge Hub JSON in its own schema, undocumented, behind a Cloudflare challenge that a browser passes; official text is PDF |
 | B2 | Per-speech text | 2 | One Bunge Hub JSON object per contribution (third-party) |
 | B3 | Speaker metadata quality | 2 | Name and party per contribution in Bunge Hub JSON (third-party) |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 0 | DSpace links text and video per sitting only; no per-speech bridge |
+| C1 | Text-video integration | 0 | Hansard listings and DSpace link text and video per sitting only; Bunge Hub section times for some sittings only |
 | C2 | API completeness | 1 | Official DSpace REST API covers proceedings; no official video API |
 | C3 | Structured session metadata | 0 | No sitting number in any machine-readable source |
 | C4 | Infrastructure documentation | 0 | Video path depends on yt-dlp extraction from YouTube |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 1 | odnelazm scrapes the Mzalendo Hansard and parses the official PDFs |
+| D1 | Existing tooling | 1 | msingi parses the official PDFs and the Mzalendo Hansard |
 | D2 | Language simplicity | 1 | English and Swahili; Swahili rated as supported, as in the TZ profile |
-| D3 | Incremental update feasibility | 2 | DSpace REST API returns sittings sorted by date with structured metadata; mzalendo.com RSS lists new sittings |
+| D3 | Incremental update feasibility | 2 | Bunge Hub's sitting list (JSON) gives each new sitting with ID, date, House and session; DSpace REST API returns sittings sorted by date; mzalendo.com RSS lists new sittings |
 | | **Total** | **14/23** | |
 
 ## Copyright / Terms of Use
@@ -214,13 +211,13 @@ Text and video are joined per sitting: through the DSpace item from 2024-03, oth
 
 ### National Assembly
 
-Hansard in DSpace from 1995. On Wednesdays the House sits in the morning and in the afternoon, with one PDF and one video per sitting. Speaker markers include constituency and party.
+Hansard in DSpace from 1995. Speaker markers include constituency and party.
 
 ### Senate
 
-Hansard in DSpace from 2013; same YouTube channel as the National Assembly. Speaker markers give the name only; the party comes from third-party member records (Bunge Hub, Mzalendo).
+Hansard in DSpace from 2013; same YouTube channel as the National Assembly. Speaker markers give the name only.
 
 ## Notes
 
 - Possible input for speech segmentation: English YouTube auto-captions exist for plenary videos, with word timings and speaker-change markers.
-- Wikidata lists 1,008 people as Members of the National Assembly (Q17510786), but few statements carry the parliamentary term for the 13th Parliament, which limits speaker resolution by term.
+- Wikidata records National Assembly membership (Q17510786) with the term for the 10th to 12th Parliaments, but rarely for the 13th, which limits speaker resolution by term.

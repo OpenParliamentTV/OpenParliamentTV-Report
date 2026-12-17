@@ -47,7 +47,7 @@
 | **Speaker Identifier** | Yes | Member number and legislature in the speaker link |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Yes | The stenogram gives each contribution its position in the sitting recording |
-| **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
+| **Existing Aligned Corpus** | No | Against: WorldSpeech and ROMPAR hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
 
@@ -89,6 +89,8 @@
 | Senate legal notice | `https://www.senat.ro/default.aspx?Sel=460CF816-A7B0-453C-BC46-2AD611A221CE` | Docs |
 | dmdafsm/parlament (cdep.ro and senat.ro scraper for members, votes and bills) | `https://github.com/dmdafsm/parlament` | Tool |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
+| ROMPAR | `https://huggingface.co/datasets/avramandrei/rompar` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -96,6 +98,8 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | WorldSpeech (Romania) | 686 hours of Senate sittings, 2021–2026; each segment gives its Senate MP4 and its start and end in it | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | https://huggingface.co/datasets/disco-eth/WorldSpeech |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/VOPK0E |
+| ROMPAR | 17.80 hours of Romanian and Moldovan parliamentary speech, period not stated | Sample (manually cut segments) | Manual segmentation and double annotation | Not stated (no dataset card) | https://huggingface.co/datasets/avramandrei/rompar |
 
 ## Integration Assessment
 

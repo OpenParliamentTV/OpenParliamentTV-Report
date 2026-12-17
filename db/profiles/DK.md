@@ -130,6 +130,9 @@
 | EuroSpeech (Denmark) | Meetings 2010 to 2024, 7,014 hours | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Folketing TV terms (per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | FT Speech | Meetings 2010-10-05 to 2019-12-20, 1,857 hours | Utterance | Kaldi (GMM acoustic model) | Folketing open data and TV terms | `https://ftspeech.github.io/` |
 | ParlaMint-DK (ParlaMint 5.0) | 2014-10-07 to 2022-06-07 | None (text only) | N/A | CC BY 4.0 | `http://hdl.handle.net/11356/2004` |
+| ParlLawSpeech 1.0.0 | 2007–2022, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | `https://doi.org/10.7802/2824` |
+| ParlSpeech V2 | 1997-10-07 to 2018-12-20 | None (text only) | N/A | CC0 1.0 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/TLKVWY` |
 
 ### EuroSpeech
 

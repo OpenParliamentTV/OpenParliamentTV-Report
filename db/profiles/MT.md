@@ -86,6 +86,7 @@
 | Sittings JSON (POST) | `https://parlament.mt/umbraco/Api/SittingsApi/GetPagedSittingsForCommittee/` | API |
 | EuroSpeech Malta scraper (last commit 2025-05-16) | `https://github.com/SamuelPfisterer/EuroSpeech/tree/main/data_sourcing/malta` | Tool |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
+| ParlEE Plenary Speeches V4 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/TLKVWY` | Corpus |
 | EuroSpeech paper | `https://arxiv.org/abs/2510.00514` | Docs |
 | Copyright notice | `https://parlament.mt/en/menues/copyright/` | Docs |
 
@@ -94,6 +95,7 @@
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
 | EuroSpeech (Malta) | 613 hours with a character error rate below 20 % (3,282 hours aligned in all); segments seen are from sittings 2008-05 to 2022-06 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites the Re-Use of Public Sector Information Act, Cap. 546) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/TLKVWY |
 
 ### EuroSpeech
 

@@ -1,11 +1,11 @@
 /* ================================================================
-   Findings page — findings.js
-   The page is one long text, written in findings/index.html. This script adds four things to it:
-   1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position.
+   Findings page and Background page — findings.js
+   Each of the two pages is one long text, written in findings/index.html and background/index.html. This script adds four things to it; the Background page has the first three (of the charts only the list of corpora) and no parliament to mark:
+   1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position. At the end of each section's heading, a link that copies the address of the section.
    2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which names the regional parliaments a corpus covers, for completeness, as codes with a dashed outline. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
-   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a column of the overlap strip, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link.
+   3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link. Counts that are parts of each other (the steps to documented interfaces) are a funnel: bars on one scale, with a filled shape that narrows from the end of one to the end of the next.
    4. The marked parliament. The reader can pick one parliament (?mark=DE in the address): its marks are outlined in every chart, and a pointer stands under the part of a bar that counts it.
-   Colours: violet for video, magenta for the written record, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip).
+   Colours: violet for video, magenta for the proceedings, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip).
    ================================================================ */
 
 (() => {
@@ -101,12 +101,52 @@
     target.scrollIntoView({ block: 'start' });
   }
 
+  // A link at the end of each section's heading copies the address of the section: the page's published address (its canonical link) with the section's id, without the marked parliament. As a plain link it can also be copied from the browser's menu
+  function addSectionLinks() {
+    const page = document.querySelector('link[rel="canonical"]')?.href || location.href.split(/[?#]/)[0];
+    sections.forEach(section => {
+      const heading = section.querySelector(':scope > h2');
+      if (!heading) return;
+      const name = heading.lastElementChild.textContent.trim();
+      const link = document.createElement('a');
+      link.className = 'findings-copy-link';
+      link.href = `#${section.id}`;
+      link.title = 'Copy link to this section';
+      link.setAttribute('aria-label', `Copy link to the section ${name}`);
+      link.innerHTML = '<span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span>';
+      heading.append(link);
+      const icon = link.firstElementChild;
+      const done = link.lastElementChild;
+      let timer;
+      link.addEventListener('click', async event => {
+        event.preventDefault();
+        try {
+          await navigator.clipboard.writeText(`${page}#${section.id}`);
+        } catch {
+          // No clipboard access (file:// or denied): the address bar shows the section's address to copy from there
+          history.replaceState(history.state, '', `#${section.id}`);
+          return;
+        }
+        icon.className = 'icon-ok';
+        done.textContent = 'Link copied';
+        link.classList.add('copied');
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          icon.className = 'icon-link';
+          done.textContent = '';
+          link.classList.remove('copied');
+        }, 1500);
+      });
+    });
+  }
+
   function initNavigation() {
     // Phones: the technical parts start folded. They are not folded again when the window changes, so nothing closes under the reader
     if (PHONE_LAYOUT.matches) {
       document.querySelectorAll('.findings-detail').forEach(detail => { detail.open = false; });
     }
     buildToc();
+    addSectionLinks();
     tocToggle.addEventListener('click', () => setTocOpen(!toc.classList.contains('open')));
     tocList.addEventListener('click', event => {
       if (event.target.closest('a')) setTocOpen(false);
@@ -149,7 +189,7 @@
     'speech.addressable': 'speech=pages,data,clip',
     'speech.none': 'speech=none',            // recordings without speech times
     'speech.neither': 'speech=novideo,none', // the same, with the parliaments without video
-    // The written record and its speakers
+    // The proceedings and their speakers
     'record.data': 'record=data',
     'record.pages': 'record=pages',
     'record.pdf': 'record=pdf',
@@ -168,13 +208,14 @@
     'join.linked': 'join=linked',
     'join.matchable': 'join=matchable',
     'join.none': 'join=none',
-    // Speeches in the text and in the video: in the text only, in both, in the video only, in neither
-    'overlap.text': 'text=records,parsed&speech=novideo,none',
-    'overlap.both': 'text=records,parsed&speech=pages,data,clip',
-    'overlap.video': 'text=none&speech=pages,data,clip',
-    'overlap.neither': 'text=none&speech=novideo,none',
+    // The parliaments without a connection per speech, by the sides on which they publish speeches: the text only, the video only, neither, both
+    'unjoined.text': 'join=none&text=records,parsed&speech=novideo,none',
+    'unjoined.video': 'join=none&text=none&speech=pages,data,clip',
+    'unjoined.neither': 'join=none&text=none&speech=novideo,none',
+    'unjoined.both': 'join=none&text=records,parsed&speech=pages,data,clip',
     'api.any': 'docs=partly,both,all',
     'api.video': 'docs=both,all',
+    'api.both': 'docs=both',
     // The rest
     'band.high': 'min=20',
     multilingual: 'languages=limited,several',
@@ -205,7 +246,7 @@
     'status.operational': p => p.optv_status === 'Operational',
     'status.development': p => p.optv_status === 'In development',
     'corpus.any': p => (p.corpora || []).length > 0,
-    // A corpus that aligns the record; a speech-recognition dataset of selected segments (alignment 'sample') does not count, as in the profiles' field Existing Aligned Corpus
+    // A corpus that aligns the proceedings; a speech-recognition dataset of selected segments (alignment 'sample') does not count, as in the profiles' field Existing Aligned Corpus
     'corpus.aligned': p => (p.corpora || []).some(alignsRecord),
     'corpus.sample': p => !(p.corpora || []).some(alignsRecord) && (p.corpora || []).some(corpus => corpus.alignment === 'sample'),
   };
@@ -336,14 +377,14 @@
   // The codes in order, the national parliaments before the regional ones
   const chips = codes => [...codes].sort((a, b) => isNational(parliamentsByCode[b]) - isNational(parliamentsByCode[a]) || a.localeCompare(b)).map(chip).join('');
 
-  // A bar in parts with its counts on it. parts are { value, tone or fill (a class of its own), label, short, name, group, count }: name is the figure whose count the part shows, and where the Report can show its parliaments the part itself is the link; count: false leaves the count out. The counts sit in small plates, at the left in a solid part and at the right in the others, so that in a column of bars they line up at both ends. fitCounts() finds a place for a count that is wider than its part. Below the bar stand the counts as text, which shows only where a count had to be left out. A small pointer under a part says that the marked parliament is one of those it counts. flip draws the bar from right to left, for the left half of mirrored bars
+  // A bar in parts with its counts on it. parts are { value, tone or fill (a class of its own), label, short, name, group, figure, count }: name is the figure whose count the part shows (or figure the figure itself, for a part that no name stands for), and where the Report can show its parliaments the part itself is the link; count: false leaves the count out. The counts sit in small plates, at the left in a solid part and at the right in the others, so that in a column of bars they line up at both ends. fitCounts() finds a place for a count that is wider than its part. Below the bar stand the counts as text, which shows only where a count had to be left out. A small pointer under a part says that the marked parliament is one of those it counts. flip draws the bar from right to left, for the left half of mirrored bars
   function meter(parts, hue, flip = false) {
     const shown = parts.filter(part => part.value);
     const fill = part => part.fill || `fx-tone-${part.tone}`;
     const text = part => `${number(part.value)} ${part.label}`;
     const brief = part => `${number(part.value)} ${part.short || part.label}`;
     const segments = shown.map(part => {
-      const figure = part.name ? figureOf(part.name, part.group) : null;
+      const figure = part.figure || (part.name ? figureOf(part.name, part.group) : null);
       const plate = part.count === false ? '' : `<span class="fx-n">${number(part.value)}${figure?.href ? LINK_ICON : ''}</span>`;
       const holds = marked && figure?.list?.some(p => p.shortcode === marked);
       const attrs = `class="fx-seg ${fill(part)}${holds ? ' fx-holds-mark' : ''}" style="flex-grow:${part.value}"`;
@@ -358,7 +399,7 @@
     </div>`;
   }
 
-  // The counts on the bars, by the room they have: a count stays in its part if it fits, without its link icon if that is what it takes (fx-n-slim); if not it moves into the free room at the start of the next part (fx-n-out); if there is none it is left out (fx-n-off), and the bar shows its counts as text below
+  // The counts on the bars, by the room they have: a count stays in its part if it fits, without its link icon if that is what it takes (fx-n-slim); if not it moves into the free room after its part (fx-n-out), which is the start of the next part and any parts without a count before it; if there is none it is left out (fx-n-off), and the bar shows its counts as text below
   function fitCounts(roots = [document]) {
     within(roots, '.fx-meter').forEach(bar => {
       const parts = [...bar.children];
@@ -377,8 +418,14 @@
         const size = sizes[i];
         if (!size.full || size.width >= size.full) return;
         if (size.width >= size.slim) return part.classList.add('fx-n-slim');
-        const next = sizes[i + 1];
-        const room = next && own(next) !== null ? next.width - own(next) - 2 : 0;
+        // The free room after the part: the parts that show no count, and what the first one with a count leaves of its width
+        let room = -2;
+        for (let j = i + 1; j < sizes.length; j++) {
+          const needs = own(sizes[j]);
+          if (needs === null) { if (j === i + 1) room = 0; break; }
+          room += sizes[j].width - needs + (j > i + 1 ? 2 : 0);
+          if (sizes[j].full) break;
+        }
         if (room >= size.slim) {
           part.classList.add('fx-n-out');
           if (room < size.full) part.classList.add('fx-n-slim');
@@ -422,7 +469,7 @@
   // The topics of the criteria, in the order of the Report's tabs: the category in criteria.js, the colour, and the name on this page
   const CRITERION_GROUPS = [
     ['Video Access', 'video', 'Video'],
-    ['Text / Proceedings', 'record', 'Written record'],
+    ['Text / Proceedings', 'record', 'Proceedings'],
     ['Integration', 'link', 'Joining the two'],
     ['Ecosystem & Operations', 'slate', 'Tools and operation'],
   ];
@@ -594,7 +641,7 @@
 
   // ----- The charts -----
 
-  // Video and written record at the level of the sitting, the agenda item and the speech, as mirrored bars: the levels in the middle, video to the left and the record to the right, both on the scale of all parliaments, so that the bars narrow towards the speech
+  // Video and proceedings at the level of the session, the agenda item and the speech, as mirrored bars: the levels in the middle, video to the left and the proceedings to the right, both on the scale of all parliaments, so that the bars narrow towards the speech
   function renderLadder() {
     const TONE = ['strong', 'mid', 'none'];
     const side = (hue, names, labels, flip) => {
@@ -605,9 +652,9 @@
     };
     const missing = '<div class="fx-cell fx-cell-empty"><p class="fx-cap">The profiles record no value for this level</p></div>';
     const levels = [
-      ['Sitting',
-        side('video', ['video.yes', '', 'video.no'], ['recordings of sittings', '', 'no current recordings'], true),
-        side('record', ['record.data', 'record.read', 'record.none'], ['as data', 'in pages or documents', 'no current record'])],
+      ['Session',
+        side('video', ['video.yes', '', 'video.no'], ['recordings of sessions', '', 'no current recordings'], true),
+        side('record', ['record.data', 'record.read', 'record.none'], ['as data', 'in pages or documents', 'no current proceedings'])],
       ['Agenda item',
         side('video', ['agenda.video', 'agenda.times', 'agenda.none'], ['a video per item', 'a position in the recording', 'neither'], true),
         missing],
@@ -620,17 +667,17 @@
       <div class="fx-mirror">
         <div class="fx-mirror-head fx-mirror-left"><span class="icon-videocam fx-ink-video" aria-hidden="true"></span> Video</div>
         <div class="fx-mirror-head"></div>
-        <div class="fx-mirror-head"><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Written record</div>
-        ${levels.map(([level, video, text], i) => `<div class="fx-mirror-side fx-mirror-left" style="--level:${i}" data-side="Video">${video}</div><div class="fx-mirror-level" style="--level:${i}">${level}</div><div class="fx-mirror-side fx-mirror-right" style="--level:${i}" data-side="Written record">${text}</div>`).join('')}
+        <div class="fx-mirror-head"><span class="icon-doc-text fx-ink-record" aria-hidden="true"></span> Proceedings</div>
+        ${levels.map(([level, video, text], i) => `<div class="fx-mirror-side fx-mirror-left" style="--level:${i}" data-side="Video">${video}</div><div class="fx-mirror-level" style="--level:${i}">${level}</div><div class="fx-mirror-side fx-mirror-right" style="--level:${i}" data-side="Proceedings">${text}</div>`).join('')}
       </div>`;
   }
 
-  // The format of the record of the debates: the levels of the criterion "Proceedings format", and the fill of each: solid for data, striped for what has to be parsed, the neutral track for no record
+  // The format of the proceedings: the levels of the criterion "Proceedings format", and the fill of each: solid for data, striped for what has to be parsed, the neutral track for no proceedings
   const FORMATS = [
     ['record.data', 'Data (XML, JSON, CSV)', 'strong'],
     ['record.pages', 'HTML pages or Word files', 'mid'],
     ['record.pdf', 'PDF only', 'mid'],
-    ['record.none', 'No current record', 'none'],
+    ['record.none', 'No current proceedings', 'none'],
   ];
 
   function renderFormats() {
@@ -647,11 +694,20 @@
   // The ways a parliament's video can be addressed, from the least work to the most: four steps of one colour, and the track for no video
   const PATTERNS = [
     ['speech.clip', 'A video per speech', 'The video can be used as it is'],
-    ['speech.times.data', 'Speech times in structured data', 'Speeches are addressed as time ranges in the recording of the sitting'],
+    ['speech.times.data', 'Speech times in structured data', 'Speeches are addressed as time ranges in the recording of the session'],
     ['speech.times.pages', 'Speech times in web pages', 'The times have to be scraped from pages or documents'],
     ['speech.none', 'Recordings without speech times', 'The speeches have to be located in the recording first'],
     ['video.no', 'No current video', 'No recordings of debates from the last twelve months'],
   ];
+
+  // The parliaments of a group as codes, in a column per world region
+  const regionChips = (members, regions) => `<div class="fx-regions">${regions.map(region => {
+    const codes = members.filter(p => p.region === region).map(p => p.shortcode);
+    return `<div class="fx-region${codes.length ? '' : ' fx-region-empty'}">
+          <h4>${escapeHtml(region)} <span class="fx-count">${number(codes.length)}</span></h4>
+          <div class="fx-chips">${chips(codes)}</div>
+        </div>`;
+  }).join('')}</div>`;
 
   function renderPatterns(data) {
     const groups = PATTERNS.map(([name, title, note], i) => ({ name, title, note, fill: `fx-step-${i + 1}`, counted: figureOf(name).members }));
@@ -661,20 +717,11 @@
     const markOf = p => ({ fill: groupOf.get(p.shortcode)?.fill || 'fx-step-5', tip: groupOf.get(p.shortcode)?.title });
     const label = 'The national parliaments by how single speeches can be addressed in their video';
     const map = hexMap(markOf, { label, hue: 'video', zoom: 'patterns' });
-    const lists = groups.map(group => {
-      const regions = data.regions.map(region => {
-        const codes = group.counted.filter(p => p.region === region).map(p => p.shortcode);
-        return `<div class="fx-region${codes.length ? '' : ' fx-region-empty'}">
-          <h4>${escapeHtml(region)} <span class="fx-count">${number(codes.length)}</span></h4>
-          <div class="fx-chips">${chips(codes)}</div>
-        </div>`;
-      }).join('');
-      return `<section class="fx-pattern">
+    const lists = groups.map(group => `<section class="fx-pattern">
         <h3><span class="fx-key ${group.fill}" aria-hidden="true"></span>${escapeHtml(group.title)} <span class="fx-count">${count(group.name)}</span></h3>
         <p class="fx-note">${escapeHtml(group.note)}</p>
-        <div class="fx-regions">${regions}</div>
-      </section>`;
-    }).join('');
+        ${regionChips(group.counted, data.regions)}
+      </section>`).join('');
     return `${legend}${summary}${map}
       <details class="fx-list">
         <summary>The parliaments of each group as a list <span class="icon-down-open" aria-hidden="true"></span></summary>
@@ -682,7 +729,7 @@
       </details>`;
   }
 
-  // Where video and a record as data exist: two small maps side by side
+  // Where video and proceedings as data exist: two small maps side by side
   function renderReach() {
     const video = new Set(figureOf('video.yes').members);
     const data = new Set(figureOf('record.data').members);
@@ -694,58 +741,34 @@
       </div>`;
     const item = (hue, tone, name, text) => `<span>${key(hue, tone)}${count(name)} ${text}</span>`;
     return `${zoomBar('reach')}<div class="fx-reach">
-      ${panel('video', 'icon-videocam', 'Video', item('video', 'strong', 'video.yes', 'recordings of sittings') + item('video', 'none', 'video.no', 'no current recordings'),
-        hexMap(p => (video.has(p) ? { fill: 'fx-tone-strong', tip: 'Recordings of sittings' } : { fill: 'fx-tone-none', tip: 'No current recordings' }), { label: 'National parliaments with recordings of their sittings', hue: 'video', tab: () => false, zoom: 'reach', bar: false }))}
-      ${panel('record', 'icon-doc-text', 'Written record', item('record', 'strong', 'record.data', 'as data') + item('record', 'mid', 'record.read', 'in pages or documents') + item('record', 'none', 'record.none', 'no current record'),
-        hexMap(p => (data.has(p) ? { fill: 'fx-tone-strong', tip: 'Written record as data' } : read.has(p) ? { fill: 'fx-tone-mid', tip: 'Written record in pages or documents' } : { fill: 'fx-tone-none', tip: 'No current record' }), { label: 'National parliaments by the form of their written record', hue: 'record', tab: () => false, zoom: 'reach', bar: false }))}
+      ${panel('video', 'icon-videocam', 'Video', item('video', 'strong', 'video.yes', 'recordings of sessions') + item('video', 'none', 'video.no', 'no current recordings'),
+        hexMap(p => (video.has(p) ? { fill: 'fx-tone-strong', tip: 'Recordings of sessions' } : { fill: 'fx-tone-none', tip: 'No current recordings' }), { label: 'National parliaments with recordings of their sessions', hue: 'video', tab: () => false, zoom: 'reach', bar: false }))}
+      ${panel('record', 'icon-doc-text', 'Proceedings', item('record', 'strong', 'record.data', 'as data') + item('record', 'mid', 'record.read', 'in pages or documents') + item('record', 'none', 'record.none', 'no current proceedings'),
+        hexMap(p => (data.has(p) ? { fill: 'fx-tone-strong', tip: 'Proceedings as data' } : read.has(p) ? { fill: 'fx-tone-mid', tip: 'Proceedings in pages or documents' } : { fill: 'fx-tone-none', tip: 'No current proceedings' }), { label: 'National parliaments by the form of their proceedings', hue: 'record', tab: () => false, zoom: 'reach', bar: false }))}
     </div>`;
   }
 
-  // Speeches in the text, speeches in the video, and what joins them: the parliaments stand side by side on one line, sorted so that those with speeches on both sides are in the middle. Each of the three bars covers the parliaments it is true for, so the bars overlap where a parliament has both, and the third bar shows how many of them are joined. One column is one parliament: it is a link to the profile
-  function renderSilos() {
-    const has = name => new Set(figureOf(name).members);
-    const sets = { text: has('text.any'), video: has('speech.addressable'), linked: has('join.linked'), matchable: has('join.matchable') };
-    const join = p => (sets.linked.has(p) ? 2 : sets.matchable.has(p) ? 1 : 0);
-    // Text only, both, video only, neither; inside each group the joined parliaments stand towards the middle
-    const group = p => (sets.text.has(p) ? (sets.video.has(p) ? 1 : 0) : sets.video.has(p) ? 2 : 3);
-    const line = parliaments.filter(isNational).sort((a, b) => group(a) - group(b) || (group(a) === 2 ? join(b) - join(a) : join(a) - join(b)) || a.shortcode.localeCompare(b.shortcode));
-    // The stretches of the line for which a value holds, as bars on the grid of all parliaments
-    const bars = (row, valueOf, fills) => {
-      let html = '';
-      for (let start = 0; start < line.length;) {
-        const value = valueOf(line[start]);
-        let end = start;
-        while (end < line.length && valueOf(line[end]) === value) end += 1;
-        if (fills[value]) html += `<span class="fx-strip-bar ${fills[value]}" style="grid-area:${row}/${start + 1}/auto/${end + 1}"></span>`;
-        start = end;
-      }
-      return html;
-    };
-    const firstOf = test => Math.max(line.findIndex(test), 0) + 1;
-    const label = (row, from, hue, html) => `<p class="fx-strip-label fx-hue-${hue}" style="grid-area:${row}/${from}/auto/-1">${html}</p>`;
-    const TEXT = ['no text per speech', 'text per speech'];
-    const VIDEO = ['no video per speech', 'video per speech'];
-    const JOIN = ['not joined', 'can be matched', 'linked'];
-    const columns = line.map((p, i) => `<a class="fx-strip-col" style="grid-area:2/${i + 1}/7/auto" ${markAttrs(p, `${TEXT[+sets.text.has(p)]}, ${VIDEO[+sets.video.has(p)]}, ${JOIN[join(p)]}`, false)}></a>`).join('');
-    const groups = [['overlap.text', 'text only'], ['overlap.both', 'both'], ['overlap.video', 'video only'], ['overlap.neither', 'neither']];
-    let from = 1;
-    const brackets = groups.map(([name, text], i) => {
-      const size = line.filter(p => group(p) === i).length;
-      const html = size ? `<p class="fx-strip-group fx-strip-group-${i}" style="grid-area:7/${from}/auto/${from + size}"><span>${count(name)} ${text}</span></p>` : '';
-      from += size;
-      return html;
-    }).join('');
-    return `<div class="fx-strip" style="--n:${line.length}">
-        ${label(1, 1, 'record', `${key('record', 'strong')}${count('text.any')} publish the text speech by speech`)}
-        ${bars(2, p => +sets.text.has(p), [null, 'fx-hue-record fx-tone-strong'])}
-        ${label(3, firstOf(p => sets.video.has(p)), 'video', `${key('video', 'strong')}${count('speech.addressable')} can address single speeches in the video`)}
-        ${bars(4, p => +sets.video.has(p), [null, 'fx-hue-video fx-tone-strong'])}
-        ${label(5, firstOf(p => join(p) > 0), 'link', `${key('link', 'strong')}${count('join.linked')} link the two <span class="fx-strip-and">${key('link', 'mid')}${count('join.matchable')} can be matched</span>`)}
-        ${bars(6, join, [null, 'fx-hue-link fx-tone-mid', 'fx-hue-link fx-tone-strong'])}
-        ${columns}
-        ${brackets}
-      </div>
-      <p class="fx-legend fx-strip-groups">${groups.map(([name, text]) => `<span>${count(name)} ${text}</span>`).join('')}</p>`;
+  // What connects text and video for each speech: the levels of the criterion "Text-video integration", solid for a link, striped for speeches that can be matched, the neutral track for no connection. A bar of the three groups, and below it each group with its count: the parliaments of the two groups with a connection as codes by world region, and for the group without one the sides on which its parliaments publish speeches at all
+  const JOINS = [
+    ['join.linked', 'Linked for each speech', 'strong', 'The published data links each speech in the proceedings to its video'],
+    ['join.matchable', 'Can be matched', 'mid', 'Times, links per agenda item or one record per speech on both sides allow the speeches to be matched'],
+    ['join.none', 'No connection per speech', 'none'],
+  ];
+  const UNJOINED = [
+    ['unjoined.text', 'only in the text'],
+    ['unjoined.video', 'only in the video'],
+    ['unjoined.neither', 'in neither'],
+    ['unjoined.both', 'in both'],
+  ];
+
+  function renderSilos(data) {
+    const summary = meter(JOINS.map(([name, title, tone]) => ({ value: figureOf(name).v, tone, label: title.toLowerCase(), name, count: false })), 'link');
+    const sides = UNJOINED.filter(([name]) => figureOf(name).v).map(([name, text], i) => `${count(name)} ${i ? '' : 'publish speeches '}${text}`);
+    const missing = sides.length ? `<p class="fx-note">${sides.length > 1 ? `${sides.slice(0, -1).join(', ')} and ${sides.at(-1)}` : sides[0]}</p>` : '';
+    return `${summary}${JOINS.map(([name, title, tone, note]) => `<section class="fx-pattern fx-join">
+        <h3>${key('link', tone)}${escapeHtml(title)} <span class="fx-count">${count(name)}</span></h3>
+        ${note ? `<p class="fx-note">${escapeHtml(note)}</p>${regionChips(figureOf(name).members, data.regions)}` : missing}
+      </section>`).join('')}`;
   }
 
   // The 14 criteria by topic: per criterion one bar of the parliaments with full points, part of the points and none
@@ -770,27 +793,51 @@
     }).join('');
   }
 
-  // From video that exists to interfaces that are documented: five counts, each a part of the one before it as long as the data says so
+  // From video that exists to interfaces that are documented: five steps, each a part of the one before it. A step is [its figure, its label, the figure of the parliaments that drop out at it (if the Report has a filter for exactly these), what is said of them, for one and for several]. A funnel on one scale, that of all national parliaments: the bar of a row is the parliaments that reach the step (solid), those that drop out at it (the track) and those that dropped out before (fainter), and a filled shape between two bars narrows from the end of the one solid part to the end of the next
   const STEPS = [
-    ['video.yes', 'Recordings of sittings are online'],
-    ['crit.A3.full', 'A program can list and download the recordings'],
-    ['api.any', 'An official API covers the video or the record'],
-    ['api.video', 'Documented official APIs cover the video and the record'],
-    ['crit.C4.full', 'All data an import needs comes through documented interfaces'],
+    ['video.yes', 'Recordings of sessions are online', 'video.no', ['has no current recordings', 'have no current recordings']],
+    ['crit.A3.full', 'A program can list and download the recordings', '', ['has recordings that a program cannot list', 'have recordings that a program cannot list']],
+    ['api.any', 'An official API covers the video or the proceedings', '', ['has no official API', 'have no official API']],
+    ['api.video', 'Documented official APIs cover the video and the proceedings', 'crit.C2.partial', ['has an official API for a part of the data only', 'have an official API for a part of the data only']],
+    ['crit.C4.full', 'All data an import needs comes through documented interfaces', 'api.both', ['has a source path that is not documented', 'have a source path that is not documented']],
   ];
 
   function renderSteps() {
-    const n = figureOf('n').v;
-    const steps = STEPS.map(([name, label]) => ({ name, label, figure: figureOf(name) }));
+    const all = figureOf('n');
+    const steps = STEPS.map(([name, label, restName, restText]) => ({ name, label, restName, restText, figure: figureOf(name) }));
     const nested = steps.every((step, i) => !i || step.figure.list.every(p => steps[i - 1].figure.list.includes(p)));
-    return `<div class="fx-rows fx-meters fx-steps">${steps.map(step => `<div class="fx-row">
+    // Steps that are no parts of each other cannot be drawn one out of the other: plain bars on the scale of all national parliaments
+    if (!nested) {
+      return `<div class="fx-rows fx-meters">${steps.map(step => `<div class="fx-row">
         <p class="fx-label">${escapeHtml(step.label)}</p>
         ${meter([
           { value: step.figure.v, tone: 'strong', label: 'national parliaments', name: step.name },
-          { value: n - step.figure.v, fill: 'fx-tone-rest', label: 'others', count: false },
+          { value: all.v - step.figure.v, fill: 'fx-tone-rest', label: 'others', count: false },
         ], 'link')}
-      </div>`).join('')}</div>
-      ${nested ? '<p class="fx-note fx-note-below">Each group is a part of the one above it.</p>' : ''}`;
+      </div>`).join('')}</div>`;
+    }
+    const rows = steps.map((step, i) => {
+      const whole = i ? steps[i - 1].figure.list : all.list;
+      const kept = new Set(step.figure.list);
+      const left = whole.filter(p => !kept.has(p));
+      // The parliaments that drop out are a link only if a figure of the Report counts exactly these
+      const named = step.restName ? figureOf(step.restName) : null;
+      const rest = named?.href && named.members.length === left.length && left.every(p => named.members.includes(p)) ? named : { v: left.length, list: left };
+      const restText = step.restText[rest.v === 1 ? 0 : 1];
+      const parts = [
+        { value: step.figure.v, tone: 'strong', label: 'national parliaments', name: step.name },
+        { value: rest.v, tone: 'none', label: restText, figure: rest, count: false },
+        { value: all.v - whole.length, fill: 'fx-tone-rest', label: 'dropped out at a step above', count: false },
+      ];
+      // Where the solid part ends: its share of the bar without the gaps between the parts
+      const end = at => `--${at}:${step.figure.v / (all.v || 1)};--${at}-gaps:${(parts.filter(part => part.value).length - 1) * 2}px`;
+      return { ...step, rest, restText, parts, end };
+    });
+    return `<div class="fx-rows fx-meters fx-steps fx-hue-link">${rows.map((row, i) => `<div class="fx-row">
+        <p class="fx-label">${key('link', 'strong')}${escapeHtml(row.label)}${row.rest.v ? `<span class="fx-sub">${key('link', 'none')}${row.rest.href ? linked(number(row.rest.v), row.rest) : `<b>${number(row.rest.v)}</b>`} ${escapeHtml(row.restText)}</span>` : ''}</p>
+        ${meter(row.parts, 'link')}
+        ${i < rows.length - 1 ? `<span class="fx-step-link" style="${row.end('from')};${rows[i + 1].end('to')}" aria-hidden="true"></span>` : ''}
+      </div>`).join('')}</div>`;
   }
 
   // A mean score as the Report page shows scores: a bar in the colour of its band
@@ -849,21 +896,32 @@
       </div>`;
   }
 
-  // What each corpus is, in a few words, and the page that publishes it, shown as its source below the note. A corpus that is not listed here still shows, without a note and a source
+  // What each corpus is, in a few words, the page that publishes it, shown as its source below the note, and the year in which the version the profiles list was published (a span for a family of releases). A corpus that is not listed here still shows, without a note and a source
   const CORPUS_NOTES = {
-    WorldSpeech: ['Recordings in segments of 3 to 30 seconds, matched with the transcripts; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/WorldSpeech'],
-    EuroSpeech: ['Recordings in segments of 3 to 20 seconds, each with its source recording and times; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/EuroSpeech'],
-    ParlaSpeech: ['Audio aligned by word or sentence with the ParlaMint transcripts; CLARIN.SI', 'https://clarinsi.github.io/parlaspeech/'],
-    'AfriSpeech-Parliament': ['Segments of parliamentary recordings with transcripts, for speech recognition; Intron Health', 'https://huggingface.co/datasets/intronhealth/afrispeech-parliament'],
-    ParlaMint: ['Comparable corpora in one TEI schema, with linguistic annotation; CLARIN', 'https://www.clarin.eu/parlamint'],
-    GerParCor: ['Plenary protocols of German-speaking parliaments, by sitting; Goethe University Frankfurt', 'https://github.com/texttechnologylab/GerParCor'],
-    ParlaIbero: ['Plenary speeches of Ibero-American parliaments, one row per intervention; Universidad de Salamanca', 'https://dataverse.harvard.edu/dataverse/parlaibero'],
-    SpeakGer: ['Speeches of the Bundestag and the German state parliaments, one row per speech, speakers linked to Wikidata; TU Dortmund', 'https://berd-platform.de/records/g3225-rba63'],
-    StateParl: ['Speeches of the German state parliaments since 2000, by paragraph, with speaker IDs; FU Berlin', 'https://stateparl.de'],
+    WorldSpeech: ['Recordings in segments of 3 to 30 seconds, matched with the transcripts; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/WorldSpeech', '2026'],
+    EuroSpeech: ['Recordings in segments of 3 to 20 seconds, each with its source recording and times; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/EuroSpeech', '2025'],
+    ParlaSpeech: ['Audio aligned by word or sentence with the ParlaMint transcripts; CLARIN.SI', 'https://clarinsi.github.io/parlaspeech/', '2022–2026'],
+    'AfriSpeech-Parliament': ['Segments of parliamentary recordings with transcripts, for speech recognition; Intron Health', 'https://huggingface.co/datasets/intronhealth/afrispeech-parliament', '2025'],
+    ParlaMint: ['Comparable corpora in one TEI schema, with linguistic annotation; CLARIN', 'https://www.clarin.eu/parlamint', '2025 (version 5.0)'],
+    GerParCor: ['Plenary protocols of German-speaking parliaments, by session; Goethe University Frankfurt', 'https://github.com/texttechnologylab/GerParCor', '2022'],
+    ParlaIbero: ['Plenary speeches of Ibero-American parliaments, one row per intervention; Universidad de Salamanca', 'https://dataverse.harvard.edu/dataverse/parlaibero', '2026'],
+    SpeakGer: ['Speeches of the Bundestag and the German state parliaments, one row per speech, speakers linked to Wikidata; TU Dortmund', 'https://berd-platform.de/records/g3225-rba63', '2023'],
+    StateParl: ['Speeches of the German state parliaments since 2000, by paragraph, with speaker IDs; FU Berlin', 'https://stateparl.de', '2024'],
+    ParlSpeech: ['Full texts of plenary speeches in nine chambers, with speaker, party and partly the agenda item; WZB and University of Cologne', 'https://doi.org/10.7910/DVN/L4OAKN', '2020 (V2)'],
+    ParlLawSpeech: ['Plenary speeches, bills and laws of seven national parliaments and the European Parliament, linked by legislative procedure; WZB, GESIS and poltextLAB', 'https://parllawspeech.org/', '2026'],
+    ParlEE: ['Plenary speeches of 2009 to 2019 split into sentences, with speaker, party and policy area; University of Strathclyde and University of Mannheim', 'https://doi.org/10.7910/DVN/ZY3RV7', '2022–2024'],
+    RegioParl: ['Plenary protocols of the German state parliaments and the Bundesrat, 2000 to 2012, linguistically annotated; Andreas Blätte and Sylvia Berenz with IDS Mannheim', 'https://zenodo.org/records/3835540', '2020'],
+    'BiHCorp, CROCorp, SRBCorp': ['Debates of three parliaments of the former Yugoslavia, with member and party data; University of Luxembourg', 'https://zenodo.org/records/6521373', '2022'],
+    ParlaMeter: ['Minutes of one term each, with speaker metadata and linguistic annotation; CLARIN.SI', 'http://hdl.handle.net/11356/1208', '2019'],
+    'HOME Project': ['Parliamentary speeches, and in South Africa questions, with speaker, role and party; University of Copenhagen', 'https://doi.org/10.7910/DVN/HISX4G', '2024'],
+    ROMPAR: ['Manually segmented and transcribed recordings of the Romanian and Moldovan parliaments, for speech recognition', 'https://huggingface.co/datasets/avramandrei/rompar', '2026'],
   };
 
-  // The parliaments a corpus covers that the report has no profile of: historical parliaments, and parliaments of territories, regions and cities that the report does not include. They count in the number of the corpus, so that it is the corpus's own, and stand as a grey "+ N" after its codes, which names them on pointing. Kept by hand from each corpus's own documentation of its parliaments (for WorldSpeech the dataset card)
+  // The parliaments a corpus covers that the report has no profile of: historical parliaments, and parliaments of territories, regions and cities that the report does not include; and the European Parliament, whose profile is not part of the findings. They count in the number of the corpus, so that it is the corpus's own, and stand as a grey "+ N" after its codes, which names them on pointing. Kept by hand from each corpus's own documentation of its parliaments (for WorldSpeech the dataset card)
   const CORPUS_OUTSIDE = {
+    ParlLawSpeech: ['European Parliament'],
+    ParlEE: ['European Parliament'],
+    RegioParl: ['Bundesrat, Germany'],
     GerParCor: [
       'Reichstag of the North German Confederation and Customs Parliament, 1867–1895',
       'Reichstag of the German Empire, 1895–1918',
@@ -892,18 +950,18 @@
         if (!corpus.family) continue;
         const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), kind: 'text', outside: CORPUS_OUTSIDE[corpus.family] || [] });
         family.codes.add(p.shortcode);
-        // A family that aligns the record anywhere counts as aligned, one of samples as samples, the rest as text
+        // A family that aligns the proceedings anywhere counts as aligned, one of samples as samples, the rest as text
         if (alignsRecord(corpus)) family.kind = 'aligned';
         else if (corpus.alignment === 'sample' && family.kind === 'text') family.kind = 'sample';
       }
     }
     // Each corpus with what it is and the parliaments in it, as a list of country codes: the corpora stand side by side, without maps, since a corpus can reach beyond one world region (ParlaMint, ParlaIbero), which no map of a region shows
     const size = family => family.codes.size + family.outside.length;
-    const [note, url] = [0, 1].map(i => family => CORPUS_NOTES[family.name]?.[i] || '');
+    const [note, url, year] = [0, 1, 2].map(i => family => CORPUS_NOTES[family.name]?.[i] || '');
     // The parliaments of a corpus that the report has no profile of, as a grey "+ N" that names them
     const more = family => {
       if (!family.outside.length) return '';
-      const names = `Not in the report: ${family.outside.join('; ')}`;
+      const names = `Not part of the findings: ${family.outside.join('; ')}`;
       return `<span class="type-badge findings-chip-more" title="${escapeHtml(names)}" aria-label="${escapeHtml(`${family.outside.length} more. ${names}`)}">+ ${number(family.outside.length)}</span>`;
     };
     const group = (title, kind, hue) => {
@@ -914,14 +972,14 @@
         <div class="fx-corpora">${members.map(family => `<div class="fx-corpus">
             <h4>${escapeHtml(family.name)} <span class="fx-count">${number(size(family))}</span></h4>
             ${note(family) ? `<p class="fx-note">${escapeHtml(note(family))}</p>` : ''}
-            ${url(family) ? `<p class="fx-note fx-corpus-source">Source: <a href="${escapeHtml(url(family))}" target="_blank" rel="noopener">${escapeHtml(url(family).replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a></p>` : ''}
+            ${year(family) || url(family) ? `<p class="fx-note fx-corpus-source">${year(family) ? `Published ${escapeHtml(year(family))}` : ''}${year(family) && url(family) ? ' · ' : ''}${url(family) ? `Source: <a href="${escapeHtml(url(family))}" target="_blank" rel="noopener">${escapeHtml(url(family).replace(/^https?:\/\//, '').replace(/\/$/, ''))}</a>` : ''}</p>` : ''}
             <div class="fx-chips" role="group" aria-label="${escapeHtml(`The parliaments in ${family.name}`)}">${chips(family.codes)}${more(family)}</div>
           </div>`).join('')}</div>
       </section>`;
     };
     const regional = Object.values(families).some(family => [...family.codes].some(code => !isNational(parliamentsByCode[code])));
     const outside = Object.values(families).some(family => family.outside.length);
-    const legend = regional || outside ? `<p class="fx-legend"><span><span class="type-badge findings-chip findings-chip-sample" aria-hidden="true">DE</span>National parliament</span>${regional ? '<span><span class="type-badge findings-chip findings-chip-regional findings-chip-sample" aria-hidden="true">DE-BY</span>Regional parliament, not part of the findings</span>' : ''}${outside ? '<span><span class="type-badge findings-chip-more findings-chip-sample" aria-hidden="true">+ 4</span>Parliaments without a profile in the report</span>' : ''}</p>` : '';
+    const legend = regional || outside ? `<p class="fx-legend"><span><span class="type-badge findings-chip findings-chip-sample" aria-hidden="true">DE</span>National parliament</span>${regional ? '<span><span class="type-badge findings-chip findings-chip-regional findings-chip-sample" aria-hidden="true">DE-BY</span>Regional parliament, not part of the findings</span>' : ''}${outside ? '<span><span class="type-badge findings-chip-more findings-chip-sample" aria-hidden="true">+ 4</span>Other parliaments, not part of the findings</span>' : ''}</p>` : '';
     return legend + group('Aligned with the recordings', 'aligned', 'link') + group('Samples for speech recognition', 'sample', 'slate') + group('Text only', 'text', 'record');
   }
 
@@ -1004,6 +1062,8 @@
         outlineCountry(node, 'mark');
       });
     }
+    // The Background page has no field to choose a parliament in
+    if (!el('findingsMark')) return;
     const p = parliamentsByCode[marked];
     el('markInput').value = p ? markName(p) : '';
     el('markClear').hidden = !p;
@@ -1035,6 +1095,7 @@
 
   // The field is the searchable list of parliaments of the Updates page (OPTV.parliamentPicker), with the national parliaments as its options
   function initMark() {
+    if (!el('findingsMark')) return;
     const national = parliaments.filter(isNational).sort((a, b) => a.country.localeCompare(b.country) || a.shortcode.localeCompare(b.shortcode));
     const picker = parliamentPicker({
       input: el('markInput'),
@@ -1142,7 +1203,7 @@
       ladder: () => renderLadder(),
       formats: () => renderFormats(),
       patterns: () => renderPatterns(data),
-      silos: () => renderSilos(),
+      silos: () => renderSilos(data),
       criteria: () => renderCriteria(),
       steps: () => renderSteps(),
       regions: () => renderRegions(data),

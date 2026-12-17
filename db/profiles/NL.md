@@ -105,6 +105,8 @@
 | openkamer.tv (former third-party text and video site, 2009–2010, offline) | `http://openkamer.tv` | Web |
 | ParlaMint 5.0 | `http://hdl.handle.net/11356/2004` | Corpus |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
+| ParlSpeech V2 (Harvard Dataverse) | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` | Corpus |
+| ParlEE Plenary Speeches V2 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/VOPK0E` | Corpus |
 | WorldSpeech paper | `https://arxiv.org/abs/2605.09167` | Docs |
 
 ## Existing Corpora and Aligned Data
@@ -113,6 +115,8 @@
 |--------|----------|-----------------|------|---------|-----|
 | ParlaMint-NL (ParlaMint 5.0) | 2014-04 to 2022-09, both chambers | None (text only) | N/A | CC BY 4.0 | http://hdl.handle.net/11356/2004 |
 | WorldSpeech (Netherlands) | 4,497.6 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
+| ParlSpeech V2 | House of Representatives, 1994-12-20 to 2019-07-04 | None (text only) | N/A | CC0 1.0 | `https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN` |
+| ParlEE Plenary Speeches V2 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/VOPK0E` |
 
 ## Integration Assessment
 

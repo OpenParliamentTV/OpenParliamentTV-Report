@@ -115,6 +115,7 @@
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
 | LinkedSaeima | `https://dati.saeima.korpuss.lv/` | Corpus |
 | LinkedSaeima RDF dump | `https://cdn.ailab.lv/dati.saeima.korpuss.lv/saeima_20180120_v2.ttl.zip` | Corpus |
+| ParlEE Plenary Speeches V4 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/TLKVWY` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
@@ -123,6 +124,7 @@
 | EuroSpeech (Latvia) | 1,219 hours with a character error rate below 20 %; source recordings 2011-10 to 2024-12 | Sample (segments of 3–20 s) | ASR and two-stage alignment | Other (the dataset card cites Section 21 of the Latvian Copyright Law) | https://huggingface.co/datasets/disco-eth/EuroSpeech |
 | ParlaMint-LV (ParlaMint 5.0) | 2014-11-04 to 2022-10-27 | None (text only) | N/A | CC BY 4.0 | https://www.clarin.si/repository/xmlui/handle/11356/2004 |
 | LinkedSaeima | 1993 to 2017 (5th to 12th Saeima) | None (text only) | N/A | Not stated | https://dati.saeima.korpuss.lv/ |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/TLKVWY |
 
 ### EuroSpeech (Latvia)
 

@@ -125,6 +125,9 @@
 | Czech Parliament Meetings | 88 hours | Sample (segments) | ASR alignment, corrected by annotators | CC BY-NC-ND 3.0 | https://hdl.handle.net/11858/00-097C-0000-0005-CF9C-4 |
 | WorldSpeech (Czech Republic) | 3,717.4 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
 | ParlaMint-CZ 5.0 | 2013-11-25 to 2023-07-26 | None (text only) | N/A | CC BY 4.0 | https://hdl.handle.net/11356/2004 |
+| ParlLawSpeech 1.0.0 | Chamber of Deputies, 2013–2023, speeches, bills and laws | None (text only) | N/A | CC BY 4.0 | https://doi.org/10.7802/2824 |
+| ParlSpeech V2 | Chamber of Deputies, 1993-01-01 to 2016-06-03 | None (text only) | N/A | CC0 1.0 | https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/L4OAKN |
+| ParlEE Plenary Speeches V3 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | https://doi.org/10.7910/DVN/IETNNB |
 
 ### ParCzech4Speech and ParCzech 4.0
 

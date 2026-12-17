@@ -102,6 +102,7 @@
 | riigikogu-stenogram-search (third-party) | `https://github.com/spaceminx/riigikogu-stenogram-search` | Tool |
 | EuroSpeech | `https://huggingface.co/datasets/disco-eth/EuroSpeech` | Corpus |
 | ParlaMint 5.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` | Corpus |
+| ParlEE Plenary Speeches V4 (Harvard Dataverse) | `https://doi.org/10.7910/DVN/TLKVWY` | Corpus |
 
 ## Existing Corpora and Aligned Data
 
@@ -109,6 +110,7 @@
 |--------|----------|-----------------|------|---------|-----|
 | EuroSpeech (Estonia) | 1,701 aligned hours (1,015 with a CER below 20 %); segments seen are from sittings 2021-05 to 2024-10 | Sample (segments of 3–20 s) | ASR and two-stage CER matching | Other (Estonian Copyright Act and the YouTube channel's CC BY-SA, per the dataset card) | `https://huggingface.co/datasets/disco-eth/EuroSpeech` |
 | ParlaMint-EE (ParlaMint 5.0) | 2011-04 to 2022-06 | None (text only) | N/A | CC BY 4.0 | `https://www.clarin.si/repository/xmlui/handle/11356/2004` |
+| ParlEE Plenary Speeches V4 | 2009–2019, sentences with speaker and party | None (text only) | N/A | CC0 1.0 | `https://doi.org/10.7910/DVN/TLKVWY` |
 
 ### EuroSpeech and ParlaMint-EE
 
