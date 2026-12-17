@@ -59,45 +59,48 @@
   --sidebar-width: 600px;
 }
 
-html.darkmode {
-  --primary-bg-color: #404149;
-  --secondary-bg-color: #303139;
-  --primary-fg-color: #efefef;
-  --secondary-fg-color: #f3f4f5;
-  --border-color: #676970;
-  --shadow-color: #1E1E1E;
-  --active-bg-color: var(--secondary-bg-color); /* dark, like the active item of the menu; the border stays */
-  --active-border-color: var(--border-color);
-  --link-color: #9cc2ff;
+/* The dark mode is for screens: a printed page, such as the profile as a PDF, has the light colours in either mode. The same holds for the other rules of html.darkmode below */
+@media screen {
+  html.darkmode {
+    --primary-bg-color: #404149;
+    --secondary-bg-color: #303139;
+    --primary-fg-color: #efefef;
+    --secondary-fg-color: #f3f4f5;
+    --border-color: #676970;
+    --shadow-color: #1E1E1E;
+    --active-bg-color: var(--secondary-bg-color); /* dark, like the active item of the menu; the border stays */
+    --active-border-color: var(--border-color);
+    --link-color: #9cc2ff;
 
-  --map-land: #4a4b54;
-  --map-land-stroke: #5a5b64;
-  --map-land-highlight: #C3C2D3;
-  --map-water: var(--secondary-bg-color);
+    --map-land: #4a4b54;
+    --map-land-stroke: #5a5b64;
+    --map-land-highlight: #C3C2D3;
+    --map-water: var(--secondary-bg-color);
 
-  --fx-video: #b87ef4;
-  --fx-video-mid: #8863af;
-  --fx-video-track: #615b6a;
-  --fx-video-tint: #524d5a;
-  --fx-video-pale: #62557a;
-  --fx-record: #ed4998;
-  --fx-record-track: #6c575e;
-  --fx-record-tint: #5b4a50;
-  --fx-link: #2fb1c4;
-  --fx-link-mid: #32818e;
-  --fx-link-track: #516164;
-  --fx-link-tint: #455255;
-  --fx-on-strong: #26243a;
-  --fx-on-mid: #fff;
+    --fx-video: #b87ef4;
+    --fx-video-mid: #8863af;
+    --fx-video-track: #615b6a;
+    --fx-video-tint: #524d5a;
+    --fx-video-pale: #62557a;
+    --fx-record: #ed4998;
+    --fx-record-track: #6c575e;
+    --fx-record-tint: #5b4a50;
+    --fx-link: #2fb1c4;
+    --fx-link-mid: #32818e;
+    --fx-link-track: #516164;
+    --fx-link-tint: #455255;
+    --fx-on-strong: #26243a;
+    --fx-on-mid: #fff;
 
-  --score-high-text: #5bc579;
-  --score-good-text: #78b3f6;
-  --score-medium-text: var(--score-medium);
-  --score-low-text: #f7abaf;
-  --score-verylow-text: #ff909f;
+    --score-high-text: #5bc579;
+    --score-good-text: #78b3f6;
+    --score-medium-text: var(--score-medium);
+    --score-low-text: #f7abaf;
+    --score-verylow-text: #ff909f;
 
-  --val-no: #888;
-  --val-unknown: #888;
+    --val-no: #888;
+    --val-unknown: #888;
+  }
 }
 
 /* ===== Base ===== */
@@ -264,8 +267,10 @@ hr {
   flex-shrink: 0;
 }
 
-html.darkmode .brand-logo {
-  filter: brightness(2.8);
+@media screen {
+  html.darkmode .brand-logo {
+    filter: brightness(2.8);
+  }
 }
 
 .brand-text {
@@ -487,6 +492,11 @@ html.darkmode .brand-logo {
 .page-panel {
   padding: 24px;
   min-height: calc(100vh - var(--header-height) - 32px);
+}
+
+.page-panel h1 {
+  font-size: 21px;
+  line-height: 30px;
 }
 
 .page-panel h3 {
@@ -1062,9 +1072,8 @@ select:focus {
   text-decoration: none;
 }
 
-/* A heading that search engines and screen readers get, where the page shows what it is without one (with scripts, also the headings of the tab panels of a profile's How to Cite and Example Speech, which the tabs name) */
-.visually-hidden,
-html.js .profile-tab-heading {
+/* A heading that search engines and screen readers get, where the page shows what it is without one */
+.visually-hidden {
   position: absolute !important;
   width: 1px;
   height: 1px;
@@ -1567,19 +1576,94 @@ html:not(.js) .main-content > .loading {
 .field-value.no { color: var(--val-no); }
 .field-value.unknown { color: var(--val-unknown); }
 
-/* Status linked to the OPTV implementation: keeps the colour of its value */
-.field-value a.status-link {
-  color: inherit;
-  font-weight: inherit;
-  text-decoration: none;
+/* The OPTV Status: three squares, of which as many are filled, in the text colour, as the status has advanced (none for Not started, three for Operational); the others are grey. The label is text in the page and stands above the squares as a popover, which is transparent until the squares are pointed at, have the keyboard focus or were clicked or tapped (class open, app.js) */
+.status-marks {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  /* As tall as a line of the text beside it, so that the squares are easy to point at and to tap */
+  min-height: 1.5em;
+  color: var(--primary-fg-color);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.field-value a.status-link:hover {
-  text-decoration: underline;
+.status-squares {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.status-squares i {
+  width: 10px;
+  height: 10px;
+  /* Not filled: the grey of the track of a score bar */
+  background: var(--bar-track);
+}
+
+.status-squares i.on {
+  background: currentColor;
+}
+
+.status-label {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  z-index: 20;
+  /* --shift: what keeps the label inside the box of the table (app.js) */
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  padding: 4px 10px;
+  background: var(--primary-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  /* A sentence: as wide as its text up to a limit, then on two lines */
+  width: max-content;
+  max-width: 260px;
+  white-space: normal;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+/* In a field of a summary the squares stand at the right end of their column, the first of two: the label is placed by the field, starts with it and may reach into the second column, so that it stays in the box and on two lines. Where the summary has one column, it ends with the field and is no wider (below) */
+.detail-field:has(.status-marks) {
+  position: relative;
+}
+
+.detail-field .status-marks {
+  position: static;
+}
+
+.detail-field .status-label {
+  left: 0;
+  transform: none;
+  text-align: left;
+}
+
+.status-marks.open .status-label,
+.status-marks:focus-visible .status-label,
+html:not(.js) .status-marks:focus .status-label {
+  opacity: 1;
+}
+
+/* Pointing shows the label where there is a pointer; on a touch screen the state would stay after a tap and keep the label open */
+@media (hover: hover) {
+  .status-marks:hover .status-label {
+    opacity: 1;
+  }
 }
 
 .col-code, .col-status {
   white-space: nowrap;
+}
+
+/* The one long column name, Implementation Status, takes two lines where the table lacks the room for one */
+.data-table th.col-status {
+  white-space: normal;
 }
 
 /* Country below the code in the table, on phones only (the Country column is hidden there) */
@@ -1698,7 +1782,15 @@ html:not(.js) .main-content > .loading {
   margin-bottom: 0;
 }
 
-.profile-close-btn {
+.profile-overlay-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Close, and left of it the buttons that print the profile as a PDF and copy its address (app.js) */
+.profile-close-btn,
+.profile-action-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1715,10 +1807,22 @@ html:not(.js) .main-content > .loading {
   transition: background-color 0.2s, color 0.2s;
 }
 
-.profile-close-btn:hover {
+.profile-close-btn:hover,
+.profile-action-btn:hover {
   background: var(--active-bg-color);
   border-color: var(--active-border-color);
   color: #fff;
+}
+
+.profile-action-btn {
+  position: relative;
+  padding: 0;
+  font-size: 15px;
+}
+
+/* Both need scripts */
+html:not(.js) .profile-action-btn {
+  display: none;
 }
 
 /* Profile body typography */
@@ -1834,7 +1938,10 @@ html:not(.js) .main-content > .loading {
   align-items: start;
 }
 
+/* The summary comes first in the HTML (render_profile.py) and stands beside the sections: the parts are placed by name */
 .profile-main {
+  grid-column: 1;
+  grid-row: 1;
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -1851,6 +1958,7 @@ html:not(.js) .main-content > .loading {
 /* The note on the use of AI: in the column of the sections, below them (render_profile.py) */
 .profile-ai-note {
   grid-column: 1;
+  grid-row: 2;
 }
 
 .profile-main-row-2col {
@@ -1865,7 +1973,8 @@ html:not(.js) .main-content > .loading {
 
 /* Sticky below the header and the profile's Back/close bar, beside the sections and the note on the use of AI below them */
 .profile-sidebar {
-  grid-row: span 2;
+  grid-column: 2;
+  grid-row: 1 / span 2;
   position: sticky;
   top: calc(var(--header-height) + var(--profile-bar-height) + 16px);
   max-height: calc(100vh - var(--header-height) - var(--profile-bar-height) - 32px);
@@ -1905,46 +2014,23 @@ html:not(.js) .main-content > .loading {
   font-size: 15px;
 }
 
-/* The space of a heading's top margin after the Summary and the Feasibility Score: before the Example Speech beside the sections, and before the first section in the one-column layout */
+/* The buttons below the feasibility score of a profile (render_profile.py), to the updates of the parliament and to its OPTV implementation: one below the other, each as wide as the card */
+.profile-links {
+  display: grid;
+  gap: 8px;
+}
+
+.profile-links .btn-link {
+  justify-content: center;
+}
+
+/* The space of a heading's top margin after the Summary and the Feasibility Score: before the first section in the one-column layout */
 .profile-summary-block {
   margin-bottom: 24px;
 }
 
 .profile-summary-card .detail-summary {
   margin-bottom: 0;
-}
-
-/* How to cite a profile and its Example Speech, as two tabs (render_profile.py): the tabs follow the width of the block as in the Report sidebar (#sidebarContent) */
-.profile-example-block {
-  container: sidebar / inline-size;
-}
-
-.profile-overlay-body .sidebar-desc,
-.profile-overlay-body .cite-text {
-  line-height: 1.5;
-}
-
-.profile-overlay-body .sidebar-desc {
-  margin: 0 0 10px;
-}
-
-.profile-overlay-body .cite-text {
-  margin: 0;
-}
-
-/* Without scripts the tabs are hidden, the panels follow each other under their headings (also the one that is hidden for the tabs: [hidden] is display: none !important), and the Copy buttons, which need scripts, are hidden */
-html:not(.js) .profile-tabs,
-html:not(.js) .profile-example-block .cite-copy {
-  display: none;
-}
-
-html:not(.js) .profile-example-block [role="tabpanel"] {
-  display: block !important;
-  padding-top: 0;
-}
-
-html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 {
-  margin-top: 24px;
 }
 
 /* Verified tick in front of a profile's Verified date (sidebar detail and
@@ -1976,21 +2062,18 @@ html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 
     grid-template-columns: 1fr;
   }
 
-  /* One column: the Summary comes first, the tabs of How to Cite and Example Speech last */
+  /* One column, in the order of the HTML: the Summary comes first */
+  .profile-main,
+  .profile-ai-note,
   .profile-sidebar {
-    display: contents;
+    grid-column: auto;
+    grid-row: auto;
   }
 
-  .profile-summary-block {
-    order: -1;
-  }
-
-  .profile-example-block {
-    order: 1;
-  }
-
-  .profile-ai-note {
-    order: 2;
+  .profile-sidebar {
+    position: static;
+    max-height: none;
+    overflow-y: visible;
   }
 
   .profile-main-row-2col {
@@ -2095,6 +2178,13 @@ html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 
     display: none;
   }
 
+  /* The label of the status ends with its field, above the squares, and is no wider */
+  .detail-field .status-label {
+    left: auto;
+    right: 0;
+    max-width: min(260px, 100%);
+  }
+
   .profile-overlay {
     padding: 16px;
   }
@@ -2175,13 +2265,9 @@ html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 
     white-space: normal;
   }
 
-  /* Code (with the country below it), Status and Score; the status may take two lines */
+  /* Code (with the country below it), Status and Score */
   .col-rank, .col-country, .col-tier {
     display: none;
-  }
-
-  .col-status {
-    white-space: normal;
   }
 
   .code-country {
@@ -2225,8 +2311,10 @@ html:not(.js) .profile-example-block [role="tabpanel"] + [role="tabpanel"] > h2 
   outline: none;
 }
 
-html.darkmode .text-input {
-  color-scheme: dark;
+@media screen {
+  html.darkmode .text-input {
+    color-scheme: dark;
+  }
 }
 
 /* ===== Updates page ===== */
@@ -2941,10 +3029,6 @@ a.profile-btn {
   text-decoration: none;
 }
 
-.profile-updates {
-  margin: 0 0 16px;
-}
-
 /* Inside the profile, links are underlined: the button keeps the look of a button */
 .profile-overlay-body a.btn-link {
   text-decoration: none;
@@ -3197,7 +3281,8 @@ a.profile-btn {
   opacity: 1;
 }
 
-.findings-copy-done {
+.findings-copy-done,
+.profile-copy-done {
   position: absolute;
   top: calc(100% + 6px);
   right: 0;
@@ -3212,7 +3297,8 @@ a.profile-btn {
   pointer-events: none;
 }
 
-.findings-copy-done:empty {
+.findings-copy-done:empty,
+.profile-copy-done:empty {
   display: none;
 }
 
@@ -3389,9 +3475,11 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   line-height: 1.5;
 }
 
+/* The title of a figure is one step larger than the headings of the groups inside it */
 .findings-figure figcaption {
   max-width: var(--findings-measure);
   margin-bottom: 16px;
+  font-size: 16px;
   font-weight: 500;
 }
 
@@ -3806,7 +3894,7 @@ a.fx-seg:focus-visible > .fx-n {
 
 .findings-figure h3 {
   margin: 0 0 2px;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 500;
 }
 
@@ -4561,7 +4649,7 @@ a.findings-chip.fx-marked {
 
 .fx-corpus h4 {
   margin-bottom: 2px;
-  font-size: 15px;
+  font-size: 14px;
   text-transform: none;
   letter-spacing: 0;
 }
@@ -5187,5 +5275,426 @@ a.findings-chip.fx-marked {
   .findings-mark .combo {
     flex: 1 1 100%;
     width: auto;
+  }
+}
+
+/* ===== Print: the profile as a PDF ===== */
+/* A profile is printed from its page (the PDF button of the profile, or the print command of the browser) and laid out here for paper: the head of the site without its menu on every page, as on the share images; the name of the parliament with its code, the Verified date and the address of the profile; the Summary and the Feasibility Score as one band; then the sections, in one column but for Video Sources and Proceedings Sources, the note on the use of AI and a closing block. render_profile.py writes the parts that are for print only (class print-only) and the text of the footer, the template of the Report the head (.print-masthead). Everything is a plain block or a table, which every browser breaks across pages; the colours are the light ones in either mode (the dark mode is for screens, above) */
+@media screen {
+  .print-only,
+  .print-masthead {
+    display: none;
+  }
+}
+
+/* No paper size: the reader's own (A4, Letter) */
+@page {
+  margin: 12mm 14mm 15mm;
+}
+
+/* The footer of every page of a profile, in the bottom margin: the parliament and the address of the profile on the left, the page number on the right. Their text is part of the profile (print_footer_style in render_profile.py); browsers without margin boxes print their own footer */
+@page profile {
+  @bottom-left {
+    font: 400 7.5pt "Open Sans", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
+    color: #535263;
+    vertical-align: top;
+    padding-top: 5mm;
+  }
+
+  @bottom-right {
+    font: 400 7.5pt "Open Sans", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
+    color: #535263;
+    vertical-align: top;
+    padding-top: 5mm;
+  }
+}
+
+@media print {
+  html,
+  body {
+    height: auto;
+    background: #fff;
+  }
+
+  body:has(> .profile-open) > .app-header,
+  body:has(> .profile-open) > .app-footer,
+  .profile-open .profile-overlay-header,
+  .profile-open .profile-links,
+  .profile-open .detail-divider,
+  .profile-open .detail-field-code,
+  .profile-open .detail-summary-sep {
+    display: none;
+  }
+
+  /* Text almost black and Regular, as on the share images: grey and Light are too thin on paper. Lines a little darker than on screen */
+  main.profile-open {
+    --primary-fg-color: #1e1d28;
+    --border-color: #c9cad1;
+    --bar-track: #d9dae0;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    color: var(--primary-fg-color);
+    font-size: 9pt;
+    font-weight: 400;
+  }
+
+  /* A table with one cell that holds the profile, so that its header group, the head of the site, repeats on every page. The fills of the score bar, the status squares, the badges and the table heads are printed */
+  .profile-open > .profile-overlay {
+    page: profile;
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* The head: mark and names stand to each other as on the share images (share_images.py: the mark 1.59 times the font size, on the baseline, 0.375 of it before the text), in the grey of the head of the site */
+  .print-masthead {
+    display: table-header-group;
+    break-inside: avoid;
+  }
+
+  .print-masthead-inner {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 6mm;
+    padding-bottom: 2.5mm;
+    border-bottom: 0.75pt solid var(--border-color);
+    color: #535263;
+    font-size: 11pt;
+    font-weight: 300;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .print-masthead-logo {
+    width: auto;
+    height: 1.591em;
+    margin: 0 0.375em -0.03em 0;
+  }
+
+  .print-masthead-name b,
+  .print-masthead-section {
+    font-weight: 400;
+  }
+
+  .print-masthead-sep {
+    margin: 0 0.55em;
+    opacity: 0.6;
+  }
+
+  /* The name of the parliament under "Research Profile:" (PROFILE_LABEL of share_images.py), with its code as a badge at the right, as on its share image */
+  .profile-overlay-body .profile-print-code {
+    float: right;
+    margin: 1pt 0 6pt 12pt;
+    padding: 2pt 8pt;
+    font-size: 13pt;
+    line-height: 1.3;
+  }
+
+  .profile-overlay-body h1 {
+    margin: 0 0 3pt;
+    font-size: 20pt;
+    line-height: 1.2;
+  }
+
+  .profile-overlay-body h1::before {
+    content: "Research Profile:";
+    display: block;
+    margin-bottom: 1pt;
+    font-size: 10pt;
+    font-weight: 400;
+    line-height: 1.4;
+  }
+
+  .profile-overlay-body .name-native {
+    margin: 0 0 5pt;
+    font-size: 11pt;
+  }
+
+  .profile-overlay-body .profile-verified,
+  .profile-overlay-body .profile-print-link {
+    margin: 0;
+    font-size: 9pt;
+    line-height: 1.5;
+  }
+
+  /* The sections one after the other; the summary stands first in the HTML */
+  .profile-grid,
+  .profile-main {
+    display: block;
+  }
+
+  .profile-sidebar {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  /* The Summary and the Feasibility Score as one band over the width of the page, with the rim of the panel of a share image: the fields in two columns, each a label and its value, and below a line the score with its bar and its tiers */
+  .profile-summary-block {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    margin: 5mm 0 0;
+    padding: 3mm 4mm;
+    border: 0.75pt solid var(--border-color);
+    border-radius: var(--radius);
+    break-inside: avoid;
+  }
+
+  .profile-summary-block > h2:first-child {
+    display: none;
+  }
+
+  .profile-summary-block > .profile-summary-card {
+    font-size: 9pt;
+  }
+
+  .profile-summary-block > h2:first-child + .profile-summary-card {
+    grid-column: 1 / -1;
+  }
+
+  /* The status, whose value is a sentence, over the width of the band; the other fields below it, down the first column and then the second */
+  .profile-summary-card .detail-summary {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(4, auto);
+    grid-auto-flow: column;
+    gap: 0 6mm;
+  }
+
+  .profile-summary-card .detail-summary-col {
+    display: contents;
+  }
+
+  .profile-summary-card .detail-field:has(.status-marks) {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .profile-summary-card .detail-field {
+    justify-content: flex-start;
+    gap: 3mm;
+    padding: 1.5pt 0;
+    font-size: 9pt;
+  }
+
+  .profile-summary-card .field-label {
+    flex: none;
+    width: 34mm;
+    color: #535263;
+  }
+
+  .profile-summary-card .detail-field .field-value {
+    text-align: left;
+    font-weight: 500;
+  }
+
+  .profile-summary-card .type-badge {
+    font-size: 8pt;
+  }
+
+  /* The status: its squares and, beside them, the sentence that is a popover on screen */
+  .profile-summary-card .status-marks {
+    display: flex;
+    align-items: baseline;
+    gap: 5pt;
+    min-height: 0;
+    cursor: auto;
+  }
+
+  .profile-summary-card .status-label {
+    position: static;
+    width: auto;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: none;
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: inherit;
+    text-align: left;
+    opacity: 1;
+    transform: none;
+  }
+
+  /* The second row of the band: "Feasibility Score", its bar and number, its tiers */
+  .profile-summary-block > h2:not(:first-child),
+  .profile-summary-block > h2:not(:first-child) + .profile-summary-card {
+    margin: 2.5mm 0 0;
+    padding: 2.5mm 0 0;
+    border: 0;
+    border-top: 0.75pt solid var(--border-color);
+  }
+
+  .profile-summary-block > h2:not(:first-child) {
+    align-self: stretch;
+    padding-right: 5mm;
+    color: #535263;
+    font-size: 9pt;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .profile-summary-block > h2:not(:first-child) + .profile-summary-card {
+    display: flex;
+    align-items: center;
+    gap: 5mm;
+  }
+
+  .profile-summary-card .score-cell {
+    flex: 1;
+    margin-bottom: 0 !important;
+  }
+
+  .profile-summary-card .score-cell .score-text {
+    font-size: 10pt !important;
+  }
+
+  .profile-summary-card .tier-line {
+    font-size: 9pt;
+  }
+
+  /* Sections */
+  .profile-main-row,
+  .profile-main-row:first-child {
+    padding: 5mm 0 0;
+  }
+
+  .profile-overlay-body h2 {
+    margin: 0 0 2mm;
+    padding-bottom: 1mm;
+    font-size: 11pt;
+    font-weight: 600;
+    break-after: avoid;
+  }
+
+  .profile-overlay-body h3 {
+    margin: 3mm 0 1mm;
+    font-size: 9.5pt;
+    font-weight: 600;
+    break-after: avoid;
+  }
+
+  /* Bold text and links one step heavier than the text, as on screen, where "bolder" on Light is Regular; on Regular it would be Bold */
+  .profile-overlay-body strong {
+    font-weight: 600;
+  }
+
+  .profile-overlay-body a {
+    font-weight: 500;
+  }
+
+  .profile-overlay-body p,
+  .profile-overlay-body li {
+    font-size: 9pt;
+    line-height: 1.45;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .profile-overlay-body p {
+    margin: 1mm 0 2mm;
+  }
+
+  .profile-overlay-body ul {
+    margin: 1mm 0 2mm;
+    padding-left: 4.5mm;
+  }
+
+  .profile-overlay-body li {
+    margin-bottom: 0.5pt;
+    break-inside: avoid;
+  }
+
+  /* Tables: nothing scrolls on paper; a row stays on one page, and the head of a table repeats on the next */
+  .table-scroll {
+    overflow: visible;
+    margin: 1mm 0 2mm;
+  }
+
+  .profile-overlay-body table {
+    font-size: 8.5pt;
+    line-height: 1.4;
+  }
+
+  .profile-overlay-body thead {
+    display: table-header-group;
+  }
+
+  .profile-overlay-body tr {
+    break-inside: avoid;
+  }
+
+  /* A row that heads a group of rows (a tier of the Feasibility Score Breakdown, whose first cell is empty) stays with the row after it, as the head of a table does */
+  .profile-overlay-body thead,
+  .profile-overlay-body tr:has(> td:first-child:empty) {
+    break-after: avoid;
+  }
+
+  .profile-overlay-body th,
+  .profile-overlay-body td {
+    padding: 3pt 5pt;
+    vertical-align: top;
+  }
+
+  .profile-overlay-body th {
+    font-size: 7pt;
+    font-weight: 600;
+  }
+
+  .profile-overlay-body td {
+    hyphens: auto;
+  }
+
+  .profile-overlay-body code {
+    padding: 0 3pt;
+    font-size: 7.5pt;
+    overflow-wrap: anywhere;
+  }
+
+  /* Video Sources and Proceedings Sources side by side, as two cells of a table: cells break across pages in every browser, the columns of a grid do not */
+  .profile-main-row-2col {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  .profile-main-col {
+    display: table-cell;
+    vertical-align: top;
+    padding-right: 3mm;
+  }
+
+  .profile-main-col + .profile-main-col {
+    padding: 0 0 0 3mm;
+  }
+
+  /* Small print at the end: the note on the use of AI and the closing block */
+  .profile-overlay-body .profile-ai-note p,
+  .profile-overlay-body .profile-print-about p {
+    font-size: 8pt;
+  }
+
+  .profile-ai-note,
+  .profile-print-about {
+    break-inside: avoid;
+  }
+
+  .profile-print-about {
+    padding-top: 5mm;
+  }
+
+  /* The addresses of the site are short: each on one line */
+  .profile-overlay-body .profile-print-about a {
+    white-space: nowrap;
   }
 }

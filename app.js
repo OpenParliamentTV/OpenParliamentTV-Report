@@ -17,14 +17,18 @@ const profileHref = code => `${REPORT_ROOT}${encodeURIComponent(code)}/`;
 // The title of the Report page, as the build writes it (scripts/site_pages.py)
 const REPORT_TITLE = 'Integration Feasibility Report · Research — Open Parliament TV';
 
-// OPTV implementation of a parliament: its adapter in OpenParliamentTV-Tools
-const OPTV_TOOLS_URL = 'https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/tree/main/optv/parliaments/';
-
 // A click that asks the browser to open a link elsewhere (a new tab or window, a download): the link is left to the browser
 const opensElsewhere = event => event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button > 0;
 
-// OPTV Status values from least to most advanced (sort order of the Status column)
+// OPTV Status values from least to most advanced (sort order of the Status column, and the number of filled squares the status is drawn with)
 const STATUS_ORDER = ['Not started', 'Research', 'In development', 'Operational'];
+// What each value says in full: the label of the squares (the same texts as STATUS_TEXT in scripts/render_profile.py)
+const STATUS_TEXT = {
+  'Not started': 'Integration into Open Parliament TV has not started',
+  'Research': 'Integration into Open Parliament TV is being researched',
+  'In development': 'Integration into Open Parliament TV is in development',
+  'Operational': 'The parliament has been integrated into Open Parliament TV',
+};
 
 // Layout breakpoints (keep in sync with the media queries in style.css)
 const NARROW_LAYOUT = window.matchMedia('(max-width: 1023px)'); // one column: the sidebar below the map or table
@@ -34,7 +38,7 @@ const TABLE_COLUMNS = [
   { key: 'rank', label: '#', sortable: false, cls: 'col-rank' },
   { key: 'shortcode', label: 'Code', sortable: true, cls: 'col-code' },
   { key: 'country', label: 'Country', sortable: true, cls: 'col-country' },
-  { key: 'optv_status', label: 'Status', sortable: true, cls: 'col-status' },
+  { key: 'optv_status', label: 'Implementation Status', sortable: true, cls: 'col-status', title: 'Integration into Open Parliament TV: not started, research, in development or operational' },
   { key: 'score', label: 'Score', sortable: true, cls: 'col-score' },
   { key: 'tier_data', label: 'Data', sortable: true, cls: 'col-tier', title: TIER_INFO.data.desc },
   { key: 'tier_engineering', label: 'Engineering', sortable: true, cls: 'col-tier', title: TIER_INFO.engineering.desc },
@@ -63,7 +67,6 @@ const state = {
   sidebarTab: 'score', // the tab of the sidebar's overview: the score or how to cite; it stays chosen while a parliament is shown in its place
   profileOverlayOpen: false,
   profileCode: null,
-  profileTab: 'cite', // the tab of a profile's Example Speech block: how to cite or the example speech; it stays chosen from one profile to the next
   returnScrollY: 0, // scroll position to return to when the profile closes
   cameFrom: null, // the page of this site that a link to a profile was followed from (its name), or null
 };
@@ -299,7 +302,8 @@ function renderTable() {
 
   tbody.querySelectorAll('tr').forEach(tr => {
     tr.addEventListener('click', (e) => {
-      // The Status link opens the implementation without selecting the row. The code is a link to the page of the parliament, which the browser opens when asked to open it elsewhere; a plain click on it selects the row like a click beside it
+      // A click on the squares of the Status opens their label without selecting the row. The code is a link to the page of the parliament, which the browser opens when asked to open it elsewhere; a plain click on it selects the row like a click beside it
+      if (e.target.closest('.status-marks')) return;
       const link = e.target.closest('a');
       if (link && (!link.classList.contains('type-badge') || opensElsewhere(e))) return;
       if (link) e.preventDefault();
@@ -826,7 +830,7 @@ function renderSidebarDetail(p) {
     ${nativeNameHtml(p)}
     <div class="detail-summary">
       <div class="detail-summary-col">
-        <div class="detail-field"><span class="field-label">Status</span>${statusHtml(p)}</div>
+        <div class="detail-field"><span class="field-label">Implementation Status</span>${statusHtml(p)}</div>
         <div class="detail-field"><span class="field-label">Code</span><span class="field-value"><span class="type-badge">${escapeHtml(p.shortcode)}</span></span></div>
         <div class="detail-field"><span class="field-label">Country</span><span class="field-value">${escapeHtml(p.country)}</span></div>
         <div class="detail-field"><span class="field-label">Type</span><span class="field-value"><span class="type-badge">${escapeHtml(p.type)}</span></span></div>
@@ -888,29 +892,58 @@ function escapeHtml(str) {
   return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
-// Link to the OPTV implementation, for a parliament with an adapter (In development or Operational)
-function optvLinks(p) {
-  if (!p || (p.optv_status !== 'In development' && p.optv_status !== 'Operational')) return null;
-  return { implementation: OPTV_TOOLS_URL + p.shortcode };
-}
-
-function optvStatusCls(p) {
-  const status = (p.optv_status || '').toLowerCase();
-  if (status === 'operational') return 'yes';
-  if (status === 'in development') return 'extractable';
-  if (status === 'not started' || status === 'research') return 'unknown';
-  return '';
-}
-
-// OPTV Status value, linked to the adapter when there is one
+// OPTV Status, named Implementation Status on the site, as three squares, of which as many are filled as the status has advanced: none for Not started, one for Research, two for In development, three for Operational. The label, a sentence that says the status in full (STATUS_TEXT), is in the HTML and shows as a popover on pointing, on keyboard focus and on a click or tap (style.css, initStatusMarks). status_html in scripts/render_profile.py draws the same for the page of a profile: the two must stay alike
 function statusHtml(p) {
-  if (!p.optv_status) return '<span class="field-value">—</span>';
-  const text = escapeHtml(p.optv_status);
-  const links = optvLinks(p);
-  const inner = links
-    ? `<a class="status-link" href="${links.implementation}" target="_blank" rel="noopener" title="OPTV implementation">${text}</a>`
-    : text;
-  return `<span class="field-value ${optvStatusCls(p)}">${inner}</span>`;
+  const level = STATUS_ORDER.indexOf(p.optv_status);
+  if (level < 0) return '<span class="field-value">—</span>';
+  const squares = [1, 2, 3].map(n => (n <= level ? '<i class="on"></i>' : '<i></i>')).join('');
+  return `<span class="field-value status-marks" tabindex="0"><span class="status-squares" aria-hidden="true">${squares}</span><span class="status-label">${escapeHtml(STATUS_TEXT[p.optv_status])}</span></span>`;
+}
+
+// The label of a status opens on a click or tap on its squares and closes on the next one, on a click elsewhere, on Escape and on scrolling. One set of handlers for all of them: in the table, the sidebar and the profile
+function initStatusMarks() {
+  const close = except => document.querySelectorAll('.status-marks.open').forEach(marks => {
+    if (marks !== except) marks.classList.remove('open');
+  });
+  // In the table the label is centred above its squares, which stand near the left edge on a phone: move it as far as it takes to stay inside the box of the table, which cuts off what leaves it. In a summary the styles alone keep it in place
+  const place = marks => {
+    const frame = marks.closest('.table-container');
+    if (!frame) return;
+    const label = marks.querySelector('.status-label');
+    label.style.removeProperty('--shift');
+    const box = label.getBoundingClientRect();
+    const bounds = frame.getBoundingClientRect();
+    const left = Math.max(bounds.left, 0) + 8;
+    const right = Math.min(bounds.right, document.documentElement.clientWidth) - 8;
+    const shift = box.left < left ? left - box.left : Math.min(right - box.right, 0);
+    if (shift) label.style.setProperty('--shift', `${shift}px`);
+  };
+  document.addEventListener('click', event => {
+    const marks = event.target.closest('.status-marks');
+    if (!marks) return;
+    close(marks);
+    place(marks);
+    marks.classList.toggle('open');
+  });
+  // Before the label shows on pointing or on keyboard focus
+  ['pointerover', 'focusin'].forEach(type => document.addEventListener(type, event => {
+    const marks = event.target.closest?.('.status-marks');
+    if (marks) place(marks);
+  }));
+  // Elsewhere: the press itself, which a touch screen reports for every place of the page (a click only for what can be clicked)
+  document.addEventListener('pointerdown', event => {
+    if (!event.target.closest('.status-marks')) close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !document.querySelector('.status-marks.open')) return;
+    close();
+    // The squares that were clicked have the focus, which a key turns into a keyboard focus that shows the label again
+    document.activeElement?.closest('.status-marks')?.blur();
+    // Escape closes the label only, not the profile it stands in as well
+    event.stopImmediatePropagation();
+  });
+  // Scrolling of the page or of a box in it (the profile, the table on a phone)
+  window.addEventListener('scroll', () => close(), { passive: true, capture: true });
 }
 
 // The Summary's Chambers value as the profile writes it: "Unicameral" or "Bicameral: {chamber}, {chamber}"
@@ -1087,20 +1120,10 @@ async function showProfileOverlay(p, moved = false) {
   }
 }
 
-// The profiles whose tabs and citation run already: a profile that is shown again keeps them
-const profilesStarted = new WeakSet();
-
 function profileShown(p, moved) {
   const body = document.getElementById('profileOverlayBody');
   // The links of the profile are written for the address of its page, which is the address now: fix what they lead to
   body.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
-  const article = body.querySelector('article[data-profile]');
-  if (article && !profilesStarted.has(article)) {
-    profilesStarted.add(article);
-    OPTV.initCitation(article);
-    const tablist = article.querySelector('.profile-tabs');
-    if (tablist) initTabs(tablist, tab => { state.profileTab = tab; })(state.profileTab);
-  }
   setHead(profileHeads[p.shortcode]);
   if (!moved) return;
   window.scrollTo(0, 0);
@@ -1111,6 +1134,41 @@ function profileShown(p, moved) {
     heading.focus({ preventScroll: true });
   }
   OPTV.pageView();
+}
+
+// The two buttons beside the close button of a profile, PDF and then Copy link. Copy link: the published address of the profile (the canonical address of its page), without the filters of the Report behind it, then a tick and a note for a moment. PDF: the print dialog of the browser, in which the reader saves the profile as a PDF; the print styles of style.css lay the profile out for paper, with the print-only parts that scripts/render_profile.py writes into it
+function initProfileActions() {
+  const copyBtn = document.getElementById('profileCopyBtn');
+  const icon = copyBtn.firstElementChild;
+  const done = copyBtn.lastElementChild;
+  let timer;
+  copyBtn.addEventListener('click', async () => {
+    const code = state.profileCode;
+    if (!code) return;
+    const head = profileHeads[code];
+    const address = head && head.canonical ? head.canonical : `${reportHead.canonical}${encodeURIComponent(code)}/`;
+    let copied = true;
+    try {
+      await navigator.clipboard.writeText(address);
+    } catch {
+      // No clipboard access (file:// or denied): the address bar shows the address of the profile
+      copied = false;
+    }
+    icon.className = copied ? 'icon-ok' : 'icon-link';
+    done.textContent = copied ? 'Link copied' : 'Copy the address from the address bar';
+    copyBtn.classList.add('copied');
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      icon.className = 'icon-link';
+      done.textContent = '';
+      copyBtn.classList.remove('copied');
+    }, copied ? 1500 : 3000);
+  });
+
+  document.getElementById('profilePdfBtn').addEventListener('click', () => {
+    // Only a profile that is in place, not one that is still loading
+    if (document.querySelector('#profileOverlayBody article[data-profile]')) window.print();
+  });
 }
 
 function hideProfileOverlay() {
@@ -1304,7 +1362,11 @@ function switchView(view) {
 document.addEventListener('DOMContentLoaded', async () => {
   // The links written into the page are relative to its address, which changes when a profile opens or closes (/report/ and /report/{CODE}/): fix what they lead to
   document.querySelectorAll('a[href]').forEach(a => { a.href = a.href; });
+  // The same for the mark in the head of the printed profile
+  document.querySelectorAll('.print-masthead img').forEach(img => { img.src = img.src; });
   readHead();
+  // Before the handlers below: Escape closes an open status label first, and the profile only when none is open
+  initStatusMarks();
 
   // The filters, the map and the sidebar wait for the data (data-await) and show once drawn, or with the message that it could not be loaded
   const ok = await loadData();
@@ -1332,6 +1394,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // Profile overlay close buttons
   document.getElementById('profileBackBtn').addEventListener('click', backFromProfile);
   document.getElementById('profileCloseBtn').addEventListener('click', closeProfile);
+  initProfileActions();
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && state.profileOverlayOpen) {
       closeProfile();

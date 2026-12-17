@@ -203,7 +203,7 @@ const TAB_FILTERS = [
 const TAB_ICONS = {
   'Video Access': 'icon-videocam',
   'Text / Proceedings': 'icon-doc-text',
-  'Speaker Metadata': 'icon-user',
+  'Speaker Metadata': 'icon-torso',
   Integration: 'icon-link',
   'Ecosystem & Operations': 'icon-cogs',
 };

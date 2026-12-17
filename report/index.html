@@ -33,7 +33,6 @@
   <link rel="stylesheet" href="../css/frametrail-webfont.css">
   <link rel="stylesheet" href="../style.css">
   <script src="../site.js"></script>
-  <link rel="expect" href="#contentArea" blocking="render">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://openparliament.tv/#organization","name":"Open Parliament TV","url":"https://openparliament.tv/"},{"@type":"Dataset","@id":"https://research.openparliament.tv/report/#dataset","name":"Integration Feasibility Report: profiles of parliaments","description":"Profiles of 216 parliaments (195 national, 20 regional, 1 supranational): how each publishes the video and the proceedings of its plenary debates, in which formats and through which interfaces, with speaker data, links between text and video and existing corpora, and a score of how feasible it is to bring both together in Open Parliament TV.","url":"https://research.openparliament.tv/report/","license":"https://creativecommons.org/licenses/by/4.0/","isAccessibleForFree":true,"inLanguage":"en","dateModified":"2026-12-17","keywords":["parliament","parliamentary debates","plenary video","proceedings","Hansard","open data","parliamentary corpora"],"spatialCoverage":"World","creator":{"@id":"https://openparliament.tv/#organization"},"publisher":{"@id":"https://openparliament.tv/#organization"},"isPartOf":{"@id":"https://research.openparliament.tv/#website"},"distribution":[{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://research.openparliament.tv/db/parliaments.json"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Open Parliament TV Research","item":"https://research.openparliament.tv/"},{"@type":"ListItem","position":2,"name":"Integration Feasibility Report","item":"https://research.openparliament.tv/report/"}]}]}</script>
 </head>
 <body>
@@ -137,9 +136,21 @@
     </section>
 
     <div class="panel profile-overlay" id="profileOverlay">
+      <div class="print-masthead" aria-hidden="true">
+        <div class="print-masthead-inner">
+          <img class="print-masthead-logo" src="../img/optv-mark-compact.png" alt="">
+          <span class="print-masthead-name">Open <b>Parliament TV</b></span>
+          <span class="print-masthead-sep">/</span>
+          <span class="print-masthead-section">Research</span>
+        </div>
+      </div>
       <div class="profile-overlay-header">
         <button class="detail-back" id="profileBackBtn">&larr; Overview</button>
-        <button class="profile-close-btn" id="profileCloseBtn" aria-label="Close the profile">&times;</button>
+        <div class="profile-overlay-actions">
+          <button class="profile-action-btn" id="profilePdfBtn" type="button" title="Download as PDF" aria-label="Download this profile as PDF"><span class="icon-file-pdf" aria-hidden="true"></span></button>
+          <button class="profile-action-btn" id="profileCopyBtn" type="button" title="Copy link to this profile" aria-label="Copy link to this profile"><span class="icon-link" aria-hidden="true"></span><span class="profile-copy-done" role="status"></span></button>
+          <button class="profile-close-btn" id="profileCloseBtn" aria-label="Close the profile">&times;</button>
+        </div>
       </div>
       <div class="profile-overlay-body" id="profileOverlayBody"></div>
     </div>
