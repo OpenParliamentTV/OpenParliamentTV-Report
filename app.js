@@ -402,16 +402,23 @@ function renderMap() {
 
   // The dots: every parliament that is no national parliament and passes the filters, at its seat, on the world and
   // on the map of a world region (on the world they are smaller and lie close to each other: fitMap). A dot whose
-  // place lies outside its country on this map (the map is drawn by hand in places) stands on the country's nearest cell
+  // place lies outside its country on this map (the map is drawn by hand in places) stands on the country's nearest
+  // cell, and where that cell is of an island of the country, in the middle of the island
   const pins = state.filteredData.filter(p => p.type !== 'National' && grid.pins && grid.pins[p.shortcode]).map(p => {
     let [x, y] = grid.pins[p.shortcode].map(value => value * HEX);
-    const home = (grid.hexes[p.shortcode.split('-')[0]] || []).map(spot => middle(spot, step));
-    if (home.length) {
-      const [hx, hy] = home.reduce((best, spot) => (Math.hypot(spot[0] - x, spot[1] - y) < Math.hypot(best[0] - x, best[1] - y) ? spot : best));
-      const away = Math.hypot(hx - x, hy - y);
-      if (away > step * 0.5) {
-        x = hx + (x - hx) / away * step * 0.3;
-        y = hy + (y - hy) / away * step * 0.3;
+    const cells = grid.hexes[p.shortcode.split('-')[0]] || [];
+    if (cells.length) {
+      const away = spot => Math.hypot(middle(spot, step)[0] - x, middle(spot, step)[1] - y);
+      const nearest = cells.reduce((best, spot) => (away(spot) < away(best) ? spot : best));
+      // An island: a small piece of the country apart from its largest (the Canary Islands of Spain). The dot stands in its middle
+      const island = HEXMAP.pieces(cells).slice(1).find(piece => piece.length <= 7 && piece.includes(nearest));
+      if (island) {
+        [x, y] = [0, 1].map(axis => island.reduce((sum, spot) => sum + middle(spot, step)[axis], 0) / island.length);
+      } else if (away(nearest) > step * 0.5) {
+        const [hx, hy] = middle(nearest, step);
+        const far = away(nearest);
+        x = hx + (x - hx) / far * step * 0.3;
+        y = hy + (y - hy) / far * step * 0.3;
       }
     }
     const label = escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`);
