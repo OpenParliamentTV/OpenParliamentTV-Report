@@ -252,7 +252,7 @@
   };
   // A figure that is a share of another figure instead of its whole group
   const WHOLES = { 'video.youtube': 'video.yes', 'video.external': 'video.yes', 'video.own': 'video.yes' };
-  // The groups a figure can be about. The default is the national parliaments; any other name is a world region, which means its national parliaments
+  // The groups a figure can be about. The default is the national parliaments; any other name is a world region, which means its national parliaments. The Report shows the parliaments of one type at a time, so a figure about those of all types (all) is counted here and has no link to it
   const GROUPS = { national: 'type=National', all: '', regional: 'type=Regional' };
 
   const MAX_SCORE = 23;
@@ -270,13 +270,19 @@
 
   const groupQuery = group => GROUPS[group] ?? `type=National&region=${encodeURIComponent(group)}`;
   const stateOf = (...queries) => parseReportQuery(`?${queries.filter(Boolean).join('&')}`);
+  // The state of a group with the filters of a figure; the group of all types is a state without a type, unless the figure names one
+  const stateIn = (group, ...queries) => {
+    const state = stateOf(groupQuery(group), ...queries);
+    if (group === 'all' && !queries.some(query => /(^|&)type=/.test(query || ''))) state.type = '';
+    return state;
+  };
   const membersOf = state => parliaments.filter(p => matchesReportFilters(p, state));
 
   // A figure: { v: its value, of: what it is a share of, list: the parliaments it counts, members: the parliaments its filters give, href: the Report page with these parliaments }; a figure of COUNTED has no members and no href
   function figureOf(name, group = 'national') {
     const id = `${group}/${name}`;
     if (figureCache[id]) return figureCache[id];
-    const whole = membersOf(stateOf(groupQuery(group)));
+    const whole = membersOf(stateIn(group));
     let figure;
     if (name === 'score.mean') {
       // Not a count, so it has no link
@@ -289,7 +295,7 @@
       const answers = TAB_FILTERS.filter(filter => filter.tier && twins.length)
         .map(filter => `${filter.id}=${[...new Set(twins.map(filter.of))].join(',')}`).join('&');
       figure = name === 'twin.n'
-        ? { v: twins.length, of: whole.length, counted: twins.length, list: twins, state: stateOf(groupQuery(group), answers) }
+        ? { v: twins.length, of: whole.length, counted: twins.length, list: twins, state: stateIn(group, answers) }
         : { v: twins[0]?.feasibility.total ?? 0 };
     } else if (/^crit\.[A-D]\d\.(full|partial|zero)$/.test(name)) {
       const [, id, part] = name.split('.');
@@ -301,11 +307,11 @@
       figure = { v: whole.filter(reached).length, of: whole.length, list: whole.filter(reached) };
       figure.counted = figure.v;
       const query = CRITERION_QUERIES[id]?.[part];
-      if (query) figure.state = stateOf(groupQuery(group), query);
+      if (query) figure.state = stateIn(group, query);
     } else if (COUNTED[name]) {
       figure = { v: whole.filter(COUNTED[name]).length, of: whole.length, list: whole.filter(COUNTED[name]) };
     } else if (name in FIGURES) {
-      const state = stateOf(groupQuery(group), FIGURES[name]);
+      const state = stateIn(group, FIGURES[name]);
       figure = { v: membersOf(state).length, of: whole.length, state };
     } else {
       if (!PUBLISHED) console.warn(`findings: no figure "${name}"`);
@@ -317,7 +323,7 @@
       if (figure.counted !== undefined && figure.members.length !== figure.counted) {
         if (!PUBLISHED) console.warn(`findings: the filters of "${name}" (${group}) give ${figure.members.length} parliaments, the count is ${figure.counted}`);
         delete figure.members;
-      } else {
+      } else if (figure.state.type) {
         figure.href = `${root}report/${reportQuery({ ...figure.state, view: 'table' })}`;
       }
     }

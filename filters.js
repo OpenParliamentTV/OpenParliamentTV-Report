@@ -1,7 +1,7 @@
 /* ================================================================
    The filters of the Report — filters.js
    One definition for both pages: the Report page builds its filter bar and its address from it, and the Findings page counts its figures and builds its links to the Report with it, so that a figure and the list behind its link cannot differ.
-   A filter is one question about a parliament with a few named answers, from the least to the most. It is built from the points of the scoring scheme (criteria.js) and from the profile's fields; where several criteria and fields answer the same question (is there video, and how far can a speech be addressed in it), they are one filter. In the address of the Report every filter is one parameter, e.g. /report/?type=National&region=Europe&record=pdf&speech=clip&view=table; a comma list means "any of" (record=pdf,pages). Loaded after criteria.js.
+   A filter is one question about a parliament with a few named answers, from the least to the most. It is built from the points of the scoring scheme (criteria.js) and from the profile's fields; where several criteria and fields answer the same question (is there video, and how far can a speech be addressed in it), they are one filter. The Report shows the parliaments of one type at a time, the national ones unless the address names another (type=Regional). In the address of the Report every filter is one parameter, e.g. /report/?region=Europe&record=pdf&speech=clip&view=table; a comma list means "any of" (record=pdf,pages). Loaded after criteria.js.
    ================================================================ */
 
 const REPORT_TYPES = ['National', 'Regional', 'Supranational'];
@@ -218,9 +218,9 @@ function setReportRegions(regions) {
   REGION_FILTER.values = Object.fromEntries(regions.map(region => [region, region]));
 }
 
-// A state without any filter: { type, min, values: { filter id: [value, …] }, view, sort, dir }
+// A state without any filter: { type, min, values: { filter id: [value, …] }, view, sort, dir }. The type is the kind of parliament the Report shows, the first of REPORT_TYPES unless another is chosen; it is no filter and has no value for "any"
 function emptyReportState() {
-  return { type: '', min: 0, values: {}, view: 'map', sort: 'score', dir: '' };
+  return { type: REPORT_TYPES[0], min: 0, values: {}, view: 'map', sort: 'score', dir: '' };
 }
 
 // The direction a table column sorts in first
@@ -250,7 +250,7 @@ function parseReportQuery(search) {
 // Writes a state as a query string ('' or '?…'): only what differs from the empty state, in a fixed order
 function reportQuery(state) {
   const params = new URLSearchParams();
-  if (state.type) params.set('type', state.type);
+  if (state.type && state.type !== REPORT_TYPES[0]) params.set('type', state.type);
   for (const filter of REPORT_FILTERS) {
     const values = state.values?.[filter.id];
     if (values?.length) params.set(filter.id, values.join(','));
@@ -264,7 +264,7 @@ function reportQuery(state) {
   return query ? `?${query}` : '';
 }
 
-// Whether a parliament passes every filter of a state
+// Whether a parliament passes every filter of a state. A state without a type (which no address gives) takes the parliaments of all types
 function matchesReportFilters(p, state) {
   if (state.type && p.type !== state.type) return false;
   if (state.min > 0 && (p.feasibility?.total ?? 0) < state.min) return false;

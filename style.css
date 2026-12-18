@@ -1169,6 +1169,11 @@ html:not(.js) .main-content > .loading {
   fill: var(--bar-track);
 }
 
+/* With the regional parliaments or the European Parliament chosen, the countries are the ground the dots stand on: fainter than a country that is left out, except the countries of the parliaments shown */
+.hex-report .hex-ground .fx-geo-shape {
+  fill: color-mix(in srgb, var(--bar-track) 45%, var(--primary-bg-color));
+}
+
 /* The code of a country on its score colour */
 .hex-report [data-p] > .fx-hex-code {
   fill: var(--score-ink);
@@ -1180,6 +1185,12 @@ html:not(.js) .main-content > .loading {
   stroke: var(--primary-bg-color);
   stroke-width: 1.5;
   vector-effect: non-scaling-stroke;
+}
+
+/* On the map of the world the dots are smaller, and so is their rim */
+.hex-report.fx-hex-fine .hex-pin circle,
+.hex-report.fx-hex-fine .hex-pin rect {
+  stroke-width: 1;
 }
 
 .hex-report .hex-pin .hex-pin-hit {

@@ -58,7 +58,7 @@ const state = {
   mapRegion: '', // the world region the map shows; none is the world
   mapFocus: '',  // the country a tap on the world went to: the map of its region shows it
   mapAt: null,   // the place in the middle of a region's map that is wider than its box, in the units of the drawing; null until the map is placed
-  filters: { type: '', min: 0, values: {} }, // values: filter id → the values that pass (filters.js)
+  filters: { type: REPORT_TYPES[0], min: 0, values: {} }, // type: the kind of parliament the report shows, one at a time; values: filter id → the values that pass (filters.js)
   addressQuery: '', // the query string the state was last read from or written to
   activeView: 'map',
   sortColumn: 'score',
@@ -123,11 +123,12 @@ function readAddress() {
 
 function countActiveFilters() {
   const f = state.filters;
-  return (f.type ? 1 : 0) + (f.min > 0 ? 1 : 0) + Object.keys(f.values).length;
+  return (f.min > 0 ? 1 : 0) + Object.keys(f.values).length;
 }
 
+// The type is no filter: it stays when the filters are reset
 function resetFilters() {
-  state.filters = { type: '', min: 0, values: {} };
+  state.filters = { type: state.filters.type, min: 0, values: {} };
   syncFilterControls();
   onFilterChange();
 }
@@ -171,22 +172,17 @@ function updateFilterCount() {
 }
 
 function updateFilterSummary() {
-  const filtered = state.filteredData;
-  const total = state.data.length;
-  const typeCounts = {};
-  TYPE_ORDER.forEach(t => typeCounts[t] = 0);
-  filtered.forEach(p => typeCounts[p.type] = (typeCounts[p.type] || 0) + 1);
-  const parts = TYPE_ORDER.filter(t => typeCounts[t] > 0).map(t => `${typeCounts[t]} ${t}`);
-  const el = document.getElementById('filterSummary');
-  el.innerHTML =
-    `<strong>${filtered.length}</strong> / ${total} parliaments (${parts.join(', ')})`;
+  // How many of the parliaments of the chosen type the filters leave: "12 / 195 national parliaments"
+  const type = state.filters.type;
+  const total = state.data.filter(p => p.type === type).length;
+  document.getElementById('filterSummary').innerHTML =
+    `<strong>${state.filteredData.length}</strong> / ${total} ${type.toLowerCase()} ${total === 1 ? 'parliament' : 'parliaments'}`;
 }
 
-// The filters in use: for each the id of its place in the form (data-filter-box) and the way to switch it off. The marks in the form and the × there go by this list
+// The filters in use: for each the id of its place in the form (data-filter-box) and the way to switch it off. The marks in the form and the × there go by this list. The type is not among them: it is always one of the three
 function activeFilters() {
   const f = state.filters;
   const list = [];
-  if (f.type) list.push({ id: 'type', reset: () => { f.type = ''; } });
   if (f.min > 0) list.push({ id: 'min', reset: () => { f.min = 0; } });
   for (const id of Object.keys(f.values)) list.push({ id, reset: () => { delete f.values[id]; } });
   return list;
@@ -339,14 +335,15 @@ function truncate(str, len) {
 // world, or, zoomed in with the buttons above it, the map of one world region, on which the countries carry their codes.
 // The map of a region is drawn in cells a third as wide as a hexagon that holds a code, so that a country shows its shape; a small country is one such hexagon.
 // A country has the colour of its national parliament's score if that parliament passes the filters, and a neutral
-// fill if not. The regional parliaments and the European Parliament have no country of their own on the map: on the
-// map of their world region they are dots at their seats, in the colour of their score; the map of the world does
-// not show them. A click or tap selects a parliament; on a touch screen a tap on
+// fill if not. The report shows the parliaments of one type at a time. The regional parliaments and the European
+// Parliament have no country of their own on the map: when their type is chosen they are dots at their seats, in the
+// colour of their score, on the map of the world as on the map of a world region. A click or tap selects a parliament; on a touch screen a tap on
 // the world goes to the world region that was tapped, since a hexagon of the world is too small to hit. There, and on
 // a phone, a hexagon of a region's map keeps a least size (hexmap.js, style.css): the map then is wider than its box
 // and moves sideways in it, first showing the country that was tapped, and the dots are larger.
 
 const MAP_PIN = 4.5;       // radius of a dot in pixels, at any size of the map
+const MAP_PIN_WORLD = 3;   // on the map of the world, where the dots of one country lie close together and none is hit by a finger (a tap goes to the world region)
 const MAP_PIN_TOUCH = 7;   // on a touch screen and on a phone
 const MAP_PIN_HIT = 10;    // and the radius there within which a finger hits the dot
 const MAP_STILL = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -373,6 +370,12 @@ function renderMap() {
   // screen or a phone it is at least as wide as hexagons of the least size take (--least)
   const fit = state.mapRegion ? HEXMAP.share(state.hexmap.regions, state.mapRegion) : 1;
 
+  // With the regional parliaments or the European Parliament chosen, no country has a score to show: the countries
+  // are the ground the dots stand on, fainter than a country the filters leave out, and the countries of the
+  // parliaments shown (DE of DE-BY) keep the stronger fill, so that the map says where the dots are
+  const dotted = state.filters.type !== 'National';
+  const homes = new Set(dotted ? state.filteredData.map(p => p.shortcode.split('-')[0]) : []);
+
   const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land, step)}"></path>` : '';
   const countries = national.map(p => {
     const hexes = grid.hexes[p.shortcode];
@@ -386,13 +389,13 @@ function renderMap() {
       ? ` href="${profileHref(p.shortcode)}" data-p="${escapeHtml(p.shortcode)}" aria-label="${escapeHtml(`${p.parliament}, ${p.country}: ${p.feasibility.total} of ${p.feasibility.max} points`)}"`
       : ' aria-hidden="true"';
     const tag = on ? 'a' : 'g';
-    return `<${tag} class="hex-country${on ? '' : ' hex-off'}"${attrs}><path class="fx-geo-shape"${fill} d="${shape(hexes, step)}"></path>${code}</${tag}>`;
+    return `<${tag} class="hex-country${on ? '' : ' hex-off'}${dotted && !homes.has(p.shortcode) ? ' hex-ground' : ''}"${attrs}><path class="fx-geo-shape"${fill} d="${shape(hexes, step)}"></path>${code}</${tag}>`;
   }).join('');
 
-  // The dots, on the map of a world region only (on the world they would lie on top of each other): every parliament
-  // that is no national parliament and passes the filters, at its seat. A dot whose place lies outside its country
-  // on this map (the map is drawn by hand in places) stands on the country's nearest cell
-  const pins = state.filteredData.filter(p => state.mapRegion && p.type !== 'National' && grid.pins && grid.pins[p.shortcode]).map(p => {
+  // The dots: every parliament that is no national parliament and passes the filters, at its seat, on the world and
+  // on the map of a world region (on the world they are smaller and lie close to each other: fitMap). A dot whose
+  // place lies outside its country on this map (the map is drawn by hand in places) stands on the country's nearest cell
+  const pins = state.filteredData.filter(p => p.type !== 'National' && grid.pins && grid.pins[p.shortcode]).map(p => {
     let [x, y] = grid.pins[p.shortcode].map(value => value * HEX);
     const home = (grid.hexes[p.shortcode.split('-')[0]] || []).map(spot => middle(spot, step));
     if (home.length) {
@@ -425,8 +428,8 @@ function fitMap() {
   const svg = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
   if (!svg || !svg.clientWidth) return;
   const unit = svg.viewBox.baseVal.width / svg.getBoundingClientRect().width; // units of the drawing per pixel
-  const r = (mapTouch() ? MAP_PIN_TOUCH : MAP_PIN) * unit;
-  const hit = (mapTouch() ? MAP_PIN_HIT : MAP_PIN) * unit;
+  const r = (!state.mapRegion ? MAP_PIN_WORLD : mapTouch() ? MAP_PIN_TOUCH : MAP_PIN) * unit;
+  const hit = (!state.mapRegion ? MAP_PIN_WORLD : mapTouch() ? MAP_PIN_HIT : MAP_PIN) * unit;
   svg.querySelectorAll('.hex-pin').forEach(pin => {
     const [x, y] = [Number(pin.dataset.x), Number(pin.dataset.y)];
     pin.querySelector('.hex-pin-hit').setAttribute('r', hit.toFixed(2));
@@ -979,7 +982,7 @@ function verifiedTick(p) {
 // (scripts/render_profile.py): it can be linked, found by search engines and read without scripts. That page is this
 // page with the profile open. Opening a profile here changes the address to the page of the parliament without
 // loading it and takes the profile from it; the browser's back button (or back gesture) closes it, and closing returns
-// to the place the profile was opened from. The filters stay in the query string behind it: /report/DE/?type=National.
+// to the place the profile was opened from. The filters stay in the query string behind it: /report/DE/?region=Europe.
 // A profile that was opened by a link on another page of this site (a country on a map of the Findings page, a
 // parliament of an update) leads back there: the button on its left names that page and goes back in the browser's
 // history. The close button always shows the Report.
@@ -1270,8 +1273,10 @@ function renderFilterBar() {
   // Criteria filters — grouped by category with select dropdowns
   renderCriteriaFilters();
 
-  // Type dropdown
+  // Type dropdown: the three types, each with the number of its parliaments
   const typeSelect = document.getElementById('typeSelect');
+  typeSelect.innerHTML = TYPE_ORDER.map(type =>
+    `<option value="${type}">${type} (${state.data.filter(p => p.type === type).length})</option>`).join('');
   typeSelect.addEventListener('change', () => {
     state.filters.type = typeSelect.value;
     onFilterChange();
@@ -1392,6 +1397,9 @@ document.addEventListener('DOMContentLoaded', async () => {
   // The filter bar needs the world regions of the data; the address says which filters, view and sort order to start with
   renderFilterBar();
   readAddress();
+  // The page of a parliament starts with the report of that parliament's type, unless the address names one, so that the report behind the profile lists it
+  const entry = profileFromPath();
+  if (entry && !new URLSearchParams(location.search).has('type')) state.filters.type = entry.type;
   syncFilterControls();
   syncViewButtons();
 
