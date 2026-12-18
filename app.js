@@ -158,7 +158,7 @@ function onFilterChange() {
   // Update UI
   updateFilterCount();
   updateFilterSummary();
-  updateActiveChips();
+  markActiveFilters();
   updateCriteriaTabBadges();
   renderCurrentView();
   renderSidebarStats();
@@ -182,30 +182,29 @@ function updateFilterSummary() {
     `<strong>${filtered.length}</strong> / ${total} parliaments (${parts.join(', ')})`;
 }
 
-function updateActiveChips() {
-  const container = document.getElementById('activeChips');
+// The filters in use: for each the id of its place in the form (data-filter-box) and the way to switch it off. The marks in the form and the × there go by this list
+function activeFilters() {
   const f = state.filters;
-  const chips = [];
+  const list = [];
+  if (f.type) list.push({ id: 'type', reset: () => { f.type = ''; } });
+  if (f.min > 0) list.push({ id: 'min', reset: () => { f.min = 0; } });
+  for (const id of Object.keys(f.values)) list.push({ id, reset: () => { delete f.values[id]; } });
+  return list;
+}
 
-  if (f.type) chips.push({ label: `Type: ${f.type}`, reset: () => { f.type = ''; } });
-  for (const filter of REPORT_FILTERS) {
-    const values = f.values[filter.id];
-    if (values) chips.push({ label: `${filter.name}: ${reportValueLabel(filter, values)}`, reset: () => { delete f.values[filter.id]; } });
-    if (filter === REGION_FILTER && f.min > 0) chips.push({ label: `Score ≥ ${f.min}`, reset: () => { f.min = 0; } });
-  }
+// Switches one filter off, from its × in the form
+function clearFilter(id) {
+  const filter = activeFilters().find(item => item.id === id);
+  if (!filter) return;
+  filter.reset();
+  syncFilterControls();
+  onFilterChange();
+}
 
-  container.innerHTML = chips.map((c, i) =>
-    `<span class="active-chip">${escapeHtml(c.label)} <span class="chip-remove" data-idx="${i}">&times;</span></span>`
-  ).join('');
-
-  container.querySelectorAll('.chip-remove').forEach((el, i) => {
-    el.addEventListener('click', (e) => {
-      e.stopPropagation();
-      chips[i].reset();
-      syncFilterControls();
-      onFilterChange();
-    });
-  });
+// Marks the place of every filter in use in the form (class filter-on), which shows its × there
+function markActiveFilters() {
+  const on = new Set(activeFilters().map(filter => filter.id));
+  document.querySelectorAll('#filterContent [data-filter-box]').forEach(box => box.classList.toggle('filter-on', on.has(box.dataset.filterBox)));
 }
 
 // ─── Section 5: Table View ───
@@ -1190,7 +1189,7 @@ function hideProfileOverlay() {
 function renderCriteriaFilters() {
   const container = document.getElementById('criteriaFilters');
 
-  // One tab per category, with one card per filter: its name, the tier of the score it feeds, and a select with its answers
+  // One tab per category, with one card per filter: its name, a × that shows while the filter is in use, the tier of the score it feeds, and a select with its answers
   const cats = [...new Set(TAB_FILTERS.map(filter => filter.cat))].map(cat => ({ cat, filters: TAB_FILTERS.filter(filter => filter.cat === cat) }));
 
   // Build tab bar + panels
@@ -1206,9 +1205,10 @@ function renderCriteriaFilters() {
       <div class="criteria-tab-panel${i === 0 ? ' active' : ''}" data-panel="${i}">
         <div class="criteria-columns">
           ${filters.map(filter => `
-            <div class="criteria-card">
+            <div class="criteria-card" data-filter-box="${filter.id}">
               <div class="criteria-card-header" title="${escapeHtml(filter.basis)}">
                 <span class="criteria-filter-name">${escapeHtml(filter.name)}</span>
+                <button type="button" class="filter-clear" data-clear="${filter.id}" title="Remove this filter" aria-label="Remove filter ${escapeHtml(filter.name)}">&times;</button>
                 ${filter.tier ? `<span class="criteria-tier-tag" title="Counts for the ${TIER_INFO[filter.tier].label} part of the score">${TIER_INFO[filter.tier].label}</span>` : ''}
               </div>
               <select class="criteria-select" data-filter="${filter.id}" aria-label="${escapeHtml(filter.name)}">
@@ -1288,6 +1288,14 @@ function renderFilterBar() {
     state.filters.min = parseInt(minScoreSlider.value, 10) || 0;
     document.getElementById('minScoreValue').textContent = state.filters.min;
     onFilterChange();
+  });
+
+  // The × of a filter in the form switches that filter off. The × is gone then: the keyboard focus goes to the filter's control
+  document.getElementById('filterContent').addEventListener('click', e => {
+    const btn = e.target.closest('[data-clear]');
+    if (!btn) return;
+    clearFilter(btn.dataset.clear);
+    btn.closest('[data-filter-box]').querySelector('select, input')?.focus();
   });
 
   // Reset buttons

@@ -171,12 +171,6 @@
 
   // ---------- Rendering ----------
 
-  function parliamentLabel(code) {
-    if (code === GLOBAL) return 'Global (no single parliament)';
-    const p = state.parliaments[code];
-    return p ? `${p.parliament} (${code})` : code;
-  }
-
   // Add the next entries to the list, each card in a cell of the grid. Where a new month (or a year without months) starts, its heading stands in the cell above the card, so the cards run on without a break
   function renderMore(upTo = state.rendered + BATCH) {
     const end = Math.min(upTo, state.filtered.length);
@@ -225,18 +219,11 @@
     el('updatesCount').innerHTML = el('filterSummary').innerHTML;
     el('filterCount').textContent = activeFilterCount() || '';
 
-    const chips = [];
-    if (f.code) chips.push(['code', '', parliamentLabel(f.code)]);
-    state.types.filter(t => f.types.has(t)).forEach(t => chips.push(['type', t, t]));
-    if (f.q) chips.push(['q', '', `“${f.q}”`]);
-    if (f.from || f.to) {
-      const [from, to] = period();
-      chips.push(['years', '', from === to ? `${from}` : !f.to ? `from ${from}` : !f.from ? `until ${to}` : `${from}–${to}`]);
-    }
-    el('activeChips').innerHTML = chips.map(([key, value, label]) =>
-      `<span class="active-chip">${escapeHtml(label)}<button type="button" class="chip-remove" data-key="${key}" data-value="${escapeHtml(value)}" aria-label="Remove filter ${escapeHtml(label)}">&times;</button></span>`
-    ).join('');
     el('resetFilters').disabled = !activeFilterCount();
+
+    // The place of every filter in use in the form is marked (class filter-on), which shows its × there
+    const on = { q: f.q, code: f.code, years: f.from || f.to };
+    el('filterContent').querySelectorAll('[data-filter-box]').forEach(box => box.classList.toggle('filter-on', Boolean(on[box.dataset.filterBox])));
 
     // With a parliament selected, the page says so and links to its profile
     const context = el('updatesContext');
@@ -426,13 +413,15 @@
       if (!f.types.delete(btn.dataset.type)) f.types.add(btn.dataset.type);
       update();
     });
-    el('activeChips').addEventListener('click', e => {
-      const btn = e.target.closest('.chip-remove');
+    // The × of a filter in the form switches that filter off (the search words or the period; the parliament picker has its own). The × is gone then: the keyboard focus goes to the filter's field
+    el('filterContent').addEventListener('click', e => {
+      const btn = e.target.closest('[data-clear]');
       if (!btn) return;
-      if (btn.dataset.key === 'type') f.types.delete(btn.dataset.value);
-      else if (btn.dataset.key === 'years') setPeriod(0, 0);
-      else f[btn.dataset.key] = '';
+      clearTimeout(timer);
+      if (btn.dataset.clear === 'years') setPeriod(0, 0);
+      else f.q = '';
       update();
+      btn.closest('[data-filter-box]').querySelector('input')?.focus();
     });
     el('resetFilters').addEventListener('click', () => {
       Object.assign(f, { q: '', types: new Set(), code: '', from: '', to: '' });

@@ -90,11 +90,14 @@
       </div>
       <div class="filter-content" id="filterContent" data-await>
         <div class="filter-row updates-filters">
-          <div class="filter-group updates-search">
+          <div class="filter-group updates-search" data-filter-box="q">
             <label class="score-slider-label" for="searchInput">Search</label>
-            <input class="text-input" id="searchInput" type="search" placeholder="Keywords, e.g. API transcripts" autocomplete="off">
+            <div class="search-field">
+              <input class="text-input" id="searchInput" type="search" placeholder="Keywords, e.g. API transcripts" autocomplete="off">
+              <button type="button" class="filter-clear" data-clear="q" title="Remove this filter" aria-label="Remove the search words">&times;</button>
+            </div>
           </div>
-          <div class="filter-group">
+          <div class="filter-group" data-filter-box="code">
             <label class="score-slider-label" for="parliamentInput">Parliament</label>
             <div class="combo" id="parliamentCombo">
               <input class="text-input combo-input" id="parliamentInput" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="parliamentList" placeholder="All parliaments" autocomplete="off" spellcheck="false">
@@ -112,8 +115,11 @@
           </div>
         </div>
         <div class="filter-row updates-years-row">
-          <div class="filter-group years-filter" role="group" aria-labelledby="yearsLabel">
-            <span class="score-slider-label" id="yearsLabel">Time period <span class="years-value" id="yearsValue"></span></span>
+          <div class="filter-group years-filter" role="group" aria-labelledby="yearsLabel" data-filter-box="years">
+            <span class="years-head">
+              <span class="score-slider-label" id="yearsLabel">Time period <span class="years-value filter-value" id="yearsValue"></span></span>
+              <button type="button" class="filter-clear" data-clear="years" title="Remove this filter" aria-label="Show all years">&times;</button>
+            </span>
             <div class="years" id="years">
               <div class="years-cols" id="yearsCols"></div>
               <div class="years-track"><span class="years-fill" id="yearsFill"></span></div>
@@ -129,7 +135,6 @@
           </div>
         </div>
         <div class="filter-row filter-actions-row">
-          <div class="active-chips" id="activeChips"></div>
           <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
           <button class="btn-reset" id="resetFilters" type="button">Reset filters</button>
         </div>

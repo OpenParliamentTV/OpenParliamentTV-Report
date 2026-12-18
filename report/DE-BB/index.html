@@ -105,7 +105,7 @@
               Map
             </button>
           </div>
-          <div class="filter-group" id="typeFilter">
+          <div class="filter-group" id="typeFilter" data-filter-box="type">
             <label class="score-slider-label" for="typeSelect">Type</label>
             <select id="typeSelect">
               <option value="">Any</option>
@@ -113,22 +113,24 @@
               <option value="Regional">Regional</option>
               <option value="Supranational">Supranational</option>
             </select>
+            <button type="button" class="filter-clear" data-clear="type" title="Remove this filter" aria-label="Remove filter Type">&times;</button>
           </div>
-          <div class="filter-group" id="regionFilter">
+          <div class="filter-group" id="regionFilter" data-filter-box="region">
             <label class="score-slider-label" for="regionSelect">Region</label>
             <select id="regionSelect" data-filter="region">
               <option value="">Any</option>
             </select>
+            <button type="button" class="filter-clear" data-clear="region" title="Remove this filter" aria-label="Remove filter Region">&times;</button>
           </div>
-          <div class="filter-group filter-score-group">
+          <div class="filter-group filter-score-group" data-filter-box="min">
             <label class="score-slider-label" for="minScoreSlider">
-              Minimum feasibility score: <span id="minScoreValue">0</span> / 23
+              Minimum feasibility score: <span class="filter-value" id="minScoreValue">0</span> / 23
             </label>
+            <button type="button" class="filter-clear" data-clear="min" title="Remove this filter" aria-label="Remove filter Minimum feasibility score">&times;</button>
             <input type="range" id="minScoreSlider" class="score-slider" min="0" max="23" value="0" step="1">
           </div>
         </div>
         <div class="filter-row filter-actions-row">
-          <div class="active-chips" id="activeChips"></div>
           <span class="filter-summary" id="filterSummary"></span>
           <button class="btn-reset" id="resetFilters">Reset filters</button>
         </div>

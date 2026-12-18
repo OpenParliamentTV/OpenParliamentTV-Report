@@ -763,6 +763,7 @@ hr {
 }
 
 .criteria-filter-name {
+  flex: 1; /* the × of a filter in use and the tier tag stand at the right edge */
   font-size: 15px;
   font-weight: 500;
 }
@@ -867,18 +868,12 @@ select:focus {
   cursor: pointer;
 }
 
-/* Active chips & filter summary */
+/* The number of parliaments or updates the filters leave, and the button that resets them */
 .filter-actions-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px;
-}
-
-.active-chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
 }
 
 .filter-summary {
@@ -892,30 +887,74 @@ select:focus {
   flex-shrink: 0;
 }
 
-.active-chip {
-  display: inline-flex;
+/* The × of a filter in the form: it shows while the filter is in use (class filter-on on the filter's group or card, set by the page script) and switches it off */
+.filter-clear {
+  flex: none;
+  display: none;
   align-items: center;
-  gap: 4px;
-  padding: 3px 8px;
-  border-radius: 12px;
-  background: var(--primary-fg-color);
-  color: var(--primary-bg-color);
-  font-size: 12px;
-  font-weight: 400;
-  /* A chip names its filter and answer in full, so a long one wraps */
-  max-width: 100%;
-  line-height: 1.35;
-}
-
-.active-chip .chip-remove {
-  cursor: pointer;
-  opacity: 0.6;
-  font-size: 14px;
+  justify-content: center;
+  align-self: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: none;
+  color: var(--primary-fg-color);
+  font-family: inherit;
+  font-size: 20px;
   line-height: 1;
+  cursor: pointer;
+  opacity: 0.65;
 }
 
-.active-chip .chip-remove:hover {
+.filter-on .filter-clear {
+  display: inline-flex;
+}
+
+.filter-clear:hover,
+.filter-clear:focus-visible {
   opacity: 1;
+}
+
+/* Next to a slider the × keeps its room while it is hidden: a slider that changed its width when its filter comes into use would move under the pointer that drags it */
+.filter-score-group .filter-clear,
+.years-head .filter-clear {
+  display: inline-flex;
+  visibility: hidden;
+}
+
+.filter-score-group.filter-on .filter-clear,
+.filter-on .years-head .filter-clear {
+  visibility: visible;
+}
+
+@media (pointer: coarse) {
+  .filter-clear {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* A filter in use is marked in the form, in the text colour: its card has a border of two pixels (the second drawn as a shadow, so nothing moves), a control outside a card has that border itself; the value is heavier */
+.criteria-card.filter-on {
+  border-color: var(--primary-fg-color);
+  box-shadow: inset 0 0 0 1px var(--primary-fg-color);
+}
+
+.filter-on select,
+.filter-on .text-input {
+  border-color: var(--primary-fg-color);
+  font-weight: 500;
+}
+
+.filter-group.filter-on select,
+.filter-group.filter-on .text-input {
+  box-shadow: inset 0 0 0 1px var(--primary-fg-color);
+}
+
+.filter-on .score-slider-label .filter-value {
+  font-weight: 700;
 }
 
 .btn-reset {
@@ -2341,9 +2380,32 @@ html:not(.js) .profile-action-btn {
   flex-wrap: nowrap;
 }
 
-.updates-search .text-input {
+/* The search field with its ×, which stands in the field at its right edge like the × of the parliament picker; the browser's own × of a search field is left out */
+.search-field {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.search-field .text-input {
   flex: 1;
   min-width: 0;
+}
+
+.filter-on .search-field .text-input {
+  padding-right: 30px;
+}
+
+.search-field .text-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.search-field .filter-clear {
+  position: absolute;
+  right: 4px;
 }
 
 /* The years of the updates: a column per year, with a bar per month for the number of updates and the year below it, and on the baseline of the bars a track with two handles for the first and the last year shown. The handles are two range inputs laid over the track; only their thumbs take the pointer, so a click beside them reaches the column below */
@@ -2351,6 +2413,13 @@ html:not(.js) .profile-action-btn {
   flex: 1 1 100%;
   flex-wrap: nowrap;
   gap: 16px;
+}
+
+/* The label with the years chosen, and the × that shows all years again */
+.years-head {
+  display: flex;
+  align-items: center;
+  gap: 4px;
 }
 
 .score-slider-label .years-value {
@@ -2675,14 +2744,6 @@ html:not(.js) .profile-action-btn {
   background: var(--active-bg-color);
   border-color: var(--active-border-color);
   color: #fff;
-}
-
-button.chip-remove {
-  padding: 0;
-  border: none;
-  background: none;
-  color: inherit;
-  font-family: inherit;
 }
 
 .btn-reset:disabled {
