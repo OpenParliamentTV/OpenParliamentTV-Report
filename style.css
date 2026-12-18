@@ -1193,7 +1193,8 @@ html:not(.js) .main-content > .loading {
   stroke-width: 1;
 }
 
-.hex-report .hex-pin .hex-pin-hit {
+.hex-report .hex-pin .hex-pin-hit,
+.hex-report .hex-cluster .hex-pin-hit {
   fill: transparent;
   stroke: none;
 }
@@ -1212,6 +1213,97 @@ html:not(.js) .main-content > .loading {
   fill: none;
   pointer-events: none;
   vector-effect: non-scaling-stroke;
+}
+
+/* Dots that lie too close together to be told apart are joined into a cluster (app.js): a ring with a part in the score colour of each of its parliaments, around their number on the colour of the page */
+.hex-report .hex-cluster {
+  cursor: pointer;
+}
+
+.hex-report .hex-cluster:focus {
+  outline: none;
+}
+
+.hex-report .hex-cluster-base {
+  fill: var(--primary-bg-color);
+  stroke: var(--primary-bg-color);
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.hex-report .hex-cluster-part {
+  fill: none;
+}
+
+.hex-report .hex-cluster-core {
+  fill: var(--primary-bg-color);
+}
+
+.hex-report .hex-cluster-count {
+  fill: var(--primary-fg-color);
+  font-weight: 600;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+/* The list of the parliaments of a cluster, next to it */
+.map-chooser {
+  position: absolute;
+  z-index: 11;
+  min-width: 200px;
+  max-width: min(320px, calc(100% - 16px));
+  padding: 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--primary-bg-color);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-size: 15px;
+}
+
+.map-chooser-title {
+  margin: 0 4px 4px;
+  font-size: 12px;
+}
+
+.map-chooser-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.map-chooser-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 4px;
+  border-radius: var(--radius);
+  color: var(--primary-fg-color);
+  text-decoration: none;
+}
+
+.map-chooser-item:hover,
+.map-chooser-item:focus-visible {
+  background: var(--secondary-bg-color);
+  outline: none;
+}
+
+.map-chooser-dot {
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.map-chooser-name {
+  flex: 1;
+  min-width: 0;
+}
+
+.map-chooser-score {
+  flex: none;
+  font-variant-numeric: tabular-nums;
 }
 
 .map-tooltip {

@@ -57,6 +57,8 @@ const state = {
   hexmap: null, // the hexagon maps of the data: the fine map of the world and the map of each world region
   mapRegion: '', // the world region the map shows; none is the world
   mapFocus: '',  // the country a tap on the world went to: the map of its region shows it
+  mapType: '',   // the type of parliament the map last went to a region for (mapFollowsType)
+  mapAuto: '',   // the world region the map went to by itself, for a type whose parliaments all lie there; none once the reader chose a map
   mapAt: null,   // the place in the middle of a region's map that is wider than its box, in the units of the drawing; null until the map is placed
   filters: { type: REPORT_TYPES[0], min: 0, values: {} }, // type: the kind of parliament the report shows, one at a time; values: filter id → the values that pass (filters.js)
   addressQuery: '', // the query string the state was last read from or written to
@@ -162,6 +164,7 @@ function onFilterChange() {
   markActiveFilters();
   updateCriteriaTabBadges();
   renderCurrentView();
+  mapFollowsType();
   renderSidebarStats();
 }
 
@@ -346,6 +349,10 @@ const MAP_PIN = 4.5;       // radius of a dot in pixels, at any size of the map
 const MAP_PIN_WORLD = 3;   // on the map of the world, where the dots of one country lie close together and none is hit by a finger (a tap goes to the world region)
 const MAP_PIN_TOUCH = 7;   // on a touch screen and on a phone
 const MAP_PIN_HIT = 10;    // and the radius there within which a finger hits the dot
+const MAP_CLUSTER = 10;       // radius of a cluster of dots in pixels
+const MAP_CLUSTER_TOUCH = 13; // on a touch screen and on a phone
+const MAP_CLUSTER_RING = 3;   // the width of its ring of score colours
+const MAP_PIN_RIM = 1.5;      // the rim of a dot or cluster in pixels (style.css): two marks overlap as soon as their rims do
 const MAP_STILL = window.matchMedia('(prefers-reduced-motion: reduce)');
 const MAP_COARSE = window.matchMedia('(pointer: coarse)');
 
@@ -372,9 +379,10 @@ function renderMap() {
 
   // With the regional parliaments or the European Parliament chosen, no country has a score to show: the countries
   // are the ground the dots stand on, fainter than a country the filters leave out, and the countries of the
-  // parliaments shown (DE of DE-BY) keep the stronger fill, so that the map says where the dots are
+  // parliaments shown keep the stronger fill, so that the map says where they belong: the country of a regional
+  // parliament (DE of DE-BY), the member states of a supranational one (the data names them)
   const dotted = state.filters.type !== 'National';
-  const homes = new Set(dotted ? state.filteredData.map(p => p.shortcode.split('-')[0]) : []);
+  const homes = new Set(dotted ? state.filteredData.flatMap(p => p.members || [p.shortcode.split('-')[0]]) : []);
 
   const land = grid.land.length ? `<path class="fx-geo-land" d="${outline(grid.land, step)}"></path>` : '';
   const countries = national.map(p => {
@@ -430,22 +438,134 @@ function fitMap() {
   const unit = svg.viewBox.baseVal.width / svg.getBoundingClientRect().width; // units of the drawing per pixel
   const r = (!state.mapRegion ? MAP_PIN_WORLD : mapTouch() ? MAP_PIN_TOUCH : MAP_PIN) * unit;
   const hit = (!state.mapRegion ? MAP_PIN_WORLD : mapTouch() ? MAP_PIN_HIT : MAP_PIN) * unit;
-  svg.querySelectorAll('.hex-pin').forEach(pin => {
-    const [x, y] = [Number(pin.dataset.x), Number(pin.dataset.y)];
-    pin.querySelector('.hex-pin-hit').setAttribute('r', hit.toFixed(2));
-    const circle = pin.querySelector('circle:not(.hex-pin-hit)');
-    if (circle) circle.setAttribute('r', r.toFixed(2));
-    const rect = pin.querySelector('rect');
-    if (rect) {
-      const side = r * 1.7;
-      rect.setAttribute('x', (x - side / 2).toFixed(2));
-      rect.setAttribute('y', (y - side / 2).toFixed(2));
-      rect.setAttribute('width', side.toFixed(2));
-      rect.setAttribute('height', side.toFixed(2));
-      rect.setAttribute('transform', `rotate(45 ${x} ${y})`);
-    }
-  });
+  clusterPins(svg, r, hit, unit);
+  markSelectedOnMap();
   placeMap(svg);
+}
+
+// A dot in its size (r, and hit: the circle a finger hits it in) at a place of the drawing
+function placePin(pin, x, y, r, hit) {
+  const set = (node, values) => Object.entries(values).forEach(([name, value]) => node.setAttribute(name, typeof value === 'number' ? value.toFixed(2) : value));
+  set(pin.querySelector('.hex-pin-hit'), { cx: x, cy: y, r: hit });
+  const circle = pin.querySelector('circle:not(.hex-pin-hit)');
+  if (circle) set(circle, { cx: x, cy: y, r });
+  const rect = pin.querySelector('rect');
+  if (rect) {
+    const side = r * 1.7;
+    set(rect, { x: x - side / 2, y: y - side / 2, width: side, height: side, transform: `rotate(45 ${x.toFixed(2)} ${y.toFixed(2)})` });
+  }
+}
+
+// The dots in their size, which depends on the size the map is drawn at, and the clusters. Dots that overlap in any
+// way at that size, rims included, are joined into a cluster, a larger mark with their number that stands in their
+// middle, and so on while any two marks overlap (a cluster is larger than a dot); no dot is moved. Its ring has a
+// part in the score colour of each of its parliaments, the best first, so no colour stands for more than one score.
+// A cluster is chosen like a dot: on the world it leads to the map of the world region, where its dots stand
+// further apart, and on the map of a region it opens the list of its parliaments (openChooser). Drawn again
+// whenever the size of the map changes
+function clusterPins(svg, r, hit, unit) {
+  closeChooser();
+  svg.querySelectorAll('.hex-cluster').forEach(node => node.remove());
+  const pins = [...svg.querySelectorAll('.hex-pin')];
+  const place = pin => [Number(pin.dataset.x), Number(pin.dataset.y)];
+  pins.forEach(pin => {
+    pin.style.display = '';
+    placePin(pin, ...place(pin), r, hit);
+  });
+  const touch = mapTouch();
+  const radius = (touch ? MAP_CLUSTER_TOUCH : MAP_CLUSTER) * unit;
+  const rim = MAP_PIN_RIM * unit;
+  let marks = pins.map(pin => ({ x: place(pin)[0], y: place(pin)[1], r, pins: [pin] }));
+  for (;;) {
+    let best = null;
+    for (let i = 0; i < marks.length; i++) {
+      for (let j = i + 1; j < marks.length; j++) {
+        const [a, b] = [marks[i], marks[j]];
+        // The nearest two first, by how much of the room both need they have
+        const near = Math.hypot(a.x - b.x, a.y - b.y) / (a.r + b.r + rim);
+        if (near < 1 && (!best || near < best.near)) best = { i, j, near };
+      }
+    }
+    if (!best) break;
+    // The cluster stands in the middle of its dots
+    const joined = [...marks[best.i].pins, ...marks[best.j].pins];
+    const sum = joined.reduce(([x, y], pin) => [x + place(pin)[0], y + place(pin)[1]], [0, 0]);
+    marks = marks.filter((mark, k) => k !== best.i && k !== best.j);
+    marks.push({ x: sum[0] / joined.length, y: sum[1] / joined.length, r: radius, pins: joined });
+  }
+
+  const ring = MAP_CLUSTER_RING * unit;
+  const reach = Math.max(radius, (touch ? MAP_PIN_HIT : 0) * unit);
+  const html = marks.filter(mark => mark.pins.length > 1).map(mark => {
+    mark.pins.forEach(pin => { pin.style.display = 'none'; });
+    const members = mark.pins.map(pin => state.data.find(p => p.shortcode === pin.dataset.p))
+      .sort((a, b) => b.feasibility.total - a.feasibility.total || a.shortcode.localeCompare(b.shortcode));
+    const n = members.length;
+    const [x, y] = [mark.x, mark.y];
+    const middle = radius - ring / 2;
+    const at = turn => [x + middle * Math.cos(turn * 2 * Math.PI - Math.PI / 2), y + middle * Math.sin(turn * 2 * Math.PI - Math.PI / 2)];
+    const parts = members.map((p, i) => {
+      const [from, to] = [at(i / n), at((i + 1) / n)];
+      return `<path class="hex-cluster-part" d="M${from[0].toFixed(2)},${from[1].toFixed(2)}A${middle.toFixed(2)},${middle.toFixed(2)} 0 0 1 ${to[0].toFixed(2)},${to[1].toFixed(2)}" style="stroke:${scoreColor(p.feasibility.total, p.feasibility.max)};stroke-width:${ring.toFixed(2)}"></path>`;
+    }).join('');
+    const label = `${n} parliaments close together: ${members.map(p => p.parliament).join(', ')}. ${state.mapRegion ? 'Choose one from the list' : 'Show them on the map of their world region'}`;
+    const circle = (name, size) => `<circle class="${name}" cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${size.toFixed(2)}"></circle>`;
+    return `<g class="hex-cluster" tabindex="0" role="button" data-members="${escapeHtml(members.map(p => p.shortcode).join(' '))}" aria-label="${escapeHtml(label)}">${
+      circle('hex-cluster-base', radius)}${parts}${circle('hex-cluster-core', radius - ring)
+    }<text class="hex-cluster-count" x="${x.toFixed(2)}" y="${y.toFixed(2)}" dy="0.36em" style="font-size:${((touch ? 12 : 10.5) * unit).toFixed(2)}px">${n}</text>${circle('hex-pin-hit', reach)}</g>`;
+  }).join('');
+  if (html) svg.insertAdjacentHTML('beforeend', html);
+}
+
+// The parliaments of a cluster, the best score first (the order of its ring)
+const clusterMembers = cluster => cluster.dataset.members.split(' ').map(code => state.data.find(p => p.shortcode === code));
+
+// A cluster is chosen. On the world its dots are shown where they stand further apart, on the map of their world
+// region; there the list of its parliaments opens
+function chooseCluster(cluster) {
+  const members = clusterMembers(cluster);
+  if (!state.mapRegion && members[0].region && state.hexmap.regions[members[0].region]) zoomMap(members[0].region, members[0].shortcode.split('-')[0]);
+  else openChooser(cluster);
+}
+
+// The list of the parliaments of a cluster, next to it: each a link to the page of its parliament, which a plain
+// click shows in the sidebar like a click on a dot. It closes on Escape, on a click elsewhere and when the map changes
+function openChooser(cluster) {
+  const chooser = document.getElementById('mapChooser');
+  const members = clusterMembers(cluster);
+  chooser.innerHTML = `<p class="map-chooser-title" id="mapChooserTitle">${members.length} parliaments at this place</p>
+    <ul class="map-chooser-list" aria-labelledby="mapChooserTitle">${members.map(p => `
+      <li><a class="map-chooser-item" href="${profileHref(p.shortcode)}" data-code="${escapeHtml(p.shortcode)}">
+        <span class="map-chooser-dot" style="background:${scoreColor(p.feasibility.total, p.feasibility.max)}"></span>
+        <span class="map-chooser-name">${escapeHtml(p.parliament)}</span>
+        <span class="map-chooser-score">${p.feasibility.total}/${p.feasibility.max}</span>
+      </a></li>`).join('')}</ul>`;
+  chooser.hidden = false;
+  chooser.dataset.members = cluster.dataset.members;
+  // Next to the cluster, on the side that has room; where neither side has (a phone), below or above it. The cluster stays in view
+  const box = document.getElementById('mapContainer').getBoundingClientRect();
+  const mark = cluster.querySelector('.hex-cluster-base').getBoundingClientRect();
+  const [width, height] = [chooser.offsetWidth, chooser.offsetHeight];
+  const within = (value, size, room) => Math.max(8, Math.min(value, room - 8 - size));
+  let left = mark.right - box.left + 8;
+  let top = within(mark.top - box.top - 8, height, box.height);
+  if (left + width > box.width - 8) left = mark.left - box.left - 8 - width;
+  if (left < 8) {
+    left = within(mark.left + mark.width / 2 - box.left - width / 2, width, box.width);
+    top = mark.bottom - box.top + 8;
+    if (top + height > box.height - 8) top = Math.max(8, mark.top - box.top - 8 - height);
+  }
+  chooser.style.left = `${left}px`;
+  chooser.style.top = `${top}px`;
+  chooser.querySelector('a').focus({ preventScroll: true });
+}
+
+function closeChooser() {
+  const chooser = document.getElementById('mapChooser');
+  if (!chooser || chooser.hidden) return null;
+  chooser.hidden = true;
+  chooser.innerHTML = '';
+  return document.querySelector(`#hexMap .hex-cluster[data-members="${CSS.escape(chooser.dataset.members)}"]`);
 }
 
 // Where the map of a region stands in its box when it is wider than the box (a touch screen, a phone): where the
@@ -493,7 +613,9 @@ function outlineOnMap(mark, name) {
 // The selected parliament keeps its outline on the map
 function markSelectedOnMap() {
   document.querySelectorAll('#hexMap .hex-selected').forEach(node => node.remove());
-  const mark = state.selectedParliament && document.querySelector(`#hexMap [data-p="${CSS.escape(state.selectedParliament)}"]`);
+  let mark = state.selectedParliament && document.querySelector(`#hexMap [data-p="${CSS.escape(state.selectedParliament)}"]`);
+  // A dot that stands in a cluster: the cluster has the outline
+  if (mark && mark.style.display === 'none') mark = document.querySelector(`#hexMap .hex-cluster[data-members~="${CSS.escape(state.selectedParliament)}"]`);
   if (mark) outlineOnMap(mark, 'hex-selected');
 }
 
@@ -503,6 +625,7 @@ function markSelectedOnMap() {
 // shows first, where it is wider than its box
 function zoomMap(region, focus = '') {
   if (region === state.mapRegion) return;
+  state.mapAuto = '';
   const from = state.mapRegion;
   const before = document.querySelector('#hexMap > svg:not(.fx-hex-ghost)');
   const old = before && !MAP_STILL.matches ? HEXMAP.snapshot(before) : null;
@@ -518,6 +641,34 @@ function zoomMap(region, focus = '') {
   } else {
     HEXMAP.move(svg, old, 600);
   }
+}
+
+// The world region that holds all parliaments of a type and has a map, or none (the national parliaments lie in all)
+function regionOfType(type) {
+  const regions = [...new Set(state.data.filter(p => p.type === type).map(p => p.region))];
+  return regions.length === 1 && state.hexmap?.regions?.[regions[0]] ? regions[0] : '';
+}
+
+// When another type of parliament is chosen, the map goes to the world region that holds all parliaments of that
+// type: the regional parliaments and the European Parliament all lie in Europe, and on the world their dots are
+// small and close together. The World button leads back. From such a type to one that lies in all regions, the map
+// returns to the world, unless the reader chose a map in between. start: the map is not drawn yet
+function mapFollowsType(start = false) {
+  const type = state.filters.type;
+  if (type === state.mapType) return;
+  state.mapType = type;
+  const region = regionOfType(type);
+  const target = region || (state.mapAuto && state.mapRegion === state.mapAuto ? '' : null);
+  if (target === null || target === state.mapRegion) return;
+  if (!start && state.activeView === 'map' && state.filteredData.length) {
+    zoomMap(target);
+  } else {
+    // The map is not shown: it is drawn at its new place when it is
+    state.mapRegion = target;
+    state.mapFocus = '';
+    state.mapAt = null;
+  }
+  state.mapAuto = region;
 }
 
 // The country of the hexagon of the world nearest to a click or tap, as its national parliament
@@ -555,6 +706,7 @@ function initMap() {
 
   const parliamentOf = mark => state.data.find(p => p.shortcode === mark.dataset.p);
   container.addEventListener('click', event => {
+    const cluster = event.target.closest('.hex-cluster');
     const mark = event.target.closest('[data-p]');
     // A mark is a link to the page of its parliament, which the browser opens when asked to open it elsewhere; a plain click stays on the map
     if (mark && opensElsewhere(event)) return;
@@ -566,14 +718,35 @@ function initMap() {
       if (country && country.region) zoomMap(country.region, country.shortcode);
       return;
     }
-    if (mark) selectParliament(parliamentOf(mark));
+    if (cluster) chooseCluster(cluster);
+    else if (mark) selectParliament(parliamentOf(mark));
   });
   container.addEventListener('keydown', event => {
-    const mark = event.target.closest('[data-p]');
+    const mark = event.target.closest('[data-p], .hex-cluster');
     if (mark && (event.key === 'Enter' || event.key === ' ')) {
       event.preventDefault();
-      selectParliament(parliamentOf(mark));
+      if (mark.matches('.hex-cluster')) chooseCluster(mark);
+      else selectParliament(parliamentOf(mark));
     }
+  });
+
+  // The list of a cluster: a plain click on a parliament shows it in the sidebar; Escape and a click elsewhere close the list
+  const chooser = document.getElementById('mapChooser');
+  chooser.addEventListener('click', event => {
+    const item = event.target.closest('.map-chooser-item');
+    if (!item || opensElsewhere(event)) return;
+    event.preventDefault();
+    const p = state.data.find(d => d.shortcode === item.dataset.code);
+    closeChooser();
+    selectParliament(p);
+  });
+  chooser.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    event.stopPropagation();
+    closeChooser()?.focus({ preventScroll: true });
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!chooser.hidden && !event.target.closest('#mapChooser, .hex-cluster')) closeChooser();
   });
 
   // Hover: the tooltip and an outline, for a mouse only (on a touch screen the tooltip would stay open, and the
@@ -588,20 +761,21 @@ function initMap() {
   };
   container.addEventListener('pointermove', event => {
     if (event.pointerType !== 'mouse') return;
-    const mark = container.classList.contains('fx-hex-dragging') ? null : event.target.closest('[data-p]');
+    const mark = container.classList.contains('fx-hex-dragging') ? null : event.target.closest('[data-p], .hex-cluster');
     if (!mark) return leave();
     if (mark !== over) {
       leave();
       over = mark;
       line = outlineOnMap(mark, 'hex-over');
-      showTooltip(event, parliamentOf(mark), tooltip);
+      if (mark.matches('.hex-cluster')) showClusterTooltip(event, mark, tooltip);
+      else showTooltip(event, parliamentOf(mark), tooltip);
     } else {
       moveTooltip(event, tooltip);
     }
   });
   container.addEventListener('pointerleave', leave);
   container.addEventListener('focusin', event => {
-    const mark = event.target.closest('[data-p]');
+    const mark = event.target.closest('[data-p], .hex-cluster');
     if (line) line.remove();
     line = mark && mark.matches(':focus-visible') ? outlineOnMap(mark, 'hex-over') : null;
   });
@@ -615,6 +789,7 @@ function initMap() {
     const svg = container.querySelector('svg:not(.fx-hex-ghost)');
     if (svg && state.mapRegion && state.mapAt !== null) state.mapAt = HEXMAP.centreOf(svg);
     leave();
+    closeChooser();
   });
 
   new ResizeObserver(fitMap).observe(container);
@@ -631,6 +806,18 @@ function showTooltip(event, d, tooltip) {
       <div class="score-bar" style="width:50px"><div class="score-bar-fill" style="width:${(f.total / f.max * 100).toFixed(0)}%;background:${sc}"></div></div>
       <span>${f.total}/${f.max}</span>
     </div>
+  `;
+  tooltip.classList.add('visible');
+  moveTooltip(event, tooltip);
+}
+
+// The tooltip of a cluster: how many parliaments it holds, their codes, and what a click does
+function showClusterTooltip(event, cluster, tooltip) {
+  const members = clusterMembers(cluster);
+  tooltip.innerHTML = `
+    <div class="tt-name">${members.length} ${escapeHtml(members[0].type.toLowerCase())} parliaments</div>
+    <div class="tt-meta">${escapeHtml(members.map(p => p.shortcode).join(', '))}</div>
+    <div class="tt-meta">${state.mapRegion ? 'Click to choose one' : 'Click to zoom in'}</div>
   `;
   tooltip.classList.add('visible');
   moveTooltip(event, tooltip);
@@ -1400,6 +1587,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   // The page of a parliament starts with the report of that parliament's type, unless the address names one, so that the report behind the profile lists it
   const entry = profileFromPath();
   if (entry && !new URLSearchParams(location.search).has('type')) state.filters.type = entry.type;
+  mapFollowsType(true);
   syncFilterControls();
   syncViewButtons();
 
