@@ -3542,12 +3542,6 @@ a.findings-chip:hover {
   color: #fff;
 }
 
-/* A regional parliament, which only the list of corpora names: they are not part of the findings, so their codes have a dashed outline */
-.findings-chip-regional {
-  border-style: dashed;
-  border-color: color-mix(in srgb, var(--primary-fg-color) 60%, transparent);
-}
-
 /* The parliaments of a corpus that the report has no profile of: a grey count after its codes, which names them on pointing */
 .findings-chip-more {
   line-height: 1.5;
@@ -3557,7 +3551,7 @@ a.findings-chip:hover {
   cursor: help;
 }
 
-/* The kinds of code in the legend of the list of corpora */
+/* The "+ N" in the legend of the list of corpora */
 .findings-chip-sample {
   margin-right: 6px;
   line-height: 1.5;

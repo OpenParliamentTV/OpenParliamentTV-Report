@@ -2,7 +2,7 @@
    Findings page and Background page — findings.js
    Each of the two pages is one long text, written in findings/index.html and background/index.html. This script adds four things to it; the Background page has the first three (of the charts only the list of corpora) and no parliament to mark:
    1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position. At the end of each section's heading, a link that copies the address of the section.
-   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which names the regional parliaments a corpus covers, for completeness, as codes with a dashed outline. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
+   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which stands on the Background page and names every parliament with a profile that a corpus covers, also the regional ones and the European Parliament. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
    3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link. Counts that are parts of each other (the steps to documented interfaces) are a funnel: bars on one scale, with a filled shape that narrows from the end of one to the end of the next.
    4. The marked parliament. The reader can pick one parliament (?mark=DE in the address): its marks are outlined in every chart, and a pointer stands under the part of a bar that counts it.
    Colours: violet for video, magenta for the proceedings, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip).
@@ -374,13 +374,13 @@
   // What every mark of one parliament carries (a code, a square of the map, a dot): the link to its profile, the parliament it stands for (data-p), which the tooltip and the mark read, and what the chart says about it (data-tip). tab: false keeps a mark out of the order of the Tab key, for marks that repeat what another chart or a list offers
   const markAttrs = (p, tip = '', tab = true) => `href="${root}report/${encodeURIComponent(p.shortcode)}/"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
 
-  // A parliament as a code that links to its profile. A regional parliament, which only the list of corpora names, has a dashed outline
+  // A parliament as a code that links to its profile
   function chip(code) {
     const p = parliamentsByCode[code];
-    return `<a class="type-badge findings-chip${isNational(p) ? '' : ' findings-chip-regional'}" ${markAttrs(p)}>${escapeHtml(code)}</a>`;
+    return `<a class="type-badge findings-chip" ${markAttrs(p)}>${escapeHtml(code)}</a>`;
   }
 
-  // The codes in order, the national parliaments before the regional ones
+  // The codes in order, the national parliaments before the regional ones and the European Parliament, which only the list of corpora names
   const chips = codes => [...codes].sort((a, b) => isNational(parliamentsByCode[b]) - isNational(parliamentsByCode[a]) || a.localeCompare(b)).map(chip).join('');
 
   // A bar in parts with its counts on it. parts are { value, tone or fill (a class of its own), label, short, name, group, figure, count }: name is the figure whose count the part shows (or figure the figure itself, for a part that no name stands for), and where the Report can show its parliaments the part itself is the link; count: false leaves the count out. The counts sit in small plates, at the left in a solid part and at the right in the others, so that in a column of bars they line up at both ends. fitCounts() finds a place for a count that is wider than its part. Below the bar stand the counts as text, which shows only where a count had to be left out. A small pointer under a part says that the marked parliament is one of those it counts. flip draws the bar from right to left, for the left half of mirrored bars
@@ -923,10 +923,8 @@
     ROMPAR: ['Manually segmented and transcribed recordings of the Romanian and Moldovan parliaments, for speech recognition', 'https://huggingface.co/datasets/avramandrei/rompar', '2026'],
   };
 
-  // The parliaments a corpus covers that the report has no profile of: historical parliaments, and parliaments of territories, regions and cities that the report does not include; and the European Parliament, whose profile is not part of the findings. They count in the number of the corpus, so that it is the corpus's own, and stand as a grey "+ N" after its codes, which names them on pointing. Kept by hand from each corpus's own documentation of its parliaments (for WorldSpeech the dataset card)
+  // The parliaments a corpus covers that the report has no profile of: historical parliaments, and parliaments of territories, regions and cities that the report does not include. They count in the number of the corpus, so that it is the corpus's own, and stand as a grey "+ N" after its codes, which names them on pointing. Kept by hand from each corpus's own documentation of its parliaments (for WorldSpeech the dataset card)
   const CORPUS_OUTSIDE = {
-    ParlLawSpeech: ['European Parliament'],
-    ParlEE: ['European Parliament'],
     RegioParl: ['Bundesrat, Germany'],
     GerParCor: [
       'Reichstag of the North German Confederation and Customs Parliament, 1867–1895',
@@ -949,9 +947,9 @@
   };
 
   function renderCorpora(data) {
-    // The families of the corpora that the profiles list. Unlike everything else on the page this includes the regional parliaments: some corpora cover mostly them (the German state parliaments), and a corpus without them would look smaller than it is. Their codes have a dashed outline, and the caption says that they are not part of the findings
+    // The families of the corpora that the profiles list. Unlike the figures and charts, which are about the national parliaments, the list names every parliament with a profile: some corpora cover mostly regional parliaments (the German state parliaments), and a corpus without them would look smaller than it is
     const families = {};
-    for (const p of data.parliaments.filter(p => isNational(p) || p.type === 'Regional')) {
+    for (const p of data.parliaments) {
       for (const corpus of p.corpora || []) {
         if (!corpus.family) continue;
         const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), kind: 'text', outside: CORPUS_OUTSIDE[corpus.family] || [] });
@@ -967,13 +965,13 @@
     // The parliaments of a corpus that the report has no profile of, as a grey "+ N" that names them
     const more = family => {
       if (!family.outside.length) return '';
-      const names = `Not part of the findings: ${family.outside.join('; ')}`;
+      const names = `Without a profile in this report: ${family.outside.join('; ')}`;
       return `<span class="type-badge findings-chip-more" title="${escapeHtml(names)}" aria-label="${escapeHtml(`${family.outside.length} more. ${names}`)}">+ ${number(family.outside.length)}</span>`;
     };
     const group = (title, kind, hue) => {
       const members = Object.values(families).filter(family => family.kind === kind).sort((a, b) => size(b) - size(a) || a.name.localeCompare(b.name));
       if (!members.length) return '';
-      return `<section class="fx-corpus-group">
+      return `<section class="fx-corpus-group" data-kind="${kind}">
         <h3>${key(hue, 'strong')}${title}</h3>
         <div class="fx-corpora">${members.map(family => `<div class="fx-corpus">
             <h4>${escapeHtml(family.name)} <span class="fx-count">${number(size(family))}</span></h4>
@@ -983,9 +981,9 @@
           </div>`).join('')}</div>
       </section>`;
     };
-    const regional = Object.values(families).some(family => [...family.codes].some(code => !isNational(parliamentsByCode[code])));
+    // The legend says what the grey "+ N" is; the codes need none
     const outside = Object.values(families).some(family => family.outside.length);
-    const legend = regional || outside ? `<p class="fx-legend"><span><span class="type-badge findings-chip findings-chip-sample" aria-hidden="true">DE</span>National parliament</span>${regional ? '<span><span class="type-badge findings-chip findings-chip-regional findings-chip-sample" aria-hidden="true">DE-BY</span>Regional parliament, not part of the findings</span>' : ''}${outside ? '<span><span class="type-badge findings-chip-more findings-chip-sample" aria-hidden="true">+ 4</span>Other parliaments, not part of the findings</span>' : ''}</p>` : '';
+    const legend = outside ? '<p class="fx-legend"><span><span class="type-badge findings-chip-more findings-chip-sample" aria-hidden="true">+ 4</span>Parliaments without a profile in this report</span></p>' : '';
     return legend + group('Aligned with the recordings', 'aligned', 'link') + group('Samples for speech recognition', 'sample', 'slate') + group('Text only', 'text', 'record');
   }
 

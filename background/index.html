@@ -13,15 +13,15 @@
   <meta property="og:title" content="Background: Architecture and Related Work">
   <meta property="og:description" content="How Open Parliament TV joins video and proceedings, and the research and open data communities it builds upon.">
   <meta property="og:url" content="https://research.openparliament.tv/background/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/background.jpg?v=a9718beecb">
+  <meta property="og:image" content="https://research.openparliament.tv/share/background.jpg?v=01a75aa735">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Open Parliament TV Research. Background: the page, with the import pipeline that joins the video and the proceedings of a parliament">
+  <meta property="og:image:alt" content="Open Parliament TV Research. Background: the page, with its list of research corpora and the parliaments each of them covers">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Background: Architecture and Related Work">
   <meta name="twitter:description" content="How Open Parliament TV joins video and proceedings, and the research and open data communities it builds upon.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/background.jpg?v=a9718beecb">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/background.jpg?v=01a75aa735">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -112,7 +112,7 @@
     </div>
   </header>
 
-  <!-- The page is built like the Findings page and run by the same script, findings.js: the contents list (sidebar on wide screens, a bar under the header on narrow ones) is built from the sections, and the counts in the text (data-fig), the pictures next to them (data-stat) and the list of corpora (data-figure) are filled in from db/parliaments.json. The counts are of the national parliaments unless data-in names another group; the list of corpora also names the regional parliaments of each corpus, marked as such. The values written here are those of the day the text was written and show only when the data cannot be loaded. The lists of projects (fx-projects) are written here by hand: each entry has its period, its status (active: solid key; not updated: striped; ended: empty) and one sentence, sorted by the year the project started, entries without a published start date last -->
+  <!-- The page is built like the Findings page and run by the same script, findings.js: the contents list (sidebar on wide screens, a bar under the header on narrow ones) is built from the sections, and the counts in the text (data-fig), the pictures next to them (data-stat) and the list of corpora (data-figure) are filled in from db/parliaments.json. The counts are of the national parliaments unless data-in names another group; the list of corpora names every parliament with a profile that a corpus covers, also the regional parliaments and the European Parliament. The values written here are those of the day the text was written and show only when the data cannot be loaded. The lists of projects (fx-projects) are written here by hand: each entry has its period, its status (active: solid key; not updated: striped; ended: empty) and one sentence, sorted by the year the project started, entries without a published start date last -->
   <main class="app-main app-layout">
     <div class="findings-layout" data-await>
     <nav class="panel findings-toc" id="findingsToc" aria-label="Contents" hidden>
@@ -127,7 +127,7 @@
     <article class="panel page-panel findings-body" id="findingsBody">
       <header class="findings-head">
         <h1>Background</h1>
-        <p class="findings-lead">This page holds the background to the <a class="btn-link btn-inline" href="../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> and its <a class="btn-link btn-inline" href="../findings/"><span class="icon-list-bullet" aria-hidden="true"></span>Findings</a>. The first part describes how <b>Open Parliament TV</b> imports the video and the proceedings of a parliament and joins the two. The second part describes the field around this work: <b>research corpora, document standards, other projects that join text and video, services built on parliamentary data</b> and the communities behind them.</p>
+        <p class="findings-lead">Our work on <a href="https://openparliament.tv/" target="_blank" rel="noopener">Open Parliament TV</a> builds on decades of research, standards development and open data practice by parliaments, civil society, and academic communities. On this page we describe the most important concepts of our <b>architecture</b> and summarize <b>related work</b> and projects. </p>
         <p class="findings-lead" id="findingsDate">The counts and the list of corpora are calculated from the current parliament profiles <br>(data of <b><time id="findingsUpdated" datetime="2026-12-16">16 December 2026</time></b>).</p>
         <p class="findings-note findings-error" id="findingsError" hidden>The current data could not be loaded. The counts in the text are those of 16 December 2026, and the list of corpora is missing. Please reload the page.</p>
       </header>
@@ -136,7 +136,14 @@
 
       <section class="findings-section" id="pipeline" data-part="Open Parliament TV Architecture" data-toc="Import pipeline">
         <h2><span class="findings-num">1</span> <span class="findings-icon fx-hue-link"><span class="icon-flow-cascade" aria-hidden="true"></span></span> <span>The Open Parliament TV import pipeline</span></h2>
-        <p class="findings-lead">Each parliament needs its own code for three steps: fetching the data, parsing it, and merging text with video. The result of these steps is one file per session in a format that is the same for all parliaments. All further steps work on this file and are shared.</p>
+        <p class="findings-lead">Open Parliament TV is first and foremost a <b>search engine and interactive video platform</b> for parliamentary debates. The core of our <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Platform" target="_blank" rel="noopener">platform</a> is a technical architecture that automatically synchronises the video recordings of the speeches with the official text proceedings.</p>
+        <p>This allows us to make the <b>videos searchable word by word in a full text search</b>. Via the synchronisation of video recordings and written proceedings, we can additionally provide:</p>
+        <ul>
+          <li><b>interactive transcripts</b> (click on a sentence &gt; jump to that point in the video)</li>
+          <li><b>contextual annotations</b> (additional information on mentioned people, organisations, topics, laws and documents directly in the video player)</li>
+          <li><b>improved means of participation</b> (quoting, embedding and sharing specific video segments in the context of the full speech)</li>
+        </ul>
+        <p>Every parliament publishes its video recordings and its proceedings in its own way. The first step of the import pipeline is therefore written separately for each parliament: it fetches the data, parses it and merges text with video. The result is one file per session in a common format, with one entry per speech. The two steps that follow, enriching and publishing, are the same for all parliaments.</p>
         <figure class="findings-figure findings-flow" aria-label="The import pipeline">
           <div class="findings-flow-step findings-flow-source">
             <h3>Parliament</h3>
@@ -161,7 +168,7 @@
                 <p>Validate, commit to the data repository</p>
               </div>
             </div>
-            <p class="findings-flow-caption">Step 1 is written separately for each parliament. Steps 2 and 3 are shared. <b>Tools</b> runs the steps. The <b>Conductor</b> queues and schedules the jobs and shows their logs.</p>
+            <p class="findings-flow-caption">Step 1 is written separately for each parliament. Steps 2 and 3 are shared. <b>OpenParliamentTV-Tools</b> runs the steps. <b>OpenParliamentTV-Conductor</b> queues and schedules the jobs and shows their logs.</p>
           </div>
           <div class="findings-flow-step findings-flow-source">
             <h3><span class="icon-database" aria-hidden="true"></span> Data repository</h3>
@@ -172,7 +179,7 @@
             <p>Search, player, citations</p>
           </div>
         </figure>
-        <p>We split this into two programs. <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools" target="_blank" rel="noopener">Tools</a> contains the pipeline, with one adapter per parliament and the shared stages. The <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Conductor" target="_blank" rel="noopener">Conductor</a> is a web application that runs Tools: it queues jobs, runs them on a schedule, shows their logs and publishes the results. The Conductor does not deal with any parliament-specific formats. These are handled in the adapters.</p>
+        <p>Two programs do this work. <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools" target="_blank" rel="noopener">OpenParliamentTV-Tools</a> is the pipeline itself. It holds the code of step 1 for each parliament, which we call the adapter of that parliament, and the code of the shared steps 2 and 3. <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Conductor" target="_blank" rel="noopener">OpenParliamentTV-Conductor</a> is a web application that operates the pipeline: it starts the imports on a schedule, queues them, shows their logs and publishes the results. Everything that is specific to one parliament is in its adapter, so a new parliament needs a new adapter and no change to the rest.</p>
         <p>The results are committed as files to a public repository per parliament, and the platform imports them from there. This means the data in the common format is available as open data as well. At the moment <span class="fig" data-fig="status.operational" data-in="all">1</span> parliament runs in production and <span class="fig" data-fig="status.development" data-in="all">22</span> are in development, including <span class="fig" data-fig="status.development" data-in="regional">9</span> German state parliaments.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
@@ -188,9 +195,15 @@
       </section>
 
       <section class="findings-section" id="joining" data-part="Open Parliament TV Architecture" data-toc="Matching and alignment">
-        <h2><span class="findings-num">2</span> <span class="findings-icon fx-hue-link"><span class="icon-puzzle" aria-hidden="true"></span></span> <span>Matching, alignment and segmentation</span></h2>
-        <p class="findings-lead">The word "alignment" is used for three different tasks. Record matching finds out which text belongs to which video. Forced alignment determines the second at which each sentence starts. Speech segmentation splits a continuous recording into speeches. There are working methods for the first two tasks. For speech segmentation there is no general solution yet.</p>
+        <h2><span class="findings-num">2</span> <span class="findings-icon fx-hue-link"><span class="icon-puzzle" aria-hidden="true"></span></span> <span>Segmentation, matching and alignment</span></h2>
+        <p class="findings-lead">Joining text and video is often simply called "alignment", but it covers three different tasks. Speech segmentation splits a continuous recording into speeches. Record matching finds out which text belongs to which video. Forced alignment determines the second at which each sentence starts. There are working methods for record matching and forced alignment. For speech segmentation there is no general solution yet.</p>
         <figure class="findings-figure findings-ops" aria-label="The three tasks">
+          <div class="findings-op">
+            <svg viewBox="0 0 160 70" role="img" aria-label="One long recording with unknown cut points"><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="26" width="152" height="18" rx="2"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M42 18V52M79 18V52M121 18V52" stroke-dasharray="3 3"/></g><g fill="currentColor" font-size="13" font-family="inherit" text-anchor="middle"><text x="42" y="14">?</text><text x="79" y="14">?</text><text x="121" y="14">?</text></g></svg>
+            <h3>Speech segmentation</h3>
+            <p><b>Where does each speech start and end?</b> The recording of a whole session has to be split into speeches before they can be matched with the proceedings.</p>
+            <p class="findings-op-state findings-op-open">Unsolved, <br>no general tool available</p>
+          </div>
           <div class="findings-op">
             <svg viewBox="0 0 160 70" role="img" aria-label="Three texts connected to three video clips"><g class="fx-ink-record" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="6" width="44" height="14" rx="2"/><rect x="4" y="28" width="44" height="14" rx="2"/><rect x="4" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><rect x="10" y="11" width="30" height="1.5"/><rect x="10" y="15" width="20" height="1.5"/><rect x="10" y="33" width="30" height="1.5"/><rect x="10" y="37" width="24" height="1.5"/><rect x="10" y="55" width="30" height="1.5"/><rect x="10" y="59" width="16" height="1.5"/></g></g><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="112" y="6" width="44" height="14" rx="2"/><rect x="112" y="28" width="44" height="14" rx="2"/><rect x="112" y="50" width="44" height="14" rx="2"/><g fill="currentColor" stroke="none"><path d="M129 9v8l8-4z"/><path d="M129 31v8l8-4z"/><path d="M129 53v8l8-4z"/></g></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M48 13H112M48 35H112M48 57H112" stroke-dasharray="3 3"/></g></svg>
             <h3>Record matching</h3>
@@ -203,20 +216,14 @@
             <p><b>When does each sentence start?</b> The text of one speech is aligned with the audio of the same speech. The result is a start time for every sentence.</p>
             <p class="findings-op-state">Solved, requires the audio and text of one speech</p>
           </div>
-          <div class="findings-op">
-            <svg viewBox="0 0 160 70" role="img" aria-label="One long recording with unknown cut points"><g class="fx-ink-video" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="26" width="152" height="18" rx="2"/></g><g class="fx-ink-link" fill="none" stroke="currentColor" stroke-width="2"><path d="M42 18V52M79 18V52M121 18V52" stroke-dasharray="3 3"/></g><g fill="currentColor" font-size="13" font-family="inherit" text-anchor="middle"><text x="42" y="14">?</text><text x="79" y="14">?</text><text x="121" y="14">?</text></g></svg>
-            <h3>Speech segmentation</h3>
-            <p><b>Where does each speech start and end?</b> The recording of a whole session has to be split into speeches before they can be matched with the proceedings.</p>
-            <p class="findings-op-state findings-op-open">Unsolved, <br>no general tool available</p>
-          </div>
         </figure>
-        <p>The tasks build on each other. Records have to be matched first, because forced alignment needs to know which audio belongs to which text. Both methods require that the speeches are already separated, either by the parliament or by a tool.</p>
+        <p>The tasks build on each other. Record matching and forced alignment both require that the speeches are already separated. Where the parliament publishes the speeches separately, as clips or with their times, segmentation is not needed. Records then have to be matched before forced alignment, because forced alignment needs to know which audio belongs to which text.</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
+          <p><b>Segmentation.</b> To find speeches in a recording without speech times, a tool would have to detect speaker changes in the audio or read the name captions in the video image, and then match the segments with the proceedings. Automatic transcription has made this easier. We do not know of a general tool that has been tested on parliamentary recordings. Errors of such a tool would attribute text to the wrong speaker.</p>
           <p><b>List of speeches.</b> Proceedings and video often differ in what they treat as a speech. The proceedings may split a contribution that the video has as one clip, or contain interjections for which there is no clip. One of the two therefore has to serve as the list to which the other is attached. In our adapters this is the proceedings if they have more structure (Germany), the video list if the video system has an entry for each speaker (Sweden, Spain), or the proceedings with their clock times mapped onto the recording of the day (the Netherlands, Denmark, Poland).</p>
           <p><b>Pairing.</b> If both sides use the same ID, pairing is a simple lookup. Otherwise we align the two lists as sequences with an algorithm of the Needleman-Wunsch type, which allows gaps on both sides, using speaker names and the order of the speeches. To detect wrong pairs we check the number of characters per second of video. Spoken German has about 16. A text paired with the wrong clip produces values in the hundreds.</p>
           <p><b>Clock time and video time.</b> Proceedings give the time of day, while positions in a video are counted from the start of the file. Recordings often start several minutes before the session, and a session can be split over several files. To convert between the two we need the time of day at which each file starts. This is rarely published.</p>
-          <p><b>Segmentation.</b> To find speeches in a recording without speech times, a tool would have to detect speaker changes in the audio or read the name captions in the video image, and then match the segments with the proceedings. Automatic transcription has made this easier. We do not know of a general tool that has been tested on parliamentary recordings. Errors of such a tool would attribute text to the wrong speaker.</p>
         </details>
       </section>
 
@@ -259,7 +266,7 @@
           <figcaption>Research corpora that span several parliaments</figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>The list shows only corpora that span several parliaments, each with the year of its publication and the parliaments it covers. Corpora of a single parliament are not in it (see <a href="#single-corpora">Corpora of one parliament</a>). The list counts the national parliaments and also names the regional parliaments a corpus covers, which are not part of the findings (see the <a href="../findings/#method">Method section of the Findings</a>). It only shows corpora listed in the profiles, so a corpus may cover more parliaments than shown.</p>
+        <p>The list shows only corpora that span several parliaments, each with the year of its publication and the parliaments it covers. Corpora of a single parliament are not in it (see <a href="#single-corpora">Corpora of one parliament</a>). The counts above are of the national parliaments. The list names every parliament a corpus covers, also the regional parliaments and the European Parliament, and the number next to a corpus counts them all. It only shows corpora listed in the profiles, so a corpus may cover more parliaments than shown.</p>
         <p><b>Text corpora.</b> The text corpora contain speeches with speakers in one schema for all countries. The oldest in the list were published in 2019 and 2020, the newest in 2026. <a href="https://www.clarin.eu/parlamint" target="_blank" rel="noopener">ParlaMint</a> adds linguistic annotation and, for some countries, Wikidata IDs for speakers. <a href="https://doi.org/10.7910/DVN/L4OAKN" target="_blank" rel="noopener">ParlSpeech</a> and <a href="https://parllawspeech.org/" target="_blank" rel="noopener">ParlLawSpeech</a>, built for political science, hold the full texts of the speeches with speaker and party; ParlLawSpeech also links them to the bills and laws they concern.</p>
         <p><b>Aligned corpora.</b> Corpora that align the proceedings give each speech, sentence or word of the sessions they cover its time in the recording. <a href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener">ParlaSpeech</a>, published from 2022, does this for the transcripts of ParlaMint.</p>
         <p><b>Datasets for speech recognition.</b> These datasets appeared in 2025 and 2026 (<a href="https://huggingface.co/datasets/disco-eth/EuroSpeech" target="_blank" rel="noopener">EuroSpeech</a>, <a href="https://huggingface.co/datasets/disco-eth/WorldSpeech" target="_blank" rel="noopener">WorldSpeech</a>, <a href="https://huggingface.co/datasets/intronhealth/afrispeech-parliament" target="_blank" rel="noopener">AfriSpeech-Parliament</a>). They hold only selected segments of a few seconds, matched with the transcript. Many segments name their source recording and their start and end time, which shows that the text can be aligned with the video, but the segments do not place the speeches of the proceedings in time. We therefore do not count these datasets as aligned.</p>
