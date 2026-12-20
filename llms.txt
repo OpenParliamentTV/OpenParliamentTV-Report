@@ -1,6 +1,6 @@
 # Open Parliament TV Research
 
-> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,198 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
+> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,208 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
 
 The site is updated continuously, and the Integration Feasibility Report is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
 
@@ -8,8 +8,8 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 
 - [Introduction](https://research.openparliament.tv/): why and how the report was made
 - [Integration Feasibility Report](https://research.openparliament.tv/report/): all parliaments by score, with filters; the page of a parliament is https://research.openparliament.tv/report/{CODE}/
-- [Findings](https://research.openparliament.tv/findings/): method, limits and what holds across the national parliaments
-- [Background](https://research.openparliament.tv/background/): the import pipeline of Open Parliament TV, how text and video are joined, and the research corpora, document standards, related projects and services, each with its period and status
+- [Findings](https://research.openparliament.tv/findings/national-parliaments/): method, limits and what holds across the national parliaments
+- [Background](https://research.openparliament.tv/background/): the import pipeline of Open Parliament TV, how text and video are joined, how Wikidata IDs identify people, organisations and terms across parliaments, and the research corpora, document standards, related projects and services, each with its period and status
 - [Updates](https://research.openparliament.tv/updates/): the log of updates; those concerning one parliament at https://research.openparliament.tv/updates/{CODE}/; an update has the address https://research.openparliament.tv/updates/#{ID}
 
 ## Data
@@ -96,7 +96,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [Mecklenburg-Vorpommern State Parliament, Germany (DE-MV)](https://research.openparliament.tv/db/profiles/DE-MV.md): Regional, feasibility score 14/23, verified 2026-10-28
 - [Lower Saxony State Parliament, Germany (DE-NI)](https://research.openparliament.tv/db/profiles/DE-NI.md): Regional, feasibility score 19/23, verified 2026-10-26
 - [Landtag of North Rhine-Westphalia, Germany (DE-NW)](https://research.openparliament.tv/db/profiles/DE-NW.md): Regional, feasibility score 12/23, verified 2026-10-29
-- [Rhineland-Palatinate State Parliament, Germany (DE-RP)](https://research.openparliament.tv/db/profiles/DE-RP.md): Regional, feasibility score 14/23, verified 2026-10-27
+- [Rhineland-Palatinate State Parliament, Germany (DE-RP)](https://research.openparliament.tv/db/profiles/DE-RP.md): Regional, feasibility score 16/23, verified 2026-10-27
 - [Schleswig-Holstein State Parliament, Germany (DE-SH)](https://research.openparliament.tv/db/profiles/DE-SH.md): Regional, feasibility score 12/23, verified 2026-10-27
 - [Saarland State Parliament, Germany (DE-SL)](https://research.openparliament.tv/db/profiles/DE-SL.md): Regional, feasibility score 14/23, verified 2026-10-28
 - [Saxony State Parliament, Germany (DE-SN)](https://research.openparliament.tv/db/profiles/DE-SN.md): Regional, feasibility score 13/23, verified 2026-10-28
@@ -202,7 +202,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [Spanish Parliament (ES)](https://research.openparliament.tv/db/profiles/ES.md): National, feasibility score 20/23, verified 2026-10-27
 - [Parliament of the Canary Islands, Spain (ES-CN)](https://research.openparliament.tv/db/profiles/ES-CN.md): Regional, feasibility score 15/23, verified 2026-10-27
 - [Parliament of Catalonia, Spain (ES-CT)](https://research.openparliament.tv/db/profiles/ES-CT.md): Regional, feasibility score 10/23, verified 2026-10-27
-- [Parliament of Galicia, Spain (ES-GA)](https://research.openparliament.tv/db/profiles/ES-GA.md): Regional, feasibility score 13/23, verified 2026-10-28
+- [Parliament of Galicia, Spain (ES-GA)](https://research.openparliament.tv/db/profiles/ES-GA.md): Regional, feasibility score 15/23, verified 2026-10-28
 - [Basque Parliament, Spain (ES-PV)](https://research.openparliament.tv/db/profiles/ES-PV.md): Regional, feasibility score 4/23, verified 2026-10-29
 - [Parliament of Sri Lanka (LK)](https://research.openparliament.tv/db/profiles/LK.md): National, feasibility score 11/23, verified 2026-10-29
 - [National Legislature of Sudan (SD)](https://research.openparliament.tv/db/profiles/SD.md): National, feasibility score 2/23, verified 2026-10-30

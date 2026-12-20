@@ -77,7 +77,7 @@ const TAB_FILTERS = [
       none: 'No current record of the debates, or its source is unreachable',
       pdf: 'Record only as PDF or scanned documents',
       pages: 'Text in HTML pages or word-processor files (DOC, DOCX, ODT)',
-      data: 'Text as machine-readable data (XML, JSON, CSV)',
+      data: 'Text as machine-readable data (XML, JSON, CSV, subtitle files)',
     },
     of: byPoints('B1', 'none', 'pdf', 'pages', 'data'),
   },

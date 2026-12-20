@@ -164,4 +164,6 @@ Separate silos. Within a sitting, the clips of an agenda item are matched to the
 
 ## Notes
 
+The Landtag's documents are searched on its website; no documentation system and no vendor are named.
+
 abgeordnetenwatch.de has member data for the Landtag, which can help to resolve speaker names.

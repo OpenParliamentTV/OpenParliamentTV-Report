@@ -9,6 +9,9 @@ RedirectMatch 404 ^/\.git
 
 ErrorDocument 404 /404.html
 
+# The Findings are sub pages, each in a folder of its own: /findings/ leads to the first of them. The server keeps the query, the browser the place in the page (?mark=DE, #method). findings/index.html does the same where these settings do not apply
+RedirectMatch 302 ^/findings/?$ /findings/national-parliaments/
+
 # A page has one address: /report/index.html is /report/
 <IfModule mod_rewrite.c>
   RewriteEngine On

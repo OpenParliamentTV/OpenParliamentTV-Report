@@ -190,6 +190,8 @@ Sittings are joined by number and date, which both the XML and the recording tit
 
 ## Notes
 
+The Parlamentsdokumentation runs on the parliamentary documentation software of GLOMAS Deutschland GmbH (Cuadra STAR), which the Landtag chose in a public tender in 2004. Behind it stands the Landtag's own procedure system ELVIS, which a new system (LISA.BB, contracted to bridgefield GmbH in 2026-05) is to replace at the beginning of 2027; the tender notices do not say whether the public portal changes.
+
 ### OPTV implementation
 
 OPTV investigated the parliament in 2026-05 and deferred an adapter; no adapter exists.

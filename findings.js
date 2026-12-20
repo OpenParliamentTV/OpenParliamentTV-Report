@@ -1,6 +1,6 @@
 /* ================================================================
    Findings page and Background page — findings.js
-   Each of the two pages is one long text, written in findings/index.html and background/index.html. This script adds four things to it; the Background page has the first three (of the charts only the list of corpora) and no parliament to mark:
+   Each of the two pages is one long text, written in findings/national-parliaments/index.html (the first sub page of the Findings) and background/index.html. This script adds four things to it; the Background page has the first three (of the charts only the list of corpora) and no parliament to mark:
    1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position. At the end of each section's heading, a link that copies the address of the section.
    2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which stands on the Background page and names every parliament with a profile that a corpus covers, also the regional ones and the European Parliament. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
    3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link. Counts that are parts of each other (the steps to documented interfaces) are a funnel: bars on one scale, with a filled shape that narrows from the end of one to the end of the next.
@@ -18,7 +18,27 @@
   const el = id => document.getElementById(id);
   // The elements that match selector within any of roots (the page, or some of its figures)
   const within = (roots, selector) => roots.flatMap(root => [...root.querySelectorAll(selector)]);
-  const number = value => value.toLocaleString('en-GB');
+
+  // A page of findings about another group of parliaments, in another language (a sub page on a group of regional parliaments, with a script of its own loaded before this one), describes itself in window.FINDINGS_PAGE before this script runs. All of it is optional, and without it the page is one about the national parliaments, in English:
+  //   group    the group its figures are about where none is named (data-in), and groups: { name: { query, only } } what such a group is: filters of the Report, written as in its address, and a test that narrows them, since the Report has no filter for a country. A figure of such a group has no link to the Report
+  //   locale   for numbers and dates, and text: the words this script itself writes (TEXT)
+  //   name(p)  what a parliament is called in labels; tip(p, value) the tooltip of its marks
+  //   named(text, figure)   a number in the text that counts parliaments, where the Report has no link for it: the page names them
+  //   share(figure, hue, whole)   the picture of a share in a stat tile, whole being the parliaments it is a share of; codes(list) the parliaments of a figure as a list in the text; listed(list) the same in words, for the title of a part of a bar
+  //   charts(kit, data)     its own charts by name (data-figure), drawn with the parts of this script that kit hands over
+  const PAGE = window.FINDINGS_PAGE || {};
+  const GROUP = PAGE.group || 'national';
+  const LOCALE = PAGE.locale || 'en-GB';
+  const TEXT = {
+    of: 'of',
+    none: 'none',
+    copy: 'Copy link to this section',
+    copySection: name => `Copy link to the section ${name}`,
+    copied: 'Link copied',
+    noChart: 'This chart is drawn from the report\'s data, which could not be loaded.',
+    ...PAGE.text,
+  };
+  const number = value => value.toLocaleString(LOCALE);
 
   // ----- Contents list and current section -----
 
@@ -111,8 +131,8 @@
       const link = document.createElement('a');
       link.className = 'findings-copy-link';
       link.href = `#${section.id}`;
-      link.title = 'Copy link to this section';
-      link.setAttribute('aria-label', `Copy link to the section ${name}`);
+      link.title = TEXT.copy;
+      link.setAttribute('aria-label', TEXT.copySection(name));
       link.innerHTML = '<span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span>';
       heading.append(link);
       const icon = link.firstElementChild;
@@ -128,7 +148,7 @@
           return;
         }
         icon.className = 'icon-ok';
-        done.textContent = 'Link copied';
+        done.textContent = TEXT.copied;
         link.classList.add('copied');
         clearTimeout(timer);
         timer = setTimeout(() => {
@@ -268,7 +288,7 @@
   // The hexagon maps as the data brings them (scripts/hexgrid-*.txt): the fine map of the world and the map of each world region, each with its columns and rows, the hexagons of its national parliaments and those of land without one
   let hexmap = null;
 
-  const groupQuery = group => GROUPS[group] ?? `type=National&region=${encodeURIComponent(group)}`;
+  const groupQuery = group => GROUPS[group] ?? PAGE.groups?.[group]?.query ?? `type=National&region=${encodeURIComponent(group)}`;
   const stateOf = (...queries) => parseReportQuery(`?${queries.filter(Boolean).join('&')}`);
   // The state of a group with the filters of a figure; the group of all types is a state without a type, unless the figure names one
   const stateIn = (group, ...queries) => {
@@ -276,13 +296,17 @@
     if (group === 'all' && !queries.some(query => /(^|&)type=/.test(query || ''))) state.type = '';
     return state;
   };
-  const membersOf = state => parliaments.filter(p => matchesReportFilters(p, state));
+  // The parliaments that pass a set of filters; in a group of the page (PAGE.groups), those of them that are of the group
+  const membersOf = (state, group) => {
+    const only = PAGE.groups?.[group]?.only;
+    return parliaments.filter(p => matchesReportFilters(p, state) && (!only || only(p)));
+  };
 
   // A figure: { v: its value, of: what it is a share of, list: the parliaments it counts, members: the parliaments its filters give, href: the Report page with these parliaments }; a figure of COUNTED has no members and no href
-  function figureOf(name, group = 'national') {
+  function figureOf(name, group = GROUP) {
     const id = `${group}/${name}`;
     if (figureCache[id]) return figureCache[id];
-    const whole = membersOf(stateIn(group));
+    const whole = membersOf(stateIn(group), group);
     let figure;
     if (name === 'score.mean') {
       // Not a count, so it has no link
@@ -312,18 +336,18 @@
       figure = { v: whole.filter(COUNTED[name]).length, of: whole.length, list: whole.filter(COUNTED[name]) };
     } else if (name in FIGURES) {
       const state = stateIn(group, FIGURES[name]);
-      figure = { v: membersOf(state).length, of: whole.length, state };
+      figure = { v: membersOf(state, group).length, of: whole.length, state };
     } else {
       if (!PUBLISHED) console.warn(`findings: no figure "${name}"`);
       figure = { v: 0, of: whole.length };
     }
     if (figure.state) {
-      figure.members = membersOf(figure.state);
+      figure.members = membersOf(figure.state, group);
       // A count that does not come from the filters is linked only if the filters give the same parliaments
       if (figure.counted !== undefined && figure.members.length !== figure.counted) {
         if (!PUBLISHED) console.warn(`findings: the filters of "${name}" (${group}) give ${figure.members.length} parliaments, the count is ${figure.counted}`);
         delete figure.members;
-      } else if (figure.state.type) {
+      } else if (figure.state.type && !PAGE.groups?.[group]) {
         figure.href = `${root}report/${reportQuery({ ...figure.state, view: 'table' })}`;
       }
     }
@@ -340,9 +364,9 @@
     return shown === 1 ? 'Show this parliament in the Integration Feasibility Report' : `Show these ${number(shown)} parliaments in the Integration Feasibility Report`;
   }
 
-  // text as a link to the Report if the figure has one, as it is if not
+  // text as a link to the Report if the figure has one; if not, as the page names its parliaments (PAGE.named), or as it is
   function linked(text, figure) {
-    if (!figure.href) return text;
+    if (!figure.href) return PAGE.named && figure.list ? PAGE.named(text, figure) : text;
     const label = linkLabel(figure);
     return `<a class="fig-link" href="${escapeHtml(figure.href)}" title="${label}" aria-label="${escapeHtml(`${text}: ${label}`)}">${text}${LINK_ICON}</a>`;
   }
@@ -354,8 +378,8 @@
   };
 
   function formatFigure(figure, format) {
-    if (format === 'dec') return figure.v.toFixed(1);
-    if (format === 'of') return `${number(figure.v)} of ${number(figure.of)}`;
+    if (format === 'dec') return figure.v.toLocaleString(LOCALE, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    if (format === 'of') return `${number(figure.v)} ${TEXT.of} ${number(figure.of)}`;
     if (format === 'pct') return percent(figure.v, figure.of);
     return number(figure.v);
   }
@@ -372,7 +396,7 @@
   let parliamentsByCode = {};
 
   // What every mark of one parliament carries (a code, a square of the map, a dot): the link to its profile, the parliament it stands for (data-p), which the tooltip and the mark read, and what the chart says about it (data-tip). tab: false keeps a mark out of the order of the Tab key, for marks that repeat what another chart or a list offers
-  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/${encodeURIComponent(p.shortcode)}/"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
+  const markAttrs = (p, tip = '', tab = true) => `href="${root}report/${encodeURIComponent(p.shortcode)}/"${tab ? '' : ' tabindex="-1"'} data-p="${escapeHtml(p.shortcode)}"${tip ? ` data-tip="${escapeHtml(tip)}"` : ''} aria-label="${escapeHtml(`${PAGE.name ? PAGE.name(p) : isNational(p) ? p.country : p.parliament}${tip ? `: ${tip}` : ''}`)}"`;
 
   // A parliament as a code that links to its profile
   function chip(code) {
@@ -396,7 +420,7 @@
       const attrs = `class="fx-seg ${fill(part)}${holds ? ' fx-holds-mark' : ''}" style="flex-grow:${part.value}"`;
       return figure?.href
         ? `<a ${attrs} href="${escapeHtml(figure.href)}" title="${escapeHtml(`${text(part)}: ${linkLabel(figure)}`)}" aria-label="${escapeHtml(`${text(part)}: ${linkLabel(figure)}`)}">${plate}</a>`
-        : `<span ${attrs} title="${escapeHtml(text(part))}">${plate}</span>`;
+        : `<span ${attrs} title="${escapeHtml(`${text(part)}${PAGE.listed && figure?.list?.length ? `: ${PAGE.listed(figure.list)}` : ''}`)}">${plate}</span>`;
     }).join('');
     const one = shown.filter(part => part.count !== false).length === 1;
     return `<div class="fx-meter-box fx-hue-${hue}${flip ? ' fx-flip' : ''}${one ? ' fx-meter-one' : ''}">
@@ -680,7 +704,7 @@
 
   // The format of the proceedings: the levels of the criterion "Proceedings format", and the fill of each: solid for data, striped for what has to be parsed, the neutral track for no proceedings
   const FORMATS = [
-    ['record.data', 'Data (XML, JSON, CSV)', 'strong'],
+    ['record.data', 'Data (XML, JSON, CSV, subtitle files)', 'strong'],
     ['record.pages', 'HTML pages or Word files', 'mid'],
     ['record.pdf', 'PDF only', 'mid'],
     ['record.none', 'No current proceedings', 'none'],
@@ -1021,7 +1045,7 @@
       line?.remove();
       line = outlineCountry(mark, 'over');
       shown = mark;
-      tip.innerHTML = `<div class="tt-name">${escapeHtml(p.parliament)}</div>
+      tip.innerHTML = PAGE.tip ? PAGE.tip(p, mark.dataset.tip || '') : `<div class="tt-name">${escapeHtml(p.parliament)}</div>
         <div class="tt-meta">${escapeHtml(p.shortcode)} &middot; ${escapeHtml(p.country)}</div>
         ${mark.dataset.tip ? `<div class="tt-value">${escapeHtml(mark.dataset.tip)}</div>` : ''}
         <div class="tt-score">${scoreBar(p.feasibility.total)}<span>${p.feasibility.total}/${MAX_SCORE}</span></div>`;
@@ -1151,7 +1175,7 @@
   function fillFigures() {
     const differences = [];
     document.querySelectorAll('[data-fig]').forEach(node => {
-      const { fig: name, in: group = 'national', fmt = 'n' } = node.dataset;
+      const { fig: name, in: group = GROUP, fmt = 'n' } = node.dataset;
       const figure = figureOf(name, group);
       const text = formatFigure(figure, fmt);
       if (node.textContent !== text) differences.push({ key: name, group, written: node.textContent, current: text });
@@ -1173,7 +1197,7 @@
   // The picture of a share, in front of its text: data-stat names the figure and data-of, if given, the figure it is a share of (data-in and data-of-in name their groups); data-v and data-of as numbers draw a share that is not in the data. A tile whose figure the Report can show is a link as a whole
   function fillStats() {
     document.querySelectorAll('.fx-stat').forEach(node => {
-      const { stat, in: group = 'national', of, ofIn = 'national', v } = node.dataset;
+      const { stat, in: group = GROUP, of, ofIn = GROUP, v } = node.dataset;
       const hue = [...node.classList].find(name => name.startsWith('fx-hue-')).slice('fx-hue-'.length);
       const figure = stat ? figureOf(stat, group) : null;
       const value = figure ? figure.v : Number(v);
@@ -1181,7 +1205,7 @@
       node.querySelector('.fx-stat-mark')?.remove();
       node.querySelector('.fx-stat-link')?.remove();
       const claim = node.textContent.replace(/\s+/g, ' ').trim();
-      node.insertAdjacentHTML('afterbegin', `<div class="fx-stat-mark">${shareGraphic(value, whole, hue)}</div>`);
+      node.insertAdjacentHTML('afterbegin', `<div class="fx-stat-mark">${figure?.list && PAGE.share ? PAGE.share(figure, hue, figureOf(of || WHOLES[stat] || 'n', of ? ofIn : group).list) : shareGraphic(value, whole, hue)}</div>`);
       if (figure?.href) {
         const label = `${claim}: ${linkLabel(figure)}`;
         node.insertAdjacentHTML('beforeend', `<a class="fx-stat-link" href="${escapeHtml(figure.href)}" title="${linkLabel(figure)}" aria-label="${escapeHtml(label)}">${LINK_ICON}</a>`);
@@ -1191,14 +1215,15 @@
 
   function fillCodes() {
     document.querySelectorAll('[data-codes]').forEach(node => {
-      node.innerHTML = chips((figureOf(node.dataset.codes).members || []).map(p => p.shortcode)) || 'none';
+      const list = figureOf(node.dataset.codes).list || [];
+      node.innerHTML = (PAGE.codes ? PAGE.codes(list) : chips(list.map(p => p.shortcode))) || TEXT.none;
     });
   }
 
   function fillDate(updated) {
     const time = el('findingsUpdated');
     time.dateTime = updated;
-    time.textContent = new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    time.textContent = new Date(`${updated}T00:00:00Z`).toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   }
 
   function renderCharts(data, figures = document.querySelectorAll('[data-figure]')) {
@@ -1212,6 +1237,8 @@
       steps: () => renderSteps(),
       regions: () => renderRegions(data),
       corpora: () => renderCorpora(data),
+      // The charts of a page of its own, drawn with the parts of this script
+      ...PAGE.charts?.({ figureOf, meter, key, number, percent, markAttrs, escapeHtml, root, MAX_SCORE, hostingOf, parliaments: () => parliaments }, data),
     };
     figures.forEach(figure => {
       const chart = charts[figure.dataset.figure];
@@ -1264,7 +1291,7 @@
       el('findingsError').hidden = false;
       // A chart that was not drawn says so in its place
       document.querySelectorAll('[data-figure] .findings-figure-body').forEach(body => {
-        if (!body.children.length) body.innerHTML = '<p class="findings-fallback">This chart is drawn from the report\'s data, which could not be loaded.</p>';
+        if (!body.children.length) body.innerHTML = `<p class="findings-fallback">${escapeHtml(TEXT.noChart)}</p>`;
       });
     }
     // The charts change the height of the page: go to the place the visitor left, or to the linked place, and find the current section

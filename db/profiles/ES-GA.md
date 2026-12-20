@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Galician |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:8/11, Engineering:3/9, Operations:2/3) |
+| **Integration Feasibility** | 15/23 (Data:8/11, Engineering:5/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,10 +37,10 @@
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | HLS URL in the plain HTML of the watch page; recording IDs from the RSS feed and the item JSON. Against: Akamai refuses plain HTTP clients; requests with a browser fingerprint pass without a browser. |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | No | PDF only. |
-| **Proceedings Format** | PDF | |
+| **Machine-Readable Proceedings Access** | Yes | WebVTT subtitle track per recording part in the Mediateca player, an automatic transcript; the Diario de Sesións is PDF only. |
+| **Proceedings Format** | WebVTT, PDF | The WebVTT text is the subtitles of the recordings |
 | **Proceedings Standard** | None | |
-| **Per-Speech Proceedings Text** | Extractable | Each contribution starts with the speaker's name in capitals and a colon. |
+| **Per-Speech Proceedings Text** | Extractable | The subtitles are split by the speech time ranges of the player data; in the PDF each contribution starts with the speaker's name in capitals and a colon. |
 | **Per-Speech Identifier** | Yes | Marker ID of each speech in the player data; the text has none. |
 | **Speaker Name** | Yes | Speaker name per speech marker in the player data; name in the speaker line of the PDF. |
 | **Speaker Party / Faction** | Yes | Parliamentary group per speech marker in the player data, empty for the President of the Parliament and government members who are not deputies. |
@@ -72,6 +72,17 @@
 - **Per-speech segmentation:** Extractable via the speaker line in capitals before each contribution
 - **Speaker metadata:** Name in the speaker line, office and name for government members; group abbreviation and page per intervention in the summary (sumario)
 - **Notes:** One Diario de Sesións per sitting day (Serie Pleno), numbered within the legislature, at `https://www.parlamentodegalicia.es/sitios/web/BibliotecaDiarioSesions/D{legislature}{number, four digits}.pdf`. The RSS feed `/Rss/Dspg` lists each new issue with legislature, number, date and PDF link. The order of business (orde do día) at the start lists each agenda item with its initiative number and code, e.g. "62466 (12/PNP-004390)". Clock times are given only in words, for the opening or resumption and the close of the sitting. The PDF appears about three weeks after the sitting. The hosts refuse plain HTTP clients like the Mediateca.
+
+### Mediateca subtitles
+
+- **URL:** https://mediateca.parlamentodegalicia.gal/
+- **Coverage:** Plenary recordings from 2022-11 to present, with gaps (some recordings of 2024 and 2025 have none); none on older recordings
+- **Format:** WebVTT
+- **Standard:** None
+- **Access:** Direct download; the URL is in the watch page
+- **Per-speech segmentation:** Extractable by splitting the cues at the speech time ranges of the player data
+- **Speaker metadata:** None in the subtitles; speaker, person ID and group come from the speech markers of the same recording
+- **Notes:** The watch page names one WebVTT file per recording part (`/f/webvtt/{id}.vtt`), which the public player shows through its subtitle button without a login. It is an automatic Galician transcript with recognition errors, without speaker names, and covers the whole part; cue times count from the start of the part, like the speech markers. The file is there within days of the sitting, before the Diario de Sesións. The host refuses plain HTTP clients like the rest of the Mediateca.
 
 ## Resource URLs
 
@@ -114,7 +125,7 @@ Text and video are separate systems. A Diario de Sesións and the recording part
 ### Blockers and Gaps
 
 - The speech times, speaker data and HLS URLs for `media.videoFileURI`, `dateStart` and `people[]` come from undocumented endpoints that can change without notice, behind an Akamai check that needs a browser-fingerprinted HTTP client.
-- `textContents` has to be parsed from PDFs, which appear about three weeks after the sitting.
+- `textContents` comes either from the subtitles, an automatic transcript with recognition errors that has to be split by the speech time ranges, or from the PDFs, which have to be parsed and appear about three weeks after the sitting.
 - `session.number`: the Diario de Sesións number (one per sitting day) is the only session number in the sources.
 - The text has no speech ID, so `textContents[].originTextID` has to be built from the Diario number and the position.
 - `people[].faction` is empty for the President of the Parliament and for government members who are not deputies.
@@ -134,8 +145,8 @@ Text and video are separate systems. A Diario de Sesións and the recording part
 | A3 | Programmatic video access | 1 | HLS URL in the watch page HTML; HLS downloadable |
 | A4 | Video format directness | 0 | HLS only, no MP4 download |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 1 | PDF only |
-| B2 | Per-speech text | 1 | Speaker lines in the PDF |
+| B1 | Proceedings format | 3 | WebVTT subtitles per recording part. Against: an automatic transcript, not the Diario de Sesións, which is PDF only |
+| B2 | Per-speech text | 1 | Subtitles split by the speech time ranges, or speaker lines in the PDF |
 | B3 | Speaker metadata quality | 2 | Name and group per speech in the player data. Against: the text has the name only, the group only in the summary |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 1 | Speech markers and speaker lines matched by sequence within agenda items that share the initiative code; no shared speech ID |
@@ -146,7 +157,7 @@ Text and video are separate systems. A Diario de Sesións and the recording part
 | D1 | Existing tooling | 0 | The ParlaMint-ES-GA scripts read the parliament's internal document files, last commit 2023-04; the Diario scraper dates from 2013 |
 | D2 | Language simplicity | 2 | Galician only; Spanish appears in quotations. Against: Spanish is co-official in Galicia (Statute of Autonomy, art. 5) |
 | D3 | Incremental update feasibility | 2 | RSS feeds of new recordings (ID, body, date, agenda items) and of new Diarios (number, date) |
-| | **Total** | **13/23** | |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

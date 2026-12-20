@@ -58,7 +58,7 @@ const CRITERIA_INFO = {
       0: 'No current record of the debates, or its source is unreachable',
       1: 'Record only as PDF',
       2: 'Text in HTML pages or Word files',
-      3: 'Text as data (XML, JSON, CSV)',
+      3: 'Text as data (XML, JSON, CSV, subtitle files)',
     },
   },
   B2: {

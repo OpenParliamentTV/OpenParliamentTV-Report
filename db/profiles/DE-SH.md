@@ -156,6 +156,8 @@ Video and protocol share no identifier. The Mediathek gives each speech its date
 
 ## Notes
 
+LIS-SH, online since 2003-04, and its portal e-lissh run on Cuadra STAR, supplied by GLOMAS Deutschland GmbH.
+
 ### OPTV implementation
 
 An OPTV adapter exists (In development). It reads the Mediathek's speech list and speech pages for electoral period 20, takes the sitting number from the protocol list page, and joins text parsed from the protocol PDFs to the Mediathek entries by speaker. The text path is experimental and not validated. Electoral periods 18 and 19 are in the Mediathek but not processed.

@@ -32,7 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end second of each agenda item in the stream, from the API. |
 | **Per-Speech Timestamps Available** | Yes | Start and end second of each speech in the stream, from the API. |
 | **Video Format** | HLS (M3U8) | |
-| **Video Hosting** | Own | |
+| **Video Hosting** | Own | Plenar-TV is an offer of the Landtag; its imprint names seis akustik GmbH for the realisation, and its privacy notice says that the archive is on a server run by STRATO AG |
 | **Programmatic Video Download** | Yes | HLS segments without login; MP4 of any time range from the platform's download service. |
 | **Video Download Format** | MP4 | Rendered by the platform for the requested range. |
 | **Machine-Readable Video Access** | Yes | The API gives stream name and speech offsets; the clip URL follows a fixed pattern. |
@@ -163,6 +163,8 @@ Video, agenda items and speakers come from one source: the API lists the speeche
 - **Proceedings Text:** https://www.landtag-niedersachsen.de/impressum/ (Drucksachen and plenary protocols are official works without copyright under § 5 Abs. 2 UrhG; no changes, source required)
 
 ## Notes
+
+The documentation system NILAS runs on Cuadra STAR, supplied by GLOMAS Deutschland GmbH, which the Landtag chose in 2005; the Landtag's website has a document search of its own.
 
 ### OPTV implementation
 

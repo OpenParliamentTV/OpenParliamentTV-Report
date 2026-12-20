@@ -873,7 +873,7 @@ function renderSidebarStats() {
   container.innerHTML = `
     <div class="sidebar-tabs" role="tablist" aria-label="About the report">${tabs}</div>
     ${panel('score', `
-    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers. The score describes how feasible it is to import a parliament's current debates into Open Parliament TV. It is not a ranking of parliaments (<a href="${OPTV.root}findings/#method">more info</a>): </p>
+    <p class="sidebar-desc">Each parliament is scored 0–23 based on 14 criteria grouped into three tiers. The score describes how feasible it is to import a parliament's current debates into Open Parliament TV. It is not a ranking of parliaments (<a href="${OPTV.root}findings/national-parliaments/#method">more info</a>): </p>
 
     <table class="sidebar-table">
       <thead><tr><th>Tier</th><th>Max</th><th>What it measures</th></tr></thead>
@@ -1194,7 +1194,8 @@ function pageBefore() {
   if (from.origin !== location.origin || !from.href.startsWith(OPTV.root) || history.length < 2) return null;
   const page = from.href.slice(OPTV.root.length).split(/[?#]/)[0].replace(/index\.html$/, '');
   if (page.startsWith('updates/')) return 'Updates';
-  return { '': 'Introduction', 'findings/': 'Findings', 'background/': 'Background' }[page] || null;
+  if (page.startsWith('findings/')) return 'Findings';
+  return { '': 'Introduction', 'background/': 'Background' }[page] || null;
 }
 
 // Whether the open profile is the one a link from another page of this site led to

@@ -164,6 +164,8 @@ The video clips are the spine: each carries speaker, faction, member ID and agen
 
 ## Notes
 
+The Landtag's documents are searched on its website; the documentation system behind the search has no public name and no named vendor.
+
 ### OPTV implementation
 
 An adapter exists for WP 19 (In development). It builds the per-speech spine from the playlist JSON and joins the protocol PDF text onto it; alignment and entity extraction are experimental. It reads the sitting overview under `/plon2-webanzeige/` and both playlist sources, takes the sitting number from the overview's heading, and converts the clip start times from UTC.

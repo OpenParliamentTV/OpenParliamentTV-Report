@@ -167,4 +167,6 @@ Sittings are joined by sitting number and date, which the playlist title and the
 
 ## Notes
 
+The Parlamentsdatenbank runs on the portal software of the STAR family, which GLOMAS Deutschland GmbH supplies to other Landtage; the Landtag names no vendor.
+
 abgeordnetenwatch.de has member data for the Landtag, which can help to resolve speaker names.

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | In development |
-| **Integration Feasibility** | 14/23 (Data:8/11, Engineering:3/9, Operations:3/3) |
+| **Integration Feasibility** | 16/23 (Data:8/11, Engineering:5/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -37,8 +37,8 @@
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | File names follow sitting and running number and can be enumerated. Against: the speaker of each file is listed only in OPAL. |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | No | PDF only; the XML export has no sittings after 2025-01-27. |
-| **Proceedings Format** | PDF | |
+| **Machine-Readable Proceedings Access** | Yes | WebVTT subtitle track in the stream of each sitting recording on the video platform; the plenary protocol is PDF only, and the XML export has no sittings after 2025-01-27. |
+| **Proceedings Format** | WebVTT, PDF | The WebVTT text is the subtitles of the sitting recordings |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | Extractable | A speaker line precedes each contribution in the PDF. |
 | **Per-Speech Identifier** | No | The file name has no electoral period and is reused in the next one. |
@@ -81,6 +81,17 @@
 - **Per-speech segmentation:** Extractable via the speaker lines
 - **Speaker metadata:** Name and party, or name and office, in the speaker line
 - **Notes:** The directory index lists for each sitting the protocol (`{sitting}-P-{WP}.pdf`), the invitation and the decision record with their upload dates. Each contribution begins with a line such as "Abg. Tobias Vogt, CDU:", and the table of contents lists the agenda items with their speakers and pages. OPAL links each protocol and each speech to these files.
+
+### Video platform subtitles
+
+- **URL:** https://landtag-rheinland-pfalz.media.video.taxi/
+- **Coverage:** The sitting recordings of WP 19 (from 2026-05-18); the recordings of WP 17 have no subtitles
+- **Format:** WebVTT
+- **Standard:** None
+- **Access:** HLS subtitle track
+- **Per-speech segmentation:** No; one track per sitting recording, without speaker labels
+- **Speaker metadata:** None
+- **Notes:** The HLS playlist of each sitting recording (`https://5240.cdn.video.taxi/{id}/stream.m3u8`, with the ID of the recording's page) lists a WebVTT subtitle track in segments, on the plain recording and on the one with sign language. Cue times count from the start of the recording. The subtitles follow the spoken word and cover the whole sitting. Nothing connects them to the per-speech files of OPAL, which carry no start time.
 
 ### XML export of the plenary protocols
 
@@ -134,7 +145,7 @@ OPAL's speech list gives each file its speaker, party and protocol pages, which 
 
 ### Blockers and Gaps
 
-- The proceedings are PDF only. `textContents`, `session.number`, `agendaItem.officialTitle`, `agendaItem.title` and the speakers in `people[]` have to be parsed from the protocols; the XML export ended in 2025-01.
+- The plenary protocol is PDF only, and the subtitles of the sitting recordings have no speaker labels and no link to the per-speech files. `textContents`, `session.number`, `agendaItem.officialTitle`, `agendaItem.title` and the speakers in `people[]` have to be parsed from the protocols; the XML export ended in 2025-01.
 - The list that connects video files with speakers and protocol pages is only in OPAL pages that a browser renders, so the adapter has to run a browser; otherwise files and speeches are matched by order alone.
 - No start time per speech is published. `dateStart` can only be estimated from the sitting's start time in the protocol (to the minute) and the clip durations.
 - File URLs are reused in the next electoral period: each WP 19 sitting replaces the files of the WP 18 sitting with the same number.
@@ -154,7 +165,7 @@ OPAL's speech list gives each file its speaker, party and protocol pages, which 
 | A3 | Programmatic video access | 1 | MP4 URLs from the file name pattern, direct download |
 | A4 | Video format directness | 1 | Direct MP4 |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 1 | PDF only; XML export ended 2025-01-27 |
+| B1 | Proceedings format | 3 | WebVTT subtitles in the stream of the sitting recordings. Against: they are not the protocol, which is PDF only, and they are not split by speech; the XML export ended 2025-01-27 |
 | B2 | Per-speech text | 1 | Speaker lines in the PDF (Extractable) |
 | B3 | Speaker metadata quality | 1 | Name and party only in the PDF speaker line |
 | | **C: Integration Complexity** | | |
@@ -166,7 +177,7 @@ OPAL's speech list gives each file its speaker, party and protocol pages, which 
 | D1 | Existing tooling | 1 | OPTV DE-RP adapter |
 | D2 | Language simplicity | 2 | German only |
 | D3 | Incremental update feasibility | 1 | Directory index lists invitations and protocols with dates; polling required |
-| | **Total** | **14/23** | |
+| | **Total** | **16/23** | |
 
 ## Copyright / Terms of Use
 
@@ -175,6 +186,7 @@ OPAL's speech list gives each file its speaker, party and protocol pages, which 
 
 ## Notes
 
+- OPAL runs on STAR, supplied by GLOMAS Deutschland GmbH; the Landtag has recorded its documents with it since the 16th electoral period (2011).
 - The OPTV adapter reads per-sitting XML (ePlenarprotokoll "Basisdokument", produced with Dataport's Word add-in) that the Landtag supplied for WP 18 sittings 77 to 85 except 79 (2024-12 to 2025-04). It has one element per speech with speaker, party and agenda item but is not published; regular delivery would replace PDF parsing.
 - The protocol PDFs are rendered with an XSL-FO formatter (Antenna House), which works from XML source data that the Landtag does not publish.
 

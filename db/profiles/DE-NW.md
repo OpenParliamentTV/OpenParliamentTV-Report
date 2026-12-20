@@ -153,6 +153,8 @@ The video page links the sitting's protocol, and both sides give the sitting num
 
 ## Notes
 
+The documentation system is the Landtag's own portal (Dokumentenarchiv), with no named vendor; the Landtag also runs the Parlamentsspiegel, the joint index of the documents of all Landtage. A contract for the Parlamentsdatenbank and the members' database was awarded in 2026-09; the award notice names no contractor.
+
 ### OPTV implementation
 
 An OPTV adapter exists (In development). It builds speeches from the Mediathek speech list, with the offsets in seconds from each speech's page, and joins the text of the HTML protocol per agenda item; this join is not validated. The processed data covers three sittings of 2026-01 (115 to 117).

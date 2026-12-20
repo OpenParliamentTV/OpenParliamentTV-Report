@@ -155,6 +155,8 @@ Sittings are joined by chamber, sitting number and date, which the video title a
 
 ## Notes
 
+PARiS is a STAR Web application, the older interface of the software family that GLOMAS Deutschland GmbH supplies to other Landtage; the Bürgerschaft names no vendor.
+
 The Bürgerschaft also meets as Stadtbürgerschaft, the city council of the city of Bremen, with its own sitting numbers and protocols (`/dokumente/wp{WP}/stadt/protokoll/P{WP}S{NNNN}.pdf`); the Vimeo channel holds its sittings from 2014-02-25. The assessment describes the Landtag sittings; the same sources serve both.
 
 Since 2026-10-22 bremische-buergerschaft.de has been restricted during a technical restructuring. Former page URLs lead to a notice, a static copy of the site is at https://static.bremische-buergerschaft.de, and protocol PDFs redirect there; SD.NET and PARiS remain available.

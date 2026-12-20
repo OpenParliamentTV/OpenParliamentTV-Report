@@ -153,6 +153,8 @@ Video and protocol share no identifier. The Mediathek list gives each speech its
 
 ## Notes
 
+EDAS (elektronisches Dokumentations- und Archivsystem) is the Landtag's own documentation system, with the web application REDAS; no vendor is named.
+
 ### OPTV implementation
 
 An OPTV adapter exists (In development). It reads the Mediathek list for electoral period 8, builds each speech's video reference from the day's playlist and the speech's positions, fetches the protocol PDFs through the REDAS JSON, and joins text parsed from them to the Mediathek entries by speaker. The text path is experimental and not validated. It assigns each entry the electoral period of its date, which takes the constituent sitting of electoral period 8 from the electoral period 7 list, and adds the presiding officer named in the protocol to each joined speech. Electoral period 7 is in the Mediathek but not processed.

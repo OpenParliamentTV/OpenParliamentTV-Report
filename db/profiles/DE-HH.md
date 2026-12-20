@@ -165,6 +165,8 @@ The Mediathek page gives agenda items, speakers and video together, so the speec
 
 ## Notes
 
+The Parlamentsdatenbank is the software ParlDok, developed by J3S GmbH, which DE-MV and DE-TH use as well.
+
 ### OPTV implementation
 
 The DE-HH adapter in OpenParliamentTV-Tools is in development and covers WP 23: agenda items, speakers and each speech's server-cut clip from the Mediathek pages, with the subtitles of the speech's clip as text until the protocol PDF replaces them (the PDF text path is not validated). Its data repository holds four sample sittings, three with protocol text and one with subtitle text.

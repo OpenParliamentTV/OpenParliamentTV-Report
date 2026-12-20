@@ -361,6 +361,74 @@ hr {
   font-weight: 400;
 }
 
+/* A menu item with sub pages (Findings): the item leads to the first of them, and the list of all of them opens below it under the pointer, with keyboard focus and, on a touch screen, at the first tap (open, site.js, which also closes it at Escape and when the page is left: shut). In the collapsed menu the sub pages are rows below the item (further down) */
+.nav-group {
+  position: relative;
+  display: flex;
+}
+
+.nav-caret {
+  font-size: 11px;
+  opacity: 0.7;
+}
+
+.nav-sub {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 100%;
+  padding: 6px 0;
+  background: var(--primary-bg-color);
+  border: 1px solid var(--border-color);
+  border-top: 0;
+  border-radius: 0 0 var(--radius) var(--radius);
+  box-shadow: 0 4px 4px -2px var(--shadow-color);
+}
+
+.nav-sublink {
+  display: block;
+  padding: 8px 16px 8px 13px;
+  border-left: 3px solid transparent;
+  color: var(--primary-fg-color);
+  font-size: 15px;
+  font-weight: 300;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.nav-sublink:hover {
+  background: var(--secondary-bg-color);
+}
+
+.nav-sublink.active {
+  border-left-color: var(--primary-fg-color);
+  font-weight: 400;
+}
+
+/* Keep in sync with the menu breakpoint below */
+@media (min-width: 1140px) {
+  .nav-group:hover .nav-sub,
+  .nav-group:focus-within .nav-sub,
+  .nav-group.open .nav-sub {
+    display: block;
+  }
+
+  .nav-group.shut .nav-sub {
+    display: none;
+  }
+
+  /* The item keeps its line while the pointer is on its list */
+  .nav-group:hover > .nav-link:not(.active)::after {
+    background: var(--border-color);
+  }
+}
+
+/* With one sub page the item is a plain link: the list and the caret show from the second sub page on */
+.nav-group:not(:has(.nav-sublink + .nav-sublink)) :is(.nav-sub, .nav-caret) {
+  display: none;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -2223,7 +2291,7 @@ html:not(.js) .profile-action-btn {
   }
 }
 
-/* Menu collapses behind the Menu button (keep in sync with MOBILE_MENU_QUERY in site.js) below the width at which brand, all menu items and the buttons fit side by side (1099px with the five items) with some room to spare; a new menu item moves it up */
+/* Menu collapses behind the Menu button (keep in sync with MOBILE_MENU_QUERY in site.js and with the list of sub pages above) below the width at which brand, all menu items and the buttons fit side by side (1099px with the five items, 1116px with the caret of the item that has sub pages) with some room to spare; a new menu item moves it up */
 @media (max-width: 1139px) {
   .menu-toggle {
     display: inline-flex;
@@ -2275,6 +2343,29 @@ html:not(.js) .profile-action-btn {
 
   .nav-link.active {
     border-left-color: var(--primary-fg-color);
+  }
+
+  /* Sub pages: rows below their item, as far in as its label */
+  .nav-group {
+    display: block;
+  }
+
+  .nav-caret {
+    display: none;
+  }
+
+  .nav-sub {
+    display: block;
+    position: static;
+    padding: 0;
+    border: 0;
+    border-bottom: 1px solid var(--border-color);
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .nav-sublink {
+    padding: 0.7rem 1rem 0.7rem 75px;
   }
 
   .header-actions {
@@ -5011,6 +5102,189 @@ a.findings-chip.fx-marked {
   text-align: center;
 }
 
+/* The roundtrip of entity data: Wikidata as a bar on top, below it the pipeline, the platform and the team in a row, and five numbered arrows that make the loop (down from Wikidata, to the right between the three, up to Wikidata again). The parts stand in the page in the order of the loop and are placed by name. Each arrow also says from where to where it leads, which only screen readers get here and which shows where the parts stand one below the other */
+.findings-loop-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-areas:
+    "hub hub hub hub hub"
+    "a1 a1 a3 a3 a5"
+    "pipeline a2 platform a4 team";
+}
+
+.findings-loop-hub {
+  grid-area: hub;
+  text-align: center;
+}
+
+.findings-loop-pipeline {
+  grid-area: pipeline;
+}
+
+.findings-loop-platform {
+  grid-area: platform;
+}
+
+.findings-loop-team {
+  grid-area: team;
+}
+
+/* Our own parts in the colour of joining, like the steps of the pipeline; Wikidata, which is not ours, stays plain */
+.findings-loop-node {
+  border-color: var(--fx-link-track);
+  background: var(--fx-link-tint);
+}
+
+.findings-loop-a1 {
+  grid-area: a1;
+}
+
+.findings-loop-a2 {
+  grid-area: a2;
+}
+
+.findings-loop-a3 {
+  grid-area: a3;
+}
+
+.findings-loop-a4 {
+  grid-area: a4;
+}
+
+.findings-loop-a5 {
+  grid-area: a5;
+}
+
+.findings-body .findings-loop-arrow {
+  --loop-ink: var(--fx-link-mid);
+  position: relative;
+  display: flex;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* The way back to Wikidata is the one that makes it a loop: drawn stronger than the ways that read from it */
+.findings-body .findings-loop-a5 {
+  --loop-ink: var(--fx-link);
+  font-weight: 600;
+}
+
+.findings-loop-num {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 3px;
+  border-radius: 50%;
+  background: var(--fx-link);
+  color: var(--fx-on-strong);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.findings-loop-route {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.findings-loop-line {
+  position: absolute;
+  background: var(--loop-ink);
+}
+
+.findings-loop-line::after {
+  content: "";
+  position: absolute;
+  border: 5px solid transparent;
+}
+
+/* Down and up: a line at the left of the cell from box to box, the text beside it */
+.findings-loop-down,
+.findings-loop-up {
+  align-items: center;
+  min-height: 76px;
+  padding: 12px 10px 12px 38px;
+}
+
+.findings-loop-down .findings-loop-line,
+.findings-loop-up .findings-loop-line {
+  left: 20px;
+  width: 2px;
+}
+
+.findings-loop-down .findings-loop-line {
+  top: 0;
+  bottom: 8px;
+}
+
+.findings-loop-down .findings-loop-line::after {
+  top: 100%;
+  left: -4px;
+  border-top: 8px solid var(--loop-ink);
+  border-bottom: 0;
+}
+
+.findings-loop-up .findings-loop-line {
+  top: 8px;
+  bottom: 0;
+}
+
+.findings-loop-up .findings-loop-line::after {
+  bottom: 100%;
+  left: -4px;
+  border-top: 0;
+  border-bottom: 8px solid var(--loop-ink);
+}
+
+/* To the right: the text above a line from box to box */
+.findings-loop-right {
+  flex-direction: column;
+  justify-content: center;
+}
+
+.findings-loop-right .findings-loop-text {
+  padding: 0 8px;
+}
+
+.findings-loop-right .findings-loop-line {
+  position: relative;
+  height: 2px;
+  margin: 6px 8px 0 0;
+}
+
+.findings-loop-right .findings-loop-line::after {
+  top: -4px;
+  left: 100%;
+  border-right: 0;
+  border-left: 8px solid var(--loop-ink);
+}
+
+/* The table of one person's identifiers has two short columns and fits a phone, so it does not scroll; its last row holds the one ID that stands for all rows above it */
+.findings-body .table-scroll > .findings-ids {
+  min-width: 0;
+}
+
+.findings-body .findings-ids-one > * {
+  border-top: 2px solid var(--fx-link);
+  border-bottom: 0;
+  background: var(--fx-link-tint);
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.findings-body .findings-ids-one > th {
+  font-weight: 600;
+}
+
 /* Contents list: on wide screens a sidebar that stays in view, with the current section marked and a line that shows how far the page has been read */
 .findings-toc {
   grid-row: 1;
@@ -5135,6 +5409,42 @@ a.findings-chip.fx-marked {
     height: var(--flow-gap);
     line-height: var(--flow-gap);
     transform: none;
+  }
+
+  /* The roundtrip as a list from top to bottom: the boxes and, between them, the arrows as lines of text that say from where to where they lead */
+  .findings-loop-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .findings-loop-hub {
+    text-align: left;
+  }
+
+  .findings-body .findings-loop-arrow {
+    display: block;
+    min-height: 0;
+    padding: 0 0 0 4px;
+  }
+
+  .findings-loop-right .findings-loop-text {
+    padding: 0;
+  }
+
+  .findings-loop-line {
+    display: none;
+  }
+
+  .findings-loop-route {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+    font-weight: 600;
   }
 
   /* The label above its bar */
@@ -5434,6 +5744,253 @@ a.findings-chip.fx-marked {
     flex: 1 1 100%;
     width: auto;
   }
+}
+
+/* ===== Findings sub pages on a group of parliaments (window.FINDINGS_PAGE) ===== */
+/* The page is the Findings page with its own charts: what follows is only what those add */
+
+/* The note that the profiles and the frame of the site are in English */
+.findings-body .findings-language {
+  display: flex;
+  gap: 10px;
+  max-width: var(--findings-measure);
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* A number that names the Landtage it counts: a pill like the number that links to the Report, with a small caret; its list opens below it under the pointer, with keyboard focus and on a click or tap (open) */
+.fig-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+button.fig-names {
+  padding: 0.05em 0.4em 0.05em 0.5em;
+  border: 1px solid color-mix(in srgb, var(--primary-fg-color) 40%, var(--primary-bg-color));
+  border-radius: 1em;
+  background: var(--primary-bg-color);
+  color: var(--primary-fg-color);
+  font: inherit;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+button.fig-names [class^="icon-"] {
+  margin-left: 0.25em;
+  font-size: 0.65em;
+  opacity: 0.7;
+}
+
+.fig-wrap:hover > .fig-names,
+.fig-wrap.open > .fig-names {
+  background: var(--active-bg-color);
+  border-color: var(--active-border-color);
+  color: #fff;
+}
+
+/* The list: its top is room without a box, so that the pointer reaches it from the number without leaving the two */
+.fig-pop {
+  position: absolute;
+  z-index: 30;
+  top: 100%;
+  left: 50%;
+  width: max-content;
+  max-width: min(320px, 100vw - 16px);
+  padding-top: 6px;
+  transform: translateX(calc(-50% + var(--shift, 0px)));
+  display: none; /* not only invisible: a list that is laid out next to the edge of a phone would widen the page */
+}
+
+.fig-wrap:hover > .fig-pop,
+.fig-wrap:focus-within > .fig-pop,
+.fig-wrap.open > .fig-pop {
+  display: block;
+}
+
+.fig-pop-box {
+  display: grid;
+  padding: 6px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--primary-bg-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1.35;
+  text-align: left;
+  white-space: normal;
+}
+
+.findings-body .fig-pop-box a {
+  display: grid;
+  grid-template-columns: 9.5em minmax(0, 1fr);
+  gap: 10px;
+  padding: 4px 8px;
+  border-radius: var(--radius);
+  color: inherit;
+  text-decoration: none;
+}
+
+.findings-body .fig-pop-box a:hover {
+  background: var(--secondary-bg-color);
+}
+
+/* The squares of a stat tile are the Landtage, each a link to its profile */
+a.fx-square:hover,
+a.fx-square:focus-visible {
+  outline: 2px solid var(--primary-fg-color);
+  outline-offset: 1px;
+}
+
+.fx-stat-mark .fx-squares:has(a.fx-square) {
+  width: 54px;
+}
+
+/* What stands after the state on a chip (the host of its video) */
+.fx-chip-add {
+  opacity: 0.7;
+}
+
+/* The chips of a row of bars, below its label */
+.fx-sub.fx-chips {
+  display: flex;
+  margin-top: 6px;
+  opacity: 1;
+}
+
+/* The map of Germany: the 16 states by their outlines, between two states a line in the colour of the page; the abbreviation in the state, and beside Bremen, Hamburg and Berlin, with a line to them */
+.fx-states {
+  max-width: 400px;
+}
+
+.fx-states path {
+  stroke-width: 1;
+}
+
+.fx-state-small path {
+  stroke-width: 1.5;
+}
+
+.fx-state-code {
+  fill: var(--primary-fg-color);
+  font-size: 13px; /* in the units of the drawing, which is 400 wide */
+  font-weight: 500;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.fx-state-code-rim {
+  paint-order: stroke;
+  stroke: var(--primary-bg-color);
+  stroke-width: 0.45em;
+  stroke-linejoin: round;
+}
+
+.fx-state-on-strong {
+  fill: var(--fx-on-strong);
+}
+
+.fx-state-on-mid {
+  fill: var(--fx-on-mid);
+}
+
+.fx-state-leader,
+.fx-state-leader-rim {
+  stroke: var(--primary-fg-color);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.fx-state-leader-rim {
+  stroke: var(--primary-bg-color);
+  stroke-width: 3.6;
+}
+
+/* The area in which a small state is hit */
+.fx-state-hit {
+  fill: transparent;
+}
+
+/* A map with its groups beside it; below it where the text column is narrow */
+.fx-split {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 20px 36px;
+  align-items: start;
+}
+
+.fx-meter-box + .fx-split {
+  margin-top: 22px;
+}
+
+.fx-split .fx-pattern + .fx-pattern {
+  margin-top: 16px;
+  padding-top: 16px;
+}
+
+@container (max-width: 680px) {
+  .fx-split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fx-split > .fx-states {
+    justify-self: center;
+    width: 100%;
+  }
+}
+
+/* The scores of the Landtage: one row of dots without a label column, and the Bundestag as a dot of its own kind */
+.findings-figure .fx-dots-title {
+  margin: 28px 0 10px;
+}
+
+.fx-dots-single .fx-dots-row {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.fx-dot-other {
+  border-radius: 2px;
+  background: var(--primary-fg-color);
+  transform: rotate(45deg) scale(0.8);
+}
+
+/* The table of all Landtage: the Landtag by its name, with its state below; the Bundestag as the last row, set apart */
+.findings-body .fx-table th[scope="row"] {
+  font-weight: 400;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.fx-table-state,
+.fx-table-note {
+  display: block;
+  font-size: 12.5px;
+  opacity: 0.75;
+}
+
+.fx-table-points {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.fx-table-points .score-bar-fill {
+  display: block;
+}
+
+.findings-body .fx-table-compared > * {
+  border-top: 2px solid var(--border-color);
 }
 
 /* ===== Print: the profile as a PDF ===== */

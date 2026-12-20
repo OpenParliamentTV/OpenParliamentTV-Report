@@ -192,6 +192,8 @@ Text and video meet by sitting number and date, which the upload titles and the 
 
 ## Notes
 
+PARDOK runs on the software STAR Web, bought in a public tender in 2004; the Abgeordnetenhaus has run it itself since 2005, under a maintenance contract with the manufacturer.
+
 ### OPTV implementation
 
 OPTV investigated the Abgeordnetenhaus in 2026-05 and deferred it, because no source gave the speeches as records and the protocols were then available as PDF only. No adapter exists. OPTV's shared PDF-to-TEI parser, used for other Landtage, handles Berlin's bracketed interjections, but no Berlin configuration exists.

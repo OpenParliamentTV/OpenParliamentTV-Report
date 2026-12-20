@@ -87,10 +87,16 @@
           <span class="icon-chart-bar" aria-hidden="true"></span>
           <span class="nav-label" data-label="Integration Feasibility Report">Integration Feasibility Report</span>
         </a>
-        <a class="nav-link" href="../findings/">
-          <span class="icon-list-bullet" aria-hidden="true"></span>
-          <span class="nav-label" data-label="Findings">Findings</span>
-        </a>
+        <div class="nav-group">
+          <a class="nav-link" href="../findings/national-parliaments/">
+            <span class="icon-list-bullet" aria-hidden="true"></span>
+            <span class="nav-label" data-label="Findings">Findings</span>
+            <span class="nav-caret icon-down-open" aria-hidden="true"></span>
+          </a>
+          <div class="nav-sub">
+            <a class="nav-sublink" href="../findings/national-parliaments/">National Parliaments</a>
+          </div>
+        </div>
         <a class="nav-link active" href="../background/" aria-current="page">
           <span class="icon-book-open" aria-hidden="true"></span>
           <span class="nav-label" data-label="Background">Background</span>
@@ -185,7 +191,7 @@
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <ul>
             <li><b>Stage 1 (per parliament):</b> download the proceedings and the video metadata, convert the parliament's formats to intermediate JSON, and merge both into one entry per speech.</li>
-            <li><b>Stage 2 (shared):</b> link speakers and parliamentary groups to Wikidata, align each sentence of a speech with its audio, and recognise the entities mentioned in the text.</li>
+            <li><b>Stage 2 (shared):</b> link speakers and parliamentary groups to <a href="#wikidata">Wikidata</a>, align each sentence of a speech with its audio, and recognise the entities mentioned in the text.</li>
             <li><b>Stage 3 (shared):</b> validate the file against the schema and publish it to the parliament's data repository.</li>
           </ul>
           <p>Each stage only adds what is missing. If a source already has Wikidata IDs, entity linking is skipped. If it already has sentence times, alignment is skipped. Because of this, the same pipeline can import last week's session and a corpus covering several decades.</p>
@@ -221,16 +227,80 @@
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <p><b>Segmentation.</b> To find speeches in a recording without speech times, a tool would have to detect speaker changes in the audio or read the name captions in the video image, and then match the segments with the proceedings. Automatic transcription has made this easier. We do not know of a general tool that has been tested on parliamentary recordings. Errors of such a tool would attribute text to the wrong speaker.</p>
-          <p><b>List of speeches.</b> Proceedings and video often differ in what they treat as a speech. The proceedings may split a contribution that the video has as one clip, or contain interjections for which there is no clip. One of the two therefore has to serve as the list to which the other is attached. In our adapters this is the proceedings if they have more structure (Germany), the video list if the video system has an entry for each speaker (Sweden, Spain), or the proceedings with their clock times mapped onto the recording of the day (the Netherlands, Denmark, Poland).</p>
+          <p><b>List of speeches.</b> Proceedings and video often differ in what they treat as a speech. The proceedings may split a contribution that the video has as one clip, or contain interjections for which there is no clip. One of the two therefore has to be the list to which the other is attached. In our adapters this is the proceedings if they have more structure (Germany), the video list if the video system has an entry for each speaker (Sweden, Spain), or the proceedings with their clock times mapped onto the recording of the day (the Netherlands, Denmark, Poland).</p>
           <p><b>Pairing.</b> If both sides use the same ID, pairing is a simple lookup. Otherwise we align the two lists as sequences with an algorithm of the Needleman-Wunsch type, which allows gaps on both sides, using speaker names and the order of the speeches. To detect wrong pairs we check the number of characters per second of video. Spoken German has about 16. A text paired with the wrong clip produces values in the hundreds.</p>
           <p><b>Clock time and video time.</b> Proceedings give the time of day, while positions in a video are counted from the start of the file. Recordings often start several minutes before the session, and a session can be split over several files. To convert between the two we need the time of day at which each file starts. This is rarely published.</p>
         </details>
       </section>
 
+      <section class="findings-section" id="wikidata" data-part="Open Parliament TV Architecture" data-toc="Wikidata">
+        <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-link"><span class="icon-exchange" aria-hidden="true"></span></span> <span>Wikidata as the link between parliaments</span></h2>
+        <p class="findings-lead">Every parliament has its own identifiers for its members, parties and parliamentary groups, and they differ from one parliament to the next. For people, organisations and terms we therefore use the ID of <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>, the free knowledge base that anyone can read and edit, as our own identifier. With it we can tell that a speaker in one parliament is the same person who speaks or is mentioned in another. In return, we take care that the entries we rely on exist in Wikidata and are correct.</p>
+        <p>A parliament's identifiers mean nothing outside that parliament. Often they differ even inside it, because the departments that publish the proceedings, the video and the documents each keep their own ID for the same member. Of the <span class="fig" data-fig="n">195</span> national parliaments in our report, <span class="fig" data-fig="speaker.id">49</span> provide a persistent ID for each speaker in their data, and <span class="fig" data-fig="speaker.wikidata">2</span> a Wikidata ID.</p>
+        <p>Take Ursula von der Leyen. She was a member of the Landtag of Lower Saxony and then of the German Bundestag, and since 2019 she has spoken in the European Parliament as President of the European Commission. The Landtag publishes no ID for her, the Bundestag has two, and the European Parliament has one of its own. For us she is Q60772 wherever she speaks or is mentioned, which is her ID in Wikidata.</p>
+        <figure class="findings-figure">
+          <figcaption>One person, several identifiers: Ursula von der Leyen</figcaption>
+          <div class="table-scroll">
+            <table class="findings-ids">
+              <thead><tr><th>Source</th><th>Identifier used there</th></tr></thead>
+              <tbody>
+                <tr><td>Landtag of Lower Saxony, documentation system (NILAS)</td><td>no ID published</td></tr>
+                <tr><td>German Bundestag, plenary proceedings</td><td>11004092</td></tr>
+                <tr><td>German Bundestag, documentation system (DIP)</td><td>1728</td></tr>
+                <tr><td>European Parliament</td><td>37656</td></tr>
+              </tbody>
+              <tfoot>
+                <tr class="findings-ids-one"><th scope="row">Open Parliament TV, in every parliament</th><td><a href="https://www.wikidata.org/wiki/Q60772" target="_blank" rel="noopener"><b>Q60772</b></a>, the Wikidata ID</td></tr>
+              </tfoot>
+            </table>
+          </div>
+        </figure>
+        <p>The Wikidata ID does several jobs in our system. The import pipeline takes the list of a parliament's members from Wikidata, with their names in all spellings and, where Wikidata has it, the ID that the parliament itself uses, and with this list it works out who is speaking. It also links the people, organisations, laws and terms that a speaker mentions to their Wikidata ID. And what the platform shows about a person or an organisation, such as the name, the party, a picture and links, comes from Wikidata and its sister projects Wikipedia and Wikimedia Commons, so we keep none of it by hand.</p>
+        <p>This makes us responsible for the data we rely on. A speaker can only be linked if Wikidata has an item for that person, and the item has to say a few things: the name in the spellings the parliament uses, the seat in the parliament and the legislative term, the party, and the parliament's own ID for the person. If an item is missing or something in it is wrong, we create or correct it in Wikidata by hand and do not patch it in our database. The correction reaches Open Parliament TV with the next update, and Wikipedia, other projects and researchers get it too.</p>
+        <p>We chose this on purpose when we designed the architecture. If something needs fixing, we fix it at the source, where everybody benefits, and so we stay active contributors to Wikidata for as long as the platform runs. mySociety had taken the same route in 2017, when it started the <a href="https://www.mysociety.org/2017/11/22/democratic-commons-open-data-infrastructure-for-democracy/" target="_blank" rel="noopener">Democratic Commons</a> project to move its data on politicians into Wikidata.</p>
+        <figure class="findings-figure findings-loop" aria-label="The roundtrip of entity data">
+          <div class="findings-loop-grid">
+            <div class="findings-flow-step findings-loop-hub">
+              <h3><span class="icon-globe" aria-hidden="true"></span> Wikidata</h3>
+              <p>One item per person, organisation and term. Open for everyone to read and edit, and used by Wikipedia, other projects and research.</p>
+            </div>
+            <p class="findings-loop-arrow findings-loop-down findings-loop-a1"><span class="findings-loop-text"><b class="findings-loop-num">1</b> <span class="findings-loop-route">Wikidata to import pipeline:</span> Members, names, parliament IDs</span><span class="findings-loop-line" aria-hidden="true"></span></p>
+            <div class="findings-flow-step findings-loop-node findings-loop-pipeline">
+              <h3><span class="icon-cogs" aria-hidden="true"></span> Import pipeline</h3>
+              <p>Recognises who speaks and who is mentioned</p>
+            </div>
+            <p class="findings-loop-arrow findings-loop-right findings-loop-a2"><span class="findings-loop-text"><b class="findings-loop-num">2</b> <span class="findings-loop-route">Import pipeline to platform:</span> Speeches with Wikidata IDs</span><span class="findings-loop-line" aria-hidden="true"></span></p>
+            <div class="findings-flow-step findings-loop-node findings-loop-platform">
+              <h3><span class="icon-play-circled" aria-hidden="true"></span> Platform</h3>
+              <p>Speeches, search and a page for every entity</p>
+            </div>
+            <p class="findings-loop-arrow findings-loop-down findings-loop-a3"><span class="findings-loop-text"><b class="findings-loop-num">3</b> <span class="findings-loop-route">Wikidata to platform:</span> Name, party, picture, links</span><span class="findings-loop-line" aria-hidden="true"></span></p>
+            <p class="findings-loop-arrow findings-loop-right findings-loop-a4"><span class="findings-loop-text"><b class="findings-loop-num">4</b> <span class="findings-loop-route">Platform to team:</span> Unknown speakers, missing data</span><span class="findings-loop-line" aria-hidden="true"></span></p>
+            <div class="findings-flow-step findings-loop-node findings-loop-team">
+              <h3><span class="icon-users" aria-hidden="true"></span> Open Parliament TV team</h3>
+              <p>Checks each case and fixes it in Wikidata</p>
+            </div>
+            <p class="findings-loop-arrow findings-loop-up findings-loop-a5"><span class="findings-loop-text"><b class="findings-loop-num">5</b> <span class="findings-loop-route">Team to Wikidata:</span> New items, corrections</span><span class="findings-loop-line" aria-hidden="true"></span></p>
+          </div>
+          <p class="findings-flow-caption">We read from Wikidata (1, 3). What turns out to be missing or wrong (4) is fixed there (5) and comes back with the next import and the next update (1, 3).</p>
+        </figure>
+        <details class="findings-detail" open>
+          <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
+          <p><b>List of entities.</b> To recognise speakers, the pipeline needs a list of the people and parliamentary groups of a parliament with their Wikidata IDs. For a parliament that runs on the platform, the pipeline takes this list from the platform, which offers its entities as a public download. For a parliament without a platform instance, the list is built from Wikidata directly: everyone whose item says that they hold or held a seat in this parliament, with their names and aliases, and the parties and groups.</p>
+          <p><b>Matching speakers.</b> If the source gives the parliament's own ID for a person and the list contains it, the speaker is matched by this ID. Otherwise the name is compared with the names and aliases in the list, ignoring case, accents and punctuation. A Wikidata ID that the source already contains, as some ParlaMint corpora do, is kept. A later run only adds links that are missing.</p>
+          <p><b>Mentions.</b> Mentions in the text are linked by <a href="https://github.com/kermitt2/entity-fishing" target="_blank" rel="noopener">entity-fishing</a>, which returns a Wikidata ID and a score for each. Typical errors are corrected by rules: words that are never an entity in a language are dropped, links to disambiguation pages or family names are dropped, and a mention that matches a speaker of the same sitting or a parliamentary group gets the ID of that entity. If a group is known by a name that Wikidata lacks, such as "Union" for the group of CDU and CSU, the name is added to the Wikidata item as an alias instead of a rule. The platform can also replace one ID by another for a parliament, for example the party by its parliamentary group.</p>
+          <p><b>Import and curation.</b> For every Wikidata ID in a file, the platform checks whether it has this entity. If it has, the speech is linked to it; if not, the ID becomes a suggestion that a member of the team can accept, and a speaker without any ID is listed as a conflict. To add an entity, they enter its Wikidata ID, see a preview of what Wikidata holds, and save. Once the entity has been added and the sessions concerned have been imported again, the conflict disappears from the list.</p>
+          <p><b>Additional Data Service.</b> The platform gets this data through a separate service, the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Additional-Data-Service" target="_blank" rel="noopener">Additional Data Service</a>, which collects what the platform shows: names and aliases, gender, date of birth, academic degree, party, website and social media accounts from Wikidata, a summary from Wikipedia, and the picture with its author and licence from Wikimedia Commons. IDs stored in Wikidata lead to further sources: the abgeordnetenwatch.de ID of a member of the Bundestag, for example, is used to look up the parliamentary group. When the platform updates a person from this service, it overwrites what it had, so a change made only in the platform would be lost, which is what we want.</p>
+          <p><b>Links back from Wikidata.</b> Wikidata has three properties that link an item to its page on Open Parliament TV: for people (<a href="https://www.wikidata.org/wiki/Property:P14716" target="_blank" rel="noopener">P14716</a>), organisations (<a href="https://www.wikidata.org/wiki/Property:P14715" target="_blank" rel="noopener">P14715</a>) and terms (<a href="https://www.wikidata.org/wiki/Property:P14717" target="_blank" rel="noopener">P14717</a>). Their value is the Wikidata ID itself, because this is the ID in our addresses. With these properties, a query to Wikidata can list all entities that Open Parliament TV uses.</p>
+          <p><b>Open data.</b> The Wikidata IDs are part of the files in the common format and of the platform's API. So the data of two parliaments can be combined by ID, and nobody has to keep a table that maps one parliament's identifiers to another's.</p>
+          <p>Where a wrong or missing link is corrected is described in <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Tools/blob/main/docs/NER-CORRECTIONS.md" target="_blank" rel="noopener">NER corrections</a>, and how the platform stores entities in the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture/blob/main/PLATFORM-DB-SCHEMA.md" target="_blank" rel="noopener">database schema</a>.</p>
+        </details>
+      </section>
+
       <section class="findings-section" id="model" data-part="Open Parliament TV Architecture" data-toc="Structural differences">
-        <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-link"><span class="icon-cubes" aria-hidden="true"></span></span> <span>Structural differences between parliaments</span></h2>
+        <h2><span class="findings-num">4</span> <span class="findings-icon fx-hue-link"><span class="icon-cubes" aria-hidden="true"></span></span> <span>Structural differences between parliaments</span></h2>
         <p class="findings-lead">A session, a legislative term or an agenda item can be different things in different parliaments. Our model was initially developed using German Bundestag data and contains assumptions that do not apply elsewhere.</p>
-        <p>Between the parliament and the speech, our data model has three levels: the legislative term, the session and the agenda item. A session is the unit of one file: one meeting of the plenary with its speeches, numbered within the term. Which unit of a parliament this is differs, as the table shows. Where a parliament uses the word session for a longer period, such as an ordinary session of several months, the sessions of the model are the meetings within it (see the terms in the <a href="../findings/#method">Method section of the Findings</a>).</p>
+        <p>Between the parliament and the speech, our data model has three levels: the legislative term, the session and the agenda item. A session is the unit of one file: one meeting of the plenary with its speeches, numbered within the term. Which unit of a parliament this is differs, as the table shows. Where a parliament uses the word session for a longer period, such as an ordinary session of several months, the sessions of the model are the meetings within it (see the terms in the <a href="../findings/national-parliaments/#method">Method section of the Findings</a>).</p>
         <figure class="findings-figure">
           <figcaption>Meaning of "session" in different parliaments</figcaption>
           <div class="table-scroll">
@@ -256,8 +326,8 @@
       <!-- ===== Part 2: Related Work ===== -->
 
       <section class="findings-section" id="corpora" data-part="Related Work" data-toc="Research corpora">
-        <h2><span class="findings-num">4</span> <span class="findings-icon fx-hue-record"><span class="icon-graduation-cap" aria-hidden="true"></span></span> <span>Research corpora</span></h2>
-        <p class="findings-lead">For <span class="fig" data-fig="corpus.any">95</span> national parliaments the profile lists at least one research corpus based on the proceedings. For <span class="fig" data-fig="corpus.aligned">14</span> it lists a corpus that aligns the proceedings with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each session. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
+        <h2><span class="findings-num">5</span> <span class="findings-icon fx-hue-record"><span class="icon-graduation-cap" aria-hidden="true"></span></span> <span>Research corpora</span></h2>
+        <p class="findings-lead">There is at least one research corpus based on the proceedings for <span class="fig" data-fig="corpus.any">95</span> national parliaments. For <span class="fig" data-fig="corpus.aligned">14</span> there is a corpus that aligns the proceedings with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more there are only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each session. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
         <div class="findings-stats">
           <div class="fx-stat fx-hue-record" data-stat="corpus.any"><p class="fx-stat-value"><b data-fig="corpus.any">95</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have at least one research corpus based on their proceedings</p></div>
           <div class="fx-stat fx-hue-link" data-stat="corpus.aligned"><p class="fx-stat-value"><b data-fig="corpus.aligned">14</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have a corpus that aligns the proceedings with the recordings</p></div>
@@ -308,8 +378,8 @@
       </section>
 
       <section class="findings-section" id="standards" data-part="Related Work" data-toc="Formats and standards">
-        <h2><span class="findings-num">5</span> <span class="findings-icon fx-hue-record"><span class="icon-doc-text" aria-hidden="true"></span></span> <span>Document formats and standards</span></h2>
-        <p class="findings-lead">Several standards describe parliamentary data, yet almost every parliament that publishes its proceedings as data uses a format of its own (see <a href="../findings/#record">Proceedings formats in the Findings</a>). The standards come from three sides: international bodies and parliaments, research, and civic tech.</p>
+        <h2><span class="findings-num">6</span> <span class="findings-icon fx-hue-record"><span class="icon-doc-text" aria-hidden="true"></span></span> <span>Document formats and standards</span></h2>
+        <p class="findings-lead">Several standards describe parliamentary data, yet almost every parliament that publishes its proceedings as data uses a format of its own (see <a href="../findings/national-parliaments/#record">Proceedings formats in the Findings</a>). The standards come from three sides: international bodies and parliaments, research, and civic tech.</p>
         <p>The standards of the institutions and of research are maintained today. The two specifications from civic tech, Popolo and OParl, have not changed for years.</p>
         <ul class="fx-projects" aria-label="Document formats and standards">
           <li class="fx-project">
@@ -359,8 +429,8 @@
       </section>
 
       <section class="findings-section" id="text-video" data-part="Related Work" data-toc="Text and video projects">
-        <h2><span class="findings-num">6</span> <span class="findings-icon fx-hue-link"><span class="icon-link" aria-hidden="true"></span></span> <span>Projects that join text and video</span></h2>
-        <p class="findings-lead">Open Parliament TV is not the first project to bring the proceedings and the video of debates together. The first projects, in the 2000s, used what existed then: the closed captions of a broadcast, or volunteers who marked each speech by hand. Both have ended.</p>
+        <h2><span class="findings-num">7</span> <span class="findings-icon fx-hue-link"><span class="icon-link" aria-hidden="true"></span></span> <span>Projects that join text and video</span></h2>
+        <p class="findings-lead">Others brought the proceedings and the video of debates together before Open Parliament TV did. The first projects, in the 2000s, used what existed then: the closed captions of a broadcast, or volunteers who marked each speech by hand. Both have ended.</p>
         <p>From the mid-2010s the transcript has been made from the recording itself by speech recognition. Three of the seven projects below started in 2026.</p>
         <ul class="fx-projects" aria-label="Projects that join text and video">
           <li class="fx-project">
@@ -416,7 +486,7 @@
       </section>
 
       <section class="findings-section" id="services" data-part="Related Work" data-toc="Services">
-        <h2><span class="findings-num">7</span> <span class="findings-icon fx-hue-record"><span class="icon-database" aria-hidden="true"></span></span> <span>Services built on parliamentary data</span></h2>
+        <h2><span class="findings-num">8</span> <span class="findings-icon fx-hue-record"><span class="icon-database" aria-hidden="true"></span></span> <span>Services built on parliamentary data</span></h2>
         <p class="findings-lead">In many countries, organisations outside the parliament publish its proceedings in a form that the parliament does not offer. Some of these services have run for two decades or more. Others have stopped, because their continued operation depends on funding.</p>
         <p>In the profiles we count such a service like an official source as long as it is up to date and publishes data that the parliament does not.</p>
         <h3>Across several parliaments</h3>
@@ -530,9 +600,9 @@
       </section>
 
       <section class="findings-section" id="communities" data-part="Related Work" data-toc="Communities">
-        <h2><span class="findings-num">8</span> <span class="findings-icon fx-hue-slate"><span class="icon-group" aria-hidden="true"></span></span> <span>Communities and institutions</span></h2>
-        <p class="findings-lead">Many of the resources above grew out of long-running communities: the parliaments' own international bodies, standards bodies, civil society, and research infrastructures.</p>
-        <p>They work at different speeds. The institutions report every few years and continue. Research projects end with their funding, and their formats and data pass on to a successor, as the <a href="#early-projects">earlier research projects</a> show.</p>
+        <h2><span class="findings-num">9</span> <span class="findings-icon fx-hue-slate"><span class="icon-group" aria-hidden="true"></span></span> <span>Communities and institutions</span></h2>
+        <p class="findings-lead">Behind many of the resources above are communities that have worked on parliamentary data for a long time: the parliaments' own international bodies, standards bodies, civil society organisations and research infrastructures.</p>
+        <p>The institutions report every few years and carry on. Research projects end with their funding, and a successor takes over their formats and data, as the <a href="#early-projects">earlier research projects</a> show.</p>
         <ul class="fx-projects" aria-label="Communities and institutions">
           <li class="fx-project">
             <p class="fx-project-when"><span class="fx-period">since 2008</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>

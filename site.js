@@ -300,20 +300,53 @@ OPTV.initCitation = (box) => {
 
     toggle.addEventListener('click', () => setOpen(!isOpen()));
 
+    // A menu item with sub pages (.nav-group, as soon as it has more than one) shows their list under the pointer and with keyboard focus, which the styles do alone (style.css). A finger has neither: its first tap on the item opens the list (open), the second follows the link. Escape closes the list under the pointer or the focus (shut) until either has left the item or the pointer comes back. In the collapsed menu the sub pages are rows of the menu and need none of this
+    const groups = [...nav.querySelectorAll('.nav-group')].filter(group => group.querySelectorAll('.nav-sublink').length > 1);
+    groups.forEach(group => {
+      const link = group.querySelector('.nav-link');
+      const unshut = () => group.classList.remove('shut');
+      let touched = false;
+      link.addEventListener('pointerdown', (e) => { touched = e.pointerType === 'touch'; });
+      link.addEventListener('click', (e) => {
+        const opens = touched && !MOBILE_MENU_QUERY.matches && !group.classList.contains('open');
+        touched = false;
+        if (!opens) return;
+        e.preventDefault();
+        group.classList.add('open');
+      });
+      group.addEventListener('mouseenter', unshut);
+      group.addEventListener('mouseleave', unshut);
+      group.addEventListener('focusout', (e) => { if (!group.contains(e.relatedTarget)) unshut(); });
+    });
+    const closeGroups = (shut) => groups.forEach(group => {
+      group.classList.remove('open');
+      group.classList.toggle('shut', shut(group));
+    });
+
     // Close on a click outside the menu, on Escape, and when the window
     // grows past the breakpoint
     document.addEventListener('click', (e) => {
       if (isOpen() && !nav.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+      groups.forEach(group => { if (!group.contains(e.target)) group.classList.remove('open'); });
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && isOpen()) {
+      if (e.key !== 'Escape') return;
+      closeGroups(group => group.matches(':hover, :focus-within'));
+      if (isOpen()) {
         setOpen(false);
         toggle.focus();
       }
     });
-    MOBILE_MENU_QUERY.addEventListener('change', () => setOpen(false));
-    // Leaving the page through the open menu: it closes first, so the picture of the page that fades into the next one (the view transition, style.css) shows it closed
-    window.addEventListener('pageswap', () => setOpen(false));
+    MOBILE_MENU_QUERY.addEventListener('change', () => {
+      setOpen(false);
+      closeGroups(() => false);
+    });
+    // Leaving the page through the open menu or the open list of sub pages: they close first, so the picture of the page that fades into the next one (the view transition, style.css) shows them closed. A page that comes back from the browser's memory has its lists free again
+    window.addEventListener('pageswap', () => {
+      setOpen(false);
+      closeGroups(() => true);
+    });
+    window.addEventListener('pageshow', () => closeGroups(() => false));
   }
 
   // Latest updates (Intro): the newest entries of the Updates page as its cards, by title without text and sources, each linked to its place there. Their titles are h4, below the h3 of the sidebar section. The sidebar waits for them (data-await), so that its other sections do not move down when they arrive
