@@ -1,6 +1,6 @@
 # Open Parliament TV Research
 
-> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,208 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
+> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,233 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
 
 The site is updated continuously, and the Integration Feasibility Report is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
 
@@ -121,7 +121,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [Knesset, Israel (IL)](https://research.openparliament.tv/db/profiles/IL.md): National, feasibility score 12/23, verified 2026-11-09
 - [Italian Parliament (IT)](https://research.openparliament.tv/db/profiles/IT.md): National, feasibility score 21/23, verified 2026-11-05
 - [Parliament of Jamaica (JM)](https://research.openparliament.tv/db/profiles/JM.md): National, feasibility score 5/23, verified 2026-10-29
-- [National Diet of Japan (JP)](https://research.openparliament.tv/db/profiles/JP.md): National, feasibility score 18/23, verified 2026-11-05
+- [National Diet of Japan (JP)](https://research.openparliament.tv/db/profiles/JP.md): National, feasibility score 18/23, verified 2026-12-21
 - [Jordanian National Assembly (JO)](https://research.openparliament.tv/db/profiles/JO.md): National, feasibility score 5/23, verified 2026-11-15
 - [Kurultai of Kazakhstan (KZ)](https://research.openparliament.tv/db/profiles/KZ.md): National, feasibility score 8/23, verified 2026-10-29
 - [Parliament of Kenya (KE)](https://research.openparliament.tv/db/profiles/KE.md): National, feasibility score 14/23, verified 2026-12-17
@@ -130,7 +130,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [Supreme Council of Kyrgyzstan (KG)](https://research.openparliament.tv/db/profiles/KG.md): National, feasibility score 7/23, verified 2026-10-30
 - [National Assembly of Laos (LA)](https://research.openparliament.tv/db/profiles/LA.md): National, feasibility score 6/23, verified 2026-10-29
 - [Saeima of Latvia (LV)](https://research.openparliament.tv/db/profiles/LV.md): National, feasibility score 14/23, verified 2026-10-28
-- [Lebanese Parliament (LB)](https://research.openparliament.tv/db/profiles/LB.md): National, feasibility score 5/23, verified 2026-11-15
+- [Lebanese Parliament (LB)](https://research.openparliament.tv/db/profiles/LB.md): National, feasibility score 6/23, verified 2026-12-21
 - [Parliament of Lesotho (LS)](https://research.openparliament.tv/db/profiles/LS.md): National, feasibility score 5/23, verified 2026-10-28
 - [Legislature of Liberia (LR)](https://research.openparliament.tv/db/profiles/LR.md): National, feasibility score 5/23, verified 2026-10-29
 - [Libyan House of Representatives (LY)](https://research.openparliament.tv/db/profiles/LY.md): National, feasibility score 5/23, verified 2026-10-30
@@ -189,13 +189,13 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [Shura Council of Saudi Arabia (SA)](https://research.openparliament.tv/db/profiles/SA.md): National, feasibility score 4/23, verified 2026-10-30
 - [National Assembly of Senegal (SN)](https://research.openparliament.tv/db/profiles/SN.md): National, feasibility score 6/23, verified 2026-10-28
 - [National Assembly of Serbia (RS)](https://research.openparliament.tv/db/profiles/RS.md): National, feasibility score 10/23, verified 2026-10-27
-- [National Assembly of Seychelles (SC)](https://research.openparliament.tv/db/profiles/SC.md): National, feasibility score 6/23, verified 2026-11-07
+- [National Assembly of Seychelles (SC)](https://research.openparliament.tv/db/profiles/SC.md): National, feasibility score 6/23, verified 2026-12-21
 - [Parliament of Sierra Leone (SL)](https://research.openparliament.tv/db/profiles/SL.md): National, feasibility score 5/23, verified 2026-11-15
 - [Parliament of Singapore (SG)](https://research.openparliament.tv/db/profiles/SG.md): National, feasibility score 16/23, verified 2026-10-28
 - [National Council of Slovakia (SK)](https://research.openparliament.tv/db/profiles/SK.md): National, feasibility score 11/23, verified 2026-10-27
 - [National Assembly of Slovenia (SI)](https://research.openparliament.tv/db/profiles/SI.md): National, feasibility score 15/23, verified 2026-11-07
 - [National Parliament of Solomon Islands (SB)](https://research.openparliament.tv/db/profiles/SB.md): National, feasibility score 5/23, verified 2026-10-30
-- [Federal Parliament of Somalia (SO)](https://research.openparliament.tv/db/profiles/SO.md): National, feasibility score 5/23, verified 2026-11-15
+- [Federal Parliament of Somalia (SO)](https://research.openparliament.tv/db/profiles/SO.md): National, feasibility score 5/23, verified 2026-12-21
 - [Parliament of South Africa (ZA)](https://research.openparliament.tv/db/profiles/ZA.md): National, feasibility score 10/23, verified 2026-11-07
 - [National Assembly of South Korea (KR)](https://research.openparliament.tv/db/profiles/KR.md): National, feasibility score 17/23, verified 2026-10-27
 - [Transitional National Legislature of South Sudan (SS)](https://research.openparliament.tv/db/profiles/SS.md): National, feasibility score 2/23, verified 2026-11-16

@@ -19,8 +19,8 @@
 
 | Type | Link | Link Level | Notes |
 |------|------|------------|-------|
-| Video | https://www.youtube.com/watch?v=-zHiJRiaa-E | Session | SNTV recording of the House of the People sitting of 2026-10-24, which passed the amendment of the Central Bank law (SNTV news report of the same day). No source names the speakers or gives their positions, so no single speech can be linked. |
-| Text | TODO | N/A | The House of the People publishes no record of its debates (see Proceedings Sources). |
+| Video | https://www.youtube.com/watch?v=-zHiJRiaa-E | Session | SNTV recording of the House of the People sitting of 2026-10-24, its 28th sitting of the 8th session. No source gives the positions of the speeches in the recording, so no single speech can be linked. |
+| Text | TODO | N/A | The House of the People publishes no record of its debates. GoleKaab's observers recorded the contributions of this sitting without times; their accounts are not a record of the debates (see Proceedings Sources). |
 
 ## Data Availability Overview
 
@@ -40,9 +40,9 @@
 | **Machine-Readable Proceedings Access** | No | No record of the debates online; this applies to all text fields below |
 | **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
-| **Per-Speech Proceedings Text** | No | |
+| **Per-Speech Proceedings Text** | No | Against: GoleKaab (third-party) has an observer's account of each contribution, for three sittings only (see Proceedings Sources) |
 | **Per-Speech Identifier** | No | |
-| **Speaker Name** | No | |
+| **Speaker Name** | No | Against: GoleKaab names the member for each contribution it records, for the same three sittings |
 | **Speaker Party / Faction** | No | |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
@@ -62,7 +62,27 @@
 
 ## Proceedings Sources
 
-The House of the People publishes no record of its debates: no verbatim record, minutes or Hansard. Its website's document library holds legislation, motions, budgets and the standing orders as PDFs. The website has no news posts and no audio or video files. The Upper House publishes summary minutes of its sittings (see Chambers).
+### House of the People document library
+
+- **URL:** https://parliament.gov.so/document-library/
+- **Coverage:** Documents uploaded 2024-12 to 2025-01, no updates since; no record of the debates
+- **Format:** PDF
+- **Standard:** None
+- **Access:** Web pages with PDF downloads
+- **Per-speech segmentation:** No (no record of the debates)
+- **Speaker metadata:** None
+- **Notes:** The House of the People publishes no record of its debates: no verbatim record, minutes or Hansard. The library holds legislation, motions, budgets and the standing orders. The website has no news posts and no audio or video files. The Upper House publishes summary minutes of its sittings (see Chambers).
+
+### GoleKaab contribution records (SONSA)
+
+- **URL:** https://golekaab.so/en/callForComments
+- **Coverage:** Three sittings: the House sitting of 2026-10-24 and the joint sittings of both Houses of 2026-10-26 and 2026-10-28
+- **Format:** HTML
+- **Standard:** None
+- **Access:** Web scraping
+- **Per-speech segmentation:** One page per contribution
+- **Speaker metadata:** Member's name, linked to a member page
+- **Notes:** The civil society umbrella SONSA lists the contributions of House members as recorded by its observers, in English and Somali: for each, the member, the sitting and its date, the type of contribution and an account of what was said, without times. The accounts cover only these three sittings and are not a record of the debates, so the source counts for no Data Availability value or score. GoleKaab also publishes an oversight report on each session as PDF.
 
 ## Resource URLs
 
@@ -72,6 +92,7 @@ The House of the People publishes no record of its debates: no verbatim record, 
 | House of the People members | `https://parliament.gov.so/members/` | Web |
 | House of the People document library | `https://parliament.gov.so/document-library/` | Web |
 | House of the People standing orders (2022) | `https://parliament.gov.so/wp-content/uploads/2024/12/Xeer-Hoosaadka-GSH-B11aad.pdf` | Docs |
+| GoleKaab contribution records (SONSA) | `https://golekaab.so/en/callForComments` | Web |
 | SNTV YouTube channel (live recordings) | `https://www.youtube.com/channel/UCi5fZhV7tPitSjnhEHJirGA/streams` | Web |
 | SNTV YouTube channel RSS feed | `https://www.youtube.com/feeds/videos.xml?channel_id=UCi5fZhV7tPitSjnhEHJirGA` | API |
 | SNTV website | `https://sntv.so/` | Web |
@@ -90,18 +111,18 @@ Session-level video with timecodes (STAGE2-FORMAT.md), Pattern 5: no source give
 
 ### Text-Video Joining Strategy
 
-There is no text to join. Text could only come from an automatic transcription of the recordings, and no source names the speakers.
+There is no record of the debates to join. Text could only come from an automatic transcription of the recordings. Who spoke is known only for the three sittings that GoleKaab covers, without times (see Proceedings Sources).
 
 ### Blockers and Gaps
 
-- No record of the debates, so `textContents`, `people[].label`, `people[].context` and `agendaItem.officialTitle` have no source. Only an automatic transcription of the recordings would give text; Whisper lists Somali among its languages.
+- No record of the debates, so `textContents`, `people[].label`, `people[].context` and `agendaItem.officialTitle` have no source, apart from GoleKaab's accounts of three sittings. Only an automatic transcription of the recordings would give text; Whisper lists Somali among its languages.
 - No speech boundaries in the video: the fragments of `media.videoFileURI` and `dateStart` need a speech segmentation pipeline.
 - The video comes from the state broadcaster's channel, not from the parliament. The House publishes no list of its sittings, so missing recordings cannot be detected.
-- `session.number`: no source numbers the sittings. `electoralPeriod.number` follows only from the date.
+- `session.number`: no source numbers the sittings in general; GoleKaab and press reports give the number of single sittings. `electoralPeriod.number` follows only from the date.
 
 ### Effort Estimate
 
-**High**: The only source is the broadcaster's sitting recordings on YouTube, without speech positions, so speech segmentation is required, and there is no text and no record of who spoke.
+**High**: The only source is the broadcaster's sitting recordings on YouTube, without speech positions, so speech segmentation is required, and there is no record of the debates.
 
 ### Feasibility Score Breakdown
 
@@ -115,11 +136,11 @@ There is no text to join. Text could only come from an automatic transcription o
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 0 | No record of the debates |
 | B2 | Per-speech text | 0 | No text |
-| B3 | Speaker metadata quality | 0 | No source names the speakers |
+| B3 | Speaker metadata quality | 0 | No source that counts names the speakers (see Speaker Name) |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No text |
 | C2 | API completeness | 0 | No API |
-| C3 | Structured session metadata | 0 | Sittings not numbered in any source |
+| C3 | Structured session metadata | 0 | No source numbers the sittings in general |
 | C4 | Infrastructure documentation | 0 | Video only through yt-dlp from YouTube |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 0 | No tool for the sittings, proceedings or video |
@@ -144,4 +165,4 @@ The Upper House's own YouTube channel posts one clip per contribution, with the 
 
 ## Notes
 
-- Wikidata records the position Member of the House of the People of Somalia (Q21328615) for 43 people, none with a term and two with a start date in 2021 or 2022, so the NEL stage would resolve few speakers.
+- Wikidata records the position Member of the House of the People of Somalia (Q21328615) for 43 people, none with a parliamentary term and five with a date in 2021 or 2022, so the NEL stage would resolve few speakers.

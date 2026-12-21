@@ -58,7 +58,7 @@
 - **Granularity:** Per-session, in parts of one to two hours split at the breaks
 - **Format:** YouTube
 - **Access:** Public; channel RSS feed and yt-dlp
-- **Notes:** Titles have the form "Sitting Wednesday 4 November 2026 Part 2". Descriptions are empty, and only the budget committee stage recordings of 2026-02-23 to 2026-03-13 have chapters. On 2026-01-22 the Assembly reported the channel compromised and announced a new channel, which no longer exists; the sittings of 2026-02-03 to 2026-02-20 were uploaded to the original channel on 2026-02-21, some parts missing, and live recording resumed there on 2026-02-23.
+- **Notes:** Titles have the form "Sitting Wednesday 16 December 2026 Part 1". The descriptions of the sittings are empty. The budget committee stage recordings list the budget heads in their descriptions, and only those of 2026-02-23 to 2026-03-13 have chapters. On 2026-01-22 the Assembly reported the channel compromised and announced a new channel, which no longer exists; the sittings of 2026-02-03 to 2026-02-20 were uploaded to the original channel on 2026-02-21, some parts missing, and live recording resumed there on 2026-02-23.
 
 ## Proceedings Sources
 
@@ -68,27 +68,27 @@
 - **Coverage:** 2020-07 (oldest found) to 2026-02-26 (newest found)
 - **Format:** PDF
 - **Standard:** None
-- **Access:** One PDF per sitting under `/sites/default/files/{upload month}/`, linked from the listing page. The website shows a maintenance page, and the listing does not open; the PDF files do.
+- **Access:** One PDF per sitting under `/sites/default/files/{upload month}/`, linked from the listing page (see Notes on the website's maintenance page).
 - **Per-speech segmentation:** Extractable. Each contribution starts with the speaker's name in capitals on its own line, repeated after interruptions and page breaks. Two-column layout.
 - **Speaker metadata:** Name with "HON", or the presiding officer's title (MADAM SPEAKER, MR CHAIR). No party, no ID; spellings of a name vary within a PDF.
-- **Notes:** Text PDFs exported from Word, in Creole with English phrases. A clock time is given only at the opening; breaks are marked "(BREAK)" without a time, and on 2026-02-05 they matched the splits between the YouTube parts. Agenda items are not marked as headings, except the budget heads at the committee stage. PDFs appear 1.5 to 5 months after the sitting, and no PDF was found for the sittings after 2026-02-26. File names vary (commas, double spaces, suffixes), so the URLs come from the listing, not from the date.
+- **Notes:** Text PDFs exported from Word, in Creole with English phrases. A clock time is given only at the opening; breaks are marked "(BREAK)" without a time, and on 2026-02-05 they matched the splits between the YouTube parts. Agenda items are not marked as headings, except the budget heads at the committee stage. PDFs appear 1.5 to 5 months after the sitting. File names vary (commas, double spaces, suffixes), so the URLs come from the listing, not from the date.
 
 ### Order papers
 
 - **URL:** https://www.nationalassembly.sc/order-papers
-- **Coverage:** Unknown (website under maintenance, requires manual verification)
-- **Format:** Unknown (requires investigation)
+- **Coverage:** 2024 to present
+- **Format:** PDF
 - **Standard:** None
-- **Access:** Unknown (website under maintenance, requires manual verification)
+- **Access:** Web download from the listing page (see Notes on the website's maintenance page)
 - **Per-speech segmentation:** No. Order papers list the business of a sitting, not the speeches.
 - **Speaker metadata:** None
-- **Notes:** The only possible source of agenda item titles besides the verbatim text.
+- **Notes:** One order paper per sitting. The only possible source of agenda item titles besides the verbatim text.
 
 ## Resource URLs
 
 | Resource | URL | Type |
 |----------|-----|------|
-| Website (maintenance page) | https://www.nationalassembly.sc | Web |
+| Website | https://www.nationalassembly.sc | Web |
 | Verbatim reports | https://www.nationalassembly.sc/verbatim | Web |
 | Order papers | https://www.nationalassembly.sc/order-papers | Web |
 | YouTube channel | https://www.youtube.com/@NationalAssemblySeychelles | Web |
@@ -158,9 +158,10 @@ By sitting date: the YouTube titles and the PDF headers give the date. The "(BRE
 
 ## Copyright / Terms of Use
 
-- **Video Recordings:** The Copyright Act, 2014 does not protect political speeches (s. 6(c)) and allows the use of a work for reporting parliamentary proceedings (s. 18). The website's terms (https://www.nationalassembly.sc/terms-conditions) do not open (maintenance page). YouTube's terms apply to the channel.
-- **Proceedings Text:** Same provisions of the Copyright Act, 2014 and the same terms page.
+- **Video Recordings:** The Copyright Act, 2014 does not protect political speeches (s. 6(c)) and allows the use of a work for reporting parliamentary proceedings (s. 18). YouTube's terms apply to the channel.
+- **Proceedings Text:** Same provisions of the Copyright Act, 2014. The website's terms (https://www.nationalassembly.sc/terms-conditions) allow fair and accurate reporting of the proceedings and otherwise require written permission for reproduction (see Notes on the website's maintenance page).
 
 ## Notes
 
 - The YouTube channel also carries committee hearings (e.g. of the Finance and Public Accounts Committee) and other events, which are out of scope.
+- Since 2026-11-04 the website has shown a maintenance page, and its pages, among them the verbatim listing, the order papers and the terms, return 404; the PDF files still open. The statements about these pages describe the site as of 2026-03-30.
