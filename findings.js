@@ -26,8 +26,10 @@
   //   named(text, figure)   a number in the text that counts parliaments, where the Report has no link for it: the page names them
   //   share(figure, hue, whole)   the picture of a share in a stat tile, whole being the parliaments it is a share of; codes(list) the parliaments of a figure as a list in the text; listed(list) the same in words, for the title of a part of a bar
   //   charts(kit, data)     its own charts by name (data-figure), drawn with the parts of this script that kit hands over
+  //   region   a world region: the page is about its national parliaments (the Findings page of a region, which names it on its root element: data-region). Its group is then the region, so every figure and chart counts it and links to the Report with that region as a filter; the maps show the map of the region and have no buttons to zoom, the lists of codes have the one region, the chart of the scores has its one row, with the average of all national parliaments beside its own, the reader can follow a parliament of the region, and the list of corpora names the parliaments of the region with a profile, also the regional ones
   const PAGE = window.FINDINGS_PAGE || {};
-  const GROUP = PAGE.group || 'national';
+  const REGION = PAGE.region || document.documentElement.dataset.region || '';
+  const GROUP = PAGE.group || REGION || 'national';
   const LOCALE = PAGE.locale || 'en-GB';
   const TEXT = {
     of: 'of',
@@ -193,168 +195,26 @@
   // ----- Counts -----
   // A figure is the number of parliaments of a group that pass a set of filters of the Report page (filters.js), so every figure has a link that shows exactly these parliaments there. The name of a figure stands for its filters, written as in the address of the Report.
 
-  const FIGURES = {
-    n: '',
-    'type.Regional': 'type=Regional',
-    // Video
-    'video.yes': 'host=youtube,external,own',
-    'video.no': 'host=none',
-    'video.youtube': 'host=youtube',
-    'video.external': 'host=external',
-    'video.own': 'host=own',
-    'speech.clip': 'speech=clip',
-    'speech.times': 'speech=pages,data',
-    'speech.times.data': 'speech=data',
-    'speech.times.pages': 'speech=pages',
-    'speech.addressable': 'speech=pages,data,clip',
-    'speech.none': 'speech=none',            // recordings without speech times
-    'speech.neither': 'speech=novideo,none', // the same, with the parliaments without video
-    // The proceedings and their speakers
-    'record.data': 'record=data',
-    'record.pages': 'record=pages',
-    'record.pdf': 'record=pdf',
-    'record.read': 'record=pdf,pages',
-    'record.none': 'record=none',
-    'standard.own': 'record=data&standard=own',
-    'standard.recognised': 'record=data&standard=recognised',
-    'text.records': 'text=records',
-    'text.parsed': 'text=parsed',
-    'text.none': 'text=none',
-    'text.any': 'text=records,parsed',
-    'speaker.name': 'name=data',
-    'speaker.id': 'ids=own,wikidata',
-    'speaker.wikidata': 'ids=wikidata',
-    // Joining the two, and the interfaces
-    'join.linked': 'join=linked',
-    'join.matchable': 'join=matchable',
-    'join.none': 'join=none',
-    // The parliaments without a connection per speech, by the sides on which they publish speeches: the text only, the video only, neither, both
-    'unjoined.text': 'join=none&text=records,parsed&speech=novideo,none',
-    'unjoined.video': 'join=none&text=none&speech=pages,data,clip',
-    'unjoined.neither': 'join=none&text=none&speech=novideo,none',
-    'unjoined.both': 'join=none&text=records,parsed&speech=pages,data,clip',
-    'api.any': 'docs=partly,both,all',
-    'api.video': 'docs=both,all',
-    'api.both': 'docs=both',
-    // The rest
-    'band.high': 'min=20',
-    multilingual: 'languages=limited,several',
-  };
-  // The points of a criterion as filters, for crit.B1.full, crit.B1.partial and crit.B1.zero: full points, part of them, none. A criterion or a part that no filter expresses has no entry and so no link
-  const CRITERION_QUERIES = {
-    A1: { full: 'host=youtube,external,own', zero: 'host=none' },
-    A2: { full: 'speech=clip', partial: 'speech=pages,data', zero: 'speech=novideo,none' },
-    A4: { full: 'source=file', zero: 'source=none,stream' },
-    B1: { full: 'record=data', partial: 'record=pdf,pages', zero: 'record=none' },
-    B2: { full: 'text=records', partial: 'text=parsed', zero: 'text=none' },
-    B3: { full: 'name=data&party=data', zero: 'name=none&party=none' },
-    C1: { full: 'join=linked', partial: 'join=matchable', zero: 'join=none' },
-    C2: { full: 'docs=both,all', partial: 'docs=partly', zero: 'docs=none' },
-    C3: { full: 'session=yes', zero: 'session=no' },
-    C4: { full: 'docs=all', zero: 'docs=none,partly,both' },
-    D1: { full: 'tools=yes', zero: 'tools=no' },
-    D2: { full: 'languages=one', partial: 'languages=several', zero: 'languages=limited' },
-    D3: { full: 'updates=feed', partial: 'updates=polling', zero: 'updates=none' },
-  };
-  // Figures on what the Report has no filter for: counted here, without a link to the Report
-  const agendaVideo = value => p => p.data_availability.per_agenda_item_video === value;
-  const alignsRecord = corpus => corpus.alignment !== 'text' && corpus.alignment !== 'sample';
-  const COUNTED = {
-    'agenda.video': agendaVideo('yes'),
-    'agenda.times': agendaVideo('extractable'),
-    'agenda.none': agendaVideo('no'),
-    'status.operational': p => p.optv_status === 'Operational',
-    'status.development': p => p.optv_status === 'In development',
-    'corpus.any': p => (p.corpora || []).length > 0,
-    // A corpus that aligns the proceedings; a speech-recognition dataset of selected segments (alignment 'sample') does not count, as in the profiles' field Existing Aligned Corpus
-    'corpus.aligned': p => (p.corpora || []).some(alignsRecord),
-    'corpus.sample': p => !(p.corpora || []).some(alignsRecord) && (p.corpora || []).some(corpus => corpus.alignment === 'sample'),
-  };
-  // A figure that is a share of another figure instead of its whole group
-  const WHOLES = { 'video.youtube': 'video.yes', 'video.external': 'video.yes', 'video.own': 'video.yes' };
-  // The groups a figure can be about. The default is the national parliaments; any other name is a world region, which means its national parliaments. The Report shows the parliaments of one type at a time, so a figure about those of all types (all) is counted here and has no link to it
-  const GROUPS = { national: 'type=National', all: '', regional: 'type=Regional' };
+  // What the figures count is defined in figures.js, which the build reads too. A figure of this page is one of its group unless another is named
+  const { WHOLES, alignsRecord } = FINDINGS_FIGURES;
+  let figures = null;
+  const figureOf = (name, group = GROUP) => figures.figureOf(name, group);
 
   const MAX_SCORE = 23;
   // A whole of up to this many is drawn as squares, a larger one as a ring
   const SQUARES_MAX = 60;
 
   const isNational = p => p.type === 'National';
+  // The parliaments the charts of this page show one by one: the national ones, on the page of a world region those of the region
+  const inScope = p => isNational(p) && (!REGION || p.region === REGION);
+  // The world regions a list of codes is sorted into
+  const regionsShown = regions => (REGION ? [REGION] : regions);
 
   let parliaments = [];
-  let figureCache = {};
   // The parliament the reader follows through the charts (its shortcode, from ?mark= in the address), or ''
   let marked = '';
   // The hexagon maps as the data brings them (scripts/hexgrid-*.txt): the fine map of the world and the map of each world region, each with its columns and rows, the hexagons of its national parliaments and those of land without one
   let hexmap = null;
-
-  const groupQuery = group => GROUPS[group] ?? PAGE.groups?.[group]?.query ?? `type=National&region=${encodeURIComponent(group)}`;
-  const stateOf = (...queries) => parseReportQuery(`?${queries.filter(Boolean).join('&')}`);
-  // The state of a group with the filters of a figure; the group of all types is a state without a type, unless the figure names one
-  const stateIn = (group, ...queries) => {
-    const state = stateOf(groupQuery(group), ...queries);
-    if (group === 'all' && !queries.some(query => /(^|&)type=/.test(query || ''))) state.type = '';
-    return state;
-  };
-  // The parliaments that pass a set of filters; in a group of the page (PAGE.groups), those of them that are of the group
-  const membersOf = (state, group) => {
-    const only = PAGE.groups?.[group]?.only;
-    return parliaments.filter(p => matchesReportFilters(p, state) && (!only || only(p)));
-  };
-
-  // A figure: { v: its value, of: what it is a share of, list: the parliaments it counts, members: the parliaments its filters give, href: the Report page with these parliaments }; a figure of COUNTED has no members and no href
-  function figureOf(name, group = GROUP) {
-    const id = `${group}/${name}`;
-    if (figureCache[id]) return figureCache[id];
-    const whole = membersOf(stateIn(group), group);
-    let figure;
-    if (name === 'score.mean') {
-      // Not a count, so it has no link
-      figure = { v: whole.reduce((sum, p) => sum + p.feasibility.total, 0) / (whole.length || 1) };
-    } else if (name === 'twin.n' || name === 'twin.score') {
-      // The largest set of parliaments with the same points on every criterion, and as filters the answers its members give on everything that is scored
-      const vectors = {};
-      for (const p of whole) (vectors[CRITERIA_ORDER.map(criterion => p.feasibility.criteria[criterion]).join(',')] ||= []).push(p);
-      const twins = Object.values(vectors).sort((a, b) => b.length - a.length)[0] || [];
-      const answers = TAB_FILTERS.filter(filter => filter.tier && twins.length)
-        .map(filter => `${filter.id}=${[...new Set(twins.map(filter.of))].join(',')}`).join('&');
-      figure = name === 'twin.n'
-        ? { v: twins.length, of: whole.length, counted: twins.length, list: twins, state: stateIn(group, answers) }
-        : { v: twins[0]?.feasibility.total ?? 0 };
-    } else if (/^crit\.[A-D]\d\.(full|partial|zero)$/.test(name)) {
-      const [, id, part] = name.split('.');
-      const max = CRITERIA_INFO[id].max;
-      const reached = p => {
-        const value = p.feasibility.criteria[id];
-        return part === 'full' ? value === max : part === 'zero' ? value === 0 : value > 0 && value < max;
-      };
-      figure = { v: whole.filter(reached).length, of: whole.length, list: whole.filter(reached) };
-      figure.counted = figure.v;
-      const query = CRITERION_QUERIES[id]?.[part];
-      if (query) figure.state = stateIn(group, query);
-    } else if (COUNTED[name]) {
-      figure = { v: whole.filter(COUNTED[name]).length, of: whole.length, list: whole.filter(COUNTED[name]) };
-    } else if (name in FIGURES) {
-      const state = stateIn(group, FIGURES[name]);
-      figure = { v: membersOf(state, group).length, of: whole.length, state };
-    } else {
-      if (!PUBLISHED) console.warn(`findings: no figure "${name}"`);
-      figure = { v: 0, of: whole.length };
-    }
-    if (figure.state) {
-      figure.members = membersOf(figure.state, group);
-      // A count that does not come from the filters is linked only if the filters give the same parliaments
-      if (figure.counted !== undefined && figure.members.length !== figure.counted) {
-        if (!PUBLISHED) console.warn(`findings: the filters of "${name}" (${group}) give ${figure.members.length} parliaments, the count is ${figure.counted}`);
-        delete figure.members;
-      } else if (figure.state.type && !PAGE.groups?.[group]) {
-        figure.href = `${root}report/${reportQuery({ ...figure.state, view: 'table' })}`;
-      }
-    }
-    figure.list ??= figure.members;
-    if (WHOLES[name]) figure.of = figureOf(WHOLES[name], group).v;
-    return (figureCache[id] = figure);
-  }
 
   // A number that counts parliaments is a link: it opens the Report page, filtered to the parliaments it counts
   const LINK_ICON = '<span class="icon-collapse-all" aria-hidden="true"></span>';
@@ -377,19 +237,8 @@
     return figure.href ? linked(number(figure.v), figure) : `<b>${number(figure.v)}</b>`;
   };
 
-  function formatFigure(figure, format) {
-    if (format === 'dec') return figure.v.toLocaleString(LOCALE, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-    if (format === 'of') return `${number(figure.v)} ${TEXT.of} ${number(figure.of)}`;
-    if (format === 'pct') return percent(figure.v, figure.of);
-    return number(figure.v);
-  }
-
-  // A share in whole per cent; a share that is not nothing does not round down to nothing
-  function percent(value, of) {
-    if (!of) return '0 %';
-    const share = value / of * 100;
-    return `${value > 0 && share < 0.5 ? '<1' : Math.round(share)} %`;
-  }
+  const formatFigure = (figure, format) => FINDINGS_FIGURES.format(figure, format, { locale: LOCALE, of: TEXT.of });
+  const { percent } = FINDINGS_FIGURES;
 
   // ----- Parts of the graphics -----
 
@@ -515,19 +364,19 @@
   const zoomFocus = {};
 
   // The buttons that zoom the maps of one name: the world and each world region that has a map
-  const zoomBar = zoom => `<div class="fx-zoom" role="group" aria-label="Zoom the map to a world region" data-zoom="${escapeHtml(zoom)}">${['', ...pageData.regions.filter(region => hexmap.regions?.[region])]
+  const zoomBar = zoom => REGION ? '' : `<div class="fx-zoom" role="group" aria-label="Zoom the map to a world region" data-zoom="${escapeHtml(zoom)}">${['', ...pageData.regions.filter(region => hexmap.regions?.[region])]
     .map(region => `<button class="fx-zoom-button" type="button" data-zoom-region="${escapeHtml(region)}" aria-pressed="${(zoomed[zoom] ?? '') === region}">${escapeHtml(region || 'World')}</button>`).join('')}</div>`;
 
   // zoom names a map of the world that the buttons of that name can zoom to a world region (several maps can share a name and its buttons); bar: false leaves the buttons to the caller (zoomBar)
   function hexMap(markOf, { label = '', hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
     if (!hexmap) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
     // The map that is drawn: the fine map of the world (hexmap.world: many small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments
-    const region = zoom ? zoomed[zoom] || '' : '';
+    const region = REGION || (zoom ? zoomed[zoom] || '' : '');
     const grid = region ? hexmap.regions?.[region] : hexmap.world;
     const hexesOf = p => grid?.hexes[p.shortcode] || [];
     const landCells = grid?.land || [];
     const step = HEXMAP.cell(grid);
-    const national = HEXMAP.plainLast(parliaments.filter(p => isNational(p) && hexesOf(p).length), hexesOf, step);
+    const national = HEXMAP.plainLast(parliaments.filter(p => inScope(p) && hexesOf(p).length), hexesOf, step);
     if (!national.length) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
     // What the drawing shows: every cell of the map without the empty columns and rows at its edges, with a little room around them
     const view = hexBounds([...national.flatMap(hexesOf), ...landCells], HEX * (region ? 0.6 : 1.4), step);
@@ -750,7 +599,7 @@
     const lists = groups.map(group => `<section class="fx-pattern">
         <h3><span class="fx-key ${group.fill}" aria-hidden="true"></span>${escapeHtml(group.title)} <span class="fx-count">${count(group.name)}</span></h3>
         <p class="fx-note">${escapeHtml(group.note)}</p>
-        ${regionChips(group.counted, data.regions)}
+        ${regionChips(group.counted, regionsShown(data.regions))}
       </section>`).join('');
     return `${legend}${summary}${map}
       <details class="fx-list">
@@ -797,7 +646,7 @@
     const missing = sides.length ? `<p class="fx-note">${sides.length > 1 ? `${sides.slice(0, -1).join(', ')} and ${sides.at(-1)}` : sides[0]}</p>` : '';
     return `${summary}${JOINS.map(([name, title, tone, note]) => `<section class="fx-pattern fx-join">
         <h3>${key('link', tone)}${escapeHtml(title)} <span class="fx-count">${count(name)}</span></h3>
-        ${note ? `<p class="fx-note">${escapeHtml(note)}</p>${regionChips(figureOf(name).members, data.regions)}` : missing}
+        ${note ? `<p class="fx-note">${escapeHtml(note)}</p>${regionChips(figureOf(name).members, regionsShown(data.regions))}` : missing}
       </section>`).join('')}`;
   }
 
@@ -886,7 +735,7 @@
   function renderRegions(data) {
     const scores = Array.from({ length: MAX_SCORE + 1 }, (_, score) => score);
     const place = score => `${(score + 0.5) / scores.length * 100}%`;
-    const rows = data.regions.map(region => {
+    const rows = regionsShown(data.regions).map(region => {
       const members = figureOf('n', region).members;
       const mean = figureOf('score.mean', region).v;
       const stacks = scores.map(score => `<div class="fx-dot-stack" style="--band:${scoreColor(score, MAX_SCORE)}">${members
@@ -898,6 +747,7 @@
           <h3>${escapeHtml(region)}</h3>
           <p>${count('n', region)} parliaments</p>
           <p><b>${mean.toFixed(1)}</b> points on average</p>
+          ${REGION ? `<p>All national parliaments: ${figureOf('score.mean', 'national').v.toFixed(1)}</p>` : ''}
         </div>
         <div class="fx-dots-plot fx-hue-video" role="group" aria-label="${escapeHtml(`${region}: ${members.length} parliaments by score, ${mean.toFixed(1)} points on average`)}">
           <div class="fx-dots">${stacks}</div>
@@ -920,7 +770,8 @@
           <div class="fx-dots-label"><p>Points of 23</p></div>
           <div class="fx-dots-plot">
             <div class="fx-dots fx-dots-axis">${scores.map(score => `<span${score % 5 && score !== MAX_SCORE ? ' class="fx-dots-minor"' : ''}>${score}</span>`).join('')}</div>
-            ${twins.v ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} of the parliaments with ${twinScore} points reach them in the same way: a channel on YouTube or another platform, or a stream, and nothing per speech</p>` : ''}
+            ${twins.v && REGION && twins.v > 1 ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} parliaments of the region have the same points on every criterion, ${twinScore} in total: the largest such group</p>` : ''}
+            ${twins.v && !REGION ? `<p class="fx-dots-note" style="margin-left:${twinScore / scores.length * 100}%">${count('twin.n')} of the parliaments with ${twinScore} points reach them in the same way: a channel on YouTube or another platform, or a stream, and nothing per speech</p>` : ''}
           </div>
         </div>
       </div>`;
@@ -973,10 +824,11 @@
   function renderCorpora(data) {
     // The families of the corpora that the profiles list. Unlike the figures and charts, which are about the national parliaments, the list names every parliament with a profile: some corpora cover mostly regional parliaments (the German state parliaments), and a corpus without them would look smaller than it is
     const families = {};
-    for (const p of data.parliaments) {
+    for (const p of data.parliaments.filter(p => !REGION || p.region === REGION)) {
       for (const corpus of p.corpora || []) {
         if (!corpus.family) continue;
-        const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), kind: 'text', outside: CORPUS_OUTSIDE[corpus.family] || [] });
+        // On the page of a region a corpus shows the parliaments of the region alone, so it names none without a profile
+        const family = (families[corpus.family] ||= { name: corpus.family, codes: new Set(), kind: 'text', outside: REGION ? [] : CORPUS_OUTSIDE[corpus.family] || [] });
         family.codes.add(p.shortcode);
         // A family that aligns the proceedings anywhere counts as aligned, one of samples as samples, the rest as text
         if (alignsRecord(corpus)) family.kind = 'aligned';
@@ -1102,7 +954,7 @@
   const markName = p => `${p.country} \u00b7 ${p.parliament} (${p.shortcode})`;
 
   function setMark(code) {
-    marked = parliamentsByCode[code] && isNational(parliamentsByCode[code]) ? code : '';
+    marked = parliamentsByCode[code] && inScope(parliamentsByCode[code]) ? code : '';
     const url = new URL(location.href);
     if (marked) url.searchParams.set('mark', marked);
     else url.searchParams.delete('mark');
@@ -1124,7 +976,7 @@
   // The field is the searchable list of parliaments of the Updates page (OPTV.parliamentPicker), with the national parliaments as its options
   function initMark() {
     if (!el('findingsMark')) return;
-    const national = parliaments.filter(isNational).sort((a, b) => a.country.localeCompare(b.country) || a.shortcode.localeCompare(b.shortcode));
+    const national = parliaments.filter(inScope).sort((a, b) => a.country.localeCompare(b.country) || a.shortcode.localeCompare(b.shortcode));
     const picker = parliamentPicker({
       input: el('markInput'),
       list: el('markList'),
@@ -1140,7 +992,7 @@
     ]);
     el('findingsMark').hidden = false;
     marked = new URLSearchParams(location.search).get('mark')?.toUpperCase() || '';
-    if (!parliamentsByCode[marked] || !isNational(parliamentsByCode[marked])) marked = '';
+    if (!parliamentsByCode[marked] || !inScope(parliamentsByCode[marked])) marked = '';
   }
 
   // ----- Coming back to the page -----
@@ -1259,7 +1111,7 @@
       addStripes();
       setReportRegions(data.regions);
       parliaments = data.parliaments;
-      figureCache = {};
+      figures = FINDINGS_FIGURES.create({ parliaments, group: GROUP, groups: PAGE.groups, root, warn: !PUBLISHED });
       parliamentsByCode = Object.fromEntries(data.parliaments.map(p => [p.shortcode, p]));
       pageData = data;
       initMark();

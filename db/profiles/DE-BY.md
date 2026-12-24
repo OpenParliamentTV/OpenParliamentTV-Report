@@ -164,7 +164,7 @@ The video clips are the spine: each carries speaker, faction, member ID and agen
 
 ## Notes
 
-The Landtag's documents are searched on its website; the documentation system behind the search has no public name and no named vendor.
+The Landtag's documents are searched on its website; the documentation system behind the search has no public name and no named vendor. The IT service centre of the Bavarian state develops the Landtag's own application for its parliamentary processes (Fachanwendung Landtagsverwaltung); the tender notice of 2024 that names it does not say whether it holds the documents behind the search.
 
 ### OPTV implementation
 

@@ -466,11 +466,11 @@ hr {
 }
 
 /* View toggle */
+/* The two views of a page (Report: Table, Map; Updates: News, List). The view in use has an outline in the text colour, which lies on the border of the toggle; pointing at a button gives it the light grey that a row of a table or of the sidebar gets */
 .view-toggle {
   display: flex;
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
-  overflow: hidden;
 }
 
 .view-btn {
@@ -492,10 +492,22 @@ hr {
   border-right: 1px solid var(--border-color);
 }
 
-.view-btn.active,
+/* The corners of the toggle, inside its border */
+.view-btn:first-child {
+  border-radius: calc(var(--radius) - 1px) 0 0 calc(var(--radius) - 1px);
+}
+
+.view-btn:last-child {
+  border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0;
+}
+
+.view-btn.active {
+  position: relative;
+  box-shadow: 0 0 0 1px var(--primary-fg-color);
+}
+
 .view-btn:hover {
-  background: var(--active-bg-color);
-  color: #fff;
+  background: var(--secondary-bg-color);
 }
 
 .view-btn [class^="icon-"] {
@@ -2954,7 +2966,9 @@ html:not(.js) .profile-action-btn {
   align-items: start;
 }
 
+/* The panel is a container: a card of two columns goes by the width of the list (below) */
 .updates-panel {
+  container: updates / inline-size;
   grid-row: 1;
   grid-column: 1;
 }
@@ -3054,9 +3068,149 @@ html:not(.js) .profile-action-btn {
   scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
-.update-target {
+/* An update that concerns several parliaments or none (cell class across, set by the build and by site.js) has a border a little stronger than the others: the border colour with a third of the text colour */
+.updates-cell.across > .update {
+  border-color: color-mix(in srgb, var(--primary-fg-color) 34%, var(--border-color));
+}
+
+.update-target,
+.updates-cell.across > .update.update-target {
   border-color: var(--primary-fg-color);
   box-shadow: inset 3px 0 0 var(--primary-fg-color);
+}
+
+/* The text of a card ends after four lines. A card whose text is cut has a button after the text that shows all of it and cuts it again (cutTexts and initUpdateCards in site.js). Without scripts the whole text shows */
+html.js .updates-months .update:not(.open) .update-text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  overflow: hidden;
+}
+
+.update-expand {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 2px;
+  margin: 0 0 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.update-expand:hover {
+  text-decoration: underline;
+}
+
+.update.open .update-expand [class^="icon-"] {
+  transform: rotate(180deg);
+}
+
+/* An update across parliaments whose text is longer than four lines (cell class wide) is two columns wide where the list has two or more: 652px is two cards of the least width and the gap between them. It shows all of its text, in two columns of the same height below the title; the gap between the columns is the gap of the grid and the padding of two cards, so the second column starts where the text of the cards in that column of the grid starts. Its sources stand side by side after their label and wrap where the card ends, so that they take one line where another card needs one per source. A wide card that found no place in its row is a card like the others (class narrow, packUpdates in site.js) */
+@container updates (min-width: 652px) {
+  .updates-cell.wide:not(.narrow) {
+    grid-column: span 2;
+  }
+
+  html.js .updates-months .updates-cell.wide:not(.narrow) .update-text,
+  .updates-cell.wide:not(.narrow) .update-text {
+    display: block;
+    columns: 2;
+    column-gap: 44px;
+    overflow: visible;
+    orphans: 2;
+    widows: 2;
+  }
+
+  .updates-cell.wide:not(.narrow) .update-sources {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 14px;
+  }
+
+  .updates-cell.wide:not(.narrow) .update-sources-label {
+    display: inline;
+  }
+}
+
+/* The list view: the table of the Report (.data-table) with one row per update. A row opens to the text and the sources of its update, which stand in the column of the title; the row and its text are then one block. A long name of a parliament wraps beside its badge, not below it */
+.updates-table td {
+  vertical-align: top;
+}
+
+.updates-table .col-date,
+.updates-table .col-type {
+  white-space: nowrap;
+}
+
+.updates-table .col-date {
+  font-variant-numeric: tabular-nums;
+}
+
+.updates-table .col-parliament {
+  width: 30%;
+}
+
+.updates-table .update-codes {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: baseline;
+}
+
+.updates-table .type-badge {
+  flex: none;
+  white-space: nowrap;
+}
+
+.updates-table .update-type,
+.updates-table .update-parliament {
+  font-weight: 300;
+}
+
+.updates-table .col-title {
+  font-weight: 400;
+}
+
+.update-codes-count {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.update-row {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.update-row.selected td {
+  border-bottom-color: transparent;
+}
+
+.update-row.update-target td:first-child {
+  box-shadow: inset 3px 0 0 var(--primary-fg-color);
+}
+
+.updates-table .update-row-detail,
+.updates-table .update-row-detail:hover {
+  background: var(--secondary-bg-color);
+  cursor: default;
+}
+
+.update-row-detail td {
+  padding-top: 0;
+}
+
+.update-row-detail .update-text {
+  max-width: 760px;
+}
+
+.update-row-detail .update-sources {
+  margin: 0;
 }
 
 /* Sidebar: what the updates come from, and the categories with the number of updates each would show */
@@ -3147,9 +3301,83 @@ html:not(.js) .profile-action-btn {
   text-align: right;
 }
 
-.facet-note {
-  grid-column: 1 / -1;
-  line-height: 1.35;
+/* What a category means is behind a question mark after its name. The row is a button, so the question mark lies over it: in a line with the padding of the row, after a copy of the name that takes its room and does not show (updates.js) */
+.facet-item {
+  position: relative;
+  display: grid;
+}
+
+.facet-item > .facet-row,
+.facet-item > .facet-help-line {
+  grid-area: 1 / 1;
+}
+
+.facet-help-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 5px 8px;
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.facet-help-line .facet-label {
+  visibility: hidden;
+}
+
+.facet-help {
+  display: inline-flex;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--primary-fg-color);
+  font-size: 15px;
+  line-height: 1;
+  opacity: 0.55;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: opacity 0.15s;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.facet-help:hover,
+.facet-help:focus-visible,
+.help-open .facet-help {
+  opacity: 1;
+}
+
+.facet-help-line.active .facet-help {
+  color: #fff;
+}
+
+.facet-help [class^="icon-"]::before {
+  margin: 0;
+}
+
+/* The popover of the Implementation Status (.status-label): above the row and starting with it, open after a click or tap on the question mark (class help-open) */
+.facet-pop {
+  position: absolute;
+  bottom: 100%;
+  left: 8px;
+  z-index: 20;
+  padding: 4px 10px;
+  background: var(--primary-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  width: max-content;
+  max-width: 260px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.help-open .facet-pop {
+  opacity: 1;
 }
 
 /* What the updates come from, above the types */
@@ -3400,6 +3628,61 @@ a.profile-btn {
 
   .updates-count {
     display: block;
+  }
+
+  /* The list on a phone: no column heads; date, type and parliament in one small line as on a card, the title below */
+  .updates-table thead {
+    display: none;
+  }
+
+  .updates-table .update-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 12px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .updates-table .update-row td {
+    width: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .updates-table .col-date,
+  .updates-table .col-type,
+  .updates-table .col-parliament {
+    font-size: 12px;
+  }
+
+  .updates-table .update-type,
+  .updates-table .update-parliament {
+    font-weight: 400;
+  }
+
+  .updates-table .col-title {
+    flex: 1 0 100%;
+  }
+
+  .updates-table .update-row.selected {
+    border-bottom: 0;
+  }
+
+  .updates-table .update-row-detail:not([hidden]) {
+    display: block;
+    padding: 0 12px 8px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .updates-table .update-row-detail td {
+    display: block;
+    padding: 0;
+    border: 0;
+  }
+
+  .updates-table .update-row-detail td:first-child {
+    display: none;
   }
 }
 

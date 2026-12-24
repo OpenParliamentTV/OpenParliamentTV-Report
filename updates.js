@@ -1,11 +1,12 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter.
-   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown), and #ID points to one entry, whose own link is /updates/#{ID}.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what the type means.
+   Two views, chosen with the toggle of the filters: News, the grid of cards, and a list, the table of the Report with one row per update, which opens to its text and sources. In the grid the text of a card ends after four lines, with a button that shows the rest. On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
+   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCard, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates } = OPTV;
+  const { loadJSON, escapeHtml, updateCell, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -13,6 +14,7 @@
 
   const BATCH = 50;              // entries added to the page at a time
   const MID_YEAR_MONTH = 5;      // the bar (June, counted from 0) that takes the updates dated to the year only
+  const LIST_CODES = 3;          // parliaments named in a row of the list before "+N"
   const TYPE_NOTES = {
     New: 'A service, tool, corpus or archive became available',
     Changed: 'A relaunch, a move, or a change of format, access, licence or vendor',
@@ -27,6 +29,8 @@
     parliaments: {},
     types: [],
     years: [],         // every year from the oldest update to the newest
+    view: 'grid',      // grid (the cards) or list (one row per update)
+    mark: false,       // the updates across parliaments are set apart (applyFilters)
     filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
     filtered: [],
     counts: { types: {}, years: {}, months: {}, yearOnly: {} },
@@ -106,12 +110,14 @@
     if (folder === codeFolder(GLOBAL)) f.code = GLOBAL;
     else if (state.parliaments[folder]) f.code = folder;
     f.sort = params.get('sort') === 'old' ? 'old' : 'new';
+    state.view = params.get('view') === 'list' ? 'list' : 'grid';
   }
 
   function writeAddress() {
     const f = state.filters;
     const folder = f.code ? `${codeFolder(f.code)}/` : '';
     const params = new URLSearchParams();
+    if (state.view === 'list') params.set('view', 'list');
     if (f.types.size) params.set('type', state.types.filter(t => f.types.has(t)).join(','));
     if (f.q) params.set('q', f.q);
     if (f.from) params.set('from', f.from);
@@ -162,6 +168,8 @@
     }
     state.counts = counts;
     state.filtered = f.sort === 'old' ? result.reverse() : result;
+    // The updates across parliaments are set apart on the list of all parliaments, where they stand among the updates of single ones: not on the page of a parliament, whose updates all concern it, and not where every update shown is such a one
+    state.mark = !f.code && result.some(entry => entry.codes.length === 1);
   }
 
   function activeFilterCount() {
@@ -171,34 +179,101 @@
 
   // ---------- Rendering ----------
 
-  // Add the next entries to the list, each card in a cell of the grid. Where a new month (or a year without months) starts, its heading stands in the cell above the card, so the cards run on without a break
+  // The parliaments of a row of the list: one with its name, several as their codes, of which the first show
+  function rowCodes(entry) {
+    const chip = (code) => {
+      const p = state.parliaments[code];
+      const title = code === GLOBAL ? 'Show only the updates that concern no single parliament' : `Show only the updates concerning ${p ? p.label : code}`;
+      return `<a class="type-badge update-code" href="${UPDATES_ROOT}${codeFolder(code)}/" data-code="${escapeHtml(code)}" title="${escapeHtml(title)}">${escapeHtml(code)}</a>`;
+    };
+    if (!entry.codes.length) return chip(GLOBAL);
+    if (entry.codes.length === 1) {
+      const p = state.parliaments[entry.codes[0]];
+      return chip(entry.codes[0]) + (p ? `<span class="update-parliament">${escapeHtml(p.label)}</span>` : '');
+    }
+    // The selected parliament is always among the ones shown
+    const selected = state.filters.code;
+    const codes = entry.codes.includes(selected) ? [selected, ...entry.codes.filter(code => code !== selected)] : entry.codes;
+    const rest = codes.slice(LIST_CODES);
+    return codes.slice(0, LIST_CODES).map(chip).join('')
+      + (rest.length ? `<span class="update-codes-count" title="${escapeHtml(rest.join(', '))}">+${rest.length}</span>` : '');
+  }
+
+  // An update as a row of the list and, below it, the row that holds its text and sources in the column of the title, which a click on the row shows
+  function updateRows(entry) {
+    const body = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
+    const sources = entry.sources
+      .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
+      .join('');
+    return `<tr class="update-row" id="${escapeHtml(entry.id)}" tabindex="0" aria-expanded="false">
+        <td class="col-date"><time datetime="${entry.date}">${entry.date}</time></td>
+        <td class="col-type"><span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span></td>
+        <td class="col-parliament"><span class="update-codes">${rowCodes(entry)}</span></td>
+        <td class="col-title">${escapeHtml(entry.title)}</td>
+      </tr>
+      <tr class="update-row-detail" hidden>
+        <td colspan="3"></td>
+        <td><p class="update-text">${body}</p><p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p></td>
+      </tr>`;
+  }
+
+  // Show or hide the text and the sources of a row of the list
+  function openRow(row, open = row.nextElementSibling.hidden) {
+    row.nextElementSibling.hidden = !open;
+    row.classList.toggle('selected', open);
+    row.setAttribute('aria-expanded', String(open));
+  }
+
+  // The cells of the grid are as they stay: the dates of the current month as the time since then, no hole in a row beside a card of two columns, and the button that shows the rest of a text that is cut
+  function settleCells() {
+    const list = el('updatesList');
+    relativeDates(list);
+    packUpdates(list, { done: state.rendered >= state.filtered.length });
+    cutTexts(list);
+  }
+
+  // Add the next entries to the page. Grid: each card in a cell of the grid; where a new month (or a year without months) starts, its heading stands in the cell above the card, so the cards run on without a break. List: each as a row of the table
   function renderMore(upTo = state.rendered + BATCH) {
     const end = Math.min(upTo, state.filtered.length);
     let html = '';
     for (let i = state.rendered; i < end; i++) {
       const entry = state.filtered[i];
+      if (state.view === 'list') {
+        html += updateRows(entry);
+        continue;
+      }
       const group = entry.date.slice(0, 7);
       let heading = '';
       if (group !== state.lastGroup) {
         heading = `<h2 class="updates-group">${monthHeading(group)}</h2>`;
         state.lastGroup = group;
       }
-      html += `<div class="updates-cell">${heading}${updateCard(entry, state.parliaments, { selected: state.filters.code })}</div>`;
+      html += updateCell(entry, state.parliaments, { selected: state.filters.code, heading, mark: state.mark });
     }
-    el('updatesList').insertAdjacentHTML('beforeend', html);
-    relativeDates(el('updatesList'));
     state.rendered = end;
+    if (state.view === 'list') {
+      el('updatesRows').insertAdjacentHTML('beforeend', html);
+    } else {
+      el('updatesList').insertAdjacentHTML('beforeend', html);
+      settleCells();
+    }
     el('listSentinel').hidden = state.rendered >= state.filtered.length;
   }
 
   function renderList() {
     const list = el('updatesList');
-    // The page arrived with its updates in place (scripts/site_pages.py): they stay if they are the first of what the filters show, and the list goes on after them
-    const there = state.arrived ? [...list.querySelectorAll('article.update')].map(node => node.id) : [];
+    const grid = state.view === 'grid';
+    // The page arrived with its updates in place (scripts/site_pages.py): in the grid they stay if they are the first of what the filters show, and the list goes on after them. Their cells may stand in another order than that of the dates (packUpdates): each knows its place in it
+    const cells = state.arrived && grid ? [...list.children].map((cell, i) => [cell.updateIndex ?? i, cell]).sort((a, b) => a[0] - b[0]) : [];
+    const there = cells.map(([, cell]) => cell.querySelector('article.update').id);
     state.arrived = false;
+    list.hidden = !grid;
+    el('updatesTable').hidden = grid || !state.filtered.length;
+    el('updatesRows').innerHTML = '';
     if (there.length && there.length <= state.filtered.length && there.every((id, i) => state.filtered[i].id === id)) {
       state.rendered = there.length;
       state.lastGroup = state.filtered[there.length - 1].date.slice(0, 7);
+      settleCells();
       el('listSentinel').hidden = state.rendered >= state.filtered.length;
     } else {
       list.innerHTML = '';
@@ -235,14 +310,20 @@
     }
   }
 
-  // A category of the sidebar: its name, its number of updates as a bar and a figure. Choosing it sets the filter, choosing it again removes it
+  // A category of the sidebar: its name, its number of updates as a bar and a figure. Choosing it sets the filter, choosing it again removes it. What the category means is behind a question mark after its name, which opens it as a popover on a click or tap (bindControls). The row is a button and can hold no other, so the question mark lies over the row: in a line with the padding of the row, after a copy of the name that takes its room and does not show
   function facetRow({ facet, value, label, note, count, max, on }) {
-    return `<button type="button" class="facet-row${on ? ' active' : ''}" data-facet="${facet}" data-value="${escapeHtml(value)}" aria-pressed="${on}"${count || on ? '' : ' disabled'}>
-      <span class="facet-label">${label}</span>
-      <span class="facet-bar"><span style="width: ${max ? count / max * 100 : 0}%"></span></span>
-      <span class="facet-count">${count.toLocaleString('en-GB')}</span>
-      ${note ? `<span class="facet-note">${escapeHtml(note)}</span>` : ''}
-    </button>`;
+    return `<div class="facet-item">
+      <button type="button" class="facet-row${on ? ' active' : ''}" data-facet="${facet}" data-value="${escapeHtml(value)}" aria-pressed="${on}"${count || on ? '' : ' disabled'}>
+        <span class="facet-label">${label}</span>
+        <span class="facet-bar"><span style="width: ${max ? count / max * 100 : 0}%"></span></span>
+        <span class="facet-count">${count.toLocaleString('en-GB')}</span>
+      </button>
+      <span class="facet-help-line${on ? ' active' : ''}">
+        <span class="facet-label" aria-hidden="true">${label}</span>
+        <button type="button" class="facet-help" aria-label="What ${escapeHtml(value)} means" aria-expanded="false"><span class="icon-help-circled" aria-hidden="true"></span></button>
+      </span>
+      <span class="facet-pop" role="tooltip">${escapeHtml(note)}</span>
+    </div>`;
   }
 
   function renderFacets() {
@@ -302,6 +383,11 @@
     el('sortSelect').value = f.sort;
     el('typeChips').querySelectorAll('button').forEach(btn => {
       const on = f.types.has(btn.dataset.type);
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-pressed', String(on));
+    });
+    el('viewToggle').querySelectorAll('.view-btn').forEach(btn => {
+      const on = btn.dataset.view === state.view;
       btn.classList.toggle('active', on);
       btn.setAttribute('aria-pressed', String(on));
     });
@@ -407,6 +493,12 @@
       update({ controls: false });
     });
     el('sortSelect').addEventListener('change', e => { f.sort = e.target.value; update(); });
+    el('viewToggle').addEventListener('click', e => {
+      const btn = e.target.closest('.view-btn');
+      if (!btn || btn.dataset.view === state.view) return;
+      state.view = btn.dataset.view;
+      update();
+    });
     el('typeChips').addEventListener('click', e => {
       const btn = e.target.closest('button[data-type]');
       if (!btn) return;
@@ -428,8 +520,22 @@
       update();
     });
 
-    // Sidebar: choosing a type sets its filter, choosing the chosen one removes it
+    // Sidebar: the question mark of a type opens what the type means, and the next click or tap on it, one elsewhere and Escape close it; choosing a type sets its filter, choosing the chosen one removes it
+    const closeHelp = except => document.querySelectorAll('.facet-item.help-open').forEach(item => {
+      if (item === except) return;
+      item.classList.remove('help-open');
+      item.querySelector('.facet-help').setAttribute('aria-expanded', 'false');
+    });
+    document.addEventListener('click', e => { if (!e.target.closest('.facet-help')) closeHelp(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeHelp(); });
     el('updatesSidebar').addEventListener('click', e => {
+      const help = e.target.closest('.facet-help');
+      if (help) {
+        const item = help.closest('.facet-item');
+        closeHelp(item);
+        help.setAttribute('aria-expanded', String(item.classList.toggle('help-open')));
+        return;
+      }
       const row = e.target.closest('.facet-row');
       if (!row) return;
       const { facet, value } = row.dataset;
@@ -440,14 +546,26 @@
       if (again) again.focus({ preventScroll: true });
     });
 
-    // A code badge on a card filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more"
-    el('updatesList').addEventListener('click', e => {
-      const badge = e.target.closest('a.update-code');
-      if (!badge || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    // A code badge on a card or in a row filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more" and the text of a card. A row of the list opens to its text and sources, also with Enter or the space bar
+    for (const box of [el('updatesList'), el('updatesRows')]) {
+      box.addEventListener('click', e => {
+        const badge = e.target.closest('a.update-code');
+        if (badge) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+          e.preventDefault();
+          f.code = badge.dataset.code;
+          update();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return;
+        }
+        const row = e.target.closest('.update-row');
+        if (row && !e.target.closest('a')) openRow(row);
+      });
+    }
+    el('updatesRows').addEventListener('keydown', e => {
+      if ((e.key !== 'Enter' && e.key !== ' ') || !e.target.classList.contains('update-row')) return;
       e.preventDefault();
-      f.code = badge.dataset.code;
-      update();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      openRow(e.target);
     });
 
     // Phones: the filters fold behind the Filters button, the text on what the updates come from behind the About button
@@ -470,6 +588,17 @@
       if (entries.some(entry => entry.isIntersecting)) renderMore();
     }, { rootMargin: '600px' }).observe(el('listSentinel'));
 
+    // The cards follow the width of the list: a card of two columns where the list has two or more, and the place where a text is cut. Once the size of the window has settled, the cells are ordered and the cut texts are found again
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (state.view !== 'grid') return;
+        packUpdates(el('updatesList'), { done: state.rendered >= state.filtered.length });
+        cutTexts(el('updatesList'), { all: true });
+      }, 150);
+    });
+
     window.addEventListener('hashchange', showTarget);
     window.addEventListener('popstate', () => { readAddress(); applyFilters(); renderControls(); renderSummary(); renderFacets(); renderYears(); renderList(); showTarget(); });
   }
@@ -484,6 +613,14 @@
     if (index >= state.rendered) renderMore(index + BATCH);
     const node = document.getElementById(id);
     node.classList.add('update-target');
+    if (state.view === 'list') {
+      openRow(node, true);
+      node.scrollIntoView({ block: 'start' });
+      return;
+    }
+    // The entry was asked for: all of its text shows
+    const expand = node.querySelector('.update-expand');
+    if (expand && !node.classList.contains('open')) expand.click();
     // The cell, so that the heading of a month that starts with this entry is in view too
     node.closest('.updates-cell').scrollIntoView({ block: 'start' });
   }

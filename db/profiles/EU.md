@@ -32,7 +32,7 @@
 | **Per-Agenda-Item Timestamps Available** | Yes | Start and end per agenda item in the Open Data API. |
 | **Per-Speech Timestamps Available** | Yes | Start and end per speech in the Open Data API, documented as the speech's video time. |
 | **Video Format** | HLS (M3U8) | One video stream with 32 audio renditions (floor sound and interpretation). |
-| **Video Hosting** | Own | Player and media on eup.glcloud.eu, delivered by Akamai |
+| **Video Hosting** | G&L | Streaming platform built by G&L Geißendörfer & Leschinsky; player and media on eup.glcloud.eu, delivered by Akamai |
 | **Programmatic Video Download** | Yes | HLS playlists and segments by plain HTTP. |
 | **Video Download Format** | MP4 (converted from HLS) | The player's download function is an order by e-mail. |
 | **Machine-Readable Video Access** | Yes | JSON in the player page gives each sitting's HLS URL and start time. |

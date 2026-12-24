@@ -6,12 +6,13 @@
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
 document.documentElement.classList.add('js');
 
-// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago").
+// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page, and updateCell the card in its cell of the list of the Updates page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago"); cutTexts gives a card whose text is cut the button that shows all of it, and packUpdates orders the cells of the list so that a card of two columns leaves no hole in a row.
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
   const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
   const GLOBAL = 'Global';  // the parliament value of the updates that concern no single parliament
   const MAX_CODES = 6;      // parliaments shown on an update before "+N more"
+  const WIDE_TEXT = 200;    // an update across parliaments with a longer text is two columns wide: a text up to this length fits in the four lines of a card (scripts/site_pages.py)
 
   const escapeHtml = text => String(text ?? '').replace(/[&<>"']/g, c => ESCAPES[c]);
 
@@ -64,6 +65,73 @@ window.OPTV = (() => {
       time.title = time.dateTime;
       time.textContent = text;
     });
+  }
+
+  // The text of a card of the Updates page ends after four lines (style.css). A card whose text is cut gets a button after the text, which shows all of it and cuts it again (initUpdateCards); a card of two columns shows its whole text and gets none. The cards of box that were not looked at yet, or with all every card anew, after the width of the cards has changed. All cards are measured before any is changed, so the page is laid out once
+  function cutTexts(box, { all = false } = {}) {
+    const cards = [...box.querySelectorAll(all ? '.update' : '.update:not([data-cut])')].map((card) => {
+      const text = card.querySelector('.update-text');
+      return { card, text, cut: Boolean(text) && (card.classList.contains('open') || text.scrollHeight > text.clientHeight + 1) };
+    });
+    for (const { card, text, cut } of cards) {
+      card.dataset.cut = '';
+      const button = card.querySelector('.update-expand');
+      if (cut && !button) text.insertAdjacentHTML('afterend', '<button type="button" class="update-expand" aria-expanded="false"><span>Show more</span><span class="icon-down-open" aria-hidden="true"></span></button>');
+      if (!cut && button) button.remove();
+    }
+  }
+
+  // The cells of the list of the Updates page, ordered so that no row has a hole. A cell of the class wide is two columns wide where the list has two or more (style.css). Where it would stand in the last column of a row, the next cell of its month that is not wide is moved before it, with the heading of the month if the wide cell holds it; where the month has none left, the cell gets the class narrow and is a card like the others. The order within a month can so differ from the order of the dates by a card or two.
+  // The list is packed again as cells are added: done says that no more cells follow, without it a wide cell at the end of the list waits for the cells to come. What was packed is kept per list and taken back when the number of columns changes or the list holds other cells. Every cell keeps its place in the order of the dates (updateIndex)
+  const packs = new WeakMap();
+
+  function unpackUpdates(pack) {
+    for (const { cell, before, heading, home } of pack.moves.reverse()) {
+      if (cell.parentNode) cell.parentNode.insertBefore(cell, before && before.parentNode === cell.parentNode ? before : null);
+      if (heading) home.prepend(heading);
+    }
+    pack.narrowed.forEach(cell => cell.classList.remove('narrow'));
+  }
+
+  function packUpdates(list, { done = true } = {}) {
+    const template = getComputedStyle(list).gridTemplateColumns;
+    const columns = template && template !== 'none' ? template.split(' ').length : 1;
+    let pack = packs.get(list);
+    if (pack && pack.first !== list.firstElementChild) pack = null;
+    if (pack && pack.columns !== columns) {
+      unpackUpdates(pack);
+      pack = { ...pack, columns, at: 0, column: 0, moves: [], narrowed: [] };
+    }
+    if (!pack) pack = { first: list.firstElementChild, columns, at: 0, column: 0, count: 0, moves: [], narrowed: [] };
+    packs.set(list, pack);
+    [...list.children].forEach((cell) => {
+      if (cell.updateIndex === undefined) cell.updateIndex = pack.count++;
+    });
+    const month = cell => cell.querySelector('time').dateTime.slice(0, 7);
+    let cell = list.children[pack.at];
+    while (cell) {
+      let width = columns >= 2 && cell.classList.contains('wide') ? 2 : 1;
+      if (width === 2 && pack.column === columns - 1) {
+        let next = cell.nextElementSibling;
+        while (next && month(next) === month(cell) && next.classList.contains('wide')) next = next.nextElementSibling;
+        if (next && month(next) === month(cell)) {
+          const heading = cell.querySelector(':scope > .updates-group');
+          pack.moves.push({ cell: next, before: next.nextElementSibling, heading, home: cell });
+          list.insertBefore(next, cell);
+          if (heading) next.prepend(heading);
+          pack.column = 0;
+          pack.at += 1;
+          continue;
+        }
+        if (!next && !done) break;
+        cell.classList.add('narrow');
+        pack.narrowed.push(cell);
+        width = 1;
+      }
+      pack.column = (pack.column + width) % columns;
+      pack.at += 1;
+      cell = cell.nextElementSibling;
+    }
   }
 
   // Text without accents and capitals, for a search that does not depend on them
@@ -157,32 +225,19 @@ window.OPTV = (() => {
     return { options(options) { picker.options = options; } };
   }
 
-  return {
-    root,
-    GLOBAL,
-    codeFolder,
-    escapeHtml,
-    fold,
-    parliamentPicker,
-    relativeDates,
-    async loadJSON(name) {
-      const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
-      if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);
-      return resp.json();
-    },
-    // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update there (/updates/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
-    updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
-      let body = '';
-      if (!brief) {
-        const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
-        // One source per line below the label, each with the icon of an external page
-        const sources = entry.sources
-          .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
-          .join('');
-        body = `<p class="update-text">${text}</p>
+  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update there (/updates/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
+  function updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
+    let body = '';
+    if (!brief) {
+      const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
+      // One source per line below the label, each with the icon of an external page
+      const sources = entry.sources
+        .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
+        .join('');
+      body = `<p class="update-text">${text}</p>
         <p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p>`;
-      }
-      return `<article class="update" id="${escapeHtml(entry.id)}">
+    }
+    return `<article class="update" id="${escapeHtml(entry.id)}">
         <div class="update-meta">
           <time datetime="${entry.date}">${entry.date}</time>
           <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
@@ -191,6 +246,31 @@ window.OPTV = (() => {
         <${heading} class="update-title"><a href="${page}#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
         ${body}
       </article>`;
+  }
+
+  // An update in its cell of the list of the Updates page, as the build writes it (update_cell in scripts/site_pages.py; the parity check compares the two). heading is the heading of a month that starts with this update. With mark, an update that concerns several parliaments or none is set apart: its cell has the class across (a stronger border) and, where its text is longer than four lines of a card hold, the class wide (two columns, the whole text). mark is on for the list of all parliaments, and off on the page of a parliament and where every update of the list is such a one
+  function updateCell(entry, parliaments, { page = `${root}updates/`, selected = '', heading = '', mark = false } = {}) {
+    const across = mark && entry.codes.length !== 1;
+    const classes = across ? (entry.text.length > WIDE_TEXT ? ' across wide' : ' across') : '';
+    return `<div class="updates-cell${classes}">${heading}${updateCard(entry, parliaments, { page, selected })}</div>`;
+  }
+
+  return {
+    root,
+    GLOBAL,
+    codeFolder,
+    escapeHtml,
+    fold,
+    parliamentPicker,
+    relativeDates,
+    cutTexts,
+    packUpdates,
+    updateCard,
+    updateCell,
+    async loadJSON(name) {
+      const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
+      if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);
+      return resp.json();
     },
   };
 })();
@@ -365,13 +445,20 @@ OPTV.initCitation = (box) => {
     window.OPTV.ready();
   }
 
-  // "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest
+  // "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest. "Show more" below a text that is cut (Updates, cutTexts): show all of it, and cut it again
   function initUpdateCards() {
     document.addEventListener('click', (e) => {
       const more = e.target.closest('.update-more');
-      if (!more) return;
-      more.nextElementSibling.hidden = false;
-      more.remove();
+      if (more) {
+        more.nextElementSibling.hidden = false;
+        more.remove();
+        return;
+      }
+      const expand = e.target.closest('.update-expand');
+      if (!expand) return;
+      const open = expand.closest('.update').classList.toggle('open');
+      expand.setAttribute('aria-expanded', String(open));
+      expand.firstElementChild.textContent = open ? 'Show less' : 'Show more';
     });
   }
 

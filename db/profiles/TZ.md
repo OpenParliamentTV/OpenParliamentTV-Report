@@ -58,7 +58,7 @@
 - **Granularity:** Per-session (one or more live recordings per sitting)
 - **Format:** YouTube
 - **Access:** Public; downloadable with yt-dlp; channel RSS feed of the newest uploads
-- **Notes:** The plenary recordings are live streams, listed on the channel's Live tab together with other events. Titles give the Parliament, the meeting (Mkutano), the sitting (Kikao) and the date, with numbers in Swahili words, e.g. "BUNGE LA KUMI NA TATU, MKUTANO WA NNE, KIKAO CHA NANE TAREHE 04 SEPTEMBA, 2026"; titles of earlier years vary. Descriptions list the agenda (Ratiba) without times; no chapters. The live stream starts with the sitting. The Videos tab holds other programmes, e.g. constituency portraits ("Jimbo Langu"). The website's video library links the newest recordings on YouTube.
+- **Notes:** The plenary recordings are live streams, listed on the channel's Live tab together with other events. Titles give the Parliament, the meeting (Mkutano), the sitting (Kikao) and the date, with numbers in Swahili words or digits, and mark a sitting's morning and evening recordings (ASUBUHI, JIONI), e.g. "#BUNGELIVE. BUNGE LA KUMI NA TATU, MKUTANO WA 5, KIKAO CHA 9 TAREHE 06 NOVEMBA, 2026, ASUBUHI". The titles are typed by hand: the sitting number is sometimes wrong, and titles of earlier years vary. Descriptions list the agenda (Ratiba) without times; no chapters. A recording starts with a few minutes of introduction by the presenters before the opening prayer. The Videos tab holds other programmes. The website's video library embeds the newest recordings.
 
 ## Proceedings Sources
 
@@ -69,9 +69,9 @@
 - **Format:** PDF
 - **Standard:** None
 - **Access:** Undocumented JSON listing (`https://polis.bunge.go.tz/api/hansards/async`); direct PDF download
-- **Per-speech segmentation:** Extractable via PDF parsing. Each contribution starts with the speaker's name in capitals ("MHE. SIGRADA W. MLIGO:"), the presiding officer's role ("SPIKA:", "MWENYEKITI:") or a minister's office; questions and answers are marked "aliuliza:-" and "alijibu:-".
+- **Per-speech segmentation:** Extractable via PDF parsing. Each contribution starts with the speaker's name in capitals ("MHE. SIGRADA W. MLIGO:"), the presiding officer's role ("SPIKA:", "MWENYEKITI:") or a minister's office; questions and answers are marked "aliuliza:" and "alijibu:".
 - **Speaker metadata:** Name with initials, or office title with or without the name in parentheses; no party, constituency or ID
-- **Notes:** One PDF per sitting with a text layer, in Swahili with English phrases where speakers use them. The first page gives the meeting, the sitting, the date and the opening time; the last page gives the adjournment time. The JSON listing, which also feeds the Hansard page of parliament.go.tz, gives per PDF the date, the English and Swahili title with meeting and sitting, a document number and the POLIS sitting ID; the number's format varies, and some records lack the sitting ID or the date. PDFs appear a median four weeks after the sitting, and some sittings have none (47 PDFs for the 58 sittings of the meeting of 2026-03-31 to 2026-06-26). The order papers (Orodha ya Shughuli) are listed in the same way on the day of the sitting.
+- **Notes:** One PDF per sitting with a text layer, in Swahili with English phrases where speakers use them. The first page gives the meeting, the sitting, the date and the opening time (in Swahili words, "Bunge Lilianza Saa Tatu Asubuhi"); the last page gives the adjournment time. The JSON listing, which also feeds the Hansard page of parliament.go.tz, gives per PDF the date, the English and Swahili title with meeting and sitting, a document number and the POLIS sitting ID; the number's format varies, and some records lack the sitting ID or the date. PDFs appear two to eight weeks after the sitting, and some sittings have none. The order papers (Orodha ya Shughuli) are listed in the same way on the day of the sitting.
 
 ### POLIS sitting and contribution pages
 
@@ -82,7 +82,7 @@
 - **Access:** Web scraping
 - **Per-speech segmentation:** Yes for the recorded items: one page per debate contribution and one per primary question with its answer
 - **Speaker metadata:** Name, sex, party and constituency of the speaker and, on question pages, of the answering minister
-- **Notes:** The sessions page lists the meetings and sittings of each electoral period. Each sitting page gives the term, the meeting's dates and the sitting number, and links the sitting's contribution and question pages, but only up to 2026-02; the later records are listed only on the member pages. A contribution page gives the debate's title, not its date or sitting, and links neither the member's profile nor a video. Records exist only for some sittings, and not for every speech: on 2026-02-06 the Prime Minister's closing speech and the chair's remarks had none. Member pages list each member's contributions and questions, with supplementary questions only as text; the member JSON behind the website's member list gives ID, name, party and constituency of the current members.
+- **Notes:** The sessions page lists the meetings and sittings of each electoral period. Each sitting page gives the term, the meeting's dates and the sitting number, and links the sitting's contribution and question pages where they exist. Most sittings have none, and a sitting that has them has no record of every speech: on 2026-02-06 six debate contributions have pages, the Prime Minister's closing speech and the chair's remarks none. A contribution page gives the debate's title, not its date or sitting, and links neither the member's profile nor a video. Member pages list each member's contributions and questions, with supplementary questions only as text; the member JSON behind the website's member list gives ID, name, party and constituency of the current members.
 
 ## Resource URLs
 
@@ -104,6 +104,9 @@
 | Website copyright page | `https://www.parliament.go.tz/pages/copyright` | Docs |
 | Website disclaimer | `https://www.parliament.go.tz/pages/disclaimer` | Docs |
 | tanzania-parliament-parser (IPI PAN; Hansard PDF to ParlaMint TEI) | `https://github.com/ipipan/tanzania-parliament-parser` | Tool |
+| ParlaMint-TZ (TEI XML) | `https://github.com/ipipan/parlamint-tz` | Corpus |
+| ParlaMint-TZ search platform | `https://parlamint-tz.ipipan.waw.pl/` | Web |
+| ParlaMint-TZ paper (Digital Humanities Association of Southern Africa journal) | `https://doi.org/10.55492/dhasa.v7i02.7678` | Docs |
 | Wikidata: Member of the National Assembly of Tanzania | `https://www.wikidata.org/wiki/Q17599130` | Data portal |
 | IPU ParLine API | `https://api.data.ipu.org/v1/parliaments/TZ` | API |
 | WorldSpeech | `https://huggingface.co/datasets/disco-eth/WorldSpeech` | Corpus |
@@ -113,7 +116,10 @@
 
 | Corpus | Coverage | Alignment Level | Tool | License | URL |
 |--------|----------|-----------------|------|---------|-----|
+| ParlaMint-TZ | 2003-06 to 2025-05, one file per Hansard | None (text only) | N/A | CC BY 4.0 (TEI header) | `https://github.com/ipipan/parlamint-tz` |
 | WorldSpeech (Tanzania) | 748.8 hours (dataset card) | Sample (segments of 3–30 s) | ASR and CER matching | CC BY-NC 4.0 (dataset card) | `https://huggingface.co/datasets/disco-eth/WorldSpeech` |
+
+ParlaMint-TZ converts the Hansard PDFs into ParlaMint TEI with one utterance per speaker turn and the sitting's meeting and number. Speakers are identified by IDs built from the name strings of the PDF, without party or Wikidata IDs, and the person list also holds entries that are no persons. Each file names its source PDF in POLIS. For OPTV it is a parsed text of the sittings to 2025-05, without times.
 
 ## Integration Assessment
 
@@ -123,7 +129,7 @@ Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), 
 
 ### Text-Video Joining Strategy
 
-Text and video are joined per sitting by date, which both the YouTube title and the Hansard JSON give; a sitting can have more than one recording. Within a sitting, the Hansard gives only the order of speakers and the opening time. A segmentation step has to find each speech's start in the recording; forced alignment per speech can follow.
+Text and video are joined per sitting by date, which both the YouTube title and the Hansard JSON give; a sitting can have more than one recording, and the sitting number in a title is not reliable. Within a sitting, the Hansard gives only the order of speakers and the opening time, and the recording does not start at that time but with the presenters' introduction. A segmentation step has to find each speech's start in the recording; forced alignment per speech can follow.
 
 ### Blockers and Gaps
 
@@ -150,7 +156,7 @@ Text and video are joined per sitting by date, which both the YouTube title and 
 | A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp listing; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 1 | Full proceedings only as PDF. Against: HTML contribution pages for some debates up to 2026-05 |
+| B1 | Proceedings format | 1 | Full proceedings only as PDF. Against: HTML contribution pages for some debates |
 | B2 | Per-speech text | 1 | Extractable from the speaker markers in the PDF |
 | B3 | Speaker metadata quality | 1 | Name and party only Extractable; party from POLIS pages, not from the Hansard |
 | | **C: Integration Complexity** | | |
@@ -159,7 +165,7 @@ Text and video are joined per sitting by date, which both the YouTube title and 
 | C3 | Structured session metadata | 0 | Meeting and sitting in the Hansard JSON; agenda items only in PDF or HTML text |
 | C4 | Infrastructure documentation | 0 | Video path depends on yt-dlp; text from PDFs found through an undocumented JSON listing |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 1 | tanzania-parliament-parser (Institute of Computer Science, Polish Academy of Sciences) converts the Hansard PDFs into ParlaMint TEI with speaker turns. Against: its tests and samples use PDFs of 2006 and 2015 only |
+| D1 | Existing tooling | 1 | tanzania-parliament-parser (Institute of Computer Science, Polish Academy of Sciences) converts the Hansard PDFs into ParlaMint TEI with speaker turns. Against: its tests and samples use PDFs of 2006, 2009 and 2015 only |
 | D2 | Language simplicity | 1 | Swahili and English; Swahili rated as supported, as in the KE profile |
 | D3 | Incremental update feasibility | 2 | The POLIS JSON lists order papers on the day of the sitting and Hansards later, with date, meeting and sitting. Against: undocumented, and the Hansard follows weeks later |
 | | **Total** | **9/23** | |

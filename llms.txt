@@ -1,6 +1,6 @@
 # Open Parliament TV Research
 
-> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 216 parliaments (195 national, 20 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,233 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
+> Research by Open Parliament TV on how parliaments publish the video and the proceedings of their plenary debates, and how feasible it is to bring the two together speech by speech. In the Integration Feasibility Report, 229 parliaments (195 national, 33 regional, 1 supranational) each have a profile with a feasibility score of 0 to 23 points; a page of findings compares the national parliaments; a page of background describes the import pipeline and the corpora, standards and projects of the field; a log of 2,336 updates records launches, changes, shutdowns, plans and events concerning parliamentary data since 2010.
 
 The site is updated continuously, and the Integration Feasibility Report is not a ranking of parliaments: the score measures the effort of integrating a parliament into the Open Parliament TV platform. A profile describes its sources as of its Verified date. Texts and data are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); cite as: Open Parliament TV, Integration Feasibility Report, https://research.openparliament.tv/report/, with the date of retrieval.
 
@@ -200,10 +200,23 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [National Assembly of South Korea (KR)](https://research.openparliament.tv/db/profiles/KR.md): National, feasibility score 17/23, verified 2026-10-27
 - [Transitional National Legislature of South Sudan (SS)](https://research.openparliament.tv/db/profiles/SS.md): National, feasibility score 2/23, verified 2026-11-16
 - [Spanish Parliament (ES)](https://research.openparliament.tv/db/profiles/ES.md): National, feasibility score 20/23, verified 2026-10-27
+- [Parliament of Andalusia, Spain (ES-AN)](https://research.openparliament.tv/db/profiles/ES-AN.md): Regional, feasibility score 8/23, verified 2026-12-23
+- [Cortes of Aragon, Spain (ES-AR)](https://research.openparliament.tv/db/profiles/ES-AR.md): Regional, feasibility score 15/23, verified 2026-12-23
+- [General Junta of the Principality of Asturias, Spain (ES-AS)](https://research.openparliament.tv/db/profiles/ES-AS.md): Regional, feasibility score 11/23, verified 2026-12-23
+- [Parliament of Cantabria, Spain (ES-CB)](https://research.openparliament.tv/db/profiles/ES-CB.md): Regional, feasibility score 11/23, verified 2026-12-23
+- [Cortes of Castile and León, Spain (ES-CL)](https://research.openparliament.tv/db/profiles/ES-CL.md): Regional, feasibility score 15/23, verified 2026-12-23
+- [Cortes of Castilla-La Mancha, Spain (ES-CM)](https://research.openparliament.tv/db/profiles/ES-CM.md): Regional, feasibility score 14/23, verified 2026-12-23
 - [Parliament of the Canary Islands, Spain (ES-CN)](https://research.openparliament.tv/db/profiles/ES-CN.md): Regional, feasibility score 15/23, verified 2026-10-27
 - [Parliament of Catalonia, Spain (ES-CT)](https://research.openparliament.tv/db/profiles/ES-CT.md): Regional, feasibility score 10/23, verified 2026-10-27
+- [Assembly of Extremadura, Spain (ES-EX)](https://research.openparliament.tv/db/profiles/ES-EX.md): Regional, feasibility score 9/23, verified 2026-12-23
 - [Parliament of Galicia, Spain (ES-GA)](https://research.openparliament.tv/db/profiles/ES-GA.md): Regional, feasibility score 15/23, verified 2026-10-28
+- [Parliament of the Balearic Islands, Spain (ES-IB)](https://research.openparliament.tv/db/profiles/ES-IB.md): Regional, feasibility score 4/23, verified 2026-12-23
+- [Regional Assembly of Murcia, Spain (ES-MC)](https://research.openparliament.tv/db/profiles/ES-MC.md): Regional, feasibility score 8/23, verified 2026-12-23
+- [Assembly of Madrid, Spain (ES-MD)](https://research.openparliament.tv/db/profiles/ES-MD.md): Regional, feasibility score 16/23, verified 2026-12-23
+- [Parliament of Navarre, Spain (ES-NC)](https://research.openparliament.tv/db/profiles/ES-NC.md): Regional, feasibility score 11/23, verified 2026-12-23
 - [Basque Parliament, Spain (ES-PV)](https://research.openparliament.tv/db/profiles/ES-PV.md): Regional, feasibility score 4/23, verified 2026-10-29
+- [Parliament of La Rioja, Spain (ES-RI)](https://research.openparliament.tv/db/profiles/ES-RI.md): Regional, feasibility score 14/23, verified 2026-12-23
+- [Valencian Corts, Spain (ES-VC)](https://research.openparliament.tv/db/profiles/ES-VC.md): Regional, feasibility score 4/23, verified 2026-12-23
 - [Parliament of Sri Lanka (LK)](https://research.openparliament.tv/db/profiles/LK.md): National, feasibility score 11/23, verified 2026-10-29
 - [National Legislature of Sudan (SD)](https://research.openparliament.tv/db/profiles/SD.md): National, feasibility score 2/23, verified 2026-10-30
 - [National Assembly of Suriname (SR)](https://research.openparliament.tv/db/profiles/SR.md): National, feasibility score 4/23, verified 2026-11-15
@@ -213,7 +226,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 - [National Assembly of São Tomé and Príncipe (ST)](https://research.openparliament.tv/db/profiles/ST.md): National, feasibility score 6/23, verified 2026-10-29
 - [Legislative Yuan, Taiwan (TW)](https://research.openparliament.tv/db/profiles/TW.md): National, feasibility score 19/23, verified 2026-11-05
 - [Supreme Council of Tajikistan (TJ)](https://research.openparliament.tv/db/profiles/TJ.md): National, feasibility score 4/23, verified 2026-10-30
-- [National Assembly of Tanzania (TZ)](https://research.openparliament.tv/db/profiles/TZ.md): National, feasibility score 9/23, verified 2026-10-28
+- [National Assembly of Tanzania (TZ)](https://research.openparliament.tv/db/profiles/TZ.md): National, feasibility score 9/23, verified 2026-12-24
 - [National Assembly of Thailand (TH)](https://research.openparliament.tv/db/profiles/TH.md): National, feasibility score 15/23, verified 2026-11-05
 - [National Parliament of Timor-Leste (TL)](https://research.openparliament.tv/db/profiles/TL.md): National, feasibility score 3/23, verified 2026-11-16
 - [Parliament of Togo (TG)](https://research.openparliament.tv/db/profiles/TG.md): National, feasibility score 5/23, verified 2026-10-30
