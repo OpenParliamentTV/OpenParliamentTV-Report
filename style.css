@@ -246,8 +246,8 @@ hr {
 }
 
 /* Brand: logo and "Open Parliament TV" as in the website header. The text is
-   centered in the header; the logo sits 6px from the top, so its bottom
-   lines up with the text baseline. */
+   centered in the header; the logo is 32px wide and sits 9.2px from the top,
+   so the tip of its play icon points at the vertical centre of the capital O. */
 .header-brand {
   display: flex;
   align-self: stretch;
@@ -261,8 +261,8 @@ hr {
 
 .brand-logo {
   align-self: flex-start;
-  margin-top: 6px;
-  width: 37px;
+  margin-top: 9.2px;
+  width: 32px;
   height: auto;
   flex-shrink: 0;
 }
@@ -6372,10 +6372,13 @@ a.fx-square:focus-visible {
     white-space: nowrap;
   }
 
+  /* The mark is 2em wide, as in the head of the site, and is lowered from the baseline until the tip of its play icon points at the vertical centre of the capital O */
   .print-masthead-logo {
+    position: relative;
+    top: 0.327em;
     width: auto;
-    height: 1.591em;
-    margin: 0 0.375em -0.03em 0;
+    height: 1.693em;
+    margin: 0 0.375em 0 0;
   }
 
   .print-masthead-name b,
