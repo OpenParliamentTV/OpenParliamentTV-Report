@@ -105,6 +105,10 @@
               <span class="icon-th-list" aria-hidden="true"></span>
               List
             </button>
+            <button class="view-btn" type="button" data-view="timeline" title="Timeline view" aria-pressed="false">
+              <span class="icon-coverflow" aria-hidden="true"></span>
+              Timeline
+            </button>
           </div>
           <div class="filter-group updates-search" data-filter-box="q">
             <label class="score-slider-label" for="searchInput">Search</label>
@@ -129,6 +133,10 @@
               <option value="old">Oldest first</option>
             </select>
           </div>
+          <div class="filter-group filter-group-right updates-actions">
+            <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
+            <button class="btn-reset" id="resetFilters" type="button">Reset filters</button>
+          </div>
         </div>
         <div class="filter-row updates-years-row">
           <div class="filter-group years-filter" role="group" aria-labelledby="yearsLabel" data-filter-box="years">
@@ -139,6 +147,7 @@
             <div class="years" id="years">
               <div class="years-cols" id="yearsCols"></div>
               <div class="years-track"><span class="years-fill" id="yearsFill"></span></div>
+              <span class="years-window" id="yearsWindow" title="The part of the timeline in view: drag to move" aria-hidden="true" hidden></span>
               <input class="years-handle years-from" id="fromInput" type="range" min="0" max="1" step="1" value="0" aria-label="First year">
               <input class="years-handle years-to" id="toInput" type="range" min="0" max="1" step="1" value="1" aria-label="Last year">
             </div>
@@ -149,10 +158,6 @@
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
-        </div>
-        <div class="filter-row filter-actions-row">
-          <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
-          <button class="btn-reset" id="resetFilters" type="button">Reset filters</button>
         </div>
       </div>
     </section>
@@ -321,7 +326,7 @@
         <p class="update-sources"><span class="update-sources-label">Source:</span><span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="https://www.parliament.cy/el/activities/%CE%B4%CF%81%CE%B1%CF%83%CF%84%CE%B7%CF%81%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82-%CF%80%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85/%CE%B4%CF%81%CE%B1%CF%83%CF%84%CE%B7%CF%81%CE%B9%CF%8C%CF%84%CE%B7%CF%84%CE%B5%CF%82-%CF%80%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85-2013/%CE%B4%CE%B7%CE%BC%CE%BF%CF%83%CE%B9%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%B9%CE%BA%CE%AE-%CE%B4%CE%B9%CE%AC%CF%83%CE%BA%CE%B5%CF%88%CE%B7-%CF%84%CE%BF%CF%85-%CF%80%CF%81%CE%BF%CE%AD%CE%B4%CF%81%CE%BF%CF%85-%CF%84%CE%B7%CF%82-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE%CF%82-%CE%B3%CE%B9%CE%B1-%CF%80%CE%B1%CF%81%CE%BF%CF%85%CF%83%CE%AF%CE%B1%CF%83%CE%B7-%CF%84%CE%B7%CF%82-%CE%BD%CE%AD%CE%B1%CF%82-%CE%B9%CF%83%CF%84%CE%BF%CF%83%CE%B5%CE%BB%CE%AF%CE%B4%CE%B1%CF%82-%CF%84%CE%B7%CF%82-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE%CF%82-2542013" target="_blank" rel="noopener">President of the House press conference statement</a></span></p>
       </article></div></div>
       <script>
-        if (!/[?&]view=list(&|$)/.test(location.search)) {
+        if (!/[?&]view=(list|timeline)(&|$)/.test(location.search)) {
           const list = document.getElementById('updatesList');
           OPTV.relativeDates(list);
           OPTV.packUpdates(list, { done: false });
@@ -335,6 +340,7 @@
           <tbody id="updatesRows"></tbody>
         </table>
       </div>
+      <div class="timeline" id="updatesTimeline" hidden></div>
       <div id="listSentinel" hidden></div>
     </section>
     </div>
@@ -350,6 +356,7 @@
     </nav>
   </footer>
 
+  <script src="../../timeline.js"></script>
   <script src="../../updates.js"></script>
 </body>
 </html>

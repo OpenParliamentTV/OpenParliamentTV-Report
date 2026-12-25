@@ -466,7 +466,7 @@ hr {
 }
 
 /* View toggle */
-/* The two views of a page (Report: Table, Map; Updates: News, List). The view in use has an outline in the text colour, which lies on the border of the toggle; pointing at a button gives it the light grey that a row of a table or of the sidebar gets */
+/* The views of a page (Report: Table, Map; Updates: News, List, Timeline). The view in use has an outline in the text colour, which lies on the border of the toggle; pointing at a button gives it the light grey that a row of a table or of the sidebar gets */
 .view-toggle {
   display: flex;
   border: 1px solid var(--border-color);
@@ -948,7 +948,7 @@ select:focus {
   cursor: pointer;
 }
 
-/* The number of parliaments or updates the filters leave, and the button that resets them */
+/* The number of parliaments the filters of the Report leave, and the button that resets them, in a row of their own. The Updates page has both at the end of its first row of filters (.updates-actions) */
 .filter-actions-row {
   display: flex;
   flex-wrap: wrap;
@@ -2580,10 +2580,26 @@ html:not(.js) .profile-action-btn {
   background: var(--type-color);
 }
 
-/* Filters */
+/* Filters. The search field takes the room the other filters leave in the row, and goes by its own least width, not by that of its content: the room for its × (class filter-on) does not push the end of the row into a new line */
 .updates-search {
-  flex: 1 1 280px;
+  flex: 1 1 200px;
   flex-wrap: nowrap;
+  min-width: 0;
+}
+
+/* The number of updates and the Reset button, at the end of the row of the filters. The number keeps the room of its longest text, so that the search field beside it keeps its width while the number changes */
+.updates-actions {
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+
+.updates-actions .filter-summary {
+  min-width: 9.8em;
+  text-align: right;
+}
+
+.updates-actions .btn-reset {
+  flex-shrink: 0;
 }
 
 /* The search field with its ×, which stands in the field at its right edge like the × of the parliament picker; the browser's own × of a search field is left out */
@@ -2762,6 +2778,29 @@ html:not(.js) .profile-action-btn {
 
 .years-to {
   left: calc(100% / var(--years) - var(--years-thumb) / 2);
+}
+
+/* Timeline view: the part of the timeline in view, as a window on the bars, which makes the filter the mini map of the timeline (timeline.js places it and moves the band while it is dragged). It has the outline of the view in use; the handles lie above it */
+.years-window {
+  position: absolute;
+  top: -4px;
+  z-index: 1;
+  box-sizing: border-box;
+  min-width: 7px;
+  height: calc(var(--years-bars) + 12px);
+  border: 1px solid var(--primary-fg-color);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--primary-fg-color) 8%, transparent);
+  cursor: grab;
+  touch-action: none;
+}
+
+.years-window:active {
+  cursor: grabbing;
+}
+
+.years-handle {
+  z-index: 2;
 }
 
 .years-handle::-webkit-slider-runnable-track {
@@ -3079,6 +3118,14 @@ html:not(.js) .profile-action-btn {
   box-shadow: inset 3px 0 0 var(--primary-fg-color);
 }
 
+/* A search word found in an update (markHits in updates.js), marked like the hits in the search results of the Open Parliament TV platform: on the text colour, in the colour of the ground */
+mark.hit {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: var(--primary-fg-color);
+  color: var(--primary-bg-color);
+}
+
 /* The text of a card ends after four lines. A card whose text is cut has a button after the text that shows all of it and cuts it again (cutTexts and initUpdateCards in site.js). Without scripts the whole text shows */
 html.js .updates-months .update:not(.open) .update-text {
   display: -webkit-box;
@@ -3211,6 +3258,168 @@ html.js .updates-months .update:not(.open) .update-text {
 
 .update-row-detail .update-sources {
   margin: 0;
+}
+
+/* The Timeline view (timeline.js): the updates as stacks of cards along a time axis, on a band that is scrolled sideways. The cards are those of the News view with their whole text, the names of the months have the size and weight of its month headings, and the axis is the rule of a row in which a month starts */
+.timeline {
+  --timeline-axis: 28px; /* the name of a month above the rule (AXIS in timeline.js) */
+  --timeline-card: 320px; /* the width of a column, set by timeline.js */
+  --timeline-h: clamp(400px, calc(100vh - var(--header-height) - 32px), 900px); /* the most the band takes; it is as high as its highest stack */
+  position: relative;
+}
+
+/* The band runs across the whole window (timeline.js sets its left edge and its width, and where the column of the page lies in it): at full strength in that column, fading towards its edges, and faint outside it */
+.timeline-stage {
+  --timeline-out: rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+  height: var(--timeline-h);
+  -webkit-mask-image: linear-gradient(to right, var(--timeline-out) 0, var(--timeline-out) var(--timeline-left), #000 calc(var(--timeline-left) + var(--timeline-fade)), #000 calc(var(--timeline-right) - var(--timeline-fade)), var(--timeline-out) var(--timeline-right), var(--timeline-out) 100%);
+  mask-image: linear-gradient(to right, var(--timeline-out) 0, var(--timeline-out) var(--timeline-left), #000 calc(var(--timeline-left) + var(--timeline-fade)), #000 calc(var(--timeline-right) - var(--timeline-fade)), var(--timeline-out) var(--timeline-right), var(--timeline-out) 100%);
+}
+
+/* The sidebar keeps its place, above the band that runs through below it */
+.updates-sidebar {
+  z-index: 2;
+}
+
+/* The band scrolls sideways without a scroll bar and comes to rest on a column (.timeline-snaps), except while it is dragged with the mouse or by the window on the Time period filter (class dragging). A swipe at its end does not go back a page */
+.timeline-scroll {
+  height: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.timeline-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.timeline.dragging .timeline-scroll {
+  scroll-snap-type: none;
+  cursor: grabbing;
+  user-select: none;
+}
+
+/* The keyboard focus shows on the axis */
+.timeline-scroll:focus-visible {
+  outline: none;
+}
+
+.timeline-scroll:focus-visible .timeline-axis {
+  border-color: var(--primary-fg-color);
+}
+
+.timeline-world {
+  position: relative;
+  height: 100%;
+}
+
+/* What shows of the band: it stays in place while the band scrolls, and timeline.js places every column in it */
+.timeline-view {
+  position: sticky;
+  left: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* One point per column, at which the band comes to rest */
+.timeline-snaps i {
+  position: absolute;
+  top: 0;
+  width: 1px;
+  height: 1px;
+  scroll-snap-align: start;
+}
+
+.timeline-axis {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--timeline-axis);
+  border-bottom: 1px solid var(--border-color);
+  pointer-events: none;
+}
+
+/* The name of a month, as the heading of a month in the News view (.updates-group), and the tick on the rule where the month starts */
+.timeline-label {
+  position: absolute;
+  left: 0;
+  bottom: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+  will-change: transform;
+}
+
+.timeline-label.hidden span {
+  visibility: hidden;
+}
+
+.timeline-tick {
+  position: absolute;
+  left: 0;
+  bottom: -11px;
+  width: 1px;
+  height: 9px;
+  background: var(--primary-fg-color);
+}
+
+/* A column of cards hangs from the axis and, away from the middle, shrinks towards it */
+.timeline-col {
+  position: absolute;
+  top: calc(var(--timeline-axis) + 12px);
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: var(--timeline-card);
+  transform-origin: 50% 0;
+  will-change: transform;
+}
+
+/* A card comes to the middle with a click and the band is dragged by it, so its text is not selected. It shows the whole text of its update */
+.timeline-col .update {
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* The cards are measured as they are drawn, out of sight */
+.timeline-measure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--timeline-card);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  /* The band takes the height of the screen that is always there, whether the browser shows its bars or not */
+  .timeline {
+    --timeline-h: clamp(360px, calc(100svh - var(--header-height) - 16px), 900px);
+  }
+
+  /* Timeline view: the Time period filter is the mini map of the timeline, so it shows while the other filters are folded */
+  .filter-bar.timeline-view .filter-content:not(.open) {
+    display: block;
+  }
+
+  .filter-bar.timeline-view .filter-content:not(.open) > .filter-row:not(.updates-years-row) {
+    display: none;
+  }
+
+  .filter-bar.timeline-view .filter-content:not(.open) > .updates-years-row {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+  }
 }
 
 /* Sidebar: what the updates come from, and the categories with the number of updates each would show */
@@ -3620,6 +3829,13 @@ a.profile-btn {
 
   .filter-group-right {
     margin-left: 0;
+  }
+
+  /* The number of updates on the left, the Reset button on the right */
+  .updates-actions .filter-summary {
+    flex: 1 1 auto;
+    min-width: 0;
+    text-align: left;
   }
 
   .updates-context .btn-link {

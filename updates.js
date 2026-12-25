@@ -1,8 +1,8 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what the type means.
-   Two views, chosen with the toggle of the filters: News, the grid of cards, and a list, the table of the Report with one row per update, which opens to its text and sources. In the grid the text of a card ends after four lines, with a button that shows the rest. On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
-   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list), and #ID points to one entry, whose own link is /updates/#{ID}.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what the type means.
+   Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest. On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
+   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list, ?view=timeline for the timeline), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
@@ -29,7 +29,7 @@
     parliaments: {},
     types: [],
     years: [],         // every year from the oldest update to the newest
-    view: 'grid',      // grid (the cards) or list (one row per update)
+    view: 'grid',      // grid (the cards), list (one row per update) or timeline (the cards along a time axis)
     mark: false,       // the updates across parliaments are set apart (applyFilters)
     filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
     filtered: [],
@@ -110,14 +110,14 @@
     if (folder === codeFolder(GLOBAL)) f.code = GLOBAL;
     else if (state.parliaments[folder]) f.code = folder;
     f.sort = params.get('sort') === 'old' ? 'old' : 'new';
-    state.view = params.get('view') === 'list' ? 'list' : 'grid';
+    state.view = ['list', 'timeline'].includes(params.get('view')) ? params.get('view') : 'grid';
   }
 
   function writeAddress() {
     const f = state.filters;
     const folder = f.code ? `${codeFolder(f.code)}/` : '';
     const params = new URLSearchParams();
-    if (state.view === 'list') params.set('view', 'list');
+    if (state.view !== 'grid') params.set('view', state.view);
     if (f.types.size) params.set('type', state.types.filter(t => f.types.has(t)).join(','));
     if (f.q) params.set('q', f.q);
     if (f.from) params.set('from', f.from);
@@ -148,7 +148,7 @@
   // One pass over all entries: those that pass every filter, and the number of entries per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars add it to the middle of the year (MID_YEAR_MONTH)
   function applyFilters() {
     const f = state.filters;
-    const terms = fold(f.q).split(/\s+/).filter(Boolean);
+    const terms = searchTerms();
     const counts = { types: {}, years: {}, months: {}, yearOnly: {} };
     const add = (bucket, key) => { bucket[key] = (bucket[key] || 0) + 1; };
     const result = [];
@@ -170,6 +170,79 @@
     state.filtered = f.sort === 'old' ? result.reverse() : result;
     // The updates across parliaments are set apart on the list of all parliaments, where they stand among the updates of single ones: not on the page of a parliament, whose updates all concern it, and not where every update shown is such a one
     state.mark = !f.code && result.some(entry => entry.codes.length === 1);
+  }
+
+  // The search words, as the search compares them: without case and accents
+  const searchTerms = () => fold(state.filters.q).split(/\s+/).filter(Boolean);
+
+  // The parts of text in which the search words are found, as pairs of start and end. The search looks at the folded text (fold), in which a character can be gone or be several, so every character of the folded text knows its place in the text
+  function hitRanges(text, terms) {
+    let folded = '';
+    const at = [];
+    for (let i = 0; i < text.length; i++) {
+      for (const ch of fold(text[i])) {
+        folded += ch;
+        at.push(i);
+      }
+    }
+    const ranges = [];
+    for (const term of terms) {
+      for (let i = folded.indexOf(term); i !== -1; i = folded.indexOf(term, i + term.length)) {
+        let end = at[i + term.length - 1] + 1;
+        while (end < text.length && !fold(text[end])) end++; // an accent that stands alone after its letter
+        ranges.push([at[i], end]);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0]);
+    return ranges.reduce((merged, range) => {
+      const last = merged[merged.length - 1];
+      if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
+      else merged.push(range);
+      return merged;
+    }, []);
+  }
+
+  // Mark the search words in the updates of box (cards, rows of the list), where they show: in the title, the text, the names of the sources and the name of the parliament. Each update remembers the words it was marked for (data-hits), so that an update is marked once and marked anew when the words change
+  const HIT_PARTS = '.update-title, .update-text, .update-parliament, .update-source a, .col-title';
+
+  function markHits(box) {
+    const terms = searchTerms();
+    const key = terms.join(' ');
+    if (!key && !box.querySelector('[data-hits]')) return;
+    for (const unit of box.querySelectorAll('.update, .update-row, .update-row-detail')) {
+      if ((unit.dataset.hits || '') === key) continue;
+      if (unit.dataset.hits) {
+        unit.querySelectorAll('mark.hit').forEach(mark => mark.replaceWith(mark.textContent));
+        unit.normalize();
+      }
+      if (!key) {
+        delete unit.dataset.hits;
+        continue;
+      }
+      unit.dataset.hits = key;
+      for (const part of unit.querySelectorAll(HIT_PARTS)) {
+        const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        for (const node of nodes) {
+          const text = node.data;
+          const ranges = hitRanges(text, terms);
+          if (!ranges.length) continue;
+          const pieces = document.createDocumentFragment();
+          let done = 0;
+          for (const [start, end] of ranges) {
+            pieces.append(text.slice(done, start));
+            const mark = document.createElement('mark');
+            mark.className = 'hit';
+            mark.textContent = text.slice(start, end);
+            pieces.append(mark);
+            done = end;
+          }
+          pieces.append(text.slice(done));
+          node.replaceWith(pieces);
+        }
+      }
+    }
   }
 
   function activeFilterCount() {
@@ -224,9 +297,10 @@
     row.setAttribute('aria-expanded', String(open));
   }
 
-  // The cells of the grid are as they stay: the dates of the current month as the time since then, no hole in a row beside a card of two columns, and the button that shows the rest of a text that is cut
+  // The cells of the grid are as they stay: the search words marked, the dates of the current month as the time since then, no hole in a row beside a card of two columns, and the button that shows the rest of a text that is cut
   function settleCells() {
     const list = el('updatesList');
+    markHits(list);
     relativeDates(list);
     packUpdates(list, { done: state.rendered >= state.filtered.length });
     cutTexts(list);
@@ -253,6 +327,7 @@
     state.rendered = end;
     if (state.view === 'list') {
       el('updatesRows').insertAdjacentHTML('beforeend', html);
+      markHits(el('updatesRows'));
     } else {
       el('updatesList').insertAdjacentHTML('beforeend', html);
       settleCells();
@@ -263,6 +338,22 @@
   function renderList() {
     const list = el('updatesList');
     const grid = state.view === 'grid';
+    // The timeline holds all updates the filters leave, and timeline.js draws those in view. The Time period filter is its mini map, so on a phone it shows while the other filters are folded (class timeline-view, style.css)
+    const timeline = state.view === 'timeline';
+    el('filterBar').classList.toggle('timeline-view', timeline);
+    if (timeline) {
+      state.arrived = false;
+      list.hidden = true;
+      list.innerHTML = '';
+      el('updatesTable').hidden = true;
+      el('updatesRows').innerHTML = '';
+      el('listSentinel').hidden = true;
+      state.rendered = state.filtered.length;
+      el('emptyState').hidden = state.filtered.length > 0;
+      OPTVTimeline.show({ root: el('updatesTimeline'), window: el('yearsWindow'), entries: state.filtered, sort: state.filters.sort, parliaments: state.parliaments, page: UPDATES_ROOT, selected: state.filters.code, period: period(), years: state.years, query: state.filters.q, decorate: markHits });
+      return;
+    }
+    OPTVTimeline.hide();
     // The page arrived with its updates in place (scripts/site_pages.py): in the grid they stay if they are the first of what the filters show, and the list goes on after them. Their cells may stand in another order than that of the dates (packUpdates): each knows its place in it
     const cells = state.arrived && grid ? [...list.children].map((cell, i) => [cell.updateIndex ?? i, cell]).sort((a, b) => a[0] - b[0]) : [];
     const there = cells.map(([, cell]) => cell.querySelector('article.update').id);
@@ -546,8 +637,8 @@
       if (again) again.focus({ preventScroll: true });
     });
 
-    // A code badge on a card or in a row filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more" and the text of a card. A row of the list opens to its text and sources, also with Enter or the space bar
-    for (const box of [el('updatesList'), el('updatesRows')]) {
+    // A code badge on a card or in a row filters by its parliament; with a modifier key it opens as a link. site.js unfolds "+N more" and the text of a card. A row of the list opens to its text and sources, also with Enter or the space bar. The cards of the timeline, and the card it opens, have the same badges
+    for (const box of [el('updatesList'), el('updatesRows'), el('updatesTimeline')]) {
       box.addEventListener('click', e => {
         const badge = e.target.closest('a.update-code');
         if (badge) {
@@ -555,7 +646,7 @@
           e.preventDefault();
           f.code = badge.dataset.code;
           update();
-          window.scrollTo({ top: 0, behavior: 'smooth' });
+          if (state.view !== 'timeline') window.scrollTo({ top: 0, behavior: 'smooth' });
           return;
         }
         const row = e.target.closest('.update-row');
@@ -603,13 +694,17 @@
     window.addEventListener('popstate', () => { readAddress(); applyFilters(); renderControls(); renderSummary(); renderFacets(); renderYears(); renderList(); showTarget(); });
   }
 
-  // The entry named after # in the address: add the entries before it to the list, scroll to it and mark it
+  // The entry named after # in the address: add the entries before it to the list, scroll to it and mark it; the timeline brings it to its middle
   function showTarget() {
     document.querySelectorAll('.update-target').forEach(node => node.classList.remove('update-target'));
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
     const index = state.filtered.findIndex(entry => entry.id === id);
     if (index === -1) return;
+    if (state.view === 'timeline') {
+      OPTVTimeline.goTo(id);
+      return;
+    }
     if (index >= state.rendered) renderMore(index + BATCH);
     const node = document.getElementById(id);
     node.classList.add('update-target');
