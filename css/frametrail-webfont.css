@@ -2031,3 +2031,48 @@
 .icon-search-3:before {
     content: "\f50d";
 }
+
+/* Bells */
+.icon-bell-slash-fill:before {
+    content: "\f13f";
+}
+.icon-bell-slash:before {
+    content: "\f150";
+}
+.icon-bell-fill:before {
+    content: "\f14e";
+}
+.icon-bell:before {
+    content: "\f4cf";
+}
+/* The types of Open Parliament TV. Each also has a two-tone full version, which stands in a round thumbnail without a picture. */
+.icon-type-person:before {
+    content: "\e940";
+}
+.icon-type-organisation:before {
+    content: "\e941";
+}
+.icon-type-document:before {
+    content: "\e942";
+}
+.icon-type-term:before {
+    content: "\e943";
+}
+.icon-type-location:before {
+    content: "\e944";
+}
+.icon-type-event:before {
+    content: "\e945";
+}
+.icon-type-speech:before {
+    content: "\e946";
+}
+.icon-type-electoral-period:before {
+    content: "\e947";
+}
+.icon-type-session:before {
+    content: "\e948";
+}
+.icon-type-agenda-item:before {
+    content: "\e949";
+}
