@@ -62,13 +62,13 @@
 /* The dark mode is for screens: a printed page, such as the profile as a PDF, has the light colours in either mode. The same holds for the other rules of html.darkmode below */
 @media screen {
   html.darkmode {
-    --primary-bg-color: #404149;
-    --secondary-bg-color: #303139;
+    --primary-bg-color: #303139;
+    --secondary-bg-color: #404149;
     --primary-fg-color: #efefef;
     --secondary-fg-color: #f3f4f5;
     --border-color: #676970;
     --shadow-color: #1E1E1E;
-    --active-bg-color: var(--secondary-bg-color); /* dark, like the active item of the menu; the border stays */
+    --active-bg-color: var(--secondary-bg-color); /* the ground of the page, like the active item of the menu; the border stays */
     --active-border-color: var(--border-color);
     --link-color: #9cc2ff;
 
