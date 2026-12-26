@@ -63,7 +63,7 @@
 @media screen {
   html.darkmode {
     --primary-bg-color: #303139;
-    --secondary-bg-color: #404149;
+    --secondary-bg-color: #36373f;
     --primary-fg-color: #efefef;
     --secondary-fg-color: #f3f4f5;
     --border-color: #676970;
