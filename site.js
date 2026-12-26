@@ -340,7 +340,7 @@ OPTV.initCitation = (box) => {
 (() => {
   const DARKMODE_KEY = 'optv-darkmode';
   // The colour of the browser's bar on phones: the background of the header (--primary-bg-color in style.css) in either mode
-  const THEME_COLOR = { light: '#ffffff', dark: '#303139' };
+  const THEME_COLOR = { light: '#ffffff', dark: '#36373f' };
   // The longest a part of a page waits for its data before it shows (data-await, OPTV.ready)
   const HOLD_MAX = 2000;
   // Keep in sync with the menu breakpoint in style.css
