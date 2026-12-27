@@ -5,10 +5,11 @@
   --primary-fg-color: #535263;
   --secondary-fg-color: rgba(220, 220, 220, 1);
   --border-color: #DFDFDF;
+  --border-hover-color: #9999A1; /* The edge of a control under the pointer: half way between the border colour and the text colour */
   --shadow-color: #CFCFCF;
   --tooltip-bg-color: #D8D3AD;
-  --active-bg-color: #535263; /* Active and hovered buttons */
-  --active-border-color: var(--active-bg-color); /* and their border */
+  --active-bg-color: #535263; /* The fill of a marked code and of the count of a bar under the pointer (Findings) */
+  --active-border-color: var(--active-bg-color); /* and its border */
   --link-color: #1f62c9; /* Links in text: a deeper blue than the score's, which belongs to the score alone */
 
   --score-high: #49b469;
@@ -67,6 +68,7 @@
     --primary-fg-color: #efefef;
     --secondary-fg-color: #f3f4f5;
     --border-color: #676970;
+    --border-hover-color: #ABACB0;
     --shadow-color: #1E1E1E;
     --active-bg-color: var(--secondary-bg-color); /* the ground of the page, like the active item of the menu; the border stays */
     --active-border-color: var(--border-color);
@@ -194,6 +196,16 @@ a {
 
 a:hover {
   text-decoration-color: currentColor;
+}
+
+/* Controls show their state on their edge alone: the border of a box, the line of a tab or of a row, a ring inside a button without a border. Under the pointer the edge has the colour half way to the text colour (--border-hover-color), only where there is a pointer (@media (hover: hover)), so that nothing stays behind after a tap; pressed, open or chosen it has the text colour. Fill and text colour do not change with a state. The keyboard focus is an outline in the text colour, two pixels off the control, and inside it on a row of a menu or a list */
+:where(button, summary, .nav-link, .nav-sublink, .btn-link, .profile-btn, .map-chooser-item, a.update-code, a.findings-chip, a.fig-link, .findings-copy-link, .findings-toc-link, .fig-pop-box a):focus-visible {
+  outline: 2px solid var(--primary-fg-color);
+  outline-offset: 2px;
+}
+
+:where(.nav-link, .nav-sublink, .filter-toggle, .about-toggle, .map-chooser-item, .facet-row, .findings-toc-toggle, .findings-toc-link, .fig-pop-box a):focus-visible {
+  outline-offset: -2px;
 }
 
 h1, h2 {
@@ -328,7 +340,7 @@ hr {
   flex-shrink: 0;
 }
 
-/* A line along the bottom of the item, as in the menu of the OPTV website: in the border colour under the pointer, in the text colour on the active item */
+/* A line along the bottom of the item, as in the menu of the OPTV website: half way to the text colour under the pointer, in the text colour on the active item and while the item is pressed */
 .nav-link::after {
   content: '';
   position: absolute;
@@ -339,10 +351,13 @@ hr {
   background: transparent;
 }
 
-.nav-link:hover::after {
-  background: var(--border-color);
+@media (hover: hover) {
+  .nav-link:hover::after {
+    background: var(--border-hover-color);
+  }
 }
 
+.nav-link:active::after,
 .nav-link.active::after {
   background: var(--primary-fg-color);
 }
@@ -397,8 +412,14 @@ hr {
   white-space: nowrap;
 }
 
-.nav-sublink:hover {
-  background: var(--secondary-bg-color);
+@media (hover: hover) {
+  .nav-sublink:hover {
+    border-left-color: var(--border-hover-color);
+  }
+}
+
+.nav-sublink:active {
+  border-left-color: var(--primary-fg-color);
 }
 
 .nav-sublink.active {
@@ -418,9 +439,15 @@ hr {
     display: none;
   }
 
-  /* The item keeps its line while the pointer is on its list */
-  .nav-group:hover > .nav-link:not(.active)::after {
-    background: var(--border-color);
+  /* The item keeps its line while the pointer is on its list, and has the line of an open control while a tap has opened the list */
+  @media (hover: hover) {
+    .nav-group:hover > .nav-link:not(.active)::after {
+      background: var(--border-hover-color);
+    }
+  }
+
+  .nav-group.open > .nav-link::after {
+    background: var(--primary-fg-color);
   }
 }
 
@@ -451,22 +478,26 @@ hr {
   font-size: 15px;
   font-weight: 300;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
 .menu-toggle [class^="icon-"] {
   font-size: 16px;
 }
 
-.menu-toggle:hover,
+@media (hover: hover) {
+  .menu-toggle:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.menu-toggle:active,
 .menu-toggle[aria-expanded="true"] {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+  border-color: var(--primary-fg-color);
 }
 
 /* View toggle */
-/* The views of a page (Report: Table, Map; Updates: News, List, Timeline). The view in use has an outline in the text colour, which lies on the border of the toggle; pointing at a button gives it the light grey that a row of a table or of the sidebar gets */
+/* The views of a page (Report: Table, Map; Updates: News, List, Timeline). The view in use has an outline in the text colour, which lies on the border of the toggle; the button under the pointer has the same outline half way to the text colour, above its neighbours and below the view in use */
 .view-toggle {
   display: flex;
   border: 1px solid var(--border-color);
@@ -485,7 +516,7 @@ hr {
   font-size: 15px;
   font-weight: 400;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: box-shadow 0.2s;
 }
 
 .view-btn:not(:last-child) {
@@ -501,13 +532,25 @@ hr {
   border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0;
 }
 
+@media (hover: hover) {
+  .view-btn:hover {
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 0 1px var(--border-hover-color);
+  }
+}
+
+.view-btn:active,
 .view-btn.active {
   position: relative;
+  z-index: 2;
   box-shadow: 0 0 0 1px var(--primary-fg-color);
 }
 
-.view-btn:hover {
-  background: var(--secondary-bg-color);
+/* The outline of the keyboard focus lies above both */
+.view-btn:focus-visible {
+  position: relative;
+  z-index: 3;
 }
 
 .view-btn [class^="icon-"] {
@@ -527,13 +570,17 @@ hr {
   background: var(--primary-bg-color);
   color: var(--primary-fg-color);
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.darkmode-btn:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .darkmode-btn:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.darkmode-btn:active {
+  border-color: var(--primary-fg-color);
 }
 
 .darkmode-btn [class^="icon-"] {
@@ -777,8 +824,15 @@ hr {
   position: relative;
 }
 
-.criteria-tab:hover,
-.sidebar-tab:hover {
+@media (hover: hover) {
+  .criteria-tab:hover,
+  .sidebar-tab:hover {
+    border-bottom-color: var(--border-hover-color);
+  }
+}
+
+.criteria-tab:active,
+.sidebar-tab:active {
   border-bottom-color: var(--primary-fg-color);
 }
 
@@ -1048,13 +1102,17 @@ select:focus {
   font-weight: 400;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.btn-reset:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .btn-reset:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.btn-reset:active {
+  border-color: var(--primary-fg-color);
 }
 
 /* ===== Main Content ===== */
@@ -1363,10 +1421,14 @@ html:not(.js) .main-content > .loading {
   text-decoration: none;
 }
 
-.map-chooser-item:hover,
-.map-chooser-item:focus-visible {
-  background: var(--secondary-bg-color);
-  outline: none;
+@media (hover: hover) {
+  .map-chooser-item:hover {
+    box-shadow: inset 2px 0 0 var(--border-hover-color);
+  }
+}
+
+.map-chooser-item:active {
+  box-shadow: inset 2px 0 0 var(--primary-fg-color);
 }
 
 .map-chooser-dot {
@@ -1454,13 +1516,17 @@ html:not(.js) .main-content > .loading {
   font-size: 15px;
   font-weight: 400;
   text-decoration: none;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.btn-link:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .btn-link:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.btn-link:active {
+  border-color: var(--primary-fg-color);
 }
 
 /* A button link inside a line of text (Intro, Findings): it takes the size of the surrounding text and adds no height to the line */
@@ -1532,13 +1598,17 @@ html:not(.js) .main-content > .loading {
   font-size: 12px;
   font-weight: 400;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.cite-copy:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .cite-copy:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.cite-copy:active {
+  border-color: var(--primary-fg-color);
 }
 
 .cite-text {
@@ -1717,13 +1787,17 @@ html:not(.js) .main-content > .loading {
   font-family: inherit;
   font-size: 15px;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.detail-back:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .detail-back:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.detail-back:active {
+  border-color: var(--primary-fg-color);
 }
 
 .detail-divider {
@@ -1953,13 +2027,17 @@ html:not(.js) .status-marks:focus .status-label {
   font-family: inherit;
   font-size: 15px;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.profile-btn:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .profile-btn:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.profile-btn:active {
+  border-color: var(--primary-fg-color);
 }
 
 /* ===== Profile Overlay ===== */
@@ -2026,14 +2104,19 @@ html:not(.js) .status-marks:focus .status-label {
   font-size: 16px;
   line-height: 1;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.profile-close-btn:hover,
-.profile-action-btn:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  .profile-close-btn:hover,
+  .profile-action-btn:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.profile-close-btn:active,
+.profile-action-btn:active {
+  border-color: var(--primary-fg-color);
 }
 
 .profile-action-btn {
@@ -2349,10 +2432,13 @@ html:not(.js) .profile-action-btn {
     display: none;
   }
 
-  .nav-link:hover {
-    background: var(--secondary-bg-color);
+  @media (hover: hover) {
+    .nav-link:hover {
+      border-left-color: var(--border-hover-color);
+    }
   }
 
+  .nav-link:active,
   .nav-link.active {
     border-left-color: var(--primary-fg-color);
   }
@@ -2953,9 +3039,15 @@ html:not(.js) .profile-action-btn {
   cursor: pointer;
 }
 
-.combo-option:hover,
+/* A line along the left edge of the row: under the pointer, and in the text colour on the row the keyboard is on */
+@media (hover: hover) {
+  .combo-option:hover {
+    box-shadow: inset 2px 0 0 var(--border-hover-color);
+  }
+}
+
 .combo-option.active {
-  background: var(--secondary-bg-color);
+  box-shadow: inset 2px 0 0 var(--primary-fg-color);
 }
 
 .combo-option[aria-selected="true"] {
@@ -2981,14 +3073,18 @@ html:not(.js) .profile-action-btn {
   font-size: 15px;
   font-weight: 400;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-.type-chip:hover,
+@media (hover: hover) {
+  .type-chip:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.type-chip:active,
 .type-chip.active {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+  border-color: var(--primary-fg-color);
 }
 
 .btn-reset:disabled {
@@ -3455,22 +3551,25 @@ html.js .updates-months .update:not(.open) .update-text {
   font-weight: 300;
   text-align: left;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: box-shadow 0.2s;
 }
 
-.facet-row:hover {
-  background: var(--secondary-bg-color);
+/* A line along the left edge of the row: under the pointer, and in the text colour on a category in use */
+@media (hover: hover) {
+  .facet-row:hover {
+    box-shadow: inset 2px 0 0 var(--border-hover-color);
+  }
 }
 
+.facet-row:active,
 .facet-row.active {
-  background: var(--active-bg-color);
-  color: #fff;
+  box-shadow: inset 2px 0 0 var(--primary-fg-color);
 }
 
 .facet-row:disabled {
   opacity: 0.45;
   cursor: default;
-  background: none;
+  box-shadow: none;
 }
 
 .facet-label {
@@ -3494,14 +3593,6 @@ html.js .updates-months .update:not(.open) .update-text {
   height: 100%;
   border-radius: 3px;
   background: var(--primary-fg-color);
-}
-
-.facet-row.active .facet-bar {
-  background: rgba(255, 255, 255, 0.25);
-}
-
-.facet-row.active .facet-bar > span {
-  background: #fff;
 }
 
 .facet-count {
@@ -3554,10 +3645,6 @@ html.js .updates-months .update:not(.open) .update-text {
 .facet-help:focus-visible,
 .help-open .facet-help {
   opacity: 1;
-}
-
-.facet-help-line.active .facet-help {
-  color: #fff;
 }
 
 .facet-help [class^="icon-"]::before {
@@ -3639,13 +3726,17 @@ html.js .updates-months .update:not(.open) .update-text {
 a.update-code {
   color: inherit;
   text-decoration: none;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-a.update-code:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  a.update-code:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+a.update-code:active {
+  border-color: var(--primary-fg-color);
 }
 
 .update-more {
@@ -4008,7 +4099,7 @@ a.profile-btn {
   margin-top: -1px;
 }
 
-/* The link at the end of a section's heading that copies the address of the section (findings.js): faint until pointed at, then a check mark and a note for a moment */
+/* The link at the end of a section's heading that copies the address of the section (findings.js): faint until pointed at, with a ring inside its edge, then a check mark and a note for a moment */
 .findings-copy-link {
   position: relative;
   display: inline-flex;
@@ -4025,14 +4116,24 @@ a.profile-btn {
   line-height: 1;
   text-decoration: none;
   opacity: 0.5;
-  transition: opacity 0.15s, background-color 0.15s;
+  transition: opacity 0.15s, box-shadow 0.15s;
 }
 
 .findings-copy-link:hover,
 .findings-copy-link:focus-visible,
 .findings-copy-link.copied {
-  background: var(--secondary-bg-color);
   opacity: 1;
+}
+
+@media (hover: hover) {
+  .findings-copy-link:hover {
+    box-shadow: inset 0 0 0 1px var(--border-hover-color);
+  }
+}
+
+.findings-copy-link:active,
+.findings-copy-link.copied {
+  box-shadow: inset 0 0 0 1px var(--primary-fg-color);
 }
 
 .findings-copy-done,
@@ -4123,13 +4224,17 @@ a.findings-chip {
   text-decoration: none;
   white-space: nowrap;
   background: var(--primary-bg-color);
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
-a.findings-chip:hover {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  a.findings-chip:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+a.findings-chip:active {
+  border-color: var(--primary-fg-color);
 }
 
 /* The parliaments of a corpus that the report has no profile of: a grey count after its codes, which names them on pointing */
@@ -4148,7 +4253,7 @@ a.findings-chip:hover {
   background: var(--primary-bg-color);
 }
 
-/* A number that is a link: it opens the Report page with the parliaments it counts. The number sits in a small outlined pill with the stack icon (icon-collapse-all), in the size and weight of the number it replaces; it fills on hover like the code chips. Its colours are those of the text and the page: no score colour and no colour of the graphics. Numbers without a pill are not counts the Report can show */
+/* A number that is a link: it opens the Report page with the parliaments it counts. The number sits in a small outlined pill with the stack icon (icon-collapse-all), in the size and weight of the number it replaces; its border darkens under the pointer like that of the code chips. Its colours are those of the text and the page: no score colour and no colour of the graphics. Numbers without a pill are not counts the Report can show */
 a.fig-link {
   padding: 0.05em 0.4em 0.05em 0.5em;
   border: 1px solid color-mix(in srgb, var(--primary-fg-color) 40%, var(--primary-bg-color));
@@ -4159,7 +4264,7 @@ a.fig-link {
   font-variant-numeric: tabular-nums;
   text-decoration: none;
   white-space: nowrap;
-  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  transition: border-color 0.15s;
 }
 
 a.fig-link [class^="icon-"] {
@@ -4168,11 +4273,14 @@ a.fig-link [class^="icon-"] {
   opacity: 0.85;
 }
 
-a.fig-link:hover,
-a.fig-link:focus-visible {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+@media (hover: hover) {
+  a.fig-link:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+a.fig-link:active {
+  border-color: var(--primary-fg-color);
 }
 
 /* A count that is set lighter than its heading keeps its pill at full strength */
@@ -4409,7 +4517,7 @@ a.fx-stat-link:focus-visible [class^="icon-"] {
   display: none;
 }
 
-/* A part that is a link: its count fills like the other links of the page */
+/* A part that is a link: its count fills under the pointer and with keyboard focus, a mark of the chart and not the state of a control */
 a.fx-seg:hover > .fx-n,
 a.fx-seg:focus-visible > .fx-n {
   background: var(--active-bg-color);
@@ -4935,7 +5043,7 @@ a.findings-chip.fx-marked {
   overflow: hidden;
 }
 
-/* The buttons that zoom a map to a world region: a row above the map; the region that is shown is filled */
+/* The buttons that zoom a map to a world region: a row above the map; the region that is shown has its border in the text colour */
 .fx-zoom {
   display: flex;
   flex-wrap: wrap;
@@ -4954,14 +5062,18 @@ a.findings-chip.fx-marked {
   font-weight: 300;
   line-height: 1.5;
   cursor: pointer;
-  transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  transition: border-color 0.15s;
 }
 
-.fx-zoom-button:hover,
+@media (hover: hover) {
+  .fx-zoom-button:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.fx-zoom-button:active,
 .fx-zoom-button[aria-pressed="true"] {
-  border-color: var(--active-border-color);
-  background: var(--active-bg-color);
-  color: #fff;
+  border-color: var(--primary-fg-color);
 }
 
 .fx-zoom-button[aria-pressed="true"] {
@@ -5195,7 +5307,7 @@ a.fx-dot:focus-visible {
   outline-offset: 2px;
 }
 
-/* A code that is marked: filled, like a code that is pointed at */
+/* A code that is marked: filled */
 a.findings-chip.fx-marked {
   border-color: var(--active-border-color);
   background: var(--active-bg-color);
@@ -5846,13 +5958,18 @@ a.findings-chip.fx-marked {
   text-decoration: none;
 }
 
-.findings-toc-link:hover {
-  background: var(--secondary-bg-color);
+@media (hover: hover) {
+  .findings-toc-link:hover {
+    border-left-color: var(--border-hover-color);
+  }
+}
+
+.findings-toc-link:active {
+  border-left-color: var(--primary-fg-color);
 }
 
 .findings-toc-link.active {
   border-left-color: var(--primary-fg-color);
-  background: var(--secondary-bg-color);
   font-weight: 500;
 }
 
@@ -6279,7 +6396,7 @@ button.fig-names {
   font-variant-numeric: tabular-nums;
   line-height: inherit;
   cursor: pointer;
-  transition: background-color 0.2s, color 0.2s;
+  transition: border-color 0.2s;
 }
 
 button.fig-names [class^="icon-"] {
@@ -6288,11 +6405,15 @@ button.fig-names [class^="icon-"] {
   opacity: 0.7;
 }
 
-.fig-wrap:hover > .fig-names,
+@media (hover: hover) {
+  .fig-wrap:hover > .fig-names {
+    border-color: var(--border-hover-color);
+  }
+}
+
+.fig-wrap > .fig-names:active,
 .fig-wrap.open > .fig-names {
-  background: var(--active-bg-color);
-  border-color: var(--active-border-color);
-  color: #fff;
+  border-color: var(--primary-fg-color);
 }
 
 /* The list: its top is room without a box, so that the pointer reaches it from the number without leaving the two */
@@ -6338,8 +6459,14 @@ button.fig-names [class^="icon-"] {
   text-decoration: none;
 }
 
-.findings-body .fig-pop-box a:hover {
-  background: var(--secondary-bg-color);
+@media (hover: hover) {
+  .findings-body .fig-pop-box a:hover {
+    box-shadow: inset 2px 0 0 var(--border-hover-color);
+  }
+}
+
+.findings-body .fig-pop-box a:active {
+  box-shadow: inset 2px 0 0 var(--primary-fg-color);
 }
 
 /* The squares of a stat tile are the Landtage, each a link to its profile */
