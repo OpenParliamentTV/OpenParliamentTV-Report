@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Valencian Corts, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-VC/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-VC.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Valencian Corts, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Thu, 24 Dec 2026 11:43:46 +0100</lastBuildDate>
+<item>
+<title>Valencian Corts, Spain: Parvel transcribes Corts Valencianes sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-07-07-parvel-transcribes-corts-valencianes-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-07-parvel-transcribes-corts-valencianes-sessions</guid>
+<pubDate>Thu, 24 Dec 2026 11:43:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-07 · New · Valencian Corts, Spain&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Corts Valencianes to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Valencian Corts, Spain: ALIA corpus of Diari de Sessions texts</title>
+<link>https://research.openparliament.tv/updates/#2025-10-27-alia-corpus-of-diari-de-sessions-texts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-27-alia-corpus-of-diari-de-sessions-texts</guid>
+<pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-27 · New · Valencian Corts, Spain&lt;/p&gt;&lt;p&gt;The Language and Information Systems Group of the University of Alicante published ALIA_LES_CORTS on Hugging Face (CC BY 4.0): 3,628 session records of the Diari de Sessions of plenary sittings and committee meetings up to 2025-03, converted from the Corts' web pages to Markdown for language model training. An automatic pipeline masks personal data such as telephone numbers; the speakers stay named.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/gplsi/alia_les_corts"&gt;GPLSI dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://aclanthology.org/2026.latell-1.12.pdf"&gt;AITANA Valencian Corpus paper&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Valencian Corts: ParlamentParla v3 aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2024-07-29-parlamentparla-v3-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-29-parlamentparla-v3-aligned-speech-corpus</guid>
+<pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-07-29 · New · Parliament of Catalonia, Valencian Corts&lt;/p&gt;&lt;p&gt;The Barcelona Supercomputing Center published ParlamentParla v3 on Hugging Face (CC BY 4.0): 1,059 hours of Catalan speech from 317 plenary sessions of 2008-01 to 2023-10, cut into segments and aligned with the manual transcriptions. Segments in other languages were removed, and the speakers' voices are anonymised. The same day it published the Corts Valencianes speech corpus (CC BY-NC 4.0): 270 hours of Valencian speech from 433 plenary sessions of 2007-06 to 2023-09.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/projecte-aina/parlament_parla_v3"&gt;BSC dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/projecte-aina/corts_valencianes_asr_a"&gt;Corts Valencianes dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Valencian Corts, Spain: Sittings streamed in 4K after audiovisual renewal</title>
+<link>https://research.openparliament.tv/updates/#2023-06-26-sittings-streamed-in-4k-after-audiovisual-renewal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-06-26-sittings-streamed-in-4k-after-audiovisual-renewal</guid>
+<pubDate>Mon, 26 Jun 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-06-26 · Changed · Valencian Corts, Spain&lt;/p&gt;&lt;p&gt;From the constitutive sitting of the XI legislature on 2023-06-26, the Corts broadcast plenary sittings, committee meetings and press conferences in 4K on their website, on their YouTube channel and as a signal for the media. The renewal put robotic cameras into the chamber and all meeting rooms and included a system for cataloguing and transcribing the sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20231211155919/https://www.cortsvalencianes.es/es/actividad/actualidad/noticia/les-corts-valencianes-primer-parlamento-autonomico-emite-en-calidad-4k"&gt;Corts Valencianes news item (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

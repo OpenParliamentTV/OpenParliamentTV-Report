@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Bulgarian National Assembly · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/BG/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/BG.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Bulgarian National Assembly, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 09 Dec 2026 13:30:16 +0100</lastBuildDate>
+<item>
+<title>Bulgarian National Assembly: Speech recognition test set from plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-23 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The Bulgarian Parliament Speech Benchmark (CC BY 4.0) was published on Hugging Face, a test set for comparing speech recognition systems: 2,968 windows (9.3 hours) of speech from 36 plenary sittings of 2012 to 2026, with the stenogram text as reference.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/sakelariev/bg-parliament-asr-bench"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches V4 adds eight parliaments</title>
+<link>https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</guid>
+<pubDate>Mon, 12 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-12 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/TLKVWY"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: JSON API of the website documented</title>
+<link>https://research.openparliament.tv/updates/#2023-01-31-json-api-of-the-website-documented</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-01-31-json-api-of-the-website-documented</guid>
+<pubDate>Tue, 31 Jan 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-01-31 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The National Assembly's website holds a documentation of its JSON API, generated on 2023-01-31: most endpoints with an example request and response, among them the plenary and committee video archives with the addresses of the recordings, bills and members. The stenogram of a plenary sitting is listed with its address only.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.bg/pub/api.html"&gt;National Assembly API documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: Strazha.bg platform follows the National Assembly</title>
+<link>https://research.openparliament.tv/updates/#2021-09-27-strazha-bg-platform-follows-the-national-assembly</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-09-27-strazha-bg-platform-follows-the-national-assembly</guid>
+<pubDate>Mon, 27 Sep 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-09-27 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The foundation Strazha.bg presented strazha.bg, a platform for following the work of the National Assembly, its parliamentary groups and its members. Its pages on the plenary sittings hold the stenogram and the votes of each sitting since the 39th National Assembly (2001).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.strazha.bg/blog/demokratsiya-za-21-vi-vek/"&gt;Strazha.bg manifesto&lt;/a&gt;, &lt;a href="https://www.strazha.bg/sessions/"&gt;Strazha.bg sittings page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: Website relaunched with a machine-readable database</title>
+<link>https://research.openparliament.tv/updates/#2021-05-11-website-relaunched-with-a-machine-readable-database</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-05-11-website-relaunched-with-a-machine-readable-database</guid>
+<pubDate>Tue, 11 May 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-05-11 · Changed · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The National Assembly presented its upgraded website, with the live plenary stream on the home page and dossiers on the laws that transpose EU law. According to the project page, the whole database is machine-readable for access and processing by third parties and holds more than 20 years of archive.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.bg/bg/news/ID/5263"&gt;National Assembly news item&lt;/a&gt;, &lt;a href="https://www.parliament.bg/bg/nov"&gt;National Assembly project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: ParlaMint 1.0 corpora of four parliaments</title>
+<link>https://research.openparliament.tv/updates/#2020-10-15-parlamint-1-0-corpora-of-four-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-10-15-parlamint-1-0-corpora-of-four-parliaments</guid>
+<pubDate>Thu, 15 Oct 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-10-15 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 1.0 was published at CLARIN.SI (CC BY 4.0): the debates of the parliaments of Bulgaria, Croatia, Poland and Slovenia from the end of 2015 to mid-2020 in the ParlaMint TEI encoding (a stricter form of Parla-CLARIN), with each speech marked by its speaker and role, speaker metadata (name, gender, party, MP status) and a linguistically annotated variant.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/1345"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: Tender for website upgrade with open data interface</title>
+<link>https://research.openparliament.tv/updates/#2020-06-12-tender-for-website-upgrade-with-open-data-interface</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-06-12-tender-for-website-upgrade-with-open-data-interface</guid>
+<pubDate>Fri, 12 Jun 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-06-12 · Planned · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The National Assembly tendered the upgrade of its information system and website in a project of the Operational Programme Good Governance. The specification asked for a public machine-readable interface to the data with a published description, stenograms split into speeches linked to the speaker and the bill, and integration with the national open data portal; the contract was signed on 2020-09-15.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.bg/bg/publicprocurement/ID/547"&gt;National Assembly buyer profile&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: BG-PARLAMA speech corpus of plenary sessions</title>
+<link>https://research.openparliament.tv/updates/#2019-09-27-bg-parlama-speech-corpus-of-plenary-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-09-27-bg-parlama-speech-corpus-of-plenary-sessions</guid>
+<pubDate>Fri, 27 Sep 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-09-27 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The BG-PARLAMA paper presents 249 hours of speech from 572 speakers, built from the recordings and manual transcripts of the plenary sessions of the National Assembly, aligned and segmented, and free for academic use.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://link.springer.com/chapter/10.1007/978-3-030-31372-2_16"&gt;paper at SLSP 2019 (Springer)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: Yurukov parliament dataset no longer updated</title>
+<link>https://research.openparliament.tv/updates/#2014-01-27-yurukov-parliament-dataset-no-longer-updated</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-01-27-yurukov-parliament-dataset-no-longer-updated</guid>
+<pubDate>Mon, 27 Jan 2014 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2014-01-27 · Discontinued · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;Boyan Yurukov reported that changes to the parliament and its website had broken the automatic download of his open dataset of parliament.bg data, and that a replacement would take time. His requests to the administration to fix its data files had failed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://blog.okfn.org/2011/12/16/opening-government-data-in-bulgaria/#comment-3705"&gt;Boyan Yurukov comment on the Open Knowledge blog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

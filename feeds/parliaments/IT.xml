@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Italian Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/IT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/IT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Italian Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: ParliamentRAG sites and open database for both chambers</title>
+<link>https://research.openparliament.tv/updates/#2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers</guid>
+<pubDate>Mon, 02 Nov 2026 11:36:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-28 · New · Italian Parliament&lt;/p&gt;&lt;p&gt;The University of Milano-Bicocca presented ParliamentRAG, with three free sites (Stenografo, Fascicoli, Scranno) built on an open-source database that links the official data of the Chamber and the Senate for the XIX legislature: about 1,200 sittings, 66,000 Assembly speeches, 52,000 acts and 26,000 votes, updated after each sitting. A quotation appears in an answer only if it matches the official record word for word, with a link to the speech on the chamber's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.unimib.it/comunicati/e-online-parliamentrag-atti-parlamentari-e-partiti-al-microscopio-grazie-allia-affidabile"&gt;University of Milano-Bicocca press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: italianparliament-mcp server for both chambers' open data</title>
+<link>https://research.openparliament.tv/updates/#2026-06-28-italianparliament-mcp-server-for-both-chambers-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-28-italianparliament-mcp-server-for-both-chambers-open-data</guid>
+<pubDate>Mon, 02 Nov 2026 11:36:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-28 · New · Italian Parliament&lt;/p&gt;&lt;p&gt;italianparliament-mcp, a command-line tool and MCP server for the SPARQL endpoints of the Chamber and the Senate, had its first release on GitHub, in a repository held by onData, and on npm, with a hosted MCP endpoint and a documentation site. Its tools include the Assembly speeches by legislature and deputy.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/ondata/italianparliament-mcp/releases/tag/v0.1.0"&gt;italianparliament-mcp release v0.1.0&lt;/a&gt;, &lt;a href="https://www.npmjs.com/package/@aborruso/italianparliament-mcp"&gt;npm package&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: RepublicMCP server for both chambers' SPARQL data</title>
+<link>https://research.openparliament.tv/updates/#2026-06-08-republicmcp-server-for-both-chambers-sparql-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-08-republicmcp-server-for-both-chambers-sparql-data</guid>
+<pubDate>Mon, 02 Nov 2026 11:36:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-08 · New · Italian Parliament&lt;/p&gt;&lt;p&gt;The MCP server RepublicMCP was published on npm, with tools over the SPARQL endpoints and ontologies of the Chamber and the Senate (deputies, senators, bills, votes, floor speeches) and curated Openpolis data. Version 0.3.3 of 2026-09-10 has 53 tools.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.npmjs.com/package/republic-mcp"&gt;npm package&lt;/a&gt;, &lt;a href="https://github.com/giuliogarofalo/RepublicMCP"&gt;RepublicMCP README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: Senate tests AI subtitles and video-text synchronisation</title>
+<link>https://research.openparliament.tv/updates/#2025-12-senate-tests-ai-subtitles-and-video-text-synchronisation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-senate-tests-ai-subtitles-and-video-text-synchronisation</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-12 · Planned · Italian Parliament&lt;/p&gt;&lt;p&gt;The Senate's analysis paper on AI reports that the Assembly record is moving from the Michela stenotype to machine-learning speech recognition, with publication online within 40 minutes of a speech. The Senate is testing automatic subtitles of the Assembly with real-time human review and, with Roma Tre University, a system that aligns the stenographic record with the automatic transcript to link each phrase to its point in the sitting's video.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.astrid-online.it/static/upload/da_3/da_34_l_ia_in_senato.pdf"&gt;Senate analysis paper no. 34 (copy on Astrid)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: Senate tenders its WebTV streaming service</title>
+<link>https://research.openparliament.tv/updates/#2025-11-17-senate-tenders-its-webtv-streaming-service</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-17-senate-tenders-its-webtv-streaming-service</guid>
+<pubDate>Mon, 17 Nov 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-11-17 · Planned · Italian Parliament&lt;/p&gt;&lt;p&gt;The Senate put out to tender the streaming of its parliamentary activity and events (WebTV), with offers due on 2025-12-18.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/760808-2025"&gt;TED contract notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: ItaParlCorpus of Chamber of Deputies speeches, 1948–2022</title>
+<link>https://research.openparliament.tv/updates/#2024-08-15-itaparlcorpus-of-chamber-of-deputies-speeches-1948-2022</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-15-itaparlcorpus-of-chamber-of-deputies-speeches-1948-2022</guid>
+<pubDate>Thu, 15 Aug 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-08-15 · New · Italian Parliament&lt;/p&gt;&lt;p&gt;Joshua Cova published ItaParlCorpus on Harvard Dataverse: all parliamentary speeches of the Chamber of Deputies of the republican period from 1948 to 2022, machine-readable and annotated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/KUARWD"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: Chamber of Deputies relaunches dati.camera.it</title>
+<link>https://research.openparliament.tv/updates/#2024-07-chamber-of-deputies-relaunches-dati-camera-it</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-chamber-of-deputies-relaunches-dati-camera-it</guid>
+<pubDate>Wed, 31 Jul 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-07 · Changed · Italian Parliament&lt;/p&gt;&lt;p&gt;The Chamber of Deputies released a new version of its open data portal dati.camera.it, with tools to browse, explore and visually query the data. The OCD data stay available through the SPARQL endpoint and as RDF downloads per dataset.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://dati.camera.it/node/25"&gt;dati.camera.it news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: Senate WebTV relaunched with archive search</title>
+<link>https://research.openparliament.tv/updates/#2024-07-15-senate-webtv-relaunched-with-archive-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-15-senate-webtv-relaunched-with-archive-search</guid>
+<pubDate>Mon, 15 Jul 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-07-15 · Changed · Italian Parliament&lt;/p&gt;&lt;p&gt;The Senate relaunched its WebTV without the numbered channels: a daily schedule shows the status of each event, and the archived Assembly and committee sittings can be filtered by legislature, committee and year and searched by title and description. Assembly videos keep the index of the stenographic record with the matching text, and the eight YouTube live channels keep the last ten hours.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senato.it/4316"&gt;Senate WebTV guide&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

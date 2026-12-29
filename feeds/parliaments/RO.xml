@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Romania · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/RO/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/RO.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Romania, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Fri, 06 Nov 2026 01:49:02 +0100</lastBuildDate>
+<item>
+<title>Parliament of Romania: Chamber of Deputies website relaunched</title>
+<link>https://research.openparliament.tv/updates/#2026-05-11-chamber-of-deputies-website-relaunched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-11-chamber-of-deputies-website-relaunched</guid>
+<pubDate>Fri, 06 Nov 2026 01:49:02 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-05-11 · Changed · Parliament of Romania&lt;/p&gt;&lt;p&gt;The Chamber of Deputies switched cdep.ro to the upgraded platform on 2026-05-11, citing cyber security and the age of the old platform. In the following weeks the bill archive and committee sitting files did not open and stenograms showed wrong characters; the Chamber said the errors were fixed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cotidianul.ro/upgradare-cu-bucluc-la-camera-deputatilor-4-milioane-de-lei-pentru-un-site-care-da-rateuri-in-cascada/"&gt;Cotidianul article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova, Parliament of Romania: ROMPAR test corpus of parliamentary speech</title>
+<link>https://research.openparliament.tv/updates/#2026-06-14-rompar-test-corpus-of-parliamentary-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-14-rompar-test-corpus-of-parliamentary-speech</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-14 · New · Parliament of Moldova, Parliament of Romania&lt;/p&gt;&lt;p&gt;The ROMPAR paper introduces a 17.80-hour corpus of Romanian and Moldovan parliamentary speech with double-annotated transcripts and labels for word fragments cut off by the segmentation. The dataset is on Hugging Face (avramandrei/rompar), without a dataset card.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2606.15984"&gt;ROMPAR paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Romania: monitorul.ai archives stenograms from the Official Gazette</title>
+<link>https://research.openparliament.tv/updates/#2026-05-monitorul-ai-archives-stenograms-from-the-official-gazette</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-monitorul-ai-archives-stenograms-from-the-official-gazette</guid>
+<pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · Parliament of Romania&lt;/p&gt;&lt;p&gt;monitorul.ai, a private project, publishes the plenary stenograms of the Chamber of Deputies, the Senate and their joint sittings from Part II of the Official Gazette (Monitorul Oficial, Partea a II-a) since 2000, split into agenda items, speeches with their speaker, and votes, with full-text and semantic search and an MCP server for AI assistants. The code of its import pipeline is public on GitHub.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://monitorul.ai/despre"&gt;monitorul.ai about page&lt;/a&gt;, &lt;a href="https://github.com/ciocan/monitorul.ai/releases"&gt;monitorul.ai releases on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Romania: Chamber tenders upgrade of its website</title>
+<link>https://research.openparliament.tv/updates/#2025-06-25-chamber-tenders-upgrade-of-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-25-chamber-tenders-upgrade-of-its-website</guid>
+<pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-06-25 · Planned · Parliament of Romania&lt;/p&gt;&lt;p&gt;The Chamber of Deputies tendered a software and hardware upgrade of its website cdep.ro. The award notice of 2025-09-26 names Romflex Sistem and Trend Import Export.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/406811-2025"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/632524-2025"&gt;TED award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Romania: Senate introduces AI transcription of debates</title>
+<link>https://research.openparliament.tv/updates/#2023-12-21-senate-introduces-ai-transcription-of-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-12-21-senate-introduces-ai-transcription-of-debates</guid>
+<pubDate>Thu, 21 Dec 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-12-21 · New · Parliament of Romania&lt;/p&gt;&lt;p&gt;The Senate's EU-funded project ended with an AI platform for automatic transcription of its debates, built by Romanian developers, and more than 600,000 scanned pages of laws, decisions and stenograms from 1990–2001; it also redesigned the Senate website. Neither statement says whether the scans or the automatic transcripts are published.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.senat.ro/pagini/poca/2023-12-21/Pliant_12_2023_web.pdf"&gt;Senate project leaflet&lt;/a&gt;, &lt;a href="https://www.senat.ro/StiriSenatDetaliu.aspx?ID=54D6A1F4-B7EB-46EB-A3FC-886C69F5660C"&gt;Senate press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Romania: Senate project to digitise archive and workflows</title>
+<link>https://research.openparliament.tv/updates/#2023-03-28-senate-project-to-digitise-archive-and-workflows</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-03-28-senate-project-to-digitise-archive-and-workflows</guid>
+<pubDate>Tue, 28 Mar 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-03-28 · Planned · Parliament of Romania&lt;/p&gt;&lt;p&gt;The Senate started an EU-funded project (2023-01-30 to 2023-12-30) for an integrated platform that digitises its archive and workflows and links its legislative databases. The tender, reported on 2023-04-27, adds plenary stenograms and speaker lists to the platform and scores bids by the number of archive pages scanned, up to 600,000.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.senat.ro/pagini/poca/2023-03-27/Pliant_paginat.pdf"&gt;Senate project leaflet&lt;/a&gt;, &lt;a href="https://economedia.ro/?p=121902"&gt;Economedia article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: ParlEE plenary speeches V2 adds six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</guid>
+<pubDate>Tue, 14 Feb 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-02-14 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VOPK0E"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>13 parliaments: ParlaMint grants for thirteen more parliaments</title>
+<link>https://research.openparliament.tv/updates/#2020-11-20-parlamint-grants-for-thirteen-more-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-11-20-parlamint-grants-for-thirteen-more-parliaments</guid>
+<pubDate>Fri, 20 Nov 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-11-20 · Planned · 13 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/content/parlamint-call-new-languages"&gt;CLARIN call page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Romania: Corpus of Romanian parliament speeches, 1996–2019</title>
+<link>https://research.openparliament.tv/updates/#2019-07-03-corpus-of-romanian-parliament-speeches-1996-2019</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-07-03-corpus-of-romanian-parliament-speeches-1996-2019</guid>
+<pubDate>Wed, 03 Jul 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-07-03 · New · Parliament of Romania&lt;/p&gt;&lt;p&gt;Bogdan P. Arsene published more than 500,000 speeches from the floor of the Romanian Parliament from 1996 to 2019 on Zenodo, scraped from cdep.ro; the Senate is included from 2001-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/3332908"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

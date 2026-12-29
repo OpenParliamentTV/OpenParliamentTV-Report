@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Galicia, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-GA/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-GA.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Galicia, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Parliament of Galicia, Assembly of Madrid: Parvel transcribes sessions of the Parliament of Galicia</title>
+<link>https://research.openparliament.tv/updates/#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia</guid>
+<pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-12-23 · New · General Junta of the Principality of Asturias, Parliament of Galicia, Assembly of Madrid&lt;/p&gt;&lt;p&gt;Parvel (formerly Parlamento AI) added the sessions of the Parliament of Galicia, the Assembly of Madrid and the General Junta of Asturias to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Nos_ParlaSpeech-GL aligned speech corpus released</title>
+<link>https://research.openparliament.tv/updates/#2023-05-09-nos-parlaspeech-gl-aligned-speech-corpus-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-05-09-nos-parlaspeech-gl-aligned-speech-corpus-released</guid>
+<pubDate>Tue, 09 May 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-05-09 · New · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;The Nós project of the Universidade de Santiago de Compostela published Nos_ParlaSpeech-GL on Zenodo: 1,675 hours of Galician plenary speech of 2015 to 2022, cut into segments aligned with the official transcripts, each with a speaker ID. Access is granted on request after accepting the terms; a Hugging Face copy needs a login.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/7913218"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Spica contracted for a transcription module</title>
+<link>https://research.openparliament.tv/updates/#2023-01-10-spica-contracted-for-a-transcription-module</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-01-10-spica-contracted-for-a-transcription-module</guid>
+<pubDate>Tue, 10 Jan 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-01-10 · Planned · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded Spica, which supplies its audiovisual systems and the Séneca platform of the Mediateca, a minor contract for a phonetic transcription module, and on 2023-03-17 one for a transcription service. The list of contracts gives no further details.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/sitios/web/Transparencia/DocsTransparencia/5.a.11_Contratos_menores_2023_gal.pdf"&gt;Parliament list of minor contracts 2023&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Updated website goes online</title>
+<link>https://research.openparliament.tv/updates/#2018-01-15-updated-website-goes-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-01-15-updated-website-goes-online</guid>
+<pubDate>Mon, 15 Jan 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-01-15 · Changed · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;An updated version of the Parliament's website went into service, described as more accessible and intuitive, with more options for citizen participation, and was to be improved periodically.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/Actualidade/2535/santalices-invoca-os-valores-da-transicion-e-anima-a-recuperar-desde-o-parlamento-o-espirito-e-a-paixon-pola-democracia-que-rebulia-nas-ruas-hai-40-anos"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: New version of the audiovisual application</title>
+<link>https://research.openparliament.tv/updates/#2017-new-version-of-the-audiovisual-application</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-new-version-of-the-audiovisual-application</guid>
+<pubDate>Sun, 31 Dec 2017 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2017 · Changed · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;The Parliament put an advanced version of its audiovisual application into service in the summer of 2017, as its president recalled on 2018-01-15. The statement does not describe the application further.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/Actualidade/2535/santalices-invoca-os-valores-da-transicion-e-anima-a-recuperar-desde-o-parlamento-o-espirito-e-a-paixon-pola-democracia-que-rebulia-nas-ruas-hai-40-anos"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Live streams playable on mobile devices</title>
+<link>https://research.openparliament.tv/updates/#2014-12-26-live-streams-playable-on-mobile-devices</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-12-26-live-streams-playable-on-mobile-devices</guid>
+<pubDate>Fri, 26 Dec 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-12-26 · Changed · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;Changes to the website in the preceding weeks let phones and tablets play the live streams of plenary and committee sittings without an app; RSS subscriptions to the site's updates had been added before. A later phase was to allow downloading the video of each sitting, or parts of it, almost in real time, and the material of the audiovisual archive.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/Actualidade/1784/a-web-do-parlamento-incorpora-melloras-para-seguir-a-traves-de-dispositivos-mobiles-as-emisions-en-directo-das-diferentes-sesions"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Website reachable under .gal domains</title>
+<link>https://research.openparliament.tv/updates/#2014-07-25-website-reachable-under-gal-domains</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-07-25-website-reachable-under-gal-domains</guid>
+<pubDate>Fri, 25 Jul 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-07-25 · Changed · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;The Parliament activated the .gal domain for its website, which from then on was also reachable at www.parlamento.gal and www.parlamentodegalicia.gal besides parlamentodegalicia.es.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/Actualidade/1880/o-correo-electronico-do-parlamento-de-galicia-incorpora-o-dominio-puntogal"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Galicia, Spain: Website relaunched with a new home page</title>
+<link>https://research.openparliament.tv/updates/#2011-01-30-website-relaunched-with-a-new-home-page</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2011-01-30-website-relaunched-with-a-new-home-page</guid>
+<pubDate>Sun, 30 Jan 2011 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2011-01-30 · Changed · Parliament of Galicia, Spain&lt;/p&gt;&lt;p&gt;The Parliament put a redesigned home page online at parlamentodegalicia.es, with more room for parliamentary activity, all laws passed since 1981 and a seating plan that links to each deputy's details and contact form. It was the first measure of the Plan Director for information technology, which aimed at a "virtual parliament" by the end of the legislature.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlamentodegalicia.gal/Actualidade/279/o-parlamento-de-galicia-estrea-novo-deseno-da-paxina-web-que-por-vez-primeira-permite-aos-cidadans-contactar-con-calquera-deputado"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

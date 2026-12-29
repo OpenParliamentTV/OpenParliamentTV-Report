@@ -1,12 +1,12 @@
 /* ================================================================
    Shared page behavior — site.js
-   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Background, Updates), the fade-in of the parts a page draws from its data, the update cards of the Updates page and of the latest updates on the Intro page, and the How to cite tab of the Report sidebar. Loaded in <head>, before anything of the page is drawn: the saved dark mode is set on <html> before the first paint, so a page arrives dark and does not flash light when switching.
+   Dark mode, the responsive main menu and the visitor statistics for every page (Intro, Report, Findings, Background, Updates), the fade-in of the parts a page draws from its data, the update cards of the Updates page and of the latest updates on the Intro page, the dialog of the RSS feeds, and the How to cite tab of the Report sidebar. Loaded in <head>, before anything of the page is drawn: the saved dark mode is set on <html> before the first paint, so a page arrives dark and does not flash light when switching.
    ================================================================ */
 
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
 document.documentElement.classList.add('js');
 
-// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page, imageLink the image of an update, and updateCell the card in its cell of the list of the Updates page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago"); cutTexts gives a card whose text is cut the button that shows all of it, and packUpdates orders the cells of the list so that a card of two columns leaves no hole in a row.
+// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page, imageLink the image of an update, and updateCell the card in its cell of the list of the Updates page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page and of the dialog of the RSS feeds, parliamentOptions and parliamentName are its entries for the parliaments that have updates. relativeDates shows the dates of update cards as the time since then ("2d ago"); cutTexts gives a card whose text is cut the button that shows all of it, and packUpdates orders the cells of the list so that a card of two columns leaves no hole in a row.
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
   const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -225,6 +225,25 @@ window.OPTV = (() => {
     return { options(options) { picker.options = options; } };
   }
 
+  // A parliament in the searchable list of those that have updates (Updates page, dialog of the RSS feeds), and the options of that list by country, after the one for the updates that concern no single parliament. parliaments holds the names by code
+  function parliamentName(code, parliaments) {
+    if (!code) return '';
+    if (code === GLOBAL) return 'Global (no single parliament)';
+    const p = parliaments[code];
+    return p ? `${p.country} · ${p.parliament} (${code})` : code;
+  }
+
+  function parliamentOptions(codes, parliaments) {
+    const sorted = [...codes].sort((a, b) => parliaments[a].country.localeCompare(parliaments[b].country) || a.localeCompare(b));
+    return [
+      { value: GLOBAL, label: parliamentName(GLOBAL), search: fold('global no single parliament') },
+      ...sorted.map(code => {
+        const p = parliaments[code];
+        return { value: code, label: parliamentName(code, parliaments), search: fold(`${p.country} ${p.parliament} ${p.native_name || ''} ${code}`) };
+      }),
+    ];
+  }
+
   // The image of an update, where it has one, as a link to the source it shows. The same link stands among the sources, so this one is left out of the reading and the tab order. The build writes the same (image_link in scripts/site_pages.py)
   function imageLink(entry, { page = `${root}updates/` } = {}) {
     const image = entry.image;
@@ -282,6 +301,8 @@ window.OPTV = (() => {
     escapeHtml,
     fold,
     parliamentPicker,
+    parliamentName,
+    parliamentOptions,
     relativeDates,
     cutTexts,
     packUpdates,
@@ -468,16 +489,14 @@ OPTV.initCitation = (box) => {
     window.OPTV.ready();
   }
 
-  // The link icon in the foot of an update copies the published address of the update, then shows a tick and a note for a moment. The address bar stays as it is. With a modifier key, from the menu of the browser and without scripts it is a plain link
+  // A link icon copies an address, then shows a tick and a note for a moment. The address bar stays as it is. With a modifier key, from the menu of the browser and without scripts it is a plain link
   const copyTimers = new WeakMap();
 
-  async function copyUpdateLink(link) {
-    const canonical = document.querySelector('link[rel="canonical"]');
-    const page = canonical ? canonical.href.replace(/updates\/.*$/, 'updates/') : link.href.split('#')[0];
+  async function copyLink(link, address) {
     const [icon, done] = link.children;
     let copied = true;
     try {
-      await navigator.clipboard.writeText(page + link.hash);
+      await navigator.clipboard.writeText(address);
     } catch {
       // No clipboard access (file:// or denied)
       copied = false;
@@ -491,6 +510,13 @@ OPTV.initCitation = (box) => {
       done.textContent = '';
       link.classList.remove('copied');
     }, copied ? 1500 : 3000));
+  }
+
+  // The link icon in the foot of an update copies the published address of the update
+  function copyUpdateLink(link) {
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const page = canonical ? canonical.href.replace(/updates\/.*$/, 'updates/') : link.href.split('#')[0];
+    copyLink(link, page + link.hash);
   }
 
   // The link icon of an update (copyUpdateLink). "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest. "Show more" below a text that is cut (Updates, cutTexts): show all of it, and cut it again
@@ -517,6 +543,96 @@ OPTV.initCitation = (box) => {
     });
   }
 
+  // The RSS feeds: a link with the attribute data-feeds (the sidebars of the Intro and the Updates page, the footer of every page) opens a dialog with all feeds the build writes: that of all updates, one per topic and one per parliament, each with its address as a link and the icon that copies its published address. The dialog is made when it is first asked for, from db/feeds.json; on the page of a parliament it opens with that parliament chosen. Without scripts, with a modifier key and when the list of the feeds cannot be loaded, the link leads to the feed of all updates
+  function initFeeds() {
+    const { loadJSON, escapeHtml, root, GLOBAL, codeFolder, parliamentPicker, parliamentName, parliamentOptions } = window.OPTV;
+    let dialog, loading;
+
+    function create({ site, topics, parliaments }) {
+      const line = (path, name, label, classes = '') => {
+        const address = `${site}feeds/${path}`;
+        return `<div class="feed-line${classes}">
+          <a class="feed-link" href="${root}feeds/${path}" target="_blank" type="application/rss+xml">${label || escapeHtml(address.replace('https://', '')).replace(/\//g, '/<wbr>')}</a>
+          <a class="findings-copy-link feed-copy-link" href="${root}feeds/${path}" data-address="${escapeHtml(address)}" title="Copy the address of this feed" aria-label="Copy the address of the feed: ${escapeHtml(name)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a>
+        </div>`;
+      };
+      const box = document.createElement('dialog');
+      box.className = 'feeds-dialog';
+      box.setAttribute('aria-labelledby', 'feedsTitle');
+      box.innerHTML = `
+        <div class="feeds-head">
+          <h2 id="feedsTitle">RSS feeds</h2>
+          <button class="profile-close-btn" type="button" aria-label="Close the RSS feeds">&times;</button>
+        </div>
+        <div class="feeds-body">
+          <p>Copy the address of a feed into your feed reader to get new updates there.</p>
+          <h3>All updates</h3>
+          ${line('updates.xml', 'All updates')}
+          <h3>Per topic</h3>
+          <div class="feeds-topics">${topics.map(({ key, name, group }) => line(`topics/${key}.xml`, name, `<span class="update-topic">${escapeHtml(name)}</span>`, ` topic-${group}`)).join('')}</div>
+          <h3 id="feedsParliament">Per parliament</h3>
+          <div class="combo">
+            <input class="text-input combo-input" type="text" role="combobox" aria-labelledby="feedsParliament" aria-autocomplete="list" aria-expanded="false" aria-controls="feedsList" placeholder="Choose a parliament" autocomplete="off" spellcheck="false">
+            <button class="combo-clear" type="button" aria-label="Choose no parliament" hidden>&times;</button>
+            <ul class="combo-list" id="feedsList" role="listbox" aria-label="Parliaments" hidden></ul>
+          </div>
+          <div class="feeds-chosen"></div>
+        </div>`;
+      document.body.append(box);
+
+      let code = '';
+      const input = box.querySelector('.combo-input'), clear = box.querySelector('.combo-clear');
+      const choose = (value) => {
+        code = value;
+        input.value = parliamentName(code, parliaments);
+        clear.hidden = !code;
+        const chosen = box.querySelector('.feeds-chosen');
+        chosen.innerHTML = code ? line(`parliaments/${codeFolder(code)}.xml`, parliamentName(code, parliaments)) : '';
+        chosen.scrollIntoView({ block: 'nearest' });
+      };
+      parliamentPicker({ input, list: box.querySelector('.combo-list'), clear, value: () => code, label: value => parliamentName(value, parliaments), choose, placeholder: 'Choose a parliament' })
+        .options(parliamentOptions(Object.keys(parliaments), parliaments));
+
+      box.querySelector('.profile-close-btn').addEventListener('click', () => box.close());
+      box.addEventListener('click', (e) => {
+        // A click beside the dialog, on its backdrop, is a click on the dialog itself and not on anything in it
+        if (e.target === box) box.close();
+        const copy = e.target.closest('.feed-copy-link');
+        if (!copy || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        copyLink(copy, copy.dataset.address);
+      });
+      // The keys belong to the dialog: Escape closes it, and not also what is open on the page behind it, such as a profile
+      box.addEventListener('keydown', e => e.stopPropagation());
+
+      return {
+        open() {
+          // The parliament of the page: /updates/{CODE}/, /updates/global/ or /report/{CODE}/
+          const folder = /^(?:updates|report)\/([^/?#]+)\//.exec(location.href.slice(root.length))?.[1];
+          const here = folder === codeFolder(GLOBAL) ? GLOBAL : folder;
+          if (here === GLOBAL || parliaments[here]) choose(here);
+          box.showModal();
+        },
+      };
+    }
+
+    document.addEventListener('click', async (e) => {
+      const link = e.target.closest('a[data-feeds]');
+      if (!link || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      if (loading) return;
+      loading = true;
+      try {
+        dialog = dialog || create(await loadJSON('feeds.json'));
+        dialog.open();
+      } catch (err) {
+        console.error('Failed to load the list of the feeds:', err);
+        location.href = link.href;
+      }
+      loading = false;
+    });
+  }
+
   // E-mail links: the address stands in the page only in two parts, data-mail and data-domain of the link, so that neither the page nor its repository holds it in one piece for address harvesters, and the script puts it together only when the link is clicked. Without scripts the link goes to its href, a page that gives the address in another way (the imprint of openparliament.tv)
   function initMailLinks() {
     document.addEventListener('click', (e) => {
@@ -533,6 +649,7 @@ OPTV.initCitation = (box) => {
     initLatestUpdates();
     initUpdateCards();
     initMailLinks();
+    initFeeds();
     setTimeout(() => window.OPTV.ready(), HOLD_MAX);
   });
 })();

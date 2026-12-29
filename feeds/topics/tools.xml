@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Tools &amp; Services · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/?topic=tools</link>
+<atom:link href="https://research.openparliament.tv/feeds/topics/tools.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments (topic: Tools &amp; Services), as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 29 Dec 2026 07:37:16 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Serbia: Za ili Protiv places Assembly speeches in recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</guid>
+<pubDate>Tue, 29 Dec 2026 07:37:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-18 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Za ili Protiv (zailiprotiv.rs), started on 12 November, reads the National Assembly's roll calls, laws and stenographic notes since 2012 and gives every speech its own address. From 18 November it places each speech in the recordings of the Assembly's video archive by aligning the notes with the sound. Its code (MIT) and data (CC BY 4.0, CSV and JSON) are published on GitHub.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/javni-uvid/zailiprotiv/blob/main/docs/decisions/log.md"&gt;Za ili Protiv decisions log on GitHub&lt;/a&gt;, &lt;a href="https://zailiprotiv.rs/o-projektu"&gt;Za ili Protiv project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament Streams catalogues official parliamentary video worldwide</title>
+<link>https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-15 · New&lt;/p&gt;&lt;p&gt;Darcy Quesnel presented Parliament Streams, an open-source catalogue of the official video and audio sources of national and some regional legislatures, with a coverage map, collected sitting schedules, IPTV playlists that link to the original streams and a partial XMLTV programme guide. Its data files (JSON, M3U, XMLTV) are public and are collected every twelve hours.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://cosocial.ca/@dlq/117101538560454523"&gt;Darcy Quesnel post on Mastodon&lt;/a&gt;, &lt;a href="https://cosocial.ca/@dlq/117650410992405297"&gt;Darcy Quesnel announcement on Mastodon&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: soju.day archives live subtitles of committee broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-16 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;soju.day, an open-source site (MIT) presented on the forum Clien, records the AI subtitles of the National Assembly's live committee broadcasts from the webcast's caption feed and keeps them by date and committee, with search and TXT download. It plays the broadcasts from the Assembly's own HLS streams.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.clien.net/service/board/useful/19278406"&gt;Clien post&lt;/a&gt;, &lt;a href="https://github.com/namukcom/assembly-live-captions"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: COPA's Parlour shows Armenian sittings speech by speech</title>
+<link>https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-04 · New · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The Armenian company COPA presented Parlour (parlour.copa.team), an AI-based monitoring platform for the National Assembly. It shows the sittings of the eighth convocation speech by speech, with speaker, faction and topics and a link to parliament.am, together with bills, votes and members' trips; the full archive needs an account, and an AI assistant answers questions on the members' positions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://how2b.am/parlour-copa/"&gt;How2B article&lt;/a&gt;, &lt;a href="https://parlour.copa.team/transcripts"&gt;Parlour sittings page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Congreso Abierto adds Deputies' debates and session videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-26 · New · Congress of Paraguay&lt;/p&gt;&lt;p&gt;The independent site Congreso Abierto (congresoabiertopy.com) added a Debate section that splits the Diarios de Sesiones of the Chamber of Deputies from 2023-07 into contributions by speaker, searchable and each linked to its page in the PDF; the split text is in the project's GitHub repository. The section also links the official audio of the Deputies' sittings since 2025-01 and the YouTube videos of the sittings of both chambers since 2023-07, matched to the sittings by clock time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/235"&gt;Congreso Abierto pull request on the debates&lt;/a&gt;, &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/238"&gt;Congreso Abierto pull request on audio and video&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Skupština live splits Assembly sittings into speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 10:14:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-25 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Skupština live (skupstina.live) splits the recordings of the National Assembly's sittings into single speeches, each with the speaker, start time and length, the text from the stenographic notes and the votes of the sitting; a click on the text starts the video at that point. Until the stenographic notes of a sitting are published, it shows an automatic transcript.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sd.rs/vesti/info/skupstina-srbije-uzivo-snimci-sednica-govori-poslanika-opomene-i-rezultati-glasanja-2026-11-25"&gt;Srbija Danas article&lt;/a&gt;, &lt;a href="https://skupstina.live/"&gt;Skupština live website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
+<link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>17 parliaments: PolitikCheck Deutschland shows excerpts from Landtag protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</guid>
+<pubDate>Thu, 24 Dec 2026 16:30:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-15 · New · 17 parliaments&lt;/p&gt;&lt;p&gt;PolitikCheck Deutschland went online with verbatim excerpts from the plenary protocols of the Bundestag and the Landtage, each assigned to its member and linked to the protocol PDF; those of the Landtage can be filtered by Landtag. The site takes the longest contribution of each person per sitting, reads the protocols from the document pages of each Landtag and names no interface and no download.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.politikcheck-deutschland.de/entwicklungstagebuch"&gt;PolitikCheck Deutschland development diary&lt;/a&gt;, &lt;a href="https://www.politikcheck-deutschland.de/landtage"&gt;PolitikCheck Deutschland page on the Landtage&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: plenarprotokolle.digital archives Bundestag plenary protocols since 1949</title>
+<link>https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</guid>
+<pubDate>Thu, 17 Dec 2026 02:17:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-17 · New · German Bundestag&lt;/p&gt;&lt;p&gt;plenarprotokolle.digital, a private project, publishes the Bundestag's plenary protocols since 1949 and those of the Bundesrat as single speeches with speaker, group, agenda item, interjections and applause, with full-text search, roll-call votes and statistics. In the older protocols, which the Bundestag publishes without markup, it detects the speeches automatically; a read-only MCP interface lets AI assistants read the archive without login.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://plenarprotokolle.digital/methodik.php"&gt;plenarprotokolle.digital methodology page&lt;/a&gt;, &lt;a href="https://bsky.app/profile/plenarprotokolle.bsky.social/post/3my34u4jkqa26"&gt;plenarprotokolle.digital post on Bluesky&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Medianet Hansard Monitoring searches all Australian parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-08 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The media monitoring and distribution company Medianet added Hansard Monitoring to its client platform, at no extra cost on every plan. It searches the debates, speeches and committee proceedings of the Federal Parliament and all state and territory parliaments by exact term or subject, filtered by parliament and date, shows each mention in the context of the debate and exports selected transcripts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://newshub.medianet.com.au/2026/12/medianet-launches-hansard-monitoring-as-part-of-medianet-labs/185712/"&gt;Medianet press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: Parlamonitor adds committee sittings with minutes and video</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-21 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;K-Monitor's Parlamonitor added the committees of the National Assembly: each committee sitting has its agenda, its participants and, where the parliament publishes them, its minutes, split into speeches and searchable, and its video recording. Speeches and bill sections are also tagged with the 21 policy categories of the Comparative Agendas Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://k.blog.hu/2026/10/21/parlamonitor-v2"&gt;K-Monitor blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Bunge Hub preview with structured Hansard data</title>
+<link>https://research.openparliament.tv/updates/#2026-05-19-bunge-hub-preview-with-structured-hansard-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-19-bunge-hub-preview-with-structured-hansard-data</guid>
+<pubDate>Fri, 06 Nov 2026 19:44:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-19 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;Collins Muriuki announced that Bunge Hub was online as a preview at bunge-hub.mwananchi.tech: a website with the sittings, bills, topics and member contributions of the 13th Parliament, parsed from the Mzalendo Hansard into a database. Speakers are linked to Mzalendo member records by profile URL or by name matching, and the summaries of bills and debates are written by a locally run open-source model.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://collinsmuriuki.xyz/how-the-odnelazm-ingest-pipeline-works/"&gt;Collins Muriuki blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: UBA monitor of votes and speeches in Congress</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-uba-monitor-of-votes-and-speeches-in-congress</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-uba-monitor-of-votes-and-speeches-in-congress</guid>
+<pubDate>Fri, 06 Nov 2026 00:01:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-29 · New · Argentine National Congress&lt;/p&gt;&lt;p&gt;The political science degree of the University of Buenos Aires added the Monitor de Actividad del Congreso to its Data CP platform: roll-call votes, bills, floor speeches and official trips of deputies and senators since 1993, with CSV, Excel and JSON downloads and a documented API. The speeches are taken from the stenographic records of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.c5n.com/politica/la-uba-creo-una-plataforma-ver-los-votos-proyectos-e-intervenciones-senadores-y-diputados-n252965"&gt;C5N report&lt;/a&gt;, &lt;a href="https://www.elsol.com.ar/mendoza/presentismo-pasajes-y-discursos-la-radiografia-de-los-legisladores-mendocinos/"&gt;El Sol report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Saxony-Anhalt State Parliament, Germany: Redefreiheit portal makes Landtag speeches searchable</title>
+<link>https://research.openparliament.tv/updates/#2026-08-19-redefreiheit-portal-makes-landtag-speeches-searchable</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-19-redefreiheit-portal-makes-landtag-speeches-searchable</guid>
+<pubDate>Thu, 05 Nov 2026 08:59:55 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-19 · New · Saxony-Anhalt State Parliament, Germany&lt;/p&gt;&lt;p&gt;The private portal Redefreiheit Sachsen-Anhalt, built by one volunteer independently of the Landtag, makes the about 9,400 plenary speeches of the 8th electoral period (2021–2026) searchable by speaker, agenda item and sitting. The speeches were taken from the Landtag website, split per speech and marked up with metadata such as the interjections; AI summaries are shown only when switched on.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.volksstimme.de/podcast/podcast-2-1-millionen-fast-10-000-reden-ein-ziel-mehr-transparenz-4304153"&gt;Volksstimme podcast page&lt;/a&gt;, &lt;a href="https://redefreiheit-sachsen-anhalt.de/static/ueber"&gt;Redefreiheit Sachsen-Anhalt about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Czech Republic: iSněmovna app integrates the Chamber's live streams</title>
+<link>https://research.openparliament.tv/updates/#2026-06-15-isnemovna-app-integrates-the-chambers-live-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-15-isnemovna-app-integrates-the-chambers-live-streams</guid>
+<pubDate>Thu, 05 Nov 2026 03:01:55 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-06-15 · Changed · Parliament of the Czech Republic&lt;/p&gt;&lt;p&gt;The software studio Ackee released a new version of its iSněmovna app for iOS and Android, begun as a hackathon project in 2021, with the Chamber's live broadcasts of plenary sittings, committee meetings, seminars and press conferences built in, an archive of the recordings of recent years and notifications when a broadcast starts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lupa.cz/aktuality/jednani-snemovny-je-mozne-sledovat-na-mobilech-ve-vylepsene-aplikaci-ma-integrovane-zive-vysilani-ze-salu/"&gt;Lupa.cz article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Riigivaade speech search and open dataset</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</guid>
+<pubDate>Thu, 05 Nov 2026 01:22:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;Riigivaade, a third-party site, searches the stenograms since 2015 by phrase, faction, speaker and date, and shows attendance and votes. Its first data release on GitHub holds the speeches, votes, attendance checks and member data of the 14th and 15th Riigikogu (since 2019) as JSON Lines, taken from the open data API and the stenogram site, under CC BY-SA 3.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/spaceminx/riigikogu-stenogram-search/releases/tag/data-2026-10-22"&gt;Riigivaade release notes on GitHub&lt;/a&gt;, &lt;a href="https://www.riigivaade.me"&gt;Riigivaade site&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: DáilDex alerts on members' speeches and votes</title>
+<link>https://research.openparliament.tv/updates/#2026-09-27-daildex-alerts-on-members-speeches-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-27-daildex-alerts-on-members-speeches-and-votes</guid>
+<pubDate>Sun, 01 Nov 2026 21:46:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-27 · New · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The independent service DáilDex launched. It reads members, divisions, debates and questions from the Houses of the Oireachtas Open Data API, e-mails plain-English alerts with a link to the record when a followed TD or Senator votes, speaks or asks a question, and offers the cleaned data through its own API.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.daildex.com/blog/introducing-daildex"&gt;DáilDex launch post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Open Hansard publishes the Official Report by speaker</title>
+<link>https://research.openparliament.tv/updates/#2026-10-20-open-hansard-publishes-the-official-report-by-speaker</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-20-open-hansard-publishes-the-official-report-by-speaker</guid>
+<pubDate>Wed, 28 Oct 2026 10:20:04 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-20 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;The third-party site openhansard.sg went public. It shows each SPRS report of the Official Report as paragraphs with their speaker, links each speaker to a person record with party and constituency, and serves this as JSON to its web app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/roycehoe/hansard"&gt;Open Hansard README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

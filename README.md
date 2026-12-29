@@ -27,11 +27,23 @@ The scripts of the site read its data from the folder [`db/`](db/). The files ar
 |------|---------|
 | `db/parliaments.json` | One record per parliament: code (`shortcode`), English name (`parliament`), name in its own languages (`native_name`), type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, the number of its updates, the hosts of its video (`hosting`: each with its `name` and its `kind`, which is `own` for the parliament's own site, `service` for a video service behind the parliament's pages, `platform` for a public video platform and `institution` for the site of a broadcaster or another body; the main host first), and the corpora its profile lists (`corpora`: each with its `name`, the `family` of corpora it belongs to, if any, and its `alignment`, which is `text` for a corpus without time alignment and otherwise the level at which text and audio are aligned) |
 | `db/profiles/{CODE}.md` | The profile of a parliament as Markdown: video and proceedings sources, example speech, resource URLs, existing corpora, integration assessment, terms of use |
-| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), one or two `topics` (the main one first) and for each the group it belongs to (`groups`), the codes of the parliaments it concerns (none for a global entry), title, text, sources and, where it has one, its `image` (`src`, the file in `media/`; `width` and `height`; `url` and `label`, the source it shows); for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); the topics in their order (`key`, as in the address `/updates/?topic=tv`, `name`, `group` and `note`, what it means); and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
+| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), one or two `topics` (the main one first) and for each the group it belongs to (`groups`), the codes of the parliaments it concerns (none for a global entry), title, text, sources and, where it has one, its `image` (`src`, the file in `media/`; `width` and `height`; `url` and `label`, the source it shows); for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country, its world `region` and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); the topics in their order (`key`, as in the address `/updates/?topic=tv`, `name`, `group` and `note`, what it means); the world `regions`; and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |
+| `db/feeds.json` | The topics (`key`, `name`, `group`) and, by code, the parliaments that have an RSS feed of their own |
 | `db/stats-history.json` | One dated snapshot of the overall counts for each update that changed them |
 
 The updates are also an RSS feed, [`feeds/updates.xml`](feeds/updates.xml) (<https://research.openparliament.tv/feeds/updates.xml>): the 50 updates that were added last, each dated by the day it was added. An update that was more than half a year old by then is on the Updates page, but not in the feed.
+
+Every topic and every parliament with updates has a feed of its own, and the link "RSS feeds" on every page of the site opens a list of them:
+
+| Feed | Updates |
+|------|---------|
+| `feeds/updates.xml` | All |
+| `feeds/topics/{key}.xml` | Those on one topic, by the `key` of the topic (`feeds/topics/ai.xml`) |
+| `feeds/parliaments/{CODE}.xml` | Those concerning one parliament (`feeds/parliaments/DE-BY.xml`) |
+| `feeds/parliaments/global.xml` | Those that concern no single parliament |
+
+A feed of a topic or a parliament with fewer than ten such updates also holds the newest older ones, up to ten in all, each dated by its own date.
 
 A parliament's code is its ISO 3166-1 code (`FI`), or its ISO 3166-2 code for a regional parliament (`DE-BY`); the European Parliament is `EU`. A profile describes its sources as of the `verified` date of its record.
 

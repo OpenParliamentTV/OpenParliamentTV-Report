@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Catalonia, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-CT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-CT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Catalonia, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Spain: LSC-Parlament sign language and speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-03-12-lsc-parlament-sign-language-and-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-12-lsc-parlament-sign-language-and-speech-corpus</guid>
+<pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-12 · New · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;The Barcelona Supercomputing Center published LSC-Parlament on Hugging Face (CC BY 4.0): Parliament of Catalonia sessions of 2021-10 to 2024-07 with a Catalan Sign Language interpreter, cut into sentences with the start and end time of the signing and of the speech audio, and the text aligned with the Diari de Sessions in Catalan or Spanish.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/LangTech-MT/LSC-Parlament"&gt;BSC dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: Parvel transcribes Parliament of Catalonia sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</guid>
+<pubDate>Fri, 09 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-09 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Spain: Contracts to digitise the audiovisual archive</title>
+<link>https://research.openparliament.tv/updates/#2025-11-18-contracts-to-digitise-the-audiovisual-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-18-contracts-to-digitise-the-audiovisual-archive</guid>
+<pubDate>Tue, 18 Nov 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-11-18 · Planned · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded the digitisation of its audiovisual archive to Dinser Servicios Informáticos and the ingest of the resulting files into the Digition system to Normadat, both for 2026 to 2028. Two further lots go to Dinser for the processing and the digitisation of the paper records of parliamentary activity (the digitisation from 2026-09). The tender was published on 2025-10-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?codi_expedient=PARLC-2026-1"&gt;procurement platform open data record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Spain: New Canal Parlament platform replaces mobile apps</title>
+<link>https://research.openparliament.tv/updates/#2024-12-04-new-canal-parlament-platform-replaces-mobile-apps</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-04-new-canal-parlament-platform-replaces-mobile-apps</guid>
+<pubDate>Wed, 04 Dec 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-12-04 · Changed · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;A notice on the Parliament's website announces a new Canal Parlament platform designed for mobile devices: live sittings can be paused and rewound, and after a parliamentary session the live video is replaced by an indexed version with the agenda items and interventions of the debate. The Canal Parlament apps are no longer available, and installed copies lose support.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.cat/wp/pcat/serveis-parlament/aplicacions-mobils-del-parlament"&gt;Parliament notice on the mobile apps page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Valencian Corts: ParlamentParla v3 aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2024-07-29-parlamentparla-v3-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-29-parlamentparla-v3-aligned-speech-corpus</guid>
+<pubDate>Mon, 29 Jul 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-07-29 · New · Parliament of Catalonia, Valencian Corts&lt;/p&gt;&lt;p&gt;The Barcelona Supercomputing Center published ParlamentParla v3 on Hugging Face (CC BY 4.0): 1,059 hours of Catalan speech from 317 plenary sessions of 2008-01 to 2023-10, cut into segments and aligned with the manual transcriptions. Segments in other languages were removed, and the speakers' voices are anonymised. The same day it published the Corts Valencianes speech corpus (CC BY-NC 4.0): 270 hours of Valencian speech from 433 plenary sessions of 2007-06 to 2023-09.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/projecte-aina/parlament_parla_v3"&gt;BSC dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/projecte-aina/corts_valencianes_asr_a"&gt;Corts Valencianes dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Spain: Happy Scribe contracted for automatic transcription</title>
+<link>https://research.openparliament.tv/updates/#2023-01-26-happy-scribe-contracted-for-automatic-transcription</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-01-26-happy-scribe-contracted-for-automatic-transcription</guid>
+<pubDate>Thu, 26 Jan 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-01-26 · Planned · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded Happy Scribe a minor contract for 400 hours of automatic transcription (from 2023-01-27 to 2023-06-28). The record does not say which recordings were transcribed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?codi_expedient=PARLC-2023-68"&gt;procurement platform open data record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Catalonia, Spain: ParlamentParla 2.0 aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2021-10-05-parlamentparla-2-0-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-10-05-parlamentparla-2-0-aligned-speech-corpus</guid>
+<pubDate>Tue, 05 Oct 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-10-05 · New · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;Col·lectivaT published ParlamentParla 2.0 on Zenodo (CC BY 4.0): 611 hours of Catalan speech from the Parliament of Catalonia plenary sessions of 2007-07 to 2018-07, cut into segments aligned with the transcripts, with a speaker ID per segment.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/5541827"&gt;Zenodo record&lt;/a&gt;, &lt;a href="https://github.com/CollectivaT-dev/ParlamentParla"&gt;Col·lectivaT README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Slovenia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/SI/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/SI.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Slovenia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 16:48:04 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Slovenia: TV SLO 3 adds automatic live subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-12-01-tv-slo-3-adds-automatic-live-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-01-tv-slo-3-adds-automatic-live-subtitles</guid>
+<pubDate>Mon, 28 Dec 2026 16:48:04 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-01 · New · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;RTV Slovenija extended live automatic subtitling, produced by its own Slovenian speech recognizer, from TV SLO 1 and TV SLO 2 to TV SLO 3, its parliamentary channel, which broadcasts the sessions of the National Assembly live. National Assembly sessions shown on TV SLO 2 already had such subtitles, for example the extraordinary session of 2026-06-04.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/program-tv-slo-3-od-1-decembra-tudi-s-samodejnimi-podnapisi/801862"&gt;RTV Slovenija press release&lt;/a&gt;, &lt;a href="https://www.rtvslo.si/dostopno/napovedi/izredna-seja-dz-v-cetrtek-4-6-prenos-od-8-55-dalje-na-tv-slo-2/784181"&gt;RTV Slovenija programme note&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>5 parliaments: ParlaSpeech 4.0 adds the Slovenian parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
+<pubDate>Sat, 07 Nov 2026 14:17:10 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1885"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: Speech recognizer drafts the session transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-07-speech-recognizer-drafts-the-session-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-speech-recognizer-drafts-the-session-transcripts</guid>
+<pubDate>Thu, 05 Nov 2026 22:48:10 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07 · Changed · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;The National Assembly's report on its 2022–2026 term lists the introduction of the Slovenian speech recognizer, extended with an Italian one. The recognizer produces the transcript (prepis) of plenary and committee sessions during the sitting, without editorial checks; from the 10th term on, plenary sessions have both this transcript and the edited record (zapis) online, where earlier terms show only the edited record.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2022-2026/Porocilo_o_delu_Drzavnega_zbora_v_mandatnem_obdobju_2022-2026__.pdf"&gt;National Assembly report on the 2022–2026 term&lt;/a&gt;, &lt;a href="https://www.dz-rs.si/wps/portal/Home/seje/prepisi-zapisi"&gt;National Assembly page on transcripts and records&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: ParlaSpeech-SI aligned speech corpus pre-released</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaspeech-si-aligned-speech-corpus-pre-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaspeech-si-aligned-speech-corpus-pre-released</guid>
+<pubDate>Tue, 27 Oct 2026 20:33:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;CLARIN.SI made ParlaSpeech-SI searchable in its NoSketch Engine concordancer: 4,080 hours of National Assembly speech with the ParlaMint-SI transcripts, aligned sentence by sentence with the audio. The final version is to be published in the CLARIN.SI repository after a two-week feedback period.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.clarin.si/info/parlaspeech-si-en/"&gt;CLARIN.SI news post&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: Speech recognizer contract awarded to Vitasis</title>
+<link>https://research.openparliament.tv/updates/#2023-06-28-speech-recognizer-contract-awarded-to-vitasis</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-06-28-speech-recognizer-contract-awarded-to-vitasis</guid>
+<pubDate>Wed, 28 Jun 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-06-28 · Planned · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;The National Assembly awarded Vitasis the purchase, installation and operation of a Slovenian speech recognizer, after an open tender published on 2023-04-28, with operation planned from 2023-07 to 2025-10.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/257298-2023"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/415604-2023"&gt;TED contract award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: ParlEE plenary speeches V3 adds six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments</guid>
+<pubDate>Fri, 05 May 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-05-05 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V3 on Harvard Dataverse adds the plenary speeches of Cyprus, Czechia, Italy, Slovenia, Spain and Sweden from 2009 to 2019, split into sentences, bringing the dataset to 20 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/IETNNB"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: ARTUR speech database includes National Assembly speech</title>
+<link>https://research.openparliament.tv/updates/#2023-02-27-artur-speech-database-includes-national-assembly-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-02-27-artur-speech-database-includes-national-assembly-speech</guid>
+<pubDate>Mon, 27 Feb 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-02-27 · New · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;CLARIN.SI published ARTUR 1.0, a Slovenian speech recognition database whose transcriptions were made or corrected manually. Its part Artur-P holds 201 hours of speech from the National Assembly.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/1776"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: RTV 365 replaces the RTV 4D portal</title>
+<link>https://research.openparliament.tv/updates/#2021-10-14-rtv-365-replaces-the-rtv-4d-portal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-10-14-rtv-365-replaces-the-rtv-4d-portal</guid>
+<pubDate>Thu, 14 Oct 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-10-14 · Changed · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;RTV Slovenija launched its new portal RTV 365 and announced that the RTV 4D portal would be shut down after the new year, with all content moved to RTV 365. This includes the recordings of the National Assembly sittings broadcast on TV SLO 3.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/nov-spletni-portal-rtv-365/597404"&gt;RTV Slovenija press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Slovenia: Website relaunch adds live streams and video archive</title>
+<link>https://research.openparliament.tv/updates/#2021-03-website-relaunch-adds-live-streams-and-video-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-03-website-relaunch-adds-live-streams-and-video-archive</guid>
+<pubDate>Wed, 31 Mar 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-03 · Changed · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;The National Assembly presented its relaunched web portal in 2021-03. According to its report on the 2018–2022 term, the portal shows live video of all sessions of the National Assembly, its working bodies and its inquiry committees, also through a link to RTV's MMC portal, and keeps the videos of past sessions.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2018%E2%80%932022/Porocilo_o_delu_Drzavnega_zbora_v_mandatnem_obdobju_2018-2022_SI_komplet.pdf"&gt;National Assembly report on the 2018–2022 term&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

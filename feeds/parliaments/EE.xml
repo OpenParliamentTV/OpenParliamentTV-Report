@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Estonian Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/EE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/EE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Estonian Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 13:18:11 +0100</lastBuildDate>
+<item>
+<title>Estonian Parliament: Eesti Data MCP server reads Riigikogu stenograms</title>
+<link>https://research.openparliament.tv/updates/#2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms</guid>
+<pubDate>Mon, 28 Dec 2026 13:18:11 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-22 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;Ando Kivilaid presented Eesti Data MCP, a hosted MCP server without authentication whose 77 tools query Estonian public data. Its Riigikogu tools read the plenary stenograms for a date range and the speeches of single members through the Riigikogu's open data API, besides votes, bills and the sitting calendar.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://kivilaid.ee/projects/mcp-servers"&gt;Ando Kivilaid project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Riigikogu website relaunched with new search</title>
+<link>https://research.openparliament.tv/updates/#2026-09-10-riigikogu-website-relaunched-with-new-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-10-riigikogu-website-relaunched-with-new-search</guid>
+<pubDate>Thu, 05 Nov 2026 11:43:18 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-10 · Changed · Estonian Parliament&lt;/p&gt;&lt;p&gt;After a little over a year of development, the Riigikogu put a relaunched riigikogu.ee into use, with a restructured site, a new search and a reworked technical architecture. The site adds information on the members of all compositions since the restoration of independence.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riigikogu.ee/pressiteated/riigikogu-veebileht-uuenes/"&gt;Riigikogu press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Riigivaade speech search and open dataset</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</guid>
+<pubDate>Thu, 05 Nov 2026 01:22:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;Riigivaade, a third-party site, searches the stenograms since 2015 by phrase, faction, speaker and date, and shows attendance and votes. Its first data release on GitHub holds the speeches, votes, attendance checks and member data of the 14th and 15th Riigikogu (since 2019) as JSON Lines, taken from the open data API and the stenogram site, under CC BY-SA 3.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/spaceminx/riigikogu-stenogram-search/releases/tag/data-2026-10-22"&gt;Riigivaade release notes on GitHub&lt;/a&gt;, &lt;a href="https://www.riigivaade.me"&gt;Riigivaade site&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: TalTech aligned Riigikogu speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-03-24-taltech-aligned-riigikogu-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-24-taltech-aligned-riigikogu-speech-corpus</guid>
+<pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-24 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;TalTechNLP (Tallinn University of Technology) published on Hugging Face 1,001 audio recordings of plenary sittings from 2017-12 to 2025-05 (about 3,084 hours, taken from the Riigikogu's YouTube channel) with their stenograms from the open data API. A forced alignment gives each sentence its start and end time in the audio; the transcripts are Transcriber XML files with speaker and agenda item names, under CC BY-SA 3.0.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/TalTechNLP/riigikogu-audio-stenograms-2018-2025"&gt;TalTechNLP dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches V4 adds eight parliaments</title>
+<link>https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</guid>
+<pubDate>Mon, 12 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-12 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/TLKVWY"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Speech recognition subtitles on live sittings</title>
+<link>https://research.openparliament.tv/updates/#2021-12-13-speech-recognition-subtitles-on-live-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-12-13-speech-recognition-subtitles-on-live-sittings</guid>
+<pubDate>Mon, 13 Dec 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-12-13 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;The live web broadcasts of the sittings carry subtitles written by Kiirkirjutaja, a speech recognition application of TalTech's language technology laboratory. The Chancellery does not vouch for their accuracy and refers to the stenogram for the content of a sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riigikogu.ee/pressiteated/riigikogu-istungitel-kirjutab-subtiitrid-tehisintellekt/"&gt;Riigikogu press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Hans speech recognition drafts the plenary verbatim record</title>
+<link>https://research.openparliament.tv/updates/#2020-09-14-hans-speech-recognition-drafts-the-plenary-verbatim-record</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-09-14-hans-speech-recognition-drafts-the-plenary-verbatim-record</guid>
+<pubDate>Mon, 14 Sep 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-09-14 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;From the start of the session on 2020-09-14, the Riigikogu transcribes its plenary sittings with Hans, a speech recognition system built by researchers of TalTech; editors correct the draft before the verbatim record (stenogramm) is published. The system took over the work of the stenographers.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.err.ee/1134953/eesti-viimaste-stenografistide-too-vottis-ule-robot"&gt;ERR news article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Open data API goes into production</title>
+<link>https://research.openparliament.tv/updates/#2019-02-11-open-data-api-goes-into-production</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-02-11-open-data-api-goes-into-production</guid>
+<pubDate>Mon, 11 Feb 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-02-11 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;The Chancellery's open data API went into production at api.riigikogu.ee. It replaced the demo service at aavik.riigikogu.ee, whose database was a copy up to a month old.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/riigikogu-kantselei/api/issues/13#issuecomment-462308508"&gt;Chancellery comment on GitHub, 2019-02-11&lt;/a&gt;, &lt;a href="https://github.com/riigikogu-kantselei/api/issues/13#issuecomment-446573489"&gt;Chancellery comment on GitHub, 2018-12-12&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -136,7 +136,7 @@
         </div>
         <div class="filter-row filter-actions-row">
           <span class="filter-summary" id="filterSummary"></span>
-          <button class="btn-reset" id="resetFilters">Reset filters</button>
+          <button class="btn-reset" id="resetFilters" type="button"><span class="icon-cancel" aria-hidden="true"></span>Reset filters</button>
         </div>
       </div>
     </section>
@@ -193,7 +193,7 @@
         
         <div class="empty-state" id="emptyState" style="display:none">
           <p>No parliaments match the current filters.</p>
-          <button class="btn-reset" id="resetFiltersEmpty">Reset filters</button>
+          <button class="btn-reset" id="resetFiltersEmpty" type="button"><span class="icon-cancel" aria-hidden="true"></span>Reset filters</button>
         </div>
         <div class="panel table-container" id="tableContainer" style="display:none">
           <table class="data-table" id="dataTable">
@@ -219,8 +219,8 @@
 
   <footer class="app-footer">
     <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates belong to their publishers</p>
-    <nav class="app-footer-links" aria-label="Feed and legal">
-      <a href="../../feeds/updates.xml">RSS feed</a>
+    <nav class="app-footer-links" aria-label="Feeds and legal">
+      <a href="../../feeds/updates.xml" data-feeds>RSS feeds</a>
       <a href="https://openparliament.tv/imprint/">Imprint</a>
       <a href="https://openparliament.tv/data-policy/">Data Policy</a>
       <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>

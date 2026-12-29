@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Spanish Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Spanish Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 27 Dec 2026 21:28:51 +0100</lastBuildDate>
+<item>
+<title>Spanish Parliament: Tender for the Senate image production centre</title>
+<link>https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</guid>
+<pubDate>Sun, 27 Dec 2026 21:28:51 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-23 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate opened a tender for the services of its image production centre (Centro de Producción de Imagen): coverage, production and recording of the institutional signal of its parliamentary activity, distribution of the recordings and first-level maintenance of the audiovisual equipment, for one year with up to four annual extensions. The contract follows the television management service that Mediatem Canales Temáticos runs under a contract of 2022, which ends on 2026-12-31, and widens the audiovisual coverage of the chamber.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/897346-2026"&gt;Senate contract notice on TED&lt;/a&gt;, &lt;a href="https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;amp;DocumentIdParam=OYmJcrSaOFDHzTciIabsFxL8DCYB/s0kMWcrPw2%2Be27ZH4uHo4Q5c3eCGfR7pKqVCef3V1pV6daKPZcRT0ukLsnlvm1%2BwIEgAdN3Yhkmh/GB0nvVKRzfe4rpHcnlPhSZ"&gt;Senate justification report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament: ParlaTIC congress on AI in parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-15-parlatic-congress-on-ai-in-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-15-parlatic-congress-on-ai-in-parliaments</guid>
+<pubDate>Mon, 02 Nov 2026 06:59:12 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-10-15 · Event · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate hosted the fifth congress of ParlaTIC, the association of IT and audiovisual staff of the Spanish national and regional parliaments, on the use of AI in parliaments, with talks on AI transcription, subtitling and cataloguing of audiovisual content and on the Senate's AI guidelines. The talks are on the Senate's YouTube channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_10_15_PARLATIC"&gt;Senate news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament: Congress of Deputies speeches and votes since 1979</title>
+<link>https://research.openparliament.tv/updates/#2026-08-22-congress-of-deputies-speeches-and-votes-since-1979</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-22-congress-of-deputies-speeches-and-votes-since-1979</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-22 · New · Spanish Parliament&lt;/p&gt;&lt;p&gt;A dataset on Hugging Face (CC BY 4.0) holds the verbatim speeches of the Congress of Deputies from the first legislature (1979) to the 15th, with the votes of each deputy and the legislative initiatives.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/hsilvosa/congreso-debates"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament: Senate open data catalogues listed on datos.gob.es</title>
+<link>https://research.openparliament.tv/updates/#2026-02-03-senate-open-data-catalogues-listed-on-datos-gob-es</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-03-senate-open-data-catalogues-listed-on-datos-gob-es</guid>
+<pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-02-03 · Changed · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate completed the integration of all its open data catalogues into the national portal datos.gob.es, described in the DCAT-AP-ES standard. Its own open data portal, with plenary sittings, votes and senators' records among other data, has been online since 2016, and its website shows automatic transcriptions of plenary and committee sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_02_03_DATOSAABIERTOS"&gt;Senate news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament: Tender for an automatic live subtitling system</title>
+<link>https://research.openparliament.tv/updates/#2025-11-27-tender-for-an-automatic-live-subtitling-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-27-tender-for-an-automatic-live-subtitling-system</guid>
+<pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-11-27 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Bureau of the Congress tendered a contract for its television production centre: the upgrade of the video cataloguing system, the video servers and the video storage, and an automatic live subtitling system with its installation, support and maintenance. Telefónica Servicios Audiovisuales won the contract on 2026-03-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/788903-2025"&gt;Congress contract notice on TED&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/345408-2026"&gt;award notice on TED&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile, Spanish Parliament: Parlamento AI offers its transcripts through APIs</title>
+<link>https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</guid>
+<pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-09-09 · Changed · National Congress of Chile, Spanish Parliament&lt;/p&gt;&lt;p&gt;The Chilean start-up Parlamento AI (as of 2026-11 Parvel) offered researchers, analysts and developers direct access to its transcripts of parliamentary sessions of Chile and Spain, with metadata on sessions, committees and participants, through REST APIs and as JSON or CSV. Access is set up on request.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/blog/2025-09-09-acceso-directo-datos-parlamentarios"&gt;Parlamento AI blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

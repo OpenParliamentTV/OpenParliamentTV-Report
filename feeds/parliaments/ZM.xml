@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Zambia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ZM/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ZM.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Zambia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Sign language interpreter for the sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-06-08-sign-language-interpreter-for-the-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-06-08-sign-language-interpreter-for-the-sittings</guid>
+<pubDate>Wed, 08 Jun 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-06-08 · New · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;The Assembly began to provide a sign language interpreter for the sittings of the House, which members acknowledged in the debates of 2022-06-08 and 2022-06-10. In 2025 the chair of the CPA Executive Committee named sign language interpretation on Parliament TV among the inclusion measures the Assembly had implemented.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.gov.zm/node/10185"&gt;Debates of 2022-06-08&lt;/a&gt;, &lt;a href="https://www.parliament.gov.zm/node/12208"&gt;Assembly news item on the CPwD Africa Region conference&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Parliament TV added to DStv and GOtv</title>
+<link>https://research.openparliament.tv/updates/#2020-09-03-parliament-tv-added-to-dstv-and-gotv</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-09-03-parliament-tv-added-to-dstv-and-gotv</guid>
+<pubDate>Thu, 03 Sep 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-09-03 · Changed · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;The Assembly and MultiChoice Zambia launched Parliament TV on DStv channel 272 and GOtv channel 100. The channel carries the plenary sittings live and is on air Monday to Friday, during sittings and in recess.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.gov.zm/node/8431"&gt;Assembly news item&lt;/a&gt;, &lt;a href="https://www.techtrends.co.zm/multichoice-zambia-has-launched-parliament-tv-on-dstv-and-gotv/"&gt;MultiChoice Zambia statement in TechTrends&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Parliament TV studio launched at Parliament Buildings</title>
+<link>https://research.openparliament.tv/updates/#2018-02-21-parliament-tv-studio-launched-at-parliament-buildings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-02-21-parliament-tv-studio-launched-at-parliament-buildings</guid>
+<pubDate>Wed, 21 Feb 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-02-21 · New · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;The Speaker launched the Assembly's Parliament Television studio, financed by Germany through KfW. Cameras in the chamber and in three committee rooms feed a video server in a studio in the Press Gallery, and the clips go to an archive system; Parliament TV broadcasts the sittings and committee meetings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.gov.zm/node/7384"&gt;Assembly news item&lt;/a&gt;, &lt;a href="http://www.4rfv.co.uk/industrynews/238298/sonovts_helps_brings_zambian_parliament_live"&gt;sonoVTS report in UK Broadcast News&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: ZNBC begins live TV broadcasts of debates</title>
+<link>https://research.openparliament.tv/updates/#2016-04-12-znbc-begins-live-tv-broadcasts-of-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-04-12-znbc-begins-live-tv-broadcasts-of-debates</guid>
+<pubDate>Tue, 12 Apr 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-04-12 · New · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;ZNBC began broadcasting the debates of the House live on television as a pilot, on channel 112 of ZNBC decoders and channel 825 of GOtv. The Speaker said the broadcasts would cover all debates of the session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.zm/node/6100"&gt;Speaker's announcement in the Debates&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Parliament Radio on air in Muchinga Province</title>
+<link>https://research.openparliament.tv/updates/#2015-12-09-parliament-radio-on-air-in-muchinga-province</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-12-09-parliament-radio-on-air-in-muchinga-province</guid>
+<pubDate>Wed, 09 Dec 2015 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2015-12-09 · Changed · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;Parliament Radio began broadcasting the debates live in Muchinga Province, on FM 90.5 MHz.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.zm/node/4841"&gt;Speaker's announcement in the Debates&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: ZNBC ends live pilot of Public Accounts Committee</title>
+<link>https://research.openparliament.tv/updates/#2014-02-26-znbc-ends-live-pilot-of-public-accounts-committee</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-02-26-znbc-ends-live-pilot-of-public-accounts-committee</guid>
+<pubDate>Wed, 26 Feb 2014 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2014-02-26 · Discontinued · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;ZNBC broadcast the sittings of the Public Accounts Committee live as a pilot and stopped when the pilot period lapsed on 2014-02-26; the Assembly had not budgeted for ZNBC's bill. The Speaker ruled that the Assembly cannot compel ZNBC to broadcast committee or House proceedings live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.zm/node/561"&gt;Speaker's ruling in the Debates&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Parliament TV in ZNBC digital test transmission</title>
+<link>https://research.openparliament.tv/updates/#2011-06-21-parliament-tv-in-znbc-digital-test-transmission</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2011-06-21-parliament-tv-in-znbc-digital-test-transmission</guid>
+<pubDate>Tue, 21 Jun 2011 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2011-06-21 · New · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;ZNBC and the Digital Migration Task Force started a digital terrestrial TV test transmission in Lusaka with three channels, ZNBC-TV, ZNBC-TV2 and Parliament TV, within 20 to 30 km and only for viewers with a decoder. The Speaker presented the network as the way for the Assembly to televise its proceedings live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.zm/node/1306"&gt;Speaker's announcement in the Debates&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Zambia: Parliament Radio reaches all provincial centres</title>
+<link>https://research.openparliament.tv/updates/#2010-09-22-parliament-radio-reaches-all-provincial-centres</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2010-09-22-parliament-radio-reaches-all-provincial-centres</guid>
+<pubDate>Wed, 22 Sep 2010 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2010-09-22 · Changed · National Assembly of Zambia&lt;/p&gt;&lt;p&gt;With support from the Danish Embassy, the Assembly extended Parliament Radio, which carries the debates of the House live, to all provincial centres; Chipata was the last. This completed phase II of the Parliament Radio project, after the towns along the line of rail; phase III was to cover the remaining areas.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.gov.zm/node/1471"&gt;Speaker's announcement in the Debates&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

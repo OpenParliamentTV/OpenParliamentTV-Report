@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: New Zealand Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/NZ/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/NZ.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the New Zealand Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 27 Dec 2026 20:35:36 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: OCR corpus of the NZ Parliamentary Debates, 1854–1990</title>
+<link>https://research.openparliament.tv/updates/#2026-07-01-ocr-corpus-of-the-nz-parliamentary-debates-1854-1990</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-01-ocr-corpus-of-the-nz-parliamentary-debates-1854-1990</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-01 · New · New Zealand Parliament&lt;/p&gt;&lt;p&gt;Edith A. Togo published corpus-nz-hathi on Zenodo: the full-text OCR of 510 volumes of the New Zealand Parliamentary Debates (Hansard) from 1854 to 1990, taken from the HathiTrust Digital Library, with metadata per volume.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/21107389"&gt;corpus-nz-hathi Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Archive clips from 2009 move to Parliament Video</title>
+<link>https://research.openparliament.tv/updates/#2024-07-22-archive-clips-from-2009-move-to-parliament-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-22-archive-clips-from-2009-move-to-parliament-video</guid>
+<pubDate>Mon, 22 Jul 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-07-22 · Changed · New Zealand Parliament&lt;/p&gt;&lt;p&gt;Over 80,000 Parliament TV clips of the 49th to 53rd Parliaments were migrated to Parliament Video, where they remain speech or segment clips without full-day videos and cannot be downloaded. Their downloads stayed on Vimeo and Parliament on Demand for a year.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20261022035346/https://www3.parliament.nz/en/get-involved/features/access-content-from-the-49th-54th-parliaments-on-parliament-video/"&gt;Parliament feature (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Historic Journals of the House digitised online</title>
+<link>https://research.openparliament.tv/updates/#2024-03-historic-journals-of-the-house-digitised-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-historic-journals-of-the-house-digitised-online</guid>
+<pubDate>Sun, 31 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03 · New · New Zealand Parliament&lt;/p&gt;&lt;p&gt;The Office of the Clerk finished the digitisation and OCR of the historic Journals of the House, the official record of the House's proceedings and decisions, and published them on the Historic Journals of the House page. The project builds on earlier scans of the Journals by the HathiTrust Digital Library, the University of California and the New York Public Library.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www3.parliament.nz/en/get-involved/features/parliaments-historic-journal-collection-now-bigger-than-ever/"&gt;Parliament feature&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Parliament Video replaces Parliament on Demand</title>
+<link>https://research.openparliament.tv/updates/#2024-03-21-parliament-video-replaces-parliament-on-demand</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-21-parliament-video-replaces-parliament-on-demand</guid>
+<pubDate>Thu, 21 Mar 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-03-21 · Changed · New Zealand Parliament&lt;/p&gt;&lt;p&gt;videos.parliament.nz shows House sittings live and on demand as full-day videos and as segments, searchable by member, item of business and date; viewers can request a download of any range by e-mail in 360p, 720p or 1080p. Clips of the 53rd Parliament and earlier stayed on the Parliament on Demand site.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20261021233626/https://www3.parliament.nz/en/get-involved/features/a-whole-new-way-to-watch-parliament-video/"&gt;Parliament feature (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Select committee streams move to the Parliament website</title>
+<link>https://research.openparliament.tv/updates/#2024-01-29-select-committee-streams-move-to-the-parliament-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-01-29-select-committee-streams-move-to-the-parliament-website</guid>
+<pubDate>Mon, 29 Jan 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-01-29 · Changed · New Zealand Parliament&lt;/p&gt;&lt;p&gt;All public select committee hearings are streamed live on the committees' pages on the Parliament website instead of their Facebook pages, as a first step to one platform for committee and House video. The Facebook pages were to be removed; committee videos of the 53rd Parliament remain on Vimeo.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20261027044347/https://www3.parliament.nz/en/get-involved/features/watching-select-committees-in-2025/"&gt;Parliament feature (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Tender for live captioning of Parliament TV</title>
+<link>https://research.openparliament.tv/updates/#2023-03-14-tender-for-live-captioning-of-parliament-tv</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-03-14-tender-for-live-captioning-of-parliament-tv</guid>
+<pubDate>Tue, 14 Mar 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-03-14 · Planned · New Zealand Parliament&lt;/p&gt;&lt;p&gt;The Parliamentary Service requested proposals for live closed captioning of the broadcasts of House proceedings on Parliament TV, which are also streamed and offered on demand on the Parliament website. Proposals closed on 2023-05-10.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.australiantenders.com.au/tenders/521297/live-closed-captioning-services"&gt;tender notice copy&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Hansard and Journal production system to be replaced</title>
+<link>https://research.openparliament.tv/updates/#2021-07-23-hansard-and-journal-production-system-to-be-replaced</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-07-23-hansard-and-journal-production-system-to-be-replaced</guid>
+<pubDate>Fri, 23 Jul 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-07-23 · Planned · New Zealand Parliament&lt;/p&gt;&lt;p&gt;The Office of the Clerk asked suppliers for information on systems to replace those that produce Hansard and the Journal of the House. A registration of interest for the replacement (The Record, with content, metadata and task management, editing and indexing tools) followed on 2023-03-07.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.australiantenders.com.au/tenders/463923/content-management-solution"&gt;tender notice copy (request for information)&lt;/a&gt;, &lt;a href="https://www.australiantenders.com.au/tenders/520581/registration-of-interest-hansard-journal-production-system-the-record"&gt;tender notice copy (registration of interest)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>New Zealand Parliament: Parliament on Demand video site launched</title>
+<link>https://research.openparliament.tv/updates/#2020-05-13-parliament-on-demand-video-site-launched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-05-13-parliament-on-demand-video-site-launched</guid>
+<pubDate>Wed, 13 May 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-05-13 · New · New Zealand Parliament&lt;/p&gt;&lt;p&gt;The Office of the Clerk launched ondemand.parliament.nz with the Parliament TV live stream and every televised speech in the House since 2009-12 as a clip, searchable by member, bill or oral question.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20200707225756/https://www.parliament.nz/en/get-involved/features/parliament-on-demand-nz-parliament-s-new-home-of-video-content/"&gt;Parliament feature (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Assembly of the Republic of North Macedonia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MK/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MK.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Assembly of the Republic of North Macedonia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 14:07:24 +0100</lastBuildDate>
+<item>
+<title>Assembly of the Republic of North Macedonia: AI memorandum with FINKI covers stenograms and recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-09-22 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly and the Faculty of Computer Science and Engineering (FINKI) of Ss. Cyril and Methodius University signed a memorandum on the use of artificial intelligence in the Assembly. Within the Vezilka project (2026-04 to 2029-03), they will prepare, standardise and analyse the Assembly's documents, stenograms and audiovisual recordings for processing with AI tools, and develop machine translation and tools for analysing bills.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://makfax.com.mk/makedonija/sobranieto-i-finki-potpishaa-memorandum-za-sorabotka-za-primena-na-veshtachkata-inteligencija/"&gt;Makfax article&lt;/a&gt;, &lt;a href="https://24-ore.com/kuvendi-dhe-finki-nenshkruajne-memorandum-per-aplikimin-e-inteligjences-artificiale-ne-proceset-parlamentare/"&gt;24 Orë article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Real-time speech recognition for the Assembly's transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-24 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;A team of the Faculty of Electrical Engineering and Information Technologies (FEEIT) of Ss. Cyril and Methodius University presented a speech recognition system that transcribes the Assembly's sittings in real time for the preparation of the transcripts. FEEIT deployed and operates it with the Assembly's ICT department; the project turns the manual preparation of the transcripts into an AI-supported workflow.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://feit.ukim.edu.mk/en/news/feeit-team-develops-an-ai-solution-for-real-time-automatic-transcription-for-the-assembly-of-the-republic-of-north-macedonia/"&gt;FEEIT news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Vezilka speech collection holds 1,806 hours of sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings</guid>
+<pubDate>Thu, 05 Nov 2026 19:46:53 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;vezilka-ai published the Vezilka Macedonian Speech Collection on Hugging Face (CC BY 4.0) for speech recognition. Its parliament part holds 1,806 hours of clips of up to 30 seconds from plenary sittings of the Assembly with automatic transcripts that were not reviewed, split by sitting number.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/vezilka-ai/macedonian-speech"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Plenary recordings 1990–2004 to be digitised</title>
+<link>https://research.openparliament.tv/updates/#2025-plenary-recordings-1990-2004-to-be-digitised</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-plenary-recordings-1990-2004-to-be-digitised</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly started converting its audiovisual holdings into a long-term digital format. The plan is to digitise and complete the video archive of the plenary sittings from 1990 to 2004.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sobranie.mk/content/izvestai/godishenizveshtaj2025g.pdf"&gt;Assembly annual report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Upgrade of the streaming media server tendered</title>
+<link>https://research.openparliament.tv/updates/#2025-upgrade-of-the-streaming-media-server-tendered</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-upgrade-of-the-streaming-media-server-tendered</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly started the procurement for upgrading the software of the media server that streams, processes and archives the video of plenary and committee sittings in two language versions. The upgrade is to raise the number of streams the website can carry at once.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sobranie.mk/content/izvestai/godishenizveshtaj2025g.pdf"&gt;Assembly annual report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: AI assistant answers questions on sitting recordings</title>
+<link>https://research.openparliament.tv/updates/#2025-05-15-ai-assistant-answers-questions-on-sitting-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-15-ai-assistant-answers-questions-on-sitting-recordings</guid>
+<pubDate>Thu, 15 May 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-05-15 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly presented Прашај го Собранието (prashaj.sobranie.mk), the winning application of the Digital Bridge hackathon, built by students of Brainster Next College. A user enters the link of a sitting video on the Assembly's YouTube channel and asks an AI assistant questions about the sitting.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sobranie.mk/ns-newsarticle-sovremen-parlament-preku-digitalna-strategija.nspx"&gt;Assembly news release&lt;/a&gt;, &lt;a href="https://prashaj.sobranie.mk/"&gt;prashaj.sobranie.mk notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Digital transformation strategy covers audio-video infrastructure</title>
+<link>https://research.openparliament.tv/updates/#2025-05-15-digital-transformation-strategy-covers-audio-video-infrastructure</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-15-digital-transformation-strategy-covers-audio-video-infrastructure</guid>
+<pubDate>Thu, 15 May 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-05-15 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly presented its Digital Transformation Strategy for the next five years. One of its five pillars is the improvement of the audio-video infrastructure and public communication; the goals named include AI support and a fully integrated legislative platform.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sobranie.mk/ns-newsarticle-sovremen-parlament-preku-digitalna-strategija.nspx"&gt;Assembly news release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Digital Bridge hackathon on parliamentary open data</title>
+<link>https://research.openparliament.tv/updates/#2024-10-30-digital-bridge-hackathon-on-parliamentary-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-30-digital-bridge-hackathon-on-parliamentary-open-data</guid>
+<pubDate>Wed, 30 Oct 2024 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2024-10-30 · Event · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;From 2024-10-30 to 2024-11-01, the Parliamentary Support Programme held a hackathon in the Assembly, at which young programmers built applications on the datasets of the Assembly's open data portal, the national open data portal and the open finance portal.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://data.sobranie.mk/mk/vesti/sobraniski-khakaton/"&gt;Open data portal announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: All committee rooms streamed live on website</title>
+<link>https://research.openparliament.tv/updates/#2024-02-27-all-committee-rooms-streamed-live-on-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-27-all-committee-rooms-streamed-live-on-website</guid>
+<pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-27 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly streams the sittings in all committee rooms and the plenary hall live on its website (section Собранието во живо) and offers the recordings on demand from an events archive with search filters. The Albanian version of the website is to carry the streams with simultaneous interpretation.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sobranie.mk/ns-newsarticle-site-sednici-na-rabotnite-tela-na-sobranieto-sega-moze-da-se-gledaat-vo-zivo-na-internet-stranicata-na-zakonodavniot-dom.nspx"&gt;Assembly news release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Contract for TV studio and streaming equipment</title>
+<link>https://research.openparliament.tv/updates/#2022-12-26-contract-for-tv-studio-and-streaming-equipment</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-26-contract-for-tv-studio-and-streaming-equipment</guid>
+<pubDate>Mon, 26 Dec 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-12-26 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly signed the contract for equipping its TV studio, funded by the Parliamentary Support Programme, with delivery due by 2023-05-26. The studio is to provide internet broadcasting integrated with the website, video search by several criteria and several streams at once.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sobranie.mk/content/izvestai/IZVESTAJ%202022.pdf"&gt;Assembly annual report 2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

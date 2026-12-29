@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Congress of Colombia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/CO/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/CO.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Congress of Colombia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 01 Nov 2026 16:36:18 +0100</lastBuildDate>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: House plans AI-searchable historical archive platform</title>
+<link>https://research.openparliament.tv/updates/#2024-12-house-plans-ai-searchable-historical-archive-platform</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-house-plans-ai-searchable-historical-archive-platform</guid>
+<pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-12 · Planned · Congress of Colombia&lt;/p&gt;&lt;p&gt;In the ninth open congress action plan (2024–2025), signed in 2024-12, the House committed to a digital platform for its historical legislative archive that holds laws, bills, recordings and sittings, with search and filters based on artificial intelligence, due 2025-06-20. The tenth plan, signed in 2026-02, sets the launch of the platform for 2026-06-30.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.senado.gov.co/index.php/documentos/categoria-transparencia/politicas-y-planes-historico/politicas-y-planes/planes-institucionales/2025-1/8593-noveno-plan-por-un-congreso-abierto-y-transparente/file"&gt;Ninth open congress action plan&lt;/a&gt;, &lt;a href="https://www.senado.gov.co/images/Congreso_Abierto/10_PLAN_DE_ACCION_2025-2026-DOCUMENTO_PARA_FIRMAS-FINAL.pdf_compressed.pdf"&gt;Tenth open congress action plan&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Senate index of the recordings of its sittings</title>
+<link>https://research.openparliament.tv/updates/#2021-06-22-senate-index-of-the-recordings-of-its-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-06-22-senate-index-of-the-recordings-of-its-sittings</guid>
+<pubDate>Tue, 22 Jun 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-06-22 · New · Congress of Colombia&lt;/p&gt;&lt;p&gt;The Senate published on its website a spreadsheet with the YouTube links of the recordings of its committee and plenary sittings from 2020-07 to 2021-05. On 2021-07-02 it put the index on datos.gov.co as a dataset (CC BY-SA 4.0) with the date, body, session type (virtual or mixed) and recording URL of each sitting, which holds 1,050 sittings from 2020-07 to 2022-06.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.senado.gov.co/index.php/documentos/categoria-transparencia/datos-abiertos"&gt;Senate open data document list&lt;/a&gt;, &lt;a href="https://www.datos.gov.co/Funci-n-p-blica/GRABACIONES-SESIONES-PLENARIAS-Y-COMISIONES/9zp5-9rkj"&gt;datos.gov.co dataset record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Senators' plenary speeches on YouTube channels</title>
+<link>https://research.openparliament.tv/updates/#2021-06-16-senators-plenary-speeches-on-youtube-channels</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-06-16-senators-plenary-speeches-on-youtube-channels</guid>
+<pubDate>Wed, 16 Jun 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-06-16 · New · Congress of Colombia&lt;/p&gt;&lt;p&gt;The Senate's Secretary General presented the digital management report for the legislative period 2020–2021. It gives each senator a YouTube channel to watch and replay their interventions in the plenary sittings of the period, and shows the status of the bills each senator filed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.gov.co/index.php/el-senado/noticias/2727-informe-de-gestion-de-la-secretaria-general-del-senado-periodo-2020-2021"&gt;Senate news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Contract for a search of digitised Senate Gacetas</title>
+<link>https://research.openparliament.tv/updates/#2020-06-30-contract-for-a-search-of-digitised-senate-gacetas</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-06-30-contract-for-a-search-of-digitised-senate-gacetas</guid>
+<pubDate>Tue, 30 Jun 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-06-30 · Planned · Congress of Colombia&lt;/p&gt;&lt;p&gt;The Senate's fourth open congress action plan (2019–2020) included a search environment for the Senate's digitised Gacetas. The plan's execution report of 2020-06-30 states that the Senate signed contract 120 of 2020 for it and that the contract was suspended because of the COVID-19 pandemic.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://web.archive.org/web/20250126212044/https://calidad.senado.gov.co/uploads/staff/assets/user9272/reporte_de_las_acciones_ejecutadas_plan_por_un_congreso_abierto_y_transparente_1.pdf"&gt;Senate open congress plan execution report&lt;/a&gt;, &lt;a href="https://www.senado.gov.co/images/CUARTO_PLAN_SENADO_PARA_PAGINA_WEB11.doc"&gt;Senate proposal for the fourth plan&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: House plenary attendance with party as open data</title>
+<link>https://research.openparliament.tv/updates/#2018-04-10-house-plenary-attendance-with-party-as-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-04-10-house-plenary-attendance-with-party-as-open-data</guid>
+<pubDate>Tue, 10 Apr 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-04-10 · New · Congress of Colombia&lt;/p&gt;&lt;p&gt;The House published on datos.gov.co a dataset of the members' attendance at each plenary sitting, with each member's party and department; it holds the sittings of one four-year term. In 2018-07 the Secretary General reported the start of open data on the votes and attendance of all members.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.datos.gov.co/Funci-n-p-blica/ASISTENCIA-HONORABLES-REPRESENTANTES-SESIONES-PLEN/48i3-vuny"&gt;datos.gov.co dataset record&lt;/a&gt;, &lt;a href="https://www.camara.gov.co/secretaria-general-cumplio-los-objetivos-legislativos-tecnologicos-y-de-transparencia/"&gt;House news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Senate Visualizatón on five legislative datasets</title>
+<link>https://research.openparliament.tv/updates/#2017-04-25-senate-visualizaton-on-five-legislative-datasets</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-04-25-senate-visualizaton-on-five-legislative-datasets</guid>
+<pubDate>Tue, 25 Apr 2017 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2017-04-25 · Event · Congress of Colombia&lt;/p&gt;&lt;p&gt;The Senate and the ICT ministry launched the Visualizatón, the Senate's first open innovation exercise: participants were to build visualisations of five legislative datasets chosen with civil society under the first open congress action plan of 2016-11-30 (conflict-of-interest declarations, bill status, plenary attendance, plenary votes and senators' CVs). Registration was open until 2017-05-05.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://web.archive.org/web/20170703101925/https://herramientas.datos.gov.co/es/blog/senado-lanza-primer-ejercicio-de-innovaci%C3%B3n-para-la-apertura-de-informaci%C3%B3n-p%C3%BAblica"&gt;datos.gov.co blog post&lt;/a&gt;, &lt;a href="https://web.archive.org/web/20251013085525/https://blogs.iadb.org/conocimiento-abierto/es/apertura-y-uso-de-la-informacion-legislativa-por-primera-vez-en-la-agenda-de-condatos/"&gt;IDB blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Congress broadcasts on Canal Institucional by request</title>
+<link>https://research.openparliament.tv/updates/#2015-02-06-congress-broadcasts-on-canal-institucional-by-request</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-02-06-congress-broadcasts-on-canal-institucional-by-request</guid>
+<pubDate>Fri, 06 Feb 2015 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2015-02-06 · Changed · Congress of Colombia&lt;/p&gt;&lt;p&gt;The television authority ANTV set the programming of the public channel Canal Institucional. Congress may broadcast its sittings there from Tuesday to Friday at the request of the presidents of the Senate and the House to the public broadcaster RTVC; the fixed slots assigned in 2005 (Tuesday to Thursday 7:00–24:00 and Friday morning) were repealed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://normograma.mintic.gov.co/mintic/compilacion/docs/resolucion_antv_0093_2015.htm"&gt;ANTV Resolution 93 of 2015&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

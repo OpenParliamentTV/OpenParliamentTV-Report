@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Congress of Brazil · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/BR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/BR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Congress of Brazil, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: congresso-mcp server for Chamber and Senate speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · National Congress of Brazil&lt;/p&gt;&lt;p&gt;Oleg Antonov published congresso-mcp (MIT) on PyPI and GitHub, an MCP server through which AI assistants query the open data of the Chamber of Deputies and the Federal Senate: bills, roll-call votes, agendas, committees, expense quotas, the speeches of a deputy with shortened transcripts and the full text of Senate speeches.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://pypi.org/project/congresso-mcp/0.1.0/"&gt;PyPI release 0.1.0&lt;/a&gt;, &lt;a href="https://github.com/olegantonov/congresso-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: Chamber's hacker lab LabHacker closes</title>
+<link>https://research.openparliament.tv/updates/#2026-09-24-chambers-hacker-lab-labhacker-closes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-chambers-hacker-lab-labhacker-closes</guid>
+<pubDate>Mon, 16 Nov 2026 23:33:40 +0100</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-09-24 · Discontinued · National Congress of Brazil&lt;/p&gt;&lt;p&gt;The Chamber of Deputies' LabHacker, its unit since 2013 for collaborative projects of civic hackers, staff and members on legislative data transparency and public participation, took leave on its Facebook page as "the first innovation laboratory in a legislature in the world (2013-2026)".&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.facebook.com/LabHackerCD/"&gt;LabHacker Facebook post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: Parvel transcribes Brazil's Chamber and Federal Senate</title>
+<link>https://research.openparliament.tv/updates/#2026-08-04-parvel-transcribes-brazils-chamber-and-federal-senate</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-04-parvel-transcribes-brazils-chamber-and-federal-senate</guid>
+<pubDate>Thu, 05 Nov 2026 21:58:27 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-04 · New · National Congress of Brazil&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Chamber of Deputies, the Federal Senate and the Legislative Assembly of São Paulo to its subscription transcription service. Compatible live streams are transcribed while the session runs.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: Legislative broadcasters meet on TV 3.0</title>
+<link>https://research.openparliament.tv/updates/#2026-06-10-legislative-broadcasters-meet-on-tv-3-0</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-legislative-broadcasters-meet-on-tv-3-0</guid>
+<pubDate>Mon, 02 Nov 2026 03:36:59 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-06-10 · Event · National Congress of Brazil&lt;/p&gt;&lt;p&gt;The Encontro da Rede Legislativa de Rádio e TV 2026 at the Chamber of Deputies, from 10 to 12 June, gathered the broadcasters of Congress, state assemblies and municipal chambers on TV 3.0, the standard that combines free-to-air channels and streaming. TV Senado launched its TV 3.0 signal there with a live demonstration.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www12.senado.leg.br/noticias/materias/2026/06/10/senado-apresenta-sua-tv-3-0-em-encontro-de-emissoras-da-rede-legislativa"&gt;Agência Senado news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: senado-br-mcp server for Senate speeches and notes</title>
+<link>https://research.openparliament.tv/updates/#2026-06-24-senado-br-mcp-server-for-senate-speeches-and-notes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-24-senado-br-mcp-server-for-senate-speeches-and-notes</guid>
+<pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-24 · New · National Congress of Brazil&lt;/p&gt;&lt;p&gt;Sidney Bissoli published version 3.2.0 of senado-br-mcp (MIT) on npm, an MCP server for the open data APIs of the Federal Senate that also runs hosted at senado.sidneybissoli.com. Besides senators, bills, votes and committees, it returns plenary speeches by date with their full text, the stenographic notes of plenary sittings and committee meetings with a speaker filter, and their video units with speaker and media links.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://registry.npmjs.org/senado-br-mcp/3.2.0"&gt;npm registry record of 3.2.0&lt;/a&gt;, &lt;a href="https://github.com/SidneyBissoli/senado-br-mcp-cloudflare"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Brazil: senatebR R package for Senate open data</title>
+<link>https://research.openparliament.tv/updates/#2026-04-16-senatebr-r-package-for-senate-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-16-senatebr-r-package-for-senate-open-data</guid>
+<pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-16 · New · National Congress of Brazil&lt;/p&gt;&lt;p&gt;Vinicius Santos published senatebR on CRAN, an R package that collects data from the Senate's open data API and website, including senators, bills, committees, votes, speeches and stenographic notes, as data frames.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cran.r-project.org/web/packages/senatebR/index.html"&gt;CRAN package page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

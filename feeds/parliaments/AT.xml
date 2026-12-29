@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Austrian Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/AT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/AT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Austrian Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: ParliamentOS searches German, Austrian and EU parliamentary speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · 19 parliaments&lt;/p&gt;&lt;p&gt;ConsiliumOS published ParliamentOS in the MCP Registry, a commercial MCP server with a free tier that searches the speeches of the Bundestag since 1949, the 16 Landtage, the Nationalrat and the European Parliament, and Bundestag printed papers and roll-call votes. Each hit carries a citation ID linked to the official record; older Landtag periods come from the SpeakGer corpus.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://consiliumos.io/mcp"&gt;ConsiliumOS MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/io.consiliumos%2Fparliamentos/versions/1.0.0"&gt;MCP Registry entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Austrian Parliament Open Data MCP server released</title>
+<link>https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</guid>
+<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-05 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Austrian Parliament Open Data MCP Server (MIT) was published on GitHub in a first stable release. The unofficial server gives AI assistants read-only access to the Parliament's open data without a key: plenary speeches, calls to order, stenographic protocols, agendas, votes, legislation and people.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/austrolink/austrian-parliament-open-data-mcp/releases/tag/v1.0.0"&gt;GitHub release v1.0.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: parlament-at-mcp server searches Nationalrat and Bundesrat speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</guid>
+<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-29 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;parlament-at-mcp (MIT) was published on npm and in the MCP Registry as a beta: an unofficial MCP server with twelve tools that search the full text of the plenary speeches of the Nationalrat and the Bundesrat, return single speeches as numbered paragraphs, and list sittings, votes, bills, inquiries, committees and members. It reads the JSON of the Parliament's website without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/bernhardbrugger/parlament-at-mcp/releases/tag/v0.5.1"&gt;GitHub release v0.5.1&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Finer protocol metadata planned for open data</title>
+<link>https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</guid>
+<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026 · Planned · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Parliamentary Administration plans to publish finer metadata of the stenographic protocols through its open data offer. Its editorial system for the protocols (Sitzungsnavigator), live since 2024-11, records the speeches apart from the words of the presiding officer, and interjections, applause and editorial remarks apart from the speech text.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/verstehen/historisches/stenographische-protokolle/technische-entwicklungen/index.html"&gt;Parliament page on technical developments&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Mediathek videos carry C2PA content credentials</title>
+<link>https://research.openparliament.tv/updates/#2026-09-23-mediathek-videos-carry-c2pa-content-credentials</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-23-mediathek-videos-carry-c2pa-content-credentials</guid>
+<pubDate>Mon, 02 Nov 2026 00:43:36 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-23 · Changed · Austrian Parliament&lt;/p&gt;&lt;p&gt;All newly produced content of the Parliament's video-on-demand platform carries C2PA content credentials, signed metadata on source and processing that show whether a video was altered on its way to publication. Big Blue Marble, which has provided the Parliament's streaming and video services since 2020, implemented them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0836"&gt;Parlamentskorrespondenz 836/2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Speech recognition drafts the stenographic protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-01-speech-recognition-drafts-the-stenographic-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-speech-recognition-drafts-the-stenographic-protocols</guid>
+<pubDate>Sat, 31 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;Since 2026-01 a speech-to-text system, adapted in-house by the stenographic and IT departments of the Parliamentary Administration, transcribes the audio of plenary speeches. Transcribers check the draft, and stenographers add their notes from the chamber and edit the text before it is published; the system is to be used for events as well.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlament.gv.at/aktuelles/news/KI-und-Kurzschrift-wie-die-Stenos-heute-arbeiten"&gt;Parliament news item&lt;/a&gt;, &lt;a href="https://www.parlament.gv.at/verstehen/historisches/stenographische-protokolle/technische-entwicklungen/index.html"&gt;Parliament page on technical developments&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>18 parliaments: Parliamentary stenographers' conference held in Vienna</title>
+<link>https://research.openparliament.tv/updates/#2024-10-03-parliamentary-stenographers-conference-held-in-vienna</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-03-parliamentary-stenographers-conference-held-in-vienna</guid>
+<pubDate>Thu, 03 Oct 2024 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2024-10-03 · Event · 18 parliaments&lt;/p&gt;&lt;p&gt;The Verband der Parlaments- und Verhandlungsstenografen, the German association of parliamentary stenographers, held its annual conference from 3 to 5 October in Vienna for the first time, at the invitation of the Austrian Parliament's stenographic department. It focused on the reception of parliamentary protocols in research and society.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/aktuelles/pk/jahr_2024/pk0965"&gt;Parlamentskorrespondenz 965/2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

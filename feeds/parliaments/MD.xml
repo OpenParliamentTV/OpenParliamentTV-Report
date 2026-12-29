@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Moldova · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MD/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MD.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Moldova, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 01 Nov 2026 13:36:13 +0100</lastBuildDate>
+<item>
+<title>Parliament of Moldova, Parliament of Romania: ROMPAR test corpus of parliamentary speech</title>
+<link>https://research.openparliament.tv/updates/#2026-06-14-rompar-test-corpus-of-parliamentary-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-14-rompar-test-corpus-of-parliamentary-speech</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-14 · New · Parliament of Moldova, Parliament of Romania&lt;/p&gt;&lt;p&gt;The ROMPAR paper introduces a 17.80-hour corpus of Romanian and Moldovan parliamentary speech with double-annotated transcripts and labels for word fragments cut off by the segmentation. The dataset is on Hugging Face (avramandrei/rompar), without a dataset card.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2606.15984"&gt;ROMPAR paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Secretariat plans AI transcription of sittings</title>
+<link>https://research.openparliament.tv/updates/#2025-02-secretariat-plans-ai-transcription-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-secretariat-plans-ai-transcription-of-sittings</guid>
+<pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-02 · Planned · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Parliament Secretariat named the automatic transcription of parliamentary sittings with artificial intelligence as a priority for 2025. Its report for 2025 adds IT equipment from GIZ for AI-assisted stenography and a planned cooperation with the European Parliament's office in Chișinău on the transcription system the European Parliament uses.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlament.md/content/content/SP-Raport-activitate-2024.pdf"&gt;Parliament Secretariat activity report 2024&lt;/a&gt;, &lt;a href="https://www.parlament.md/content/SPRM2026/DAD/SP-Raport-activitate-2025_red.%20final.pdf"&gt;Parliament Secretariat activity report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: New parliament website on the e-Parlament system</title>
+<link>https://research.openparliament.tv/updates/#2024-12-24-new-parliament-website-on-the-e-parlament-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-24-new-parliament-website-on-the-e-parlament-system</guid>
+<pubDate>Tue, 24 Dec 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-12-24 · Changed · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Parliament launched a new website as part of the e-Parlament information system, developed by NextSense in a UNDP project. It has sections on draft laws, plenary sittings and committee meetings and links to the live broadcasts, and holds the legislative initiatives registered from 2023-01-01. The old site stays online at old.parlament.md and is updated until the end of 2024.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://realitatea.md/a-fost-lansat-noul-site-al-parlamentului-sunt-accesibile-initiativele-legislative-inregistrate-din-1-ianuarie-2023/"&gt;Realitatea.md article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Promo-LEX platform on the Parliament's activity</title>
+<link>https://research.openparliament.tv/updates/#2023-06-05-promo-lex-platform-on-the-parliaments-activity</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-06-05-promo-lex-platform-on-the-parliaments-activity</guid>
+<pubDate>Mon, 05 Jun 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-06-05 · New · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Promo-LEX Association launched 101.promolex.md, an alternative source on the legislature elected in 2021: each member's votes, plenary attendance, initiatives and asset declarations, the registered bills with their status, and the plenary sittings live and by date. Promo-LEX adds its own summary of each plenary sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://promolex.md/en/101-promolex-md-parliaments-activity-at-a-click-away/"&gt;Promo-LEX news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Electronic voting records each member's vote</title>
+<link>https://research.openparliament.tv/updates/#2021-09-09-electronic-voting-records-each-members-vote</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-09-09-electronic-voting-records-each-members-vote</guid>
+<pubDate>Thu, 09 Sep 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-09-09 · New · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Parliament started counting plenary votes electronically, with Bosch DCN-CW conference software and a seat-bound card for each member. Each vote's result is shown as totals, by faction and by member and archived as a PDF report; the report on each draft act is to be published on the Parliament's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.moldpres.md/eng/politics/parliament-to-apply-electronic-voting"&gt;Moldpres article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Lost 2008–2009 plenary stenograms reconstituted</title>
+<link>https://research.openparliament.tv/updates/#2020-lost-2008-2009-plenary-stenograms-reconstituted</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-lost-2008-2009-plenary-stenograms-reconstituted</guid>
+<pubDate>Thu, 31 Dec 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020 · New · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Parliament Secretariat reconstituted 39 stenograms of plenary sittings of 2008 and 2009, which had been destroyed in the unrest of 2009-04-07. The report does not say whether the reconstituted stenograms are published.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.md/content/Raport%20de%20activitate%20SP%202020.pdf"&gt;Parliament Secretariat activity report 2020&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Multimedia platform for the press and the public</title>
+<link>https://research.openparliament.tv/updates/#2020-05-26-multimedia-platform-for-the-press-and-the-public</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-05-26-multimedia-platform-for-the-press-and-the-public</guid>
+<pubDate>Tue, 26 May 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-05-26 · New · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Parliament launched multimedia.parlament.md, a site for the press and the public with press releases, the agenda, podcasts and the YouTube playlists of the plenary sittings and committee meetings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlament.md/Actualitate/Comunicatedepresa/tabid/90/ContentId/6216/language/ro-RO/Default.aspx"&gt;Parliament press release&lt;/a&gt;, &lt;a href="https://www.parlament.md/content/Raport%20de%20activitate%20SP%202020.pdf"&gt;Parliament Secretariat activity report 2020&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: e-Parliament system contracted to NextSense</title>
+<link>https://research.openparliament.tv/updates/#2020-02-14-e-parliament-system-contracted-to-nextsense</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-02-14-e-parliament-system-contracted-to-nextsense</guid>
+<pubDate>Fri, 14 Feb 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-02-14 · Planned · Parliament of Moldova&lt;/p&gt;&lt;p&gt;The Secretary General of the Parliament reported that NextSense won the tender to develop the e-Parliament information system, a contract mostly funded by Sweden through UNDP. The system covers the electronic management of the legislative process, a new parliament website and electronic voting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.strategeast.org/undp-supports-implementation-of-e-parliament-system-in-moldova/"&gt;StrategEast news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Moldova: Parliament reform promises live streams of committees</title>
+<link>https://research.openparliament.tv/updates/#2017-12-22-parliament-reform-promises-live-streams-of-committees</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-12-22-parliament-reform-promises-live-streams-of-committees</guid>
+<pubDate>Fri, 22 Dec 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-12-22 · Planned · Parliament of Moldova&lt;/p&gt;&lt;p&gt;Speaker Andrian Candu announced a reform of the Parliament, backed by all parties in the Standing Bureau, to be completed by the end of the first session of 2018. It includes an e-Parliament system for the electronic circulation of legislative documents, electronic voting and live broadcasts of all meetings of the standing committees.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.zdg.md/stiri/politic/ultima-ora-candu-anunta-reforma-parlamentului/"&gt;Ziarul de Gardă article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Armenia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/AM/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/AM.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Armenia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 18:02:56 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Armenia: COPA's Parlour shows Armenian sittings speech by speech</title>
+<link>https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-04 · New · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The Armenian company COPA presented Parlour (parlour.copa.team), an AI-based monitoring platform for the National Assembly. It shows the sittings of the eighth convocation speech by speech, with speaker, faction and topics and a link to parliament.am, together with bills, votes and members' trips; the full archive needs an account, and an AI assistant answers questions on the members' positions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://how2b.am/parlour-copa/"&gt;How2B article&lt;/a&gt;, &lt;a href="https://parlour.copa.team/transcripts"&gt;Parlour sittings page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: New website, previous site kept at old.parliament.am</title>
+<link>https://research.openparliament.tv/updates/#2026-07-27-new-website-previous-site-kept-at-old-parliament-am</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-27-new-website-previous-site-kept-at-old-parliament-am</guid>
+<pubDate>Wed, 28 Oct 2026 10:26:09 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-27 · Changed · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The National Assembly replaced parliament.am with a new platform. From the ninth convocation (2026-08), the stenograms, agendas, minutes and YouTube recordings of the sittings are on the new site, which loads them as JSON. The previous site, with the stenograms from 2000 to 2026-07, stays online at old.parliament.am in its state of 2026-07-27.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://armenpress.am/en/article/1256540"&gt;Armenpress article&lt;/a&gt;, &lt;a href="https://www.parliament.am/hy/"&gt;parliament.am notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: Speech-to-text system for the sitting stenograms</title>
+<link>https://research.openparliament.tv/updates/#2022-speech-to-text-system-for-the-sitting-stenograms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-speech-to-text-system-for-the-sitting-stenograms</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022 · New · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The National Assembly staff counted a digital stenography system for the sittings among the 2022 results of the EU Twinning project and UNDP's Modern Parliament for a Modern Armenia project. UNDP's final evaluation of 2023-07 describes it as speech-to-text software bought to turn the sound of the sittings into text, and lists the stenography system among the deliverables still being completed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.am/hy/news/news/18636/"&gt;parliament.am news item&lt;/a&gt;, &lt;a href="https://erc.undp.org/evaluation/documents/download/22521"&gt;UNDP final evaluation of the project&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: Sign language required in hearing and special-sitting streams</title>
+<link>https://research.openparliament.tv/updates/#2022-10-26-sign-language-required-in-hearing-and-special-sitting-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-10-26-sign-language-required-in-hearing-and-special-sitting-streams</guid>
+<pubDate>Wed, 26 Oct 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-10-26 · Planned · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The National Assembly amended Article 165 of its Rules of Procedure (HO-405-N): from 2023-01-01, the online broadcasts of special sittings and parliamentary hearings on the official website carry Armenian sign-language interpretation. Regular sittings and committee sittings are not covered.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.am/hy/legislations/3/8340/"&gt;Constitutional Law HO-405-N on parliament.am&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: UNDP project builds a new parliament website</title>
+<link>https://research.openparliament.tv/updates/#2022-05-17-undp-project-builds-a-new-parliament-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-05-17-undp-project-builds-a-new-parliament-website</guid>
+<pubDate>Tue, 17 May 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-05-17 · Planned · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;At a meeting of the National Assembly staff with its international partners, UNDP's Modern Parliament for a Modern Armenia project, funded by Sweden, reported its work on a new website of the National Assembly. The project's final evaluation of 2023-07 describes the aim as a data-driven resource portal with new data management software for the web portal, still in progress.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.am/hy/news/news/16670/"&gt;parliament.am news item&lt;/a&gt;, &lt;a href="https://erc.undp.org/evaluation/documents/download/22521"&gt;UNDP final evaluation of the project&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: Rules of Procedure require web streams of sittings</title>
+<link>https://research.openparliament.tv/updates/#2016-12-16-rules-of-procedure-require-web-streams-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-12-16-rules-of-procedure-require-web-streams-of-sittings</guid>
+<pubDate>Fri, 16 Dec 2016 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2016-12-16 · Planned · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The new Constitutional Law on the Rules of Procedure, adopted on 2016-12-16 and in force from the first session of the next convocation, requires that the public sittings of the National Assembly and its committees and the parliamentary hearings are broadcast online on the official website (Article 165). Recordings of the deputies' statements and of the Government question time are shown in full on television the next day.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.am/hy/legislations/3/5711/"&gt;Constitutional Law on the Rules of Procedure on parliament.am&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: National Archive digitises parliament session recordings 1989–1997</title>
+<link>https://research.openparliament.tv/updates/#2012-09-25-national-archive-digitises-parliament-session-recordings-1989-1997</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2012-09-25-national-archive-digitises-parliament-session-recordings-1989-1997</guid>
+<pubDate>Tue, 25 Sep 2012 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2012-09-25 · Planned · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The National Archive of Armenia reported that it had digitised 1,519 sound documents, among them the recordings of the parliament's sittings of 1989–1997. Its director named no plan to put them online; the documents planned for the internet concern the Armenian Genocide.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://armenpress.am/en/article/694114"&gt;Armenpress interview with the National Archive director&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

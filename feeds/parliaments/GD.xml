@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Grenada · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/GD/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/GD.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Grenada, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 27 Dec 2026 20:35:36 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: Caribbean parliaments digitise records with ParlLink</title>
+<link>https://research.openparliament.tv/updates/#2026-02-05-caribbean-parliaments-digitise-records-with-parllink</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-05-caribbean-parliaments-digitise-records-with-parllink</guid>
+<pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-02-05 · Planned · 6 parliaments&lt;/p&gt;&lt;p&gt;POPVOX Foundation's Digital Parliaments Project gave its partner parliaments (Belize, Dominica, Grenada, Jamaica, Saint Lucia and, through an MOU, Saint Kitts and Nevis) access to ParlLink in 2025-12: staff upload scans of legislative documents, which the open-source platform converts into structured data with OCR, accessible through an API or bulk download. A visit to Saint Lucia and Dominica in 2026-02 was planned to pilot mobile OCR for document digitisation. An AI transcription platform is planned for 2026.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.popvox.org/blog/digital-parliaments-project-year-one"&gt;POPVOX Foundation blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Grenada: Houses of Parliament relaunch their website</title>
+<link>https://research.openparliament.tv/updates/#2021-07-30-houses-of-parliament-relaunch-their-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-07-30-houses-of-parliament-relaunch-their-website</guid>
+<pubDate>Fri, 30 Jul 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-07-30 · Changed · Parliament of Grenada&lt;/p&gt;&lt;p&gt;The Grenada Houses of Parliament launched a redesigned website at grenadaparliament.gd, with sections for parliamentary business and public documents. Its document archive publishes the Hansard, order papers and minutes as PDFs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://grenadaparliament.gd/website-launch/"&gt;Grenada Houses of Parliament announcement&lt;/a&gt;, &lt;a href="https://nowgrenada.com/2021/09/launch-of-parliament-website/"&gt;Clerk of Parliament notice on NOW Grenada&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Grenada: Senate sitting broadcast with sign-language interpretation</title>
+<link>https://research.openparliament.tv/updates/#2018-12-04-senate-sitting-broadcast-with-sign-language-interpretation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-12-04-senate-sitting-broadcast-with-sign-language-interpretation</guid>
+<pubDate>Tue, 04 Dec 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-12-04 · New · Parliament of Grenada&lt;/p&gt;&lt;p&gt;The President of the Senate announced that the sitting on the 2019 budget was broadcast with a sign-language interpreter for the hearing-impaired, a first adopted under the Parliament's equal opportunity policy. The report does not say whether later sittings of either House kept the interpretation.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://nowgrenada.com/2018/12/parliament-gives-up-wigs-sign-language-for-live-proceedings/"&gt;NOW Grenada article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

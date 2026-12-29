@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: German Bundestag · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/DE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/DE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the German Bundestag, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: ParliamentOS searches German, Austrian and EU parliamentary speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · 19 parliaments&lt;/p&gt;&lt;p&gt;ConsiliumOS published ParliamentOS in the MCP Registry, a commercial MCP server with a free tier that searches the speeches of the Bundestag since 1949, the 16 Landtage, the Nationalrat and the European Parliament, and Bundestag printed papers and roll-call votes. Each hit carries a citation ID linked to the official record; older Landtag periods come from the SpeakGer corpus.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://consiliumos.io/mcp"&gt;ConsiliumOS MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/io.consiliumos%2Fparliamentos/versions/1.0.0"&gt;MCP Registry entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>17 parliaments: PolitikCheck Deutschland shows excerpts from Landtag protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</guid>
+<pubDate>Thu, 24 Dec 2026 16:30:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-15 · New · 17 parliaments&lt;/p&gt;&lt;p&gt;PolitikCheck Deutschland went online with verbatim excerpts from the plenary protocols of the Bundestag and the Landtage, each assigned to its member and linked to the protocol PDF; those of the Landtage can be filtered by Landtag. The site takes the longest contribution of each person per sitting, reads the protocols from the document pages of each Landtag and names no interface and no download.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.politikcheck-deutschland.de/entwicklungstagebuch"&gt;PolitikCheck Deutschland development diary&lt;/a&gt;, &lt;a href="https://www.politikcheck-deutschland.de/landtage"&gt;PolitikCheck Deutschland page on the Landtage&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>17 parliaments: Parliamentary stenographers' conference held in Potsdam</title>
+<link>https://research.openparliament.tv/updates/#2026-11-20-parliamentary-stenographers-conference-held-in-potsdam</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-20-parliamentary-stenographers-conference-held-in-potsdam</guid>
+<pubDate>Mon, 21 Dec 2026 14:42:52 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-20 · Event · 17 parliaments&lt;/p&gt;&lt;p&gt;The Verband der Parlaments- und Verhandlungsstenografen held its annual conference from 20 to 22 November in the Landtag Brandenburg in Potsdam, on the recording of plenary and committee sittings at federal, state and municipal level. One topic was how much human work protocols contain and should contain when artificial intelligence is available.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlamentsstenografen.de/"&gt;Verband der Parlaments- und Verhandlungsstenografen notice&lt;/a&gt;, &lt;a href="https://www.landtag.brandenburg.de/de/aktuelles/neuigkeiten/aktuelle_meldungen/parlamentsstenografen_aus_ganz_deutschland_tagen_im_landtag/50830"&gt;Landtag Brandenburg news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: plenarprotokolle.digital archives Bundestag plenary protocols since 1949</title>
+<link>https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</guid>
+<pubDate>Thu, 17 Dec 2026 02:17:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-17 · New · German Bundestag&lt;/p&gt;&lt;p&gt;plenarprotokolle.digital, a private project, publishes the Bundestag's plenary protocols since 1949 and those of the Bundesrat as single speeches with speaker, group, agenda item, interjections and applause, with full-text search, roll-call votes and statistics. In the older protocols, which the Bundestag publishes without markup, it detects the speeches automatically; a read-only MCP interface lets AI assistants read the archive without login.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://plenarprotokolle.digital/methodik.php"&gt;plenarprotokolle.digital methodology page&lt;/a&gt;, &lt;a href="https://bsky.app/profile/plenarprotokolle.bsky.social/post/3my34u4jkqa26"&gt;plenarprotokolle.digital post on Bluesky&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: Speaker-attributed corpus of all Bundesrat plenary protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</guid>
+<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-24 · New · German Bundestag&lt;/p&gt;&lt;p&gt;Adama Njie, Leandro Laperne, Laksh Agarwal, Ali Torkayesh and Sandra Venghaus published the Bundesrat corpus on Zenodo (CC BY 4.0): the 53,362 contributions of all 1,067 Bundesrat plenary sessions from 1949-09 to 2026-07, written statements included, each linked to the speaker's role, federal state and gender, as Parquet and CSV. The text is extracted from the official plenary protocols, those up to 1999 by OCR of the scans.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22086439"&gt;Zenodo record&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2611.33173"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: GerParlDia-MM corpus of long-serving members' speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</guid>
+<pubDate>Mon, 16 Nov 2026 16:13:33 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at LREC 2026 presents GerParlDia-MM: 2,136 Bundestag speeches from 1949 to 2025 by 75 long-serving members, with the transcripts aligned to their audio or video recordings from the Mediathek and the Parliamentary Archives. The project website publishes each speech's transcript with its Mediathek video ID or archive signature and the link to the plenary protocol; the recordings are not redistributed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.lrec-1.498/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://mobile-dialog-systeme.github.io/GerParlDia-MM/"&gt;project website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: ParlaMint-DE beta of Bundestag plenary protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-05-parlamint-de-beta-of-bundestag-plenary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-parlamint-de-beta-of-bundestag-plenary-protocols</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at ParlaCLARIN V presents a beta of ParlaMint-DE on GitHub: GermaParl converted to the ParlaMint encoding, with all plenary protocols of the Bundestag from 1949-09 to 2025-03 as plain text and metadata on speakers and organisations. Validation against the ParlaMint guidelines and linguistic annotation are planned.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.parlaclarin-1.5/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://github.com/PolMine/ParlaMint-DE_beta"&gt;PolMine repository on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: Speaker-attributed corpus of all Bundestag plenary protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-07-08-speaker-attributed-corpus-of-all-bundestag-plenary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-08-speaker-attributed-corpus-of-all-bundestag-plenary-protocols</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-08 · New · German Bundestag&lt;/p&gt;&lt;p&gt;Adama Njie, Ali E. Torkayesh and Sandra Venghaus published a corpus on Zenodo of all Bundestag plenary protocols from the first electoral period to 2026-04 (WP01–WP21). Each speech is extracted from the official PDFs and linked to the speaker's name, role, party and gender.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/21258818"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

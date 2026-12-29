@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Tunisia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/TN/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/TN.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Tunisia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 21 Dec 2026 08:36:46 +0100</lastBuildDate>
+<item>
+<title>Parliament of Tunisia: Plenary debates corpus by speaker turn, 2014–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-18 · New · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;Tunisian Parliamentary Debates 2014-2026 was published on Hugging Face (CC BY 4.0) with a preprint that analyses it: the verbatim records of 722 plenary sittings of the Assembly of the Representatives of the People from 2014-12 to 2026-11, taken from the PDFs of archive.arp.tn (OCR for the scanned ones) and split into speaker turns, each with the speaker as written in the record and a link to the PDF.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates"&gt;dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://zenodo.org/records/25400736"&gt;preprint on Zenodo&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Al Bawsala stops monitoring the parliament</title>
+<link>https://research.openparliament.tv/updates/#2022-12-13-al-bawsala-stops-monitoring-the-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-13-al-bawsala-stops-monitoring-the-parliament</guid>
+<pubDate>Tue, 13 Dec 2022 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2022-12-13 · Discontinued · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;Al Bawsala, which had observed the parliament's work since 2012 and published it on Marsad Majles, announced that it would boycott the Assembly of the Representatives of the People elected on 2022-12-17 and not follow its work, blocs or committees.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.albawsala.com/files/2022/12/communiqu%C3%A9.pdf"&gt;Al Bawsala communiqué&lt;/a&gt;, &lt;a href="https://www.leconomistemaghrebin.com/2022/12/13/al-bawsala-annonce-boycott-travaux-prochain-parlement/"&gt;L'Economiste Maghrébin article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Wataniya 2 stops broadcasting the plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2020-06-03-wataniya-2-stops-broadcasting-the-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-06-03-wataniya-2-stops-broadcasting-the-plenary-sittings</guid>
+<pubDate>Wed, 03 Jun 2020 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2020-06-03 · Discontinued · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;The public channel Wataniya 2, which had carried the plenary sittings of the Assembly of the Representatives of the People live, no longer did so after it became an educational channel. The sitting of 2020-06-03 was streamed live only on the Assembly's YouTube channel and by some news sites.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://businessnews.com.tn/2020/06/03/article-1170354/1170354/"&gt;Business News article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Parliament and national TV plan a parliamentary channel</title>
+<link>https://research.openparliament.tv/updates/#2015-01-21-parliament-and-national-tv-plan-a-parliamentary-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-01-21-parliament-and-national-tv-plan-a-parliamentary-channel</guid>
+<pubDate>Wed, 21 Jan 2015 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2015-01-21 · Planned · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;The President of the Assembly of the Representatives of the People and the head of the national television agreed to set their cooperation down in a convention, pending a plan to launch a parliamentary channel. Wataniya 2 continued to broadcast the plenary sittings live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://businessnews.com.tn/2015/01/21/article-1126081/1126081/"&gt;Business News article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Regulator halts live TV broadcasts of plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2014-09-02-regulator-halts-live-tv-broadcasts-of-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-09-02-regulator-halts-live-tv-broadcasts-of-plenary-sittings</guid>
+<pubDate>Tue, 02 Sep 2014 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2014-09-02 · Discontinued · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;In a letter to the National Constituent Assembly and the head of the national television, the audiovisual regulator HAICA called for the live broadcasts of the plenary sittings to stop, because members of the Assembly stood as candidates for the parliament to be chosen in 2014.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://africanmanager.com/tunis-anc-arret-de-la-retransmission-tv-des-plenieres-a-la-demande-de-la-haica/"&gt;African Manager article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Al Bawsala presents third version of Marsad.tn</title>
+<link>https://research.openparliament.tv/updates/#2013-05-07-al-bawsala-presents-third-version-of-marsad-tn</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2013-05-07-al-bawsala-presents-third-version-of-marsad-tn</guid>
+<pubDate>Tue, 07 May 2013 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2013-05-07 · Changed · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;The NGO Al Bawsala presented the third version of Marsad.tn, its observatory of the National Constituent Assembly: each member's attendance at the plenary sittings, votes and committees, and the Assembly's reports and bills.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://africanmanager.com/tunisie-bawsla-annonce-le-lancement-de-la-3e-version-marsad-tn/"&gt;African Manager article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Constituent Assembly to publish committee minutes online</title>
+<link>https://research.openparliament.tv/updates/#2012-06-07-constituent-assembly-to-publish-committee-minutes-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2012-06-07-constituent-assembly-to-publish-committee-minutes-online</guid>
+<pubDate>Thu, 07 Jun 2012 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2012-06-07 · Planned · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;The communication officer of the National Constituent Assembly told the OpenGovTN group that from 2012-06-11 the Assembly would publish all committee minutes and reports, and the roll-call lists of the plenary sittings as scanned PDFs, on anc.tn, without earlier sittings; a traceable electronic vote was to follow with a UNDP grant. In 2014 Al Bawsala said that the Assembly still did not publish the committee minutes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://nawaat.org/2012/06/07/constituent-assembly-duty-to-lead-the-way-in-transparency-and-governmental-accountability/"&gt;Nawaat article&lt;/a&gt;, &lt;a href="https://www.webdo.tn/fr/actualite/national/amira-yahyaoui-al-bawsala-lanc-institution-transparente/169116/"&gt;Webdo interview with Al Bawsala&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

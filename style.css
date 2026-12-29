@@ -3,6 +3,7 @@
   --primary-bg-color: #fff;
   --secondary-bg-color: #f9fafb;
   --primary-fg-color: #535263;
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%23535263' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E"); /* the arrow of the selects and of the parliament picker, in the text colour */
   --secondary-fg-color: rgba(220, 220, 220, 1);
   --border-color: #DFDFDF;
   --border-hover-color: #9999A1; /* The edge of a control under the pointer: half way between the border colour and the text colour */
@@ -71,6 +72,7 @@
     --primary-bg-color: #36373f;
     --secondary-bg-color: #303139;
     --primary-fg-color: #efefef;
+    --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%23efefef' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E");
     --secondary-fg-color: #f3f4f5;
     --border-color: #676970;
     --border-hover-color: #ABACB0;
@@ -789,10 +791,6 @@ hr {
 }
 
 /* Criteria filters */
-.filter-group-right {
-  margin-left: auto;
-}
-
 .filter-group-full {
   flex: 1 1 100%;
   flex-direction: column;
@@ -920,11 +918,14 @@ hr {
   white-space: nowrap;
 }
 
+/* The arrow is drawn here and not by the browser, whose arrows differ, so that all selects and the parliament picker (.combo-input) have the same */
 select {
-  padding: 4px 6px;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 4px 24px 4px 6px;
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
-  background: var(--primary-bg-color);
+  background: var(--primary-bg-color) var(--chevron) right 7px center / 10px 6px no-repeat;
   color: var(--primary-fg-color);
   font-family: inherit;
   font-size: 15px;
@@ -1011,7 +1012,7 @@ select:focus {
   cursor: pointer;
 }
 
-/* The number of parliaments the filters of the Report leave, and the button that resets them, in a row of their own. The Updates page has both at the end of its first row of filters (.updates-actions) */
+/* The number of parliaments the filters of the Report leave, and the button that resets them, in a row of their own. The Updates page has the number beside its slider of the years (.years-side) and the button at the end of its first row of filters (.updates-end) */
 .filter-actions-row {
   display: flex;
   flex-wrap: wrap;
@@ -1100,7 +1101,11 @@ select:focus {
   font-weight: 700;
 }
 
+/* The button that resets the filters, on the Report and the Updates page: with an × while there is a filter to reset, and grey while there is none */
 .btn-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   padding: 4px 12px;
   border: 1px solid var(--border-color);
   border-radius: var(--radius);
@@ -1122,6 +1127,16 @@ select:focus {
 
 .btn-reset:active {
   border-color: var(--primary-fg-color);
+}
+
+.btn-reset:disabled {
+  opacity: 0.5;
+  cursor: default;
+  pointer-events: none;
+}
+
+.btn-reset:disabled > [class^="icon-"] {
+  display: none;
 }
 
 /* ===== Main Content ===== */
@@ -2704,25 +2719,37 @@ html:not(.js) .profile-action-btn {
 
 /* Filters. The search field takes the room the other filters leave in the row, and goes by its own least width, not by that of its content: the room for its × (class filter-on) does not push the end of the row into a new line */
 .updates-search {
-  flex: 1 1 200px;
+  flex: 1000 1 176px;
   flex-wrap: nowrap;
   min-width: 0;
 }
 
-/* The number of updates and the Reset button, at the end of the row of the filters. The number keeps the room of its longest text, so that the search field beside it keeps its width while the number changes */
-.updates-actions {
+.updates-region {
   flex-wrap: nowrap;
-  gap: 6px;
 }
 
-.updates-actions .filter-summary {
-  min-width: 9.8em;
-  text-align: right;
+/* The parliament picker shares the room that is left with the search field */
+.updates-parliaments {
+  flex: 1000 1 222px;
+  flex-wrap: nowrap;
+  min-width: 0;
 }
 
-.updates-actions .btn-reset {
-  flex-shrink: 0;
+.updates-parliaments .combo {
+  flex: 1;
+  width: auto;
+  min-width: 0;
 }
+
+/* The order and the Reset button. They move to a second line together, the button then at its right end: beside the search field, whose share is a thousand times theirs, they get no room to grow */
+.updates-end {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
 
 /* The search field with its ×, which stands in the field at its right edge like the × of the parliament picker; the browser's own × of a search field is left out */
 .search-field {
@@ -2759,6 +2786,19 @@ html:not(.js) .profile-action-btn {
   gap: 16px;
 }
 
+/* Left of the slider: the number of updates the filters leave, and below it the period */
+.years-side {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.years-side .filter-summary {
+  margin-left: 0;
+  padding-right: 0;
+}
+
 /* The label with the years chosen, and the × that shows all years again */
 .years-head {
   display: flex;
@@ -2766,9 +2806,14 @@ html:not(.js) .profile-action-btn {
   gap: 4px;
 }
 
-.score-slider-label .years-value {
-  min-width: 6.4em; /* "2010 – 2026": the slider keeps its width while a handle moves */
+/* As the line above it: the label light, the years as heavy as the number of updates, whether the filter is in use or not */
+.years-head .score-slider-label {
   font-weight: 300;
+}
+
+.years-head .score-slider-label .years-value {
+  min-width: 6.4em; /* "2010 – 2026": the slider keeps its width while a handle moves */
+  font-weight: 400;
   font-variant-numeric: tabular-nums;
   text-align: left;
 }
@@ -3022,7 +3067,13 @@ html:not(.js) .profile-action-btn {
   flex: 1;
   min-width: 0;
   padding-right: 46px;
+  background: var(--primary-bg-color) var(--chevron) right 7px center / 10px 6px no-repeat;
   text-overflow: ellipsis;
+}
+
+/* Room for the arrow alone while there is no choice to clear */
+.combo:has(> .combo-clear[hidden]) > .combo-input {
+  padding-right: 24px;
 }
 
 /* The placeholder stands for the choice "All parliaments", so it has the colour of a value */
@@ -3033,13 +3084,6 @@ html:not(.js) .profile-action-btn {
 
 .combo-input:focus::placeholder {
   opacity: 0.55;
-}
-
-.combo-arrow {
-  position: absolute;
-  right: 6px;
-  font-size: 12px;
-  pointer-events: none;
 }
 
 .combo-clear {
@@ -3098,6 +3142,128 @@ html:not(.js) .profile-action-btn {
   font-weight: 500;
 }
 
+/* The dialog of the RSS feeds (initFeeds in site.js), opened by the links to the feeds: its title and close button stay in view while its content scrolls. It hangs below the header of the page, so that it grows downwards only when a parliament is chosen; on phones it takes the whole screen */
+.feeds-dialog {
+  width: min(600px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 2 * var(--header-height) - 32px);
+  margin: calc(var(--header-height) + 32px) auto auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--primary-bg-color);
+  color: var(--primary-fg-color);
+}
+
+.feeds-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.feeds-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* The page behind the dialog does not scroll */
+html:has(> body > .feeds-dialog[open]) {
+  overflow: hidden;
+}
+
+.feeds-head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.feeds-head h2 {
+  margin: 0;
+}
+
+.feeds-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+}
+
+.feeds-body p {
+  margin: 0;
+}
+
+.feeds-body h3 {
+  margin: 20px 0 8px;
+}
+
+/* A feed: its address, which breaks after a slash where it needs two lines, or its topic as a link, and at the right the icon that copies the address */
+.feed-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 34px;
+  padding-left: 6px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+
+.feed-link {
+  flex: 1;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.feed-link:hover {
+  text-decoration: underline;
+}
+
+.feed-line > .feed-copy-link {
+  margin: 0;
+}
+
+/* The note stands at the left of the icon, inside the dialog */
+.feed-copy-link > .findings-copy-done {
+  top: 50%;
+  right: calc(100% + 4px);
+  transform: translateY(-50%);
+}
+
+.feeds-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+  gap: 8px;
+}
+
+.feeds-dialog .combo {
+  width: 100%;
+}
+
+/* The field of the parliaments is the last of the dialog: its list opens upwards */
+.feeds-dialog .combo-list {
+  top: auto;
+  bottom: calc(100% + 4px);
+  max-height: 260px;
+}
+
+.feeds-chosen:not(:empty) {
+  margin-top: 8px;
+  scroll-margin-bottom: 16px;
+}
+
+@media (max-width: 767px) {
+  .feeds-dialog {
+    width: 100%;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+}
+
 .type-chips {
   display: flex;
   flex-wrap: wrap;
@@ -3142,12 +3308,6 @@ html:not(.js) .profile-action-btn {
   box-shadow: inset 0 0 0 1px var(--primary-fg-color);
 }
 
-.btn-reset:disabled {
-  opacity: 0.5;
-  cursor: default;
-  pointer-events: none;
-}
-
 /* Layout: the cards, and on wide screens the sidebar next to them. The sidebar comes first in the page, so that it is read before the growing list, and is placed on the right */
 .updates-layout {
   display: grid;
@@ -3187,12 +3347,6 @@ html:not(.js) .profile-action-btn {
 
 .updates-count {
   display: none;
-  margin: 0 0 8px;
-}
-
-/* Until updates.js has counted the updates, the line keeps its room */
-.updates-count:empty::before {
-  content: "\a0";
 }
 
 /* Cards in as many columns as fit */
@@ -3908,9 +4062,14 @@ a.update-code:active {
   overflow-wrap: anywhere;
 }
 
-/* The icon stands at the edge of the text, and its note above it, inside the card */
+/* The icon (32px) stands in one line with the last row of the sources (buttons of 27px), at the edge of the text, and its note above it */
 .update-foot > .update-copy-link {
-  margin: 0 -8px 0 0;
+  margin: 0 -8px -2.5px 0;
+}
+
+/* In a card it is as far from the right edge as this line puts it from the bottom: the padding of a card is 14px and 16px */
+.update > .update-foot > .update-copy-link {
+  margin-right: -4.5px;
 }
 
 .update-copy-link > .findings-copy-done {
@@ -4038,19 +4197,23 @@ a.profile-btn {
   }
 }
 
-/* Narrower than the sidebar needs: the text on what the updates come from stands above the cards; the types move to the filters as buttons */
+/* Narrower than the sidebar needs: the text on what the updates come from stands above the filters; the types move to the filters as buttons */
 @media (max-width: 1023px) {
+  .app-layout:has(> .updates-layout) {
+    display: flex;
+    flex-direction: column;
+  }
+
   .updates-layout {
-    grid-template-columns: minmax(0, 1fr);
+    display: contents;
   }
 
-  .updates-panel,
-  .updates-sidebar {
-    grid-row: auto;
-    grid-column: 1;
+  .updates-layout > * {
+    margin-top: 16px;
   }
 
   .updates-sidebar {
+    order: -1;
     position: static;
     max-height: none;
     overflow: visible;
@@ -4123,15 +4286,12 @@ a.profile-btn {
     width: auto;
   }
 
-  .filter-group-right {
-    margin-left: 0;
+  .updates-filters .updates-end {
+    flex: 1 1 100%;
   }
 
-  /* The number of updates on the left, the Reset button on the right */
-  .updates-actions .filter-summary {
-    flex: 1 1 auto;
-    min-width: 0;
-    text-align: left;
+  .updates-end .filter-group {
+    flex: none;
   }
 
   /* The name and the × share the first line, the button stands below them */
@@ -4145,8 +4305,20 @@ a.profile-btn {
     margin-left: 0;
   }
 
+  /* The number of updates stands in the Filters button, at its right end: it lies over the button, which takes the taps */
+  .filter-bar-top {
+    position: relative;
+  }
+
   .updates-count {
+    position: absolute;
+    right: 14px;
     display: block;
+    pointer-events: none;
+  }
+
+  .years-side .filter-summary {
+    display: none;
   }
 }
 
@@ -6545,6 +6717,16 @@ a.findings-chip.fx-marked {
   .updates-panel {
     padding-left: 16px;
     padding-right: 16px;
+  }
+
+  /* Updates: while they are folded, the text on the updates and the filters are boxes as wide as the cards; unfolded, they have the width of the screen like the other panels */
+  .updates-sidebar:not(:has(> .about-content.open)),
+  .updates-bar:not(:has(> .filter-content.open)) {
+    margin-left: 16px;
+    margin-right: 16px;
+    border-left-width: 1px;
+    border-right-width: 1px;
+    border-radius: var(--radius);
   }
 
   /* Report: the map has no padding at the sides; the filter bar, zoom buttons and so on keep theirs */

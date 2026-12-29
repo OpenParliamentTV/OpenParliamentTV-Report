@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: United States Congress · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/US/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/US.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the United States Congress, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 09:16:37 +0100</lastBuildDate>
+<item>
+<title>United States Congress: FirstBranch.ai makes congressional hearing videos searchable</title>
+<link>https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</guid>
+<pubDate>Mon, 28 Dec 2026 09:16:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-08 · New · United States Congress&lt;/p&gt;&lt;p&gt;Felix Haba presented FirstBranch.ai, a free web app with the video of about 2,000 committee hearings of the 119th Congress, their transcripts from the captions of the YouTube and Senate players, AI-written summaries that link each statement to a moment in the video, search and a topic map. Each hearing has a page with its full transcript and summary.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.felixhaba.com/writing/firstbranch-conversational-intelligence-for-congress/"&gt;Felix Haba blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Dataset links House hearings to committee YouTube videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</guid>
+<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-15 · New · United States Congress&lt;/p&gt;&lt;p&gt;The American Governance Institute released house-hearing-videos, an open-source pipeline and dataset (CC0) that matches the House committee hearings of the 111th to 119th Congresses on Congress.gov with the videos on the committees' YouTube channels. Its crosswalk holds 7,365 hearing-to-video links from matching methods with at least 95% measured precision, 3,527 of which Congress.gov does not link, and keeps the matches of lower precision in a separate review list.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/"&gt;Congressional Data Coalition post&lt;/a&gt;, &lt;a href="https://github.com/tandemgov/house-hearing-videos"&gt;house-hearing-videos repository&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: C-SPAN to modernise its Video Library</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</guid>
+<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-09 · Planned · United States Congress&lt;/p&gt;&lt;p&gt;A grant of the Lilly Endowment funds a modernisation of the C-SPAN Video Library, which holds C-SPAN's floor coverage of both chambers: a redesigned website, AI-assisted search with questions in everyday language, more transcripts, and content authentication tools. The work is to be carried out in phases from 2027.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.newscaststudio.com/2026/12/10/c-span-lilly-grant/"&gt;NewscastStudio report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Congress.gov Public Forum 2026</title>
+<link>https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-24 · Event · United States Congress&lt;/p&gt;&lt;p&gt;The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate's Capitol Bells floor signals to a Library API or database.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/"&gt;Library of Congress blog announcement&lt;/a&gt;, &lt;a href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/"&gt;Congressional Data Coalition report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Senate website update links live floor video</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</guid>
+<pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-29 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/"&gt;Congressional Data Coalition meeting recap&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: congressgov-mcp-server reads the Congressional Record</title>
+<link>https://research.openparliament.tv/updates/#2026-03-24-congressgov-mcp-server-reads-the-congressional-record</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-24-congressgov-mcp-server-reads-the-congressional-record</guid>
+<pubDate>Tue, 24 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-24 · New · United States Congress&lt;/p&gt;&lt;p&gt;congressgov-mcp-server (Apache-2.0) was published on npm and GitHub: an unofficial MCP server over the Congress.gov API, with the user's own API key, for bills, laws, members, committees, roll-call votes and the daily Congressional Record with its floor speeches and debates. Version 0.11.0 (2026-12-10) added the printed committee hearings and a search of their transcripts.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/congressgov-mcp-server/blob/main/CHANGELOG.md"&gt;GitHub changelog&lt;/a&gt;, &lt;a href="https://registry.npmjs.org/@cyanheads%2Fcongressgov-mcp-server"&gt;npm registry record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: House committee videos move to the CAO studio</title>
+<link>https://research.openparliament.tv/updates/#2026-03-20-house-committee-videos-move-to-the-cao-studio</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-20-house-committee-videos-move-to-the-cao-studio</guid>
+<pubDate>Fri, 20 Mar 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-03-20 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The House Chief Administrative Officer told the Congressional Data Task Force that its in-house studio had taken custody of all House committee videos and would supply them to Congress.gov, matched to the hearing ID. The CAO does not plan to match earlier recordings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-march-20-2026/"&gt;Congressional Data Coalition recap of the meeting&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: House floor captions switch to AI speech-to-text</title>
+<link>https://research.openparliament.tv/updates/#2026-01-house-floor-captions-switch-to-ai-speech-to-text</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-house-floor-captions-switch-to-ai-speech-to-text</guid>
+<pubDate>Sat, 31 Jan 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-01 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The Office of the Clerk and the Chief Administrative Officer replaced the manual closed captioning of House floor proceedings with an AI-based speech-to-text application. It also captions the proceedings in Spanish.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://docs.house.gov/meetings/AP/AP24/20260317/119054/HHRG-119-AP24-Wstate-McCumberK-20260317.pdf"&gt;Clerk of the House budget testimony 2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: GovInfo MCP server in public preview</title>
+<link>https://research.openparliament.tv/updates/#2026-01-22-govinfo-mcp-server-in-public-preview</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-22-govinfo-mcp-server-in-public-preview</guid>
+<pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-22 · New · United States Congress&lt;/p&gt;&lt;p&gt;The Government Publishing Office opened a public preview of a Model Context Protocol server that gives language models search and retrieval of GovInfo content, including the Congressional Record. The GovInfo website and API are unchanged.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.govinfo.gov/features/mcp-public-preview"&gt;GovInfo feature article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

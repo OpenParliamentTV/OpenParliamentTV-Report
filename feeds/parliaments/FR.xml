@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of France · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/FR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/FR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of France, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 21:54:03 +0100</lastBuildDate>
+<item>
+<title>Parliament of France: monparlement.fr transcribes committee hearings from Assembly video</title>
+<link>https://research.openparliament.tv/updates/#2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-27 · New · Parliament of France&lt;/p&gt;&lt;p&gt;monparlement.fr began to publish provisional transcripts of National Assembly committee hearings whose official record has not appeared, made by automatic transcription of the Assembly's video, split by speaker and reviewed; the official record replaces a transcript when it appears. On 2026-12-02 it added 21 hearings from 2021 to 2026 for which the Assembly has published no readable record.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.monparlement.fr/changelog"&gt;monparlement.fr changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: Dixipolis MCP connector searches debates and political videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-21 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis presented a connector that lets AI assistants search its database through a public MCP server (dixipolis.com/api/mcp), without an account. Its read-only tools search the plenary interventions of the National Assembly by words, speaker, group and date with a link to the official report, the debates of the National Assembly since 2017, of the Senate and of the European Parliament, and the media statements of French politicians with a link to the second in the video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/journal/montages/dixipolis-dans-chatgpt-et-claude"&gt;Dixipolis journal video&lt;/a&gt;, &lt;a href="https://dixipolis.com/connecteur-ia"&gt;Dixipolis connector page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: POLITICO Pro follows sittings with Polyfact live transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;POLITICO Pro subscribers follow the sittings of the European Parliament, the National Assembly and the Senate live, with transcripts and speaker identification by Polyfact. Polyfact, a Paris company founded in 2024, transcribes the plenary and committee streams of these and other parliaments while they are broadcast and gives each passage its speaker, party and timecode. Its videos can be watched without an account; the full transcripts need a subscription.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.polyfact.com/produits/videos"&gt;Polyfact video product page&lt;/a&gt;, &lt;a href="https://www.polyfact.com/equipe"&gt;Polyfact team page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: Dixipolis search of debates and political videos</title>
+<link>https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis, a Paris start-up created on 2026-06-01, transcribes the statements of French politicians in media and parliamentary channel videos word for word, with each sentence attributed to its speaker and linked to its second in the video. Its search and AI answers also cover the floor debates of the National Assembly and the Senate since 2017-06 and the French text of the European Parliament's plenary debates since 2021-07, taken from the official records and open data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/about"&gt;Dixipolis about page&lt;/a&gt;, &lt;a href="https://www.jaimelesstartups.fr/dixipolis-paroles-politiques-transcription-sourcee/"&gt;J'aime les startups profile&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of France: National Assembly hackathon on AI and law-making</title>
+<link>https://research.openparliament.tv/updates/#2026-07-03-national-assembly-hackathon-on-ai-and-law-making</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-03-national-assembly-hackathon-on-ai-and-law-making</guid>
+<pubDate>Sun, 01 Nov 2026 22:25:33 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-07-03 · Event · Parliament of France&lt;/p&gt;&lt;p&gt;The National Assembly held a hackathon at the Hôtel de Lassay on 3 and 4 July on trustworthy AI for law-making, control and evaluation, with its open data (bills, amendments, verbatim reports of the plenary, votes) as resources. Challenges included reconstructing the thread of a plenary sitting from the audio, with each intervention timed and attributed, and tools that use the video and transcripts of debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://hackathon2026.assemblee-nationale.fr/"&gt;National Assembly hackathon website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of France: Independent site monparlement.fr opens public beta</title>
+<link>https://research.openparliament.tv/updates/#2026-06-01-independent-site-monparlement-fr-opens-public-beta</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-01-independent-site-monparlement-fr-opens-public-beta</guid>
+<pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-01 · New · Parliament of France&lt;/p&gt;&lt;p&gt;The independent site monparlement.fr, built on the open data of the National Assembly, opened as a public beta with the recorded votes of deputies and groups. It added the questions to the government on 2026-06-12 and the remarks made in plenary sittings on 2026-06-13, and publishes all its data as JSON files without a key under the Licence Ouverte.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.monparlement.fr/changelog"&gt;monparlement.fr changelog&lt;/a&gt;, &lt;a href="https://www.monparlement.fr/api"&gt;monparlement.fr open data page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of France: Speech recognition to index the Assembly's videos</title>
+<link>https://research.openparliament.tv/updates/#2026-05-22-speech-recognition-to-index-the-assemblys-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-22-speech-recognition-to-index-the-assemblys-videos</guid>
+<pubDate>Fri, 22 May 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-05-22 · Planned · Parliament of France&lt;/p&gt;&lt;p&gt;The report of the National Assembly's working group on artificial intelligence announces a project, to start in 2026, that indexes the Assembly's videos with a speech recognition tool for its directorate of communication.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www2.assemblee-nationale.fr/static/17/gtia_rapport_bonnet_masseglia_20260522.pdf"&gt;National Assembly working group report on artificial intelligence&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada, Parliament of France: Pipeworx MCP servers for Canadian and French debates</title>
+<link>https://research.openparliament.tv/updates/#2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates</guid>
+<pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-13 · New · Parliament of Canada, Parliament of France&lt;/p&gt;&lt;p&gt;Pipeworx published two unofficial MCP servers (MIT) on npm and GitHub, part of its MCP gateway, which search debates through the APIs of civic sites, without a key: House of Commons Hansard contributions by words, date, member and party through OpenParliament.ca, and contributions in the French National Assembly through NosDéputés.fr. Both also list recorded votes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.npmjs.com/package/@pipeworx/mcp-openparliament-ca"&gt;npm package for OpenParliament.ca&lt;/a&gt;, &lt;a href="https://www.npmjs.com/package/@pipeworx/mcp-nosdeputes-fr"&gt;npm package for NosDéputés.fr&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of France: Legiwatch transcribes Assembly and Senate sittings live</title>
+<link>https://research.openparliament.tv/updates/#2026-03-legiwatch-transcribes-assembly-and-senate-sittings-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-legiwatch-transcribes-assembly-and-senate-sittings-live</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03 · New · Parliament of France&lt;/p&gt;&lt;p&gt;The subscription platform Legiwatch added live transcription of the plenary sittings and committee meetings of the National Assembly and the Senate from their video, with notifications when a tracked keyword is spoken. Each passage is attributed to its speaker, linked to the second in the video and can be exported; a REST API for transcripts and metadata is part of its largest plan.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.legiwatch.fr/nouveautes/"&gt;Legiwatch product updates&lt;/a&gt;, &lt;a href="https://www.legiwatch.fr/plateforme/transcriptions-ia/"&gt;Legiwatch transcription page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

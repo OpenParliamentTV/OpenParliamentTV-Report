@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Pakistan · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PK/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PK.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Pakistan, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 15 Dec 2026 07:37:51 +0100</lastBuildDate>
+<item>
+<title>Parliament of Pakistan: Senate launches a redesigned website</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-senate-launches-a-redesigned-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-senate-launches-a-redesigned-website</guid>
+<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-09 · Changed · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The Chairman of the Senate launched a redesigned Senate website, meant to remove barriers to parliamentary information for persons with disabilities.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.app.com.pk/national/gilani-launches-accessible-senate-website-pledges-digital-inclusion-for-all/"&gt;APP report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: PIPS workshop on Hansard reporting and AI</title>
+<link>https://research.openparliament.tv/updates/#2025-04-21-pips-workshop-on-hansard-reporting-and-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-04-21-pips-workshop-on-hansard-reporting-and-ai</guid>
+<pubDate>Mon, 21 Apr 2025 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2025-04-21 · Event · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The Pakistan Institute for Parliamentary Services held a three-day workshop on Hansard and verbatim reporting for 26 officers of the National Assembly, from 2025-04-21 to 2025-04-23, with a session on artificial intelligence in Hansard and verbatim production.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.pips.gov.pk/?p=4345"&gt;PIPS news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: National Assembly streams its sittings as NA TV</title>
+<link>https://research.openparliament.tv/updates/#2025-03-01-national-assembly-streams-its-sittings-as-na-tv</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-03-01-national-assembly-streams-its-sittings-as-na-tv</guid>
+<pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-03-01 · New · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The National Assembly Secretariat reported that in the first parliamentary year of the 16th National Assembly (from 2024-02-29) it reactivated its official social media channels and introduced live streaming of the proceedings through NA TV. The Assembly's YouTube channel describes live broadcasts of the sessions and committee meetings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.na.gov.pk/en/pressrelease_detail.php?id=6728"&gt;National Assembly press release&lt;/a&gt;, &lt;a href="https://www.youtube.com/@NaofPakistan/about"&gt;National Assembly YouTube channel description&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: Funds proposed for a Parliament TV channel</title>
+<link>https://research.openparliament.tv/updates/#2025-02-06-funds-proposed-for-a-parliament-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-06-funds-proposed-for-a-parliament-tv-channel</guid>
+<pubDate>Thu, 06 Feb 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-02-06 · Planned · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The National Assembly Standing Committee on Information and Broadcasting approved the Ministry of Information's development proposals for 2025–26, among them a dedicated channel for live coverage of parliamentary proceedings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.na.gov.pk/en/pressrelease_detail.php?id=6654"&gt;National Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: National Assembly tenders digitisation of its video tapes</title>
+<link>https://research.openparliament.tv/updates/#2023-01-05-national-assembly-tenders-digitisation-of-its-video-tapes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-01-05-national-assembly-tenders-digitisation-of-its-video-tapes</guid>
+<pubDate>Thu, 05 Jan 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-01-05 · Planned · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The National Assembly Secretariat extended the opening date of its tender for the digitisation and archiving of the Assembly's proceedings stored on VHS, S-VHS and DVCAM video cassettes. On 2023-01-23 its Telecasting Branch postponed the pre-bid meeting until further orders.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.na.gov.pk/en/pressrelease_detail.php?id=5229"&gt;National Assembly corrigendum&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: Senate starts digitising analog video of its sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-12-27-senate-starts-digitising-analog-video-of-its-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-27-senate-starts-digitising-analog-video-of-its-sittings</guid>
+<pubDate>Tue, 27 Dec 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-12-27 · Planned · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;Senate Chairman Sadiq Sanjrani inaugurated the project to digitise the Senate's analog video record of its proceedings, together with an IT complex with a telecasting cell. The statement does not say which years the recordings cover or whether they will be published.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.app.com.pk/national/sanjrani-inaugurates-it-complex-in-parliament-house/"&gt;APP report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: Prime Minister asks for live telecast of committees</title>
+<link>https://research.openparliament.tv/updates/#2022-07-07-prime-minister-asks-for-live-telecast-of-committees</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-07-07-prime-minister-asks-for-live-telecast-of-committees</guid>
+<pubDate>Thu, 07 Jul 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-07-07 · Planned · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;Prime Minister Shehbaz Sharif asked the Speaker of the National Assembly to set the procedure for the live telecast of the meetings of the standing committees, as the second phase of the PTV Parliament project, which he said the previous government had halted.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.app.com.pk/national/pm-for-live-telecast-of-parliaments-standing-committees-proceedings/"&gt;APP report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: Private channels to pay for PTV Parliament feed</title>
+<link>https://research.openparliament.tv/updates/#2021-10-04-private-channels-to-pay-for-ptv-parliament-feed</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-10-04-private-channels-to-pay-for-ptv-parliament-feed</guid>
+<pubDate>Mon, 04 Oct 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-10-04 · Planned · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;Information Minister Fawad Chaudhry told the Senate Standing Committee on Information and Broadcasting that a proposal to charge private television channels for showing PTV Parliament's live coverage was finalised. He said that when both houses sit at the same time, PTV Parliament would show one of them and move the live stream of the other to PTV's YouTube channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.app.com.pk/national/proposal-finalized-to-charge-pvt-tv-channels-for-telecasting-parliament-proceedings-senate-body-told/"&gt;APP report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Pakistan: State broadcaster PTV launches PTV Parliament channel</title>
+<link>https://research.openparliament.tv/updates/#2018-05-30-state-broadcaster-ptv-launches-ptv-parliament-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-05-30-state-broadcaster-ptv-launches-ptv-parliament-channel</guid>
+<pubDate>Wed, 30 May 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-05-30 · New · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;Pakistan Television started PTV Parliament, a channel that broadcasts the proceedings of both houses and of standing committees live. Its YouTube channel keeps the sitting recordings, from 2021-07 onwards.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.youtube.com/@PTVParliament/about"&gt;PTV Parliament YouTube channel description&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

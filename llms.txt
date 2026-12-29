@@ -16,7 +16,7 @@ The site is updated continuously, and the Integration Feasibility Report is not 
 
 - [parliaments.json](https://research.openparliament.tv/db/parliaments.json): one record per parliament with its data availability fields and scores
 - [news.json](https://research.openparliament.tv/db/news.json): every update with date, type, parliaments, text and sources
-- [RSS feed](https://research.openparliament.tv/feeds/updates.xml): the updates that were added last
+- [RSS feed](https://research.openparliament.tv/feeds/updates.xml): the updates that were added last; per topic at https://research.openparliament.tv/feeds/topics/{KEY}.xml and per parliament at https://research.openparliament.tv/feeds/parliaments/{CODE}.xml, listed in [feeds.json](https://research.openparliament.tv/db/feeds.json)
 
 ## Profiles
 

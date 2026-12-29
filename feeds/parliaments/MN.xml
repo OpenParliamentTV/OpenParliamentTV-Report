@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: State Great Hural, Mongolia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MN/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MN.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the State Great Hural, Mongolia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Thu, 24 Dec 2026 16:58:57 +0100</lastBuildDate>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>State Great Hural, Mongolia: Parliament presents its first API for developers</title>
+<link>https://research.openparliament.tv/updates/#2026-09-29-parliament-presents-its-first-api-for-developers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-29-parliament-presents-its-first-api-for-developers</guid>
+<pubDate>Fri, 06 Nov 2026 11:28:19 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-29 · New · State Great Hural, Mongolia&lt;/p&gt;&lt;p&gt;The State Great Hural presented the completed relaunch of parliament.mn, which adds the sitting minutes, hearings and committee work to attendance and votes, and announced an open API for developers and researchers, its first. The API documentation linked in the site footer describes an internal REST API for sittings, agenda items, votes and microphone use; its data requests need a token obtained with a username and password.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mnb.mn/article/uikh-yn-tsakhim-platform-shinechlegdlee-8017"&gt;State Great Hural statement on mnb.mn&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>State Great Hural, Mongolia: Open Parliament hackathon on parliamentary information</title>
+<link>https://research.openparliament.tv/updates/#2026-09-25-open-parliament-hackathon-on-parliamentary-information</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-25-open-parliament-hackathon-on-parliamentary-information</guid>
+<pubDate>Fri, 06 Nov 2026 11:28:19 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-25 · Event · State Great Hural, Mongolia&lt;/p&gt;&lt;p&gt;The Secretariat of the State Great Hural, the Asia Foundation and Unread Media held a 24-hour hackathon from 2026-09-25 to 2026-09-26, in which 10 of 32 teams built prototypes on the parliament's data: clearer parliamentary information for citizens, processing of citizens' comments, and information on how laws are implemented.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mnb.mn/article/s-byambatsogt-parlamentyn-uil-ajillagaag-olon-niited-iluu-il-tod-khurteemjtei-bolgokhod-zaluusyn-oroltsoo-shiidel-chukhal-ach-kholbogdoltoi-8371"&gt;MNB report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>State Great Hural, Mongolia: Relaunched website publishes attendance and votes live</title>
+<link>https://research.openparliament.tv/updates/#2026-07-06-relaunched-website-publishes-attendance-and-votes-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-06-relaunched-website-publishes-attendance-and-votes-live</guid>
+<pubDate>Thu, 29 Oct 2026 10:29:41 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-06 · Changed · State Great Hural, Mongolia&lt;/p&gt;&lt;p&gt;The State Great Hural relaunched parliament.mn, which shows the schedules and agendas of plenary and committee sittings, attendance and each member's vote in real time. The site loads its data as JSON, including the plenary transcripts of the 2026 spring session as one record per contribution with speaker and party; the earlier site with the PDF minutes stays online at old.parliament.mn.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ikon.mn/n/3os6"&gt;ikon.mn report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

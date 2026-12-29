@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: European Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/EU/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/EU.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the European Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: MCP servers for records of five parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1"&gt;Canada server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1"&gt;Switzerland server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1"&gt;EU server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md"&gt;EU server changelog&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1"&gt;UK server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1"&gt;Sweden server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: ParliamentOS searches German, Austrian and EU parliamentary speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · 19 parliaments&lt;/p&gt;&lt;p&gt;ConsiliumOS published ParliamentOS in the MCP Registry, a commercial MCP server with a free tier that searches the speeches of the Bundestag since 1949, the 16 Landtage, the Nationalrat and the European Parliament, and Bundestag printed papers and roll-call votes. Each hit carries a citation ID linked to the official record; older Landtag periods come from the SpeakGer corpus.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://consiliumos.io/mcp"&gt;ConsiliumOS MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/io.consiliumos%2Fparliamentos/versions/1.0.0"&gt;MCP Registry entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: Dixipolis MCP connector searches debates and political videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-21 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis presented a connector that lets AI assistants search its database through a public MCP server (dixipolis.com/api/mcp), without an account. Its read-only tools search the plenary interventions of the National Assembly by words, speaker, group and date with a link to the official report, the debates of the National Assembly since 2017, of the Senate and of the European Parliament, and the media statements of French politicians with a link to the second in the video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/journal/montages/dixipolis-dans-chatgpt-et-claude"&gt;Dixipolis journal video&lt;/a&gt;, &lt;a href="https://dixipolis.com/connecteur-ia"&gt;Dixipolis connector page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: POLITICO Pro follows sittings with Polyfact live transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;POLITICO Pro subscribers follow the sittings of the European Parliament, the National Assembly and the Senate live, with transcripts and speaker identification by Polyfact. Polyfact, a Paris company founded in 2024, transcribes the plenary and committee streams of these and other parliaments while they are broadcast and gives each passage its speaker, party and timecode. Its videos can be watched without an account; the full transcripts need a subscription.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.polyfact.com/produits/videos"&gt;Polyfact video product page&lt;/a&gt;, &lt;a href="https://www.polyfact.com/equipe"&gt;Polyfact team page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament, Parliament of France: Dixipolis search of debates and political videos</title>
+<link>https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis, a Paris start-up created on 2026-06-01, transcribes the statements of French politicians in media and parliamentary channel videos word for word, with each sentence attributed to its speaker and linked to its second in the video. Its search and AI answers also cover the floor debates of the National Assembly and the Senate since 2017-06 and the French text of the European Parliament's plenary debates since 2021-07, taken from the official records and open data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/about"&gt;Dixipolis about page&lt;/a&gt;, &lt;a href="https://www.jaimelesstartups.fr/dixipolis-paroles-politiques-transcription-sourcee/"&gt;J'aime les startups profile&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament: iMEdD dataset of plenary speeches, 2024–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</guid>
+<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-10 · New · European Parliament&lt;/p&gt;&lt;p&gt;iMEdD Lab published a dataset of the European Parliament's plenary speeches from 2024-07 to 2026-11 on GitHub, collected through the Open Data API: one row per speech with the original-language text, the English text, start and end time and speaker data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://lab.imedd.org/en/api-and-the-european-parliament-collecting-and-analyzing-meps-speeches/"&gt;iMEdD Lab article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament: Brussels Live transcribes European Parliament sittings live</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-brussels-live-transcribes-european-parliament-sittings-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-brussels-live-transcribes-european-parliament-sittings-live</guid>
+<pubDate>Thu, 05 Nov 2026 22:21:09 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-29 · New · European Parliament&lt;/p&gt;&lt;p&gt;The team behind gehoord.de announced Brussels Live as a test: live transcripts of the European Parliament's plenary and committee meetings and of the Commission's midday briefing, made by speech recognition (Soniox) from the floor sound and machine-translated into all 24 official languages (Mistral). Plenary speaker names come from the Parliament's records, and each sentence links to its moment in the official video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://x.com/wol/status/2115727608549654991"&gt;Jeroen Wollaars post on X&lt;/a&gt;, &lt;a href="https://brusselslive.eu/en/about"&gt;Brussels Live about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament: Spontaneous-speech test set from European Parliament sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-08-30-spontaneous-speech-test-set-from-european-parliament-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-30-spontaneous-speech-test-set-from-european-parliament-sittings</guid>
+<pubDate>Sun, 01 Nov 2026 14:00:19 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-30 · New · European Parliament&lt;/p&gt;&lt;p&gt;A test set on Hugging Face holds 12.45 hours of spontaneous speech in the 24 official languages, cut from the European Parliament's plenary sittings of 2026-01-20 to 2026-01-22, each paired with the Parliament's verbatim report.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/beshkenadze/europarl-floor-asr"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament: PlenaryEP corpus of European Parliament debates</title>
+<link>https://research.openparliament.tv/updates/#2026-08-03-plenaryep-corpus-of-european-parliament-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-03-plenaryep-corpus-of-european-parliament-debates</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-03 · New · European Parliament&lt;/p&gt;&lt;p&gt;PlenaryEP was published on Zenodo: 109 million words of debate speeches from the European Parliament's proceedings, 1996–2026, cleaned, translated into English and linked to data on the members and their parties. It comes with the code to update the corpus from the newest proceedings releases.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/21776460"&gt;PlenaryEP Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

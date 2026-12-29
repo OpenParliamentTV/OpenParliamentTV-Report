@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Kenya · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/KE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/KE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Kenya, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 27 Dec 2026 20:35:36 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Mzalendo presents its Bunge AI-Watch platform</title>
+<link>https://research.openparliament.tv/updates/#2026-11-19-mzalendo-presents-its-bunge-ai-watch-platform</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-mzalendo-presents-its-bunge-ai-watch-platform</guid>
+<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-19 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;The programme of the Global Legislative Openness Week listed an online session of Mzalendo Trust on 19 November with a live demonstration of Bunge AI-Watch, a section of mzalendo.com on both Houses of the 13th Parliament. It sorts the Hansard by policy topic, counts each member's contributions with the words spoken and a link to the official record, gives members fixed IDs and permanent links, and answers questions through a multilingual chatbot grounded in the Hansard.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://openparliamentnetwork.org/2026/10/16/glow2026-whats-coming-during-the-global-legislative-openness-week/"&gt;OPeN GLOW 2026 programme&lt;/a&gt;, &lt;a href="https://mzalendo.com/about-data-analysis/"&gt;Mzalendo data analysis page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Tender for a legislative information management system</title>
+<link>https://research.openparliament.tv/updates/#2026-06-08-tender-for-a-legislative-information-management-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-08-tender-for-a-legislative-information-management-system</guid>
+<pubDate>Fri, 06 Nov 2026 19:44:40 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-08 · Planned · Parliament of Kenya&lt;/p&gt;&lt;p&gt;The National Assembly tendered a Legislative Information Management System for its document workflows across the legislative cycle, with a public website, real-time access to legislative data for the public, the import of historical content, multimedia content and Hansard integration with speech-to-text.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.go.ke/sites/default/files/2026-06/Supply%2C%20Delivery%2C%20Installation%20and%20Commissioning%20of%20Legislative%20Information%20Management%20System%20%28LIMS%29.pdf"&gt;National Assembly tender document NA/OT/038/2025-2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Bunge Hub preview with structured Hansard data</title>
+<link>https://research.openparliament.tv/updates/#2026-05-19-bunge-hub-preview-with-structured-hansard-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-19-bunge-hub-preview-with-structured-hansard-data</guid>
+<pubDate>Fri, 06 Nov 2026 19:44:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-19 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;Collins Muriuki announced that Bunge Hub was online as a preview at bunge-hub.mwananchi.tech: a website with the sittings, bills, topics and member contributions of the 13th Parliament, parsed from the Mzalendo Hansard into a database. Speakers are linked to Mzalendo member records by profile URL or by name matching, and the summaries of bills and debates are written by a locally run open-source model.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://collinsmuriuki.xyz/how-the-odnelazm-ingest-pipeline-works/"&gt;Collins Muriuki blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Bunge Bits shut down, Bunge Hub to follow</title>
+<link>https://research.openparliament.tv/updates/#2026-05-14-bunge-bits-shut-down-bunge-hub-to-follow</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-14-bunge-bits-shut-down-bunge-hub-to-follow</guid>
+<pubDate>Fri, 06 Nov 2026 19:44:40 +0100</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-05-14 · Discontinued · Parliament of Kenya&lt;/p&gt;&lt;p&gt;Collins Muriuki wrote that he had shut down Bunge Bits because transcribing and summarising sittings with cloud models cost too much. Its successor Bunge Hub, then in development, parses the Mzalendo Hansard instead of the video: sittings, bills, topics and contributions of the 13th Parliament, with speakers linked to member records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://collinsmuriuki.xyz/from-bunge-bits-to-bunge-hub/"&gt;Collins Muriuki blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: 8th Hansard Association conference in Kisumu</title>
+<link>https://research.openparliament.tv/updates/#2026-05-11-8th-hansard-association-conference-in-kisumu</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-11-8th-hansard-association-conference-in-kisumu</guid>
+<pubDate>Fri, 06 Nov 2026 19:44:40 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-05-11 · Event · Parliament of Kenya&lt;/p&gt;&lt;p&gt;The 8th annual conference of the Hansard Association of Kenya brought Hansard staff of Parliament, the county assemblies and regional legislatures to Kisumu for a week on technology, multilingualism and accessibility. The Clerk of the Senate said AI transcription tools were changing legislative reporting but that human expertise remained indispensable.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.kenyanews.go.ke/shollei-calls-for-digitisation-of-records-to-strengthen-accountability/"&gt;Kenya News Agency report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: National Assembly plans cloud-based broadcasting upgrade</title>
+<link>https://research.openparliament.tv/updates/#2026-04-28-national-assembly-plans-cloud-based-broadcasting-upgrade</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-28-national-assembly-plans-cloud-based-broadcasting-upgrade</guid>
+<pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-04-28 · Planned · Parliament of Kenya&lt;/p&gt;&lt;p&gt;After a delegation visited the NAB Show in Las Vegas, Parliament said the National Assembly seeks cloud-based technology to modernise its broadcasting systems and the live coverage of House business; members named more live streaming of committee sittings as a goal. No cost or date was given.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://peopledaily.digital/news/parliament-turns-to-ai-and-cloud-technology-to-improve-legislative-broadcasting"&gt;People Daily report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: odnelazm library and MCP server for Mzalendo Hansard</title>
+<link>https://research.openparliament.tv/updates/#2026-02-20-odnelazm-library-and-mcp-server-for-mzalendo-hansard</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-20-odnelazm-library-and-mcp-server-for-mzalendo-hansard</guid>
+<pubDate>Fri, 20 Feb 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-02-20 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;Collins Muriuki released odnelazm (MIT) on crates.io, a Rust library and command-line tool that scrape the Hansard of both Houses from mzalendo.com into structured sittings, contributions and member profiles, with JSON, CSV and Parquet output. An MCP server for AI assistants followed on 2026-02-21.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://crates.io/crates/odnelazm/versions"&gt;crates.io release history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Kenya: Bunge Bits summarises sittings from the live streams</title>
+<link>https://research.openparliament.tv/updates/#2025-06-12-bunge-bits-summarises-sittings-from-the-live-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-12-bunge-bits-summarises-sittings-from-the-live-streams</guid>
+<pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-12 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;Collins Muriuki presented Bunge Bits, a pipeline that takes the YouTube live streams of National Assembly and Senate sittings, transcribes them with Whisper and publishes a summary of each sitting written by GPT-4o on a website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://collinsmuriuki.xyz/building-bunge-bits/"&gt;Collins Muriuki blog post&lt;/a&gt;, &lt;a href="https://news.ycombinator.com/item?id=44348649"&gt;Show HN post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

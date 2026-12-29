@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Knesset, Israel · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/IL/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/IL.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Knesset, Israel, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 18:02:56 +0100</lastBuildDate>
+<item>
+<title>Knesset, Israel: KnessetLM data and MCP server for Knesset protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-28 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;Omri Yeshaya released the data package of KnessetLM (MIT) on GitHub: the committee and plenary protocols of the 24th and 25th Knessets up to 2026-08 as JSON and in an SQLite database, with their speeches and with topics and positions written by AI (Gemini). The project's site meorav.com (Meorav Yerushalmi) shows the protocols and offers a free read-only REST API and an MCP server without registration.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/omriysh/knesset-lm/releases/tag/data-2026-12-28"&gt;GitHub release&lt;/a&gt;, &lt;a href="https://github.com/omriysh/knesset-lm"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: ivrit.ai Knesset committees aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-22-ivrit-ai-knesset-committees-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-22-ivrit-ai-knesset-committees-aligned-speech-corpus</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-22 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;ivrit.ai published knesset-committees on Hugging Face (gated, ivrit.ai licence): the audio of Knesset committee sessions from the Knesset's recordings, with the protocol text force-aligned per word and the speaker labels of the protocols.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/ivrit-ai/knesset-committees"&gt;ivrit.ai dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: VoxKnesset aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-03-01-voxknesset-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-01-voxknesset-aligned-speech-corpus</guid>
+<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-01 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;The Weizmann Institute of Science and ivrit.ai published VoxKnesset on Hugging Face: 2,307 hours of single-speaker Knesset plenary speech from 2009–2025, with the protocol text aligned to each segment by forced alignment. It is a subset of ivrit.ai's knesset-plenums corpus of about 1,550 sittings; both can be downloaded after a Hugging Face login.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2603.01270"&gt;Weizmann Institute and ivrit.ai paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: ParlaMint-IL corpus of Knesset debates, 1994–2024</title>
+<link>https://research.openparliament.tv/updates/#2025-06-07-parlamint-il-corpus-of-knesset-debates-1994-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-07-parlamint-il-corpus-of-knesset-debates-1994-2024</guid>
+<pubDate>Sat, 07 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-07 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;ParlaMint-IL 1.0 was published at CLARIN.SI (CC BY-SA 4.0): the Knesset Corpus in the ParlaMint encoding, with all plenary and committee protocols from 1994 to 2024 (more than 12 million speeches), speaker metadata (gender, year of birth, party, minister status), and a plain and a linguistically annotated variant.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/2032"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: ivrit.ai Knesset plenums aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-04-22-ivrit-ai-knesset-plenums-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-04-22-ivrit-ai-knesset-plenums-aligned-speech-corpus</guid>
+<pubDate>Tue, 22 Apr 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-04-22 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;ivrit.ai published knesset-plenums on Hugging Face (gated, ivrit.ai licence): the audio of Knesset plenary sittings from the Knesset's own recordings, with the protocol text force-aligned per word and a quality score for each word.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/ivrit-ai/knesset-plenums"&gt;ivrit.ai dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: Knesset Corpus of Hebrew parliamentary proceedings</title>
+<link>https://research.openparliament.tv/updates/#2023-10-26-knesset-corpus-of-hebrew-parliamentary-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-10-26-knesset-corpus-of-hebrew-parliamentary-proceedings</guid>
+<pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-10-26 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;The Haifa CL group published the Knesset Corpus on Hugging Face (CC BY-SA 4.0): the sentences of all plenary and committee protocols of the Knesset, annotated morpho-syntactically and linked to speaker metadata. The paper of 2024-05 describes the version for 1998–2022.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/HaifaCLGroup/KnessetCorpus"&gt;HaifaCLG dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2405.18115"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: Knesset hosts archivists' conference on audiovisual collections</title>
+<link>https://research.openparliament.tv/updates/#2023-05-30-knesset-hosts-archivists-conference-on-audiovisual-collections</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-05-30-knesset-hosts-archivists-conference-on-audiovisual-collections</guid>
+<pubDate>Tue, 30 May 2023 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2023-05-30 · Event · Knesset, Israel&lt;/p&gt;&lt;p&gt;The Section for Archives of Parliaments and Political Parties of the International Council on Archives held its annual meeting at the Knesset from 2023-05-30 to 2023-06-01, on audiovisual collections in parliamentary archives. About 50 participants from 13 parliaments and political institutions heard talks on the audiovisual documentation of plenary sittings and the digitisation of audiovisual collections.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://main.knesset.gov.il/EN/News/PressReleases/Pages/press5623u.aspx"&gt;Knesset press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: RGE takes over the Knesset Channel</title>
+<link>https://research.openparliament.tv/updates/#2018-08-01-rge-takes-over-the-knesset-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-08-01-rge-takes-over-the-knesset-channel</guid>
+<pubDate>Wed, 01 Aug 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-08-01 · Changed · Knesset, Israel&lt;/p&gt;&lt;p&gt;The Council for Cable and Satellite Broadcasting licensed Channel 10 – Knesset Israel Ltd (RGE group) to run the Knesset Channel from 2018-08-01 to 2028-07-31, after tender 1/2016; Channel 2's news company had run it before. The licence requires a website with live streams of the channel and of all committee meetings, a video-on-demand library of everything broadcast with file downloads, a search of plenary debates by the words of their protocol, and a YouTube channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.knesset.tv/media/16513/%D7%A8%D7%99%D7%A9%D7%99%D7%95%D7%9F-%D7%9C%D7%A9%D7%99%D7%93%D7%95%D7%A8-%D7%91%D7%A2%D7%A8%D7%95%D7%A5-%D7%94%D7%9B%D7%A0%D7%A1%D7%AA-30718.pdf"&gt;Council for Cable and Satellite Broadcasting licence of 2018-07-31&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: RGE wins the Knesset Channel tender</title>
+<link>https://research.openparliament.tv/updates/#2018-05-31-rge-wins-the-knesset-channel-tender</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-05-31-rge-wins-the-knesset-channel-tender</guid>
+<pubDate>Thu, 31 May 2018 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2018-05-31 · Planned · Knesset, Israel&lt;/p&gt;&lt;p&gt;After Channel 20's win of 2017-05 was cancelled over flaws in its bid, the Council for Cable and Satellite Broadcasting awarded the right to produce and broadcast the Knesset Channel for ten years to the RGE group (Channel 10). The channel broadcasts all plenary sittings and selected committee debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.timesofisrael.com/in-reversal-channel-10-wins-rights-to-broadcast-knesset-tv/"&gt;Times of Israel report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: All committee meetings streamed live with an archive</title>
+<link>https://research.openparliament.tv/updates/#2016-11-15-all-committee-meetings-streamed-live-with-an-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-11-15-all-committee-meetings-streamed-live-with-an-archive</guid>
+<pubDate>Tue, 15 Nov 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-11-15 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;The Knesset put four Full HD cameras into service in each committee room. All committee meetings are streamed live on the Knesset website, with the Government Press Office providing the streaming, and the recordings stay in an archive on the website; the Knesset app also shows the committee streams.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.globes.co.il/news/article.aspx?did=1001161265"&gt;Globes article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

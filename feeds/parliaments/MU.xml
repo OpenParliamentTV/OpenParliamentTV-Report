@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Mauritius · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MU/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MU.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Mauritius, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Fri, 06 Nov 2026 15:43:58 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Mauritius: Select committee studies Kreol Morisien in proceedings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-01-select-committee-studies-kreol-morisien-in-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-01-select-committee-studies-kreol-morisien-in-proceedings</guid>
+<pubDate>Fri, 06 Nov 2026 15:43:58 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-09-01 · Planned · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The National Assembly, whose proceedings are held in English and French, appointed a select committee to consider introducing Kreol Morisien. Its call for submissions, open until 2026-09-22, names the Hansard, transcription, translation and interpretation, broadcasting and subtitling among the topics.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/478/communique/26899/communique-select-committee-on-the-introduction-of-kreol-morisien-in-the-proceedings-of-the-national-assembly.pdf"&gt;National Assembly communiqué&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Automatic subtitling and translation of debates piloted</title>
+<link>https://research.openparliament.tv/updates/#2026-07-01-automatic-subtitling-and-translation-of-debates-piloted</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-01-automatic-subtitling-and-translation-of-debates-piloted</guid>
+<pubDate>Sun, 01 Nov 2026 22:25:33 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-07-01 · Planned · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The National Assembly runs pilots of automatic translation and subtitling of its debates in English, French and Mauritian Creole. Its Hansard is drafted from the live audio by a cloud-hosted AI transcription system and edited by the reporters.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ipu.org/innovation-tracker/story/towards-intelligent-parliament-how-mauritius-building-ai-ready-future"&gt;IPU Innovation Tracker article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Hansard questions site with video links and downloads</title>
+<link>https://research.openparliament.tv/updates/#2026-05-16-hansard-questions-site-with-video-links-and-downloads</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-16-hansard-questions-site-with-video-links-and-downloads</guid>
+<pubDate>Sat, 16 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-16 · New · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;Dave Appadoo published Searchable Mauritian Hansards and Analytics, a website with every parliamentary question of the National Assembly since 2024-11, extracted automatically from the Hansard PDFs with the full exchange, the asking member, the answering minister and the PDF page. Where it finds the moment, it links a question to the Assembly's YouTube recording of the sitting, and the data can be downloaded as CSV and JSON, the JSON with each speaker turn and also with bills, motions and statements.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://daveappadoo.com/projects/hansard-pq/"&gt;Dave Appadoo project post&lt;/a&gt;, &lt;a href="https://daveappadoo.com/projects/parliamentary-debate-explorer/data/"&gt;data downloads page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: IPU hub webinar on AI in Hansard production</title>
+<link>https://research.openparliament.tv/updates/#2026-05-06-ipu-hub-webinar-on-ai-in-hansard-production</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-06-ipu-hub-webinar-on-ai-in-hansard-production</guid>
+<pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-05-06 · Event · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The Southern Africa Regional Hub of the IPU's Centre for Innovation in Parliament held a webinar on how the National Assembly of Mauritius uses AI in the production of its Hansard: speech is transcribed automatically, and the staff check the result. Staff of the parliaments of Ghana, Lesotho, Madagascar, Malawi, Mauritius, Namibia, Seychelles, South Africa and Zambia attended.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ipu.org/innovation-hub/southern-african-hub"&gt;IPU Southern African hub page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Market sounding for broadcast and Hansard systems support</title>
+<link>https://research.openparliament.tv/updates/#2025-02-25-market-sounding-for-broadcast-and-hansard-systems-support</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-25-market-sounding-for-broadcast-and-hansard-systems-support</guid>
+<pubDate>Tue, 25 Feb 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-02-25 · Planned · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The National Assembly sounded the market for a contract to maintain its digital platforms, ahead of a tender. The scope includes the Chamber's digital recording and conference system, which records the sittings for the Hansard with speaker identification and timestamps, feeds AI speech-to-text and switches the cameras of the live broadcast. In the broadcast control room, AI real-time transcription and closed captions are to be added.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://mauritiusassembly.govmu.org/mauritiusassembly/index.php/download/478/communique/22678/communique-early-market-engagement-market-sounding-exercise-for-the-support-and-maintenance-of-digital-platform-and-infrastructure-of-the-mauritius-national-assembly.pdf"&gt;National Assembly communiqué&lt;/a&gt;, &lt;a href="https://publicprocurement.govmu.org/publicprocurement/wp-content/uploads/2025/02/EME_Digital_Support_Version-25-02-25_Final.pdf"&gt;National Assembly market sounding document&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Digital strategy plans live captions and open data</title>
+<link>https://research.openparliament.tv/updates/#2024-08-02-digital-strategy-plans-live-captions-and-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-02-digital-strategy-plans-live-captions-and-open-data</guid>
+<pubDate>Fri, 02 Aug 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-08-02 · Planned · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The Speaker announced a digital transformation strategy: live captions in English and French for the streams of the sittings, English–French speech translation on the Parliament TV video-on-demand platform, generative AI for the transcription of the Hansard, and legislative data and documents in open formats. Live captioning was to be complete within a year and the digitisation of the archives within three years.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2024/08/Announcement-Digital-Transformation-Strategy-to-propel-the-National-Assembly-into-a-new-era.pdf"&gt;Speaker's announcement in the National Assembly&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Sittings streamed online with video on demand</title>
+<link>https://research.openparliament.tv/updates/#2017-03-28-sittings-streamed-online-with-video-on-demand</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-03-28-sittings-streamed-online-with-video-on-demand</guid>
+<pubDate>Tue, 28 Mar 2017 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2017-03-28 · New · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The National Assembly started streaming its sittings on the internet with the first sitting of 2017. Since then the sittings have been available live and on demand on the Parliament TV portal; the broadcast on the Parliament TV channel and on radio had started in 2016.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://defimedia.info/national-assembly-resumes-its-sessions-tuesday-27-march"&gt;Defimedia article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Parliament TV starts with a live speaker index</title>
+<link>https://research.openparliament.tv/updates/#2016-12-15-parliament-tv-starts-with-a-live-speaker-index</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-12-15-parliament-tv-starts-with-a-live-speaker-index</guid>
+<pubDate>Thu, 15 Dec 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-12-15 · New · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The National Assembly began broadcasting its plenary sittings live on parliamenttv.govmu.org, recorded with Dalet Galaxy. Operators log speakers and agenda items during the sitting, and the website shows them as a timestamped index of the recording.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.dalet.com/news/national-assembly-mauritius-deploys-dalet-media-operations/"&gt;Dalet news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Mauritius: Select committee recommends live broadcasting of sittings</title>
+<link>https://research.openparliament.tv/updates/#2015-09-29-select-committee-recommends-live-broadcasting-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-09-29-select-committee-recommends-live-broadcasting-of-sittings</guid>
+<pubDate>Tue, 29 Sep 2015 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2015-09-29 · Planned · National Assembly of Mauritius&lt;/p&gt;&lt;p&gt;The select committee on live broadcasting recommended that the National Assembly broadcast its sittings itself, unedited, through an in-house production unit, stream them on its website, offer the signal to the Mauritius Broadcasting Corporation and other broadcasters, and archive the recordings. A Broadcasting Committee of the House was to set the rules of coverage and of the use of the signals.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://mauritiusassembly.govmu.org/mauritiusassembly/wp-content/uploads/2023/03/Reportonlivebroadcastingofproceedingsofthehouse29sep2015.pdf"&gt;National Assembly select committee report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

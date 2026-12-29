@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Trinidad and Tobago · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/TT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/TT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Trinidad and Tobago, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 27 Dec 2026 20:35:36 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Trinidad and Tobago: ParlView live and on-demand video service</title>
+<link>https://research.openparliament.tv/updates/#2016-10-parlview-live-and-on-demand-video-service</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-10-parlview-live-and-on-demand-video-service</guid>
+<pubDate>Mon, 31 Oct 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-10 · New · Parliament of Trinidad and Tobago&lt;/p&gt;&lt;p&gt;The Parliament's ParlView site, a live and on-demand service with archived footage of the sittings of both Houses and of public committee meetings, became fully operational; the first live broadcast was the 2016/2017 budget presentation. The recordings are annotated in real time with Sliq's Harmony Suite, which marks each speaker and topic with its time and links it to the Hansard.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf"&gt;Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Trinidad and Tobago: ParlView streams sittings live on YouTube</title>
+<link>https://research.openparliament.tv/updates/#2015-parlview-streams-sittings-live-on-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-parlview-streams-sittings-live-on-youtube</guid>
+<pubDate>Thu, 31 Dec 2015 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2015 · New · Parliament of Trinidad and Tobago&lt;/p&gt;&lt;p&gt;ParlView, the Parliament's YouTube channel, began in 2015 for the 11th Parliament with live streams of the sittings and of public committee meetings, which stay available on demand. The ParlView site on the Parliament's website followed in 2016-10 (see that entry).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf"&gt;Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Trinidad and Tobago: Hansard produced with Sliq Harmony time-stamping</title>
+<link>https://research.openparliament.tv/updates/#2015-01-hansard-produced-with-sliq-harmony-time-stamping</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-01-hansard-produced-with-sliq-harmony-time-stamping</guid>
+<pubDate>Sat, 31 Jan 2015 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2015-01 · Changed · Parliament of Trinidad and Tobago&lt;/p&gt;&lt;p&gt;The Hansard office began using Sliq's Harmony Suite in 2015-01. Each speaker, topic and event is logged with its time and synchronised with the Hansard of the computer-aided transcription (CAT) reporters and with the video and audio recording, and the Parliament published this content on its website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf"&gt;Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Trinidad and Tobago: Parliament selects Sliq Harmony for recording and streaming</title>
+<link>https://research.openparliament.tv/updates/#2014-08-19-parliament-selects-sliq-harmony-for-recording-and-streaming</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-08-19-parliament-selects-sliq-harmony-for-recording-and-streaming</guid>
+<pubDate>Tue, 19 Aug 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-08-19 · Planned · Parliament of Trinidad and Tobago&lt;/p&gt;&lt;p&gt;Sliq Media Technologies announced that the Parliament had selected its Harmony Suite to record, transcribe and stream the proceedings, with time-stamped indexing of speakers and orders of the day alongside the webcasts. The contract covers video at two venues and audio at three.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sliq.com/trinidadTobago.html"&gt;Sliq press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Congress of the Union of Mexico · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MX/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MX.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Congress of the Union of Mexico, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sat, 07 Nov 2026 14:44:39 +0100</lastBuildDate>
+<item>
+<title>Congress of the Union of Mexico: Corpus of the Chamber's debates, 1917–2024</title>
+<link>https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</guid>
+<pubDate>Sat, 07 Nov 2026 14:44:39 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-02 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;Ana Medeles and Israel García Solares published on Zenodo (CC BY 4.0) the text of the Chamber of Deputies' Diario de los Debates from 1917 to 2024-04 (legislatures XXVII to LXV), scraped in 2026 from the HTML and PDF records on cronica.diputados.gob.mx and given as two CSV files with one row per line of the record. The scraping code is the GitHub repository solaresig/Diario-de-los-debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22261846"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: OCR corpus of the Senate's debates, 1875–1997</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-ocr-corpus-of-the-senates-debates-1875-1997</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-ocr-corpus-of-the-senates-debates-1875-1997</guid>
+<pubDate>Fri, 06 Nov 2026 11:55:11 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;Ana Medeles and three co-authors published on Zenodo (CC BY 4.0) the plain text of the Senate's Diario de los Debates from 1875 to 1997, read with Tesseract OCR from the PDF page images of the Senate's 2004 CD edition. About 75 % of the more than ten thousand PDFs were processed, and the text contains OCR errors.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22288762"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: INFOPAL app reports plenary sittings in real time</title>
+<link>https://research.openparliament.tv/updates/#2026-infopal-app-reports-plenary-sittings-in-real-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-infopal-app-reports-plenary-sittings-in-real-time</guid>
+<pubDate>Fri, 06 Nov 2026 11:55:11 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;The Chamber of Deputies released the free app Infopal móvil for iPhone and Android. It notifies in real time when a sitting opens, the quorum, the part of the agenda, who is speaking (in the general debate, for or against, on reservations) and the votes, and holds members, initiatives, votes and attendance from 2006.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.excelsior.com.mx/nacional/ciudadanos-pondran-lupa-legisladores-con-app"&gt;Excélsior article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Corpus of interventions in the Chamber of Deputies</title>
+<link>https://research.openparliament.tv/updates/#2025-09-04-corpus-of-interventions-in-the-chamber-of-deputies</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-04-corpus-of-interventions-in-the-chamber-of-deputies</guid>
+<pubDate>Thu, 04 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-04 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;A dataset on Hugging Face holds 486,023 interventions in 502 sessions of the Chamber of Deputies from 2000 to 2025. Its author states that it is not fully curated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/carevies/intervenciones_parlamentarias_mx"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Chamber of Deputies relaunches its website</title>
+<link>https://research.openparliament.tv/updates/#2021-12-07-chamber-of-deputies-relaunches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-12-07-chamber-of-deputies-relaunches-its-website</guid>
+<pubDate>Tue, 07 Dec 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-12-07 · Changed · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;The Chamber of Deputies presented its redesigned website, the first redesign in 16 years, at web.diputados.gob.mx, with a Citizen Portal (Portal Ciudadano) in plain language and pages in Nahuatl, Maya and English.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.canaldelcongreso.gob.mx/noticias/8533"&gt;Canal del Congreso news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Senate and Chamber channels 45.2 and 45.3 start</title>
+<link>https://research.openparliament.tv/updates/#2020-02-17-senate-and-chamber-channels-45-2-and-45-3-start</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-02-17-senate-and-chamber-channels-45-2-and-45-3-start</guid>
+<pubDate>Mon, 17 Feb 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-02-17 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;With multiprogramming authorised by the Federal Telecommunications Institute (IFT) in 2019, the Canal del Congreso added two free-to-air channels: 45.2 for the Senate's content and 45.3 for the Chamber of Deputies' content, each with its own edition of the newscast Noticias del Congreso.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.canaldelcongreso.gob.mx/noticias/7090"&gt;Canal del Congreso news item of 2019-12-10&lt;/a&gt;, &lt;a href="https://www.canaldelcongreso.gob.mx/noticias/6270"&gt;Canal del Congreso news item of 2025-02-19&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Senate's historical archive to be digitised</title>
+<link>https://research.openparliament.tv/updates/#2019-12-04-senates-historical-archive-to-be-digitised</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-12-04-senates-historical-archive-to-be-digitised</guid>
+<pubDate>Wed, 04 Dec 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-12-04 · Planned · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;The Senate and the Secretariat of Culture signed an agreement to catalogue and digitise the Senate's historical holdings on its legislative work and to host them for at least 15 years on a public digital platform, which the National Coordination of Historical Memory was to present on 2020-02-18.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20191205183713/http://comunicacion.senado.gob.mx:80/index.php/informacion/boletines/47075-difundiran-masivamente-el-acervo-cultural-del-senado.html"&gt;Senate press bulletin (Wayback copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Canal del Congreso app with streams and archive</title>
+<link>https://research.openparliament.tv/updates/#2018-02-20-canal-del-congreso-app-with-streams-and-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-02-20-canal-del-congreso-app-with-streams-and-archive</guid>
+<pubDate>Tue, 20 Feb 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-02-20 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;The Canal del Congreso presented its app for Android and iOS. Besides the channel's signal, it shows up to six simultaneous internet-only transmissions, lets users record and share fragments, and searches the channel's archive on demand (more than 19,000 videos as of 2018-02).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.canaldelcongreso.gob.mx/noticias/8962"&gt;Canal del Congreso news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

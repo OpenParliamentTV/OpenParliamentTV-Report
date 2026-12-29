@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Regional Assembly of Murcia, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-MC/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-MC.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Regional Assembly of Murcia, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: Parvel transcribes Parliament of Catalonia sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</guid>
+<pubDate>Fri, 09 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-09 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Broadcast video platform for journalists</title>
+<link>https://research.openparliament.tv/updates/#2024-broadcast-video-platform-for-journalists</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-broadcast-video-platform-for-journalists</guid>
+<pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024 · New · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;The Assembly gave journalists access to its broadcasts of sittings through a platform on which they can manage and edit the video in real time.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleamurcia.es/sites/default/files/balance-2024_def.pdf"&gt;Assembly balance report 2023–2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Tender for live subtitles and sign language</title>
+<link>https://research.openparliament.tv/updates/#2024-11-12-tender-for-live-subtitles-and-sign-language</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-12-tender-for-live-subtitles-and-sign-language</guid>
+<pubDate>Tue, 12 Nov 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-11-12 · Planned · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;To continue its accessibility services, the Assembly put out to tender sign language interpretation of plenary sittings and other parliamentary activity, live subtitles of its broadcasts by respeaking or computerised stenotype, with each transcript delivered to the Assembly as a text file, and a web accessibility service. The contracts, signed in 2025-06, went to Mediasur Producciones Audiovisuales (sign language), Rebold Communication (subtitles) and Everycode (web accessibility).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/688826-2024"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/412583-2025"&gt;TED contract award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Contract for automatic transcription and live subtitles</title>
+<link>https://research.openparliament.tv/updates/#2021-07-19-contract-for-automatic-transcription-and-live-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-07-19-contract-for-automatic-transcription-and-live-subtitles</guid>
+<pubDate>Mon, 19 Jul 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-07-19 · Planned · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;The Assembly awarded Distribution as a Service EMEA a minor contract to install and start up a system for automatic transcription and live subtitling.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleamurcia.es/sites/default/files/1t2t3t4t_2021_contratos_menores_web.pdf"&gt;Assembly list of minor contracts 2021&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Debate broadcast with subtitles and sign language</title>
+<link>https://research.openparliament.tv/updates/#2018-06-12-debate-broadcast-with-subtitles-and-sign-language</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-06-12-debate-broadcast-with-subtitles-and-sign-language</guid>
+<pubDate>Tue, 12 Jun 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-06-12 · New · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;For the first time, the Assembly broadcast a sitting with sign language interpretation and subtitles: the debate on the state of the region on 12 and 13 June, streamed on its website. The deaf people's federation Fesormu interpreted and the deaf families' confederation FIAPAS subtitled the TV and internet signal.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.asambleamurcia.es/noticias/20180608/376457"&gt;Assembly news item&lt;/a&gt;, &lt;a href="https://www.asambleamurcia.es/sites/default/files/1t2t3t4tcontratosmenoresweb.pdf"&gt;Assembly list of minor contracts 2018&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Contract to digitise audiovisual records</title>
+<link>https://research.openparliament.tv/updates/#2017-02-08-contract-to-digitise-audiovisual-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-02-08-contract-to-digitise-audiovisual-records</guid>
+<pubDate>Wed, 08 Feb 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-02-08 · Planned · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;The Assembly awarded Grupo Caip Doc-it a minor contract for the digitisation and description of audiovisual records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleamurcia.es/arm/informacion/contratacion/contratos-menores-2017"&gt;Assembly list of minor contracts 2017&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Regional Assembly of Murcia, Spain: Website relaunched with plenary video and audio</title>
+<link>https://research.openparliament.tv/updates/#2016-04-08-website-relaunched-with-plenary-video-and-audio</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-04-08-website-relaunched-with-plenary-video-and-audio</guid>
+<pubDate>Fri, 08 Apr 2016 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2016-04-08 · Changed · Regional Assembly of Murcia, Spain&lt;/p&gt;&lt;p&gt;The Assembly presented its renewed website, built by its own IT service with free software. It offers the agenda, the news, each member's interventions, the bills and motions, and the audio and video of plenary sittings and press conferences.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleamurcia.es/noticias/20160408/308636"&gt;Assembly news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

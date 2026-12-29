@@ -20,7 +20,7 @@ RedirectMatch 302 ^/findings/?$ /findings/national-parliaments/
 </IfModule>
 
 <IfModule mod_headers.c>
-  # The pages, the scripts, the data and the feed change with every update of the report: browsers and feed readers ask each time whether a file has changed
+  # The pages, the scripts, the data and the feeds change with every update of the report: browsers and feed readers ask each time whether a file has changed
   <FilesMatch "\.(html|js|css|json|md|xml|txt)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>

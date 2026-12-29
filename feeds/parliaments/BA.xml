@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliamentary Assembly of Bosnia and Herzegovina · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/BA/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/BA.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliamentary Assembly of Bosnia and Herzegovina, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 13:02:51 +0100</lastBuildDate>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: AI roadmap plans AI transcription of sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings</guid>
+<pubDate>Mon, 28 Dec 2026 13:02:51 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-05 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Parliamentary Assembly adopted a roadmap for the use of artificial intelligence, prepared with the support of UNDP. Its first pilot projects are to cover AI-supported transcription of the sittings, media analysis, language and editorial support, and assistants for the Secretariat.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.undp.org/bosnia-herzegovina/news/parliamentary-assembly-bosnia-and-herzegovina-lays-foundation-responsible-use-artificial-intelligence"&gt;UNDP news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Contract awarded for a new parliament website</title>
+<link>https://research.openparliament.tv/updates/#2026-12-10-contract-awarded-for-a-new-parliament-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-10-contract-awarded-for-a-new-parliament-website</guid>
+<pubDate>Mon, 14 Dec 2026 18:22:31 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-10 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Secretariat awarded IT Odjel d.o.o. of Mostar the contract for building a new website of the Parliamentary Assembly, after an open tender published on 2026-11-03. The website parlament.ba holds the stenogram PDFs and the audio recordings of the sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.ba/data/dokumenti/javne-nabavke/101226%20odluka%20o%20izboru%20-%20web%20stranica%20psbih.pdf"&gt;Secretariat award decision&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Web streaming contract for the Great Hall</title>
+<link>https://research.openparliament.tv/updates/#2023-11-08-web-streaming-contract-for-the-great-hall</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-11-08-web-streaming-contract-for-the-great-hall</guid>
+<pubDate>Wed, 08 Nov 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-11-08 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Secretariat awarded Audio Video Consulting of Sarajevo the contract for web streaming from the Great Hall (Velika sala) of the parliament building.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.ba/data/dokumenti/javne-nabavke/081123_odluka%20o%20izboru%20najpovoljnijeg%20ponudjaca_web%20streaming%20za%20Veliku%20salu.pdf"&gt;Secretariat award decision&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina, Croatian Parliament, National Assembly of Serbia: BiHCorp, CROCorp and SRBCorp debate corpora</title>
+<link>https://research.openparliament.tv/updates/#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora</guid>
+<pubDate>Mon, 09 May 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-05-09 · New · Parliamentary Assembly of Bosnia and Herzegovina, Croatian Parliament, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;Michal Mochtak, Josip Glaurdić and Christophe Lesschaeve published cleaned corpora of parliamentary debates on Zenodo, with metadata on the members and their parties: the Parliamentary Assembly of Bosnia and Herzegovina 1998–2018 (127,000 speeches), the Croatian Parliament 2003–2020 (500,000) and the National Assembly of Serbia 1997–2020 (300,000).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/6517698"&gt;BiHCorp Zenodo record&lt;/a&gt;, &lt;a href="https://zenodo.org/records/6521373"&gt;CROCorp Zenodo record&lt;/a&gt;, &lt;a href="https://zenodo.org/records/6521649"&gt;SRBCorp Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Petition campaign for open parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2020-06-18-petition-campaign-for-open-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-06-18-petition-campaign-for-open-parliamentary-data</guid>
+<pubDate>Thu, 18 Jun 2020 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2020-06-18 · Event · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;Zašto ne and Javnarasprava.ba started a petition, signed through the Parlametar platform, asking the Parliamentary Assembly and the two entity parliaments to open their data and the documents they withhold. The campaign points out that the parliaments' data cannot be downloaded by machine, so that Parlametar has to check, complete and partly enter it by hand.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zastone.ba/kako-bismo-znali-sta-rade-parlamenti-u-bih-podaci-se-moraju-otvoriti/"&gt;Zašto ne news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Parlametar launched for the Parliamentary Assembly</title>
+<link>https://research.openparliament.tv/updates/#2019-07-02-parlametar-launched-for-the-parliamentary-assembly</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-07-02-parlametar-launched-for-the-parliamentary-assembly</guid>
+<pubDate>Tue, 02 Jul 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-07-02 · New · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;Javnarasprava.ba and Zašto ne presented Parlametar (parlametar.javnarasprava.ba), built by Danes je nov dan, for the Parliamentary Assembly of Bosnia and Herzegovina. It shows the sittings and each member's attendance, votes, speeches, questions and initiatives, with analyses of the speeches.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zastone.ba/javna-rasprava-gradani-sada-na-raspolaganju-imaju-najkompletniji-alat-za-pracenje-rada-parlamenta-bih/"&gt;Zašto ne news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Contracts for web streaming and session recording</title>
+<link>https://research.openparliament.tv/updates/#2017-12-12-contracts-for-web-streaming-and-session-recording</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-12-12-contracts-for-web-streaming-and-session-recording</guid>
+<pubDate>Tue, 12 Dec 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-12-12 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Secretariat awarded Audio Video Consulting of Sarajevo two contracts: a web streaming system with hardware and software, and a centralised recording system for the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlament.ba/data/dokumenti/javne-nabavke/121217%20odluka%20o%20izboru%20najpovoljnijeg%20ponu%C4%91a%C4%8Da%20-%20web%20streaming%20I.pdf"&gt;Secretariat award decision on web streaming&lt;/a&gt;, &lt;a href="https://www.parlament.ba/data/dokumenti/javne-nabavke/121217%20odluka%20o%20izboru%20najpovoljnijeg%20ponu%C4%91a%C4%8Da%20-%20centralizovano%20snim%20sje%20I.pdf"&gt;Secretariat award decision on session recording&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: Relaunched website opens documents of all terms</title>
+<link>https://research.openparliament.tv/updates/#2016-11-28-relaunched-website-opens-documents-of-all-terms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-11-28-relaunched-website-opens-documents-of-all-terms</guid>
+<pubDate>Mon, 28 Nov 2016 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2016-11-28 · Changed · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Parliamentary Assembly opened a redesigned parlament.ba, built with support of the OSCE Mission. Linked to the OWIS document system, it gives access to the documents of the current and all earlier terms; laws, questions and answers and international documents come from the e-Z@k database, and an archive holds biographical data of all members since 1996.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.ba/Publication/Read/7540"&gt;Parliamentary Assembly news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

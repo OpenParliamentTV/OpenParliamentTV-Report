@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Georgia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/GE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/GE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Georgia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Public broadcaster launches the Parliament Channel</title>
+<link>https://research.openparliament.tv/updates/#2023-09-18-public-broadcaster-launches-the-parliament-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-09-18-public-broadcaster-launches-the-parliament-channel</guid>
+<pubDate>Mon, 18 Sep 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-09-18 · New · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The parliament and the Georgian Public Broadcaster signed a memorandum on the Parliament Channel (პარლამენტის არხი), which broadcasts parliamentary events live from that day. The broadcaster provides its technical operation free of charge.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20230928052943/https://parliament.ge/media/news/shalva-papuashvili-akhali-saparlamento-arkhis-daarsebit-kartuli-demokratiisatvis-mnishvnelovani-initsiativis-gankhortsielebas-vitsqebt"&gt;Parliament news item (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Action plan to extend the website's audio-visual channels</title>
+<link>https://research.openparliament.tv/updates/#2023-07-07-action-plan-to-extend-the-websites-audio-visual-channels</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-07-action-plan-to-extend-the-websites-audio-visual-channels</guid>
+<pubDate>Fri, 07 Jul 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-07-07 · Planned · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The Permanent Parliamentary Open Government Council sent the fifth Open Parliament action plan (2023–2024) to the Bureau. One of its three commitments is better access to information on legislative and oversight work by extending and structuring the audio-visual channels on the parliament's website; the draft endorsed on 2023-05-25 named the publication of video recordings of political debates on the website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://web.archive.org/web/20240414105006/https://parliament.ge/en/media/news/shalva-papuashvili-mas-shemdeg-rats-biuro-ghia-parlamentis-samokmedo-gegmas-daamtkitsebs-aghebuli-valdebulebebis-shesrulebaze-gadavalt"&gt;Parliament news item (Wayback capture)&lt;/a&gt;, &lt;a href="https://web.archive.org/web/20240414102712/https://parliament.ge/en/media/news/ghia-mmartvelobis-mudmivmokmedma-saparlamento-sabchom-samokmedo-gegma-daamtkitsa"&gt;Parliament news item of 2023-05-25 (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Committee audio recordings to be published online</title>
+<link>https://research.openparliament.tv/updates/#2022-06-07-committee-audio-recordings-to-be-published-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-06-07-committee-audio-recordings-to-be-published-online</guid>
+<pubDate>Tue, 07 Jun 2022 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2022-06-07 · Changed · Parliament of Georgia&lt;/p&gt;&lt;p&gt;An amendment of the Rules of Procedure, adopted on 2022-06-07 and in force 30 days after its publication on 2022-06-09, requires the minutes and the audio recording of each public committee sitting to be published on the parliament's website within 14 days. Public committee sittings stay broadcast live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://matsne.gov.ge/ka/document/view/5305901"&gt;Rules of Procedure amendment 1618-VIIIმს-Xმპ on Matsne&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Action plan commits to a committee audio archive</title>
+<link>https://research.openparliament.tv/updates/#2021-07-06-action-plan-commits-to-a-committee-audio-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-07-06-action-plan-commits-to-a-committee-audio-archive</guid>
+<pubDate>Tue, 06 Jul 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-07-06 · Planned · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The Bureau approved the Open Parliament action plan 2021–2022. One of its 19 commitments is to publish the audio recordings of committee sittings on draft laws and keep them in an archive; committee sittings were streamed live, but their recordings stayed on the website only for a limited time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://idfi.ge/en/open_parliament_action_plan_2021-2022"&gt;IDFI report&lt;/a&gt;, &lt;a href="https://idfi.ge/public/upload/Analysis/Samoqmedo-gegma_ENG_WEB.pdf"&gt;Open Parliament action plan 2021–2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Parliament website relaunched in test mode</title>
+<link>https://research.openparliament.tv/updates/#2020-parliament-website-relaunched-in-test-mode</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-parliament-website-relaunched-in-test-mode</guid>
+<pubDate>Thu, 31 Dec 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020 · Changed · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The updated parliament.ge went online in 2020 in test mode, with a section on parliamentary oversight, as the parliament's 2021–2022 Open Parliament action plan states. The plan adds an information campaign for the final launch of the site.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://idfi.ge/public/upload/Analysis/Samoqmedo-gegma_ENG_WEB.pdf"&gt;Open Parliament action plan 2021–2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Sign-language interpretation announced for plenary broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2019-06-13-sign-language-interpretation-announced-for-plenary-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-06-13-sign-language-interpretation-announced-for-plenary-broadcasts</guid>
+<pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-06-13 · Planned · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The parliament announced that it will use a sign-language interpretation service in its plenary sittings and broadcast the sittings with the interpretation. The report gives no start date.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20240619134728/https://agenda.ge/en/news/2019/1550"&gt;Agenda.ge news item (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Rules of Procedure require stenograms on the website</title>
+<link>https://research.openparliament.tv/updates/#2018-12-06-rules-of-procedure-require-stenograms-on-the-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-12-06-rules-of-procedure-require-stenograms-on-the-website</guid>
+<pubDate>Thu, 06 Dec 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-12-06 · Changed · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The Rules of Procedure adopted on 2018-12-06, which replaced the 2012 Rules on 2018-12-16, require the minutes and the stenogram of each plenary sitting, except secret items, to be posted on the parliament's website (Article 115). Under the 2012 Rules, only the minutes could be posted there.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://matsne.gov.ge/ka/document/view/4401423?publication=0"&gt;Rules of Procedure 2018 on Matsne&lt;/a&gt;, &lt;a href="https://matsne.gov.ge/ka/document/view/1691403"&gt;Rules of Procedure 2012 on Matsne&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Action plan names new website and open stenograms</title>
+<link>https://research.openparliament.tv/updates/#2018-06-07-action-plan-names-new-website-and-open-stenograms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-06-07-action-plan-names-new-website-and-open-stenograms</guid>
+<pubDate>Thu, 07 Jun 2018 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2018-06-07 · Planned · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The parliament finalised its third Open Parliament action plan. Its commitment on technology for transparency includes a new parliament website (2018-07 to 2019-03) and the regular publication of plenary stenograms in open format on the website from 2019-03.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://idfi.ge/en/parliament_of_georgia_finalizes_its_third_open_parliament_action_plan"&gt;IDFI report&lt;/a&gt;, &lt;a href="https://www.opengovpartnership.org/members/georgia/commitments/GE0091/"&gt;OGP commitment GE0091&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Georgia: Action plan names committee videos and open data</title>
+<link>https://research.openparliament.tv/updates/#2017-05-02-action-plan-names-committee-videos-and-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-05-02-action-plan-names-committee-videos-and-open-data</guid>
+<pubDate>Tue, 02 May 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-05-02 · Planned · Parliament of Georgia&lt;/p&gt;&lt;p&gt;The Permanent Parliamentary Council on Open and Transparent Governance approved the Open Parliament Georgia action plan 2017–2018. Among its 25 commitments are video reports of committee hearings on the parliament's website, an improved database of voting results, a public information module with documents in machine-readable formats, and a restructured website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://idfi.ge/en/georgia_2017_2018_parliamentary_openness_action_plan_is_approved"&gt;IDFI report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Canada · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/CA/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/CA.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Canada, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: MCP servers for records of five parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1"&gt;Canada server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1"&gt;Switzerland server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1"&gt;EU server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md"&gt;EU server changelog&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1"&gt;UK server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1"&gt;Sweden server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: Speech-level House of Commons debates from 2006</title>
+<link>https://research.openparliament.tv/updates/#2026-09-08-speech-level-house-of-commons-debates-from-2006</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-08-speech-level-house-of-commons-debates-from-2006</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-08 · New · Parliament of Canada&lt;/p&gt;&lt;p&gt;Nathaniel Arfin published the English debates (Hansard) of the House of Commons from the 39th Parliament (2006) onwards on Hugging Face, one row per speech, parsed from the official XML archive at ourcommons.ca, together with a tokenised copy for language-model training.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/NathanielArfin/canadian-hansard-2006-now"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada, Parliament of France: Pipeworx MCP servers for Canadian and French debates</title>
+<link>https://research.openparliament.tv/updates/#2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates</guid>
+<pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-13 · New · Parliament of Canada, Parliament of France&lt;/p&gt;&lt;p&gt;Pipeworx published two unofficial MCP servers (MIT) on npm and GitHub, part of its MCP gateway, which search debates through the APIs of civic sites, without a key: House of Commons Hansard contributions by words, date, member and party through OpenParliament.ca, and contributions in the French National Assembly through NosDéputés.fr. Both also list recorded votes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.npmjs.com/package/@pipeworx/mcp-openparliament-ca"&gt;npm package for OpenParliament.ca&lt;/a&gt;, &lt;a href="https://www.npmjs.com/package/@pipeworx/mcp-nosdeputes-fr"&gt;npm package for NosDéputés.fr&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: mcp-canada server includes House of Commons Hansard debates</title>
+<link>https://research.openparliament.tv/updates/#2026-04-06-mcp-canada-server-includes-house-of-commons-hansard-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-06-mcp-canada-server-includes-house-of-commons-hansard-debates</guid>
+<pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-06 · New · Parliament of Canada&lt;/p&gt;&lt;p&gt;Reyem Tech published mcp-canada (MIT) on PyPI and GitHub, an MCP server for Canadian government data. Its Open Parliament module gives AI assistants the bills, MPs, recorded votes and Hansard debate transcripts of the House of Commons through the OpenParliament.ca API, without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://pypi.org/project/mcp-canada/0.1.0/"&gt;PyPI release 0.1.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: Senate live captions on any device</title>
+<link>https://research.openparliament.tv/updates/#2024-11-senate-live-captions-on-any-device</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-senate-live-captions-on-any-device</guid>
+<pubDate>Sat, 30 Nov 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-11 · New · Parliament of Canada&lt;/p&gt;&lt;p&gt;The Senate launched its in-house Communication Access Realtime Translation (CART) system: live captions of committee meetings and Chamber sittings can be followed on one's own device from anywhere.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://sencanada.ca/en/accessibility/progress-reports/2024/"&gt;Senate accessibility progress report 2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: People &amp; Parliament interface for comparative debate research</title>
+<link>https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</guid>
+<pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: Audio-only committee rooms upgraded to video</title>
+<link>https://research.openparliament.tv/updates/#2020-01-audio-only-committee-rooms-upgraded-to-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-01-audio-only-committee-rooms-upgraded-to-video</guid>
+<pubDate>Fri, 31 Jan 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-01 · Changed · Parliament of Canada&lt;/p&gt;&lt;p&gt;The House of Commons upgraded committee rooms that had carried audio only so that their meetings can be webcast with video: the first in 2020-01, two others in 2020-02 and 2020-03.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ourcommons.ca/About/ReportToCanadians/2020/Reporttocanadians_2020_Eng.pdf"&gt;House of Commons Report to Canadians 2020&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: Senate Chamber sittings broadcast on video</title>
+<link>https://research.openparliament.tv/updates/#2019-03-18-senate-chamber-sittings-broadcast-on-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-03-18-senate-chamber-sittings-broadcast-on-video</guid>
+<pubDate>Mon, 18 Mar 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-03-18 · New · Parliament of Canada&lt;/p&gt;&lt;p&gt;The Senate began regular video broadcasting of its Chamber sittings from the temporary Chamber in the Senate of Canada Building, live and recorded on ParlVU and on CPAC. Until then the Chamber's debates had been streamed as audio only; most Senate committee meetings were already broadcast on video.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://sencanada.ca/en/newsroom/the-speaker-of-the-senate-senate-chamber-launches-video-broadcasting"&gt;Senate news release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: House of Commons website relaunched at ourcommons.ca</title>
+<link>https://research.openparliament.tv/updates/#2017-05-15-house-of-commons-website-relaunched-at-ourcommons-ca</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-05-15-house-of-commons-website-relaunched-at-ourcommons-ca</guid>
+<pubDate>Mon, 15 May 2017 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2017-05-15 · Changed · Parliament of Canada&lt;/p&gt;&lt;p&gt;The House of Commons relaunched its website at ourcommons.ca, adapted to mobile devices, with a calendar of parliamentary business, a live view of House proceedings and easier access to open data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ourcommons.ca/Content/Newsroom/Articles/2017-05-15-Release-e.pdf"&gt;House of Commons news release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Canada: Senate rolls out its revamped website</title>
+<link>https://research.openparliament.tv/updates/#2017-03-01-senate-rolls-out-its-revamped-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-03-01-senate-rolls-out-its-revamped-website</guid>
+<pubDate>Wed, 01 Mar 2017 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2017-03-01 · Changed · Parliament of Canada&lt;/p&gt;&lt;p&gt;The Senate celebrated the rollout of its revamped website at an event with members of the media. The Speaker of the Senate said that information on the Senate's work was easier to find than before.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://sencanada.ca/en/speakers/georgefurey/news-events/2017-03-01-news"&gt;Senate Speaker news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

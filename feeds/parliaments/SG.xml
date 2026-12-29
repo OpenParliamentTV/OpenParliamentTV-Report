@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Singapore · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/SG/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/SG.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Singapore, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 21 Dec 2026 08:36:46 +0100</lastBuildDate>
+<item>
+<title>Parliament of Singapore: Open Hansard connects to AI assistants through MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-12-open-hansard-connects-to-ai-assistants-through-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-open-hansard-connects-to-ai-assistants-through-mcp</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;Open Hansard opened a read-only Model Context Protocol (MCP) endpoint at openhansard.sg/api/mcp, which AI assistants and coding tools can connect to without an account. Its tools search the Official Report by topic, wording, date, speaker, Act or ministry, return the text of a report with its speaker labels and a link to the Official Report, and list a member's terms and reports.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://openhansard.sg/about/ai-assistants"&gt;Open Hansard AI assistants page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Open Hansard publishes the Official Report by speaker</title>
+<link>https://research.openparliament.tv/updates/#2026-10-20-open-hansard-publishes-the-official-report-by-speaker</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-20-open-hansard-publishes-the-official-report-by-speaker</guid>
+<pubDate>Wed, 28 Oct 2026 10:20:04 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-20 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;The third-party site openhansard.sg went public. It shows each SPRS report of the Official Report as paragraphs with their speaker, links each speaker to a person record with party and constituency, and serves this as JSON to its web app.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/roycehoe/hansard"&gt;Open Hansard README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Speech recognition drafts the Official Report</title>
+<link>https://research.openparliament.tv/updates/#2025-02-25-speech-recognition-drafts-the-official-report</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-25-speech-recognition-drafts-the-official-report</guid>
+<pubDate>Tue, 25 Feb 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-02-25 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;The Public Service Division reported that the Official Reports Department drafts the Official Report with Transcribe, GovTech's speech recognition tool, which produces a raw take from the sitting's audio and video that the team then edits. GovTech states that Transcribe was first used for Parliament sittings and cut the work on each 15-minute take from 2.5 to 1.5 hours.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.psd.gov.sg/challenge/articles/-nincompoop-strawman-clown-how-every-word-uttered-in-parliament-is-recorded-for-posterity/"&gt;Public Service Division article&lt;/a&gt;, &lt;a href="https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/transcribe/"&gt;GovTech Transcribe page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Democracy@Work SG shows bills and debates</title>
+<link>https://research.openparliament.tv/updates/#2024-08-02-democracy-work-sg-shows-bills-and-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-02-democracy-work-sg-shows-bills-and-debates</guid>
+<pubDate>Fri, 02 Aug 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-08-02 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;A volunteer project opened democracyat.work, which lists the bills and the agenda items of each sitting with AI-written summaries and links to the Official Report. Its database can be read through the Supabase API with the read-only key given in the README; the code is public domain (CC0).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.reddit.com/r/singapore/comments/1ei4gbw/democracywork_sg_modern_ui_for_viewing_parliament/"&gt;Democracy@Work announcement on Reddit&lt;/a&gt;, &lt;a href="https://github.com/limdingwen/parliament-summary"&gt;Democracy@Work README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Telescope searches the parliamentary questions</title>
+<link>https://research.openparliament.tv/updates/#2024-05-20-telescope-searches-the-parliamentary-questions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-05-20-telescope-searches-the-parliamentary-questions</guid>
+<pubDate>Mon, 20 May 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-05-20 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;A group of volunteers presented Telescope (telescope-sg.vercel.app), a search of all parliamentary questions and their answers in the Official Report, filtered by member and date.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.reddit.com/r/singapore/comments/1cwbylw/telescope_whos_asking_what_in_parliament/"&gt;Telescope announcement on Reddit&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Pair Search opens AI search of the Hansard</title>
+<link>https://research.openparliament.tv/updates/#2024-05-06-pair-search-opens-ai-search-of-the-hansard</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-05-06-pair-search-opens-ai-search-of-the-hansard</guid>
+<pubDate>Mon, 06 May 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-05-06 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;Open Government Products, a government technology unit, opened Pair Search (search.pair.gov.sg) to the public: it searches the Official Report from 1955 by keyword and by meaning, shows a snippet per hit, and also covers High Court and Court of Appeal judgments. It was developed in collaboration with Parliament and soft-launched for public officers at the start of 2024.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://asianews.network/ai-powered-search-engine-makes-singapore-parliament-debates-more-accessible/"&gt;The Straits Times article (ANN copy)&lt;/a&gt;, &lt;a href="https://www.parliament.gov.sg/newsroom/events/details/ai-powered-search-engine-for-singapore's-hansard-reports"&gt;Parliament events page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Parliament sittings livestreamed on MCI's YouTube channel</title>
+<link>https://research.openparliament.tv/updates/#2021-01-04-parliament-sittings-livestreamed-on-mcis-youtube-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-01-04-parliament-sittings-livestreamed-on-mcis-youtube-channel</guid>
+<pubDate>Mon, 04 Jan 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-01-04 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;The Ministry of Communications and Information (MCI, since 2024 MDDI) began livestreaming each sitting on its YouTube channel, in the original languages and with English interpretation. MCI stated that each recording stays on the channel for six months.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.mddi.gov.sg/newsroom/mci-to-commence-livestream-of-parliamentary-proceedings-in-jan-2021/"&gt;MCI press release&lt;/a&gt;, &lt;a href="https://www.mddi.gov.sg/newsroom/mci-response-pq-historical-video-feeds-previous-parl-sittings/"&gt;MCI answer to a parliamentary question&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Government agrees in principle to livestream Parliament</title>
+<link>https://research.openparliament.tv/updates/#2020-09-04-government-agrees-in-principle-to-livestream-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-09-04-government-agrees-in-principle-to-livestream-parliament</guid>
+<pubDate>Fri, 04 Sep 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-09-04 · Planned · Parliament of Singapore&lt;/p&gt;&lt;p&gt;Minister for Communications and Information S Iswaran told Parliament that the Government agreed in principle to livestream the sittings and that his ministry would study the technical details. Until then, the public could watch clips of each speech and exchange, categorised by topic and speaker and uploaded within hours of a sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mddi.gov.sg/newsroom/speech-by-mr-s-iswaran-at-the-debate-on-the-president-address/"&gt;MCI speech in the Debate on the President's Address&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Official Report search moves to a new platform</title>
+<link>https://research.openparliament.tv/updates/#2018-official-report-search-moves-to-a-new-platform</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-official-report-search-moves-to-a-new-platform</guid>
+<pubDate>Mon, 31 Dec 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018 · Changed · Parliament of Singapore&lt;/p&gt;&lt;p&gt;According to the Office of the Clerk of Parliament, the search engine of the Official Report (Hansard) moved in 2018 to the platform it still used in 2024, SPRS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://asianews.network/ai-powered-search-engine-makes-singapore-parliament-debates-more-accessible/"&gt;The Straits Times article (ANN copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Singapore: Budget Statement webcast with sign language interpretation</title>
+<link>https://research.openparliament.tv/updates/#2015-02-23-budget-statement-webcast-with-sign-language-interpretation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-02-23-budget-statement-webcast-with-sign-language-interpretation</guid>
+<pubDate>Mon, 23 Feb 2015 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2015-02-23 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;For the first time, the Ministry of Finance offered simultaneous sign language interpretation by the Singapore Association for the Deaf as a viewing option of the live webcast of the Budget Statement in Parliament, on the Singapore Budget website and app. Channel NewsAsia broadcast the speech live with Mandarin interpretation on dual sound.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mof.gov.sg/news-resources/newsroom/2015-budget-statement-to-be-delivered-at-3-30pm-on-monday-23-february-2015/"&gt;Ministry of Finance press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

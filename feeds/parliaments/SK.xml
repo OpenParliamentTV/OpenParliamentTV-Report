@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Council of Slovakia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/SK/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/SK.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Council of Slovakia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 22:22:35 +0100</lastBuildDate>
+<item>
+<title>National Council of Slovakia: TrePal speech recognition corpus of plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</guid>
+<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-17 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;Streams s.r.o. published TrePal (CC BY 4.0) on Hugging Face: 471.5 hours of speech from the plenary sittings of 2024-11-26 to 2026-09-17, in clips of 1.5 to 25 seconds aligned with the proofread stenographic record. Each clip gives its start and end second in the sitting recording, the speaker, the member ID and the parliamentary club; speeches that have only the AI-generated text are left out.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/streams-sro/trepal"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: Speech recognition trial for plenary transcripts</title>
+<link>https://research.openparliament.tv/updates/#2025-11-27-speech-recognition-trial-for-plenary-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-27-speech-recognition-trial-for-plenary-transcripts</guid>
+<pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-11-27 · Changed · National Council of Slovakia&lt;/p&gt;&lt;p&gt;Nuaktiv deployed a speech recognition module for the National Council's transcript management system (AOTS) in a test operation of about six months, which compares Google's speech-to-text with Whisper against the manual transcripts. The module transcribes each 15-minute part of a sitting recording within five minutes and takes the speakers from the voting system; the National Council publishes the finished transcripts with the recordings on MediaPortál.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nuaktiv.sk/aktualita/127/automatizacia-prepisov-parlamentnych-rozprav-pre-narodnu-radu-sr"&gt;Nuaktiv news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Czech Republic, National Assembly of Hungary, National Council of Slovakia: ParlText speech datasets for three Central European parliaments</title>
+<link>https://research.openparliament.tv/updates/#2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments</guid>
+<pubDate>Tue, 23 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-23 · New · Parliament of the Czech Republic, National Assembly of Hungary, National Council of Slovakia&lt;/p&gt;&lt;p&gt;poltextLAB (ELTE Centre for Social Sciences) published the ParlText speech datasets on Harvard Dataverse (CC0 1.0): the Czech Chamber of Deputies from 1993 to 2024-07, the Hungarian National Assembly from 1990-05 to 2024-12 and the Slovak National Council from 1994-11 to 2023-09. Each row is one speech with the speaker, the agenda item and the bills debated with their CAP topic; Czech and Hungarian rows link to the speech on the parliament's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TOH56E&amp;amp;version=1.0"&gt;ParlText speeches record on Harvard Dataverse, version 1.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: SloPalSpeech aligned speech dataset</title>
+<link>https://research.openparliament.tv/updates/#2025-06-16-slopalspeech-aligned-speech-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-16-slopalspeech-aligned-speech-dataset</guid>
+<pubDate>Mon, 16 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-16 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;NaiveNeuron published SloPalSpeech on Hugging Face (CC BY 4.0): 2,806 hours of plenary recordings of the National Council from MediaPortál NR SR, segmented into clips of up to 30 seconds and aligned with the official transcripts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/NaiveNeuron/SloPalSpeech"&gt;NaiveNeuron dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: SloPal corpus of plenary transcripts, 2001–2024</title>
+<link>https://research.openparliament.tv/updates/#2025-05-21-slopal-corpus-of-plenary-transcripts-2001-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-21-slopal-corpus-of-plenary-transcripts-2001-2024</guid>
+<pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-05-21 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;NaiveNeuron published SloPal on Hugging Face (CC BY 4.0): the full-text plenary transcripts of the National Council from 2001 to 2024, parsed from the .docx files of the Joint Czech and Slovak Digital Parliamentary Library into speech segments with speaker names and roles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/NaiveNeuron/SloPal"&gt;NaiveNeuron dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: Market consultation on a transcription system</title>
+<link>https://research.openparliament.tv/updates/#2024-01-24-market-consultation-on-a-transcription-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-01-24-market-consultation-on-a-transcription-system</guid>
+<pubDate>Wed, 24 Jan 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-01-24 · Planned · National Council of Slovakia&lt;/p&gt;&lt;p&gt;The Office of the National Council opened a market consultation on an information system for the transcripts of plenary and committee sittings (IS Prepisy). It is to transcribe and subtitle the plenary sittings automatically while they run, publish the proofread texts faster on the website and exchange data with the legislative process system SSLP through web services.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/47737-2024"&gt;TED prior information notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: RTVS carries National Council sittings on HbbTV</title>
+<link>https://research.openparliament.tv/updates/#2023-04-rtvs-carries-national-council-sittings-on-hbbtv</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-04-rtvs-carries-national-council-sittings-on-hbbtv</guid>
+<pubDate>Sun, 30 Apr 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-04 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;The public broadcaster RTVS added a tile to its HbbTV menu (the red button on DVB-T, Astra satellite and cable) with the live broadcasts of the National Council's sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mediaguru.cz/clanky/2023/04/rtvs-nabizi-prenosy-narodni-rady-sr-v-hbbtv/"&gt;MediaGuru article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: ParlEE plenary speeches V2 adds six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</guid>
+<pubDate>Tue, 14 Feb 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-02-14 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VOPK0E"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: SVKCorp corpus of debates, 1994–2020</title>
+<link>https://research.openparliament.tv/updates/#2022-08-24-svkcorp-corpus-of-debates-1994-2020</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-08-24-svkcorp-corpus-of-debates-1994-2020</guid>
+<pubDate>Wed, 24 Aug 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-08-24 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;Michal Mochtak published SVKCorp on Zenodo (CC BY 4.0): 375,024 speeches of the National Council from 1994 to 2020, seven complete terms, text-mined from the parliament's Word documents and online database, as R data files per term with a codebook and a CoNLL-U annotated copy.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/7020534"&gt;SVKCorp Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

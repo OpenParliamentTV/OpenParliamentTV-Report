@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Lebanese Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/LB/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/LB.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Lebanese Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 18:47:59 +0100</lastBuildDate>
+<item>
+<title>Lebanese Parliament: UNDP tenders AI transcription platform for parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-undp-tenders-ai-transcription-platform-for-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-undp-tenders-ai-transcription-platform-for-parliament</guid>
+<pubDate>Mon, 28 Dec 2026 18:47:59 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-10-22 · Planned · Lebanese Parliament&lt;/p&gt;&lt;p&gt;UNDP Lebanon issued a request for proposals (LBN-CO-RFP-223-26) for an AI-powered parliamentary language intelligence and transcription platform for the Lebanese Parliament, to be delivered within 40 weeks. Bids were due on 2026-11-18.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=50968"&gt;UNDP procurement notice&lt;/a&gt;, &lt;a href="https://darpe.me/darpe-entries/provision-of-ai-powered-parliamentary-language-intelligence-and-transcription-platform-lebanese-parliament/"&gt;DARPE tender listing&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: Crawler publishes Lebanese University parliament minutes as data</title>
+<link>https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</guid>
+<pubDate>Mon, 21 Dec 2026 12:13:50 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-22 · New · Lebanese Parliament&lt;/p&gt;&lt;p&gt;legiliban-crawler was published on GitHub with a data snapshot, crawled in 2026-03, of the Lebanese University's database of the parliament's minutes. It holds 2,311 session transcripts of 1922 to 2000, each with the sitting date, legislature, heading, agenda entries and full text, as JSONL and as an SQLite database with a full-text index. The crawler (AGPL-3.0) can fetch the database again, one page at a time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/touficbatache/legiliban-crawler/releases/tag/data-2026-03"&gt;legiliban-crawler release notes&lt;/a&gt;, &lt;a href="https://github.com/touficbatache/legiliban-crawler"&gt;legiliban-crawler README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: Legal Agenda launches parliamentary observatory LAPOLeb</title>
+<link>https://research.openparliament.tv/updates/#2024-03-21-legal-agenda-launches-parliamentary-observatory-lapoleb</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-21-legal-agenda-launches-parliamentary-observatory-lapoleb</guid>
+<pubDate>Thu, 21 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-21 · New · Lebanese Parliament&lt;/p&gt;&lt;p&gt;The NGO Legal Agenda presented lapoleb.com, the website of its Parliamentary Observatory, covering the 2022 term and the one before it with data drawn in part from the minutes of the sittings. It tracks the bills, the members' questions to the government and the attendance of members and blocs at plenary and committee sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://legal-agenda.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%88%d9%82%d8%b9-%d8%a7%d9%84%d9%85%d8%b1%d8%b5%d8%af-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86%d9%8a-2/"&gt;Legal Agenda announcement&lt;/a&gt;, &lt;a href="https://today.lorientlejour.com/article/1409668/legal-agenda-explains-the-lebanese-parliaments-role-and-responsibilities.html"&gt;L'Orient Today article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: Parliament relaunches its website lp.gov.lb</title>
+<link>https://research.openparliament.tv/updates/#2021-09-02-parliament-relaunches-its-website-lp-gov-lb</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-09-02-parliament-relaunches-its-website-lp-gov-lb</guid>
+<pubDate>Thu, 02 Sep 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-09-02 · Changed · Lebanese Parliament&lt;/p&gt;&lt;p&gt;The General Secretariat launched a redesigned lp.gov.lb, built with technical support from the Westminster Foundation for Democracy. It added a section where the public can read and comment on bills under study in the committees ("ساهم في التشريع") and a section on laws passed but not implemented; the launch statement does not mention the session archive.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lp.gov.lb/ContentRecordDetails?Id=30960"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: DCAF tender to computerise the parliamentary archives</title>
+<link>https://research.openparliament.tv/updates/#2020-01-10-dcaf-tender-to-computerise-the-parliamentary-archives</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-01-10-dcaf-tender-to-computerise-the-parliamentary-archives</guid>
+<pubDate>Fri, 10 Jan 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-01-10 · Planned · Lebanese Parliament&lt;/p&gt;&lt;p&gt;The Geneva Centre for Security Sector Governance (DCAF) called for tenders for a document management and archiving system for the Parliament, to capture and index its paper and electronic documents, among them bills, committee reports and the minutes of the sittings, and to search and retrieve them. The call describes an internal system and names no public access; the contract was to start on 2020-02-24.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://daleel-madani.org/sites/default/files/calls_documents/20200110_dcaf_document_management_-_call_for_tender_-_en._-_final_0.pdf"&gt;DCAF call for tenders&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: Lebanese University legal portal with parliament minutes launched</title>
+<link>https://research.openparliament.tv/updates/#2016-05-30-lebanese-university-legal-portal-with-parliament-minutes-launched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-05-30-lebanese-university-legal-portal-with-parliament-minutes-launched</guid>
+<pubDate>Mon, 30 May 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-05-30 · New · Lebanese Parliament&lt;/p&gt;&lt;p&gt;IDS launched legallaw.ul.edu.lb, the legal database portal it built for the Centre for Research and Studies in Legal Informatics of the Lebanese University, with a public browse-and-search interface. Its sections are the Official Gazette, laws, agreements, rulings, bibliographic data, consulting opinions and the Parliament Records, which hold the minutes of the sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ids.com.lb/news/ids-launches-a-central-online-database-for-the-lebanese-legislations-and-verdicts/"&gt;IDS news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

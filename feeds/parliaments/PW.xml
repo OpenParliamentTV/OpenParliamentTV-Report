@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Palau National Congress · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PW/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PW.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Palau National Congress, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Thu, 12 Nov 2026 21:49:07 +0100</lastBuildDate>
+<item>
+<title>Palau National Congress: UNDP hands over joint Congress website before launch</title>
+<link>https://research.openparliament.tv/updates/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-11-undp-hands-over-joint-congress-website-before-launch</guid>
+<pubDate>Thu, 12 Nov 2026 21:49:07 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-11 · Planned · Palau National Congress&lt;/p&gt;&lt;p&gt;UNDP handed over a joint website of the Senate and the House of Delegates, built under the Japan-funded SLIP II project, to the Olbiil Era Kelulau on 2026-05-26; the Congress was to announce the public launch later. The site was to list members, legislative schedules, committee activities and announcements.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.undp.org/pacific/press-releases/palaus-national-congress-takes-ownership-new-parliamentary-website"&gt;UNDP Pacific Office press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Palau National Congress: Congress launches joint OEK website palauoek.org</title>
+<link>https://research.openparliament.tv/updates/#2026-07-15-congress-launches-joint-oek-website-palauoek-org</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-congress-launches-joint-oek-website-palauoek-org</guid>
+<pubDate>Thu, 29 Oct 2026 19:39:09 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-15 · New · Palau National Congress&lt;/p&gt;&lt;p&gt;The Senate and the House of Delegates launched palauoek.org, a joint website of the Palau National Congress, with bills and resolutions, members, news and links to both chambers' YouTube recordings. Its WordPress REST API lists these posts; the site publishes no record of the debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://islandtimes.org/house-of-delegates-welcomes-the-public-to-the-official-olbiil-era-kelulau-website/"&gt;House of Delegates press release in Island Times&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

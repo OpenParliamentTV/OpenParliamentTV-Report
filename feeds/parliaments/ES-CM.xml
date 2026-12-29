@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Cortes of Castilla-La Mancha, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-CM/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-CM.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Cortes of Castilla-La Mancha, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 23 Dec 2026 23:51:32 +0100</lastBuildDate>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Live AI subtitles for plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-03-live-ai-subtitles-for-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-03-live-ai-subtitles-for-plenary-sittings</guid>
+<pubDate>Wed, 23 Dec 2026 23:51:32 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-03 · New · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The first ordinary plenary sitting of the session period was the first with live subtitles that artificial intelligence generates from the words spoken in the chamber, almost in real time. The Cortes produce them with their own means under the technical direction of their staff.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/1412-las-cortes-regionales-aprueban-tres-resoluciones-sobre-defensa-del-agua-del-sorbe-acogida-de-inmigrantes-y-extincion-de-incendios-forestales"&gt;Cortes de Castilla-La Mancha press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Basque Parliament, Parliament of La Rioja: Parvel transcribes Basque Parliament sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-08-parvel-transcribes-basque-parliament-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-08-parvel-transcribes-basque-parliament-sessions</guid>
+<pubDate>Thu, 08 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-08 · New · Cortes of Castilla-La Mancha, Basque Parliament, Parliament of La Rioja&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Basque Parliament, the Cortes of Castilla-La Mancha and the Parliament of La Rioja to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Subtitles for all plenary sittings announced</title>
+<link>https://research.openparliament.tv/updates/#2025-12-01-subtitles-for-all-plenary-sittings-announced</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-01-subtitles-for-all-plenary-sittings-announced</guid>
+<pubDate>Mon, 01 Dec 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-12-01 · Planned · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The President of the Cortes announced that all plenary sittings will be subtitled, so that deaf people who do not use sign language can follow them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/1326-pleno-social-discapacidad-2025"&gt;Cortes de Castilla-La Mancha press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Arangur to transcribe the debates of the Cortes</title>
+<link>https://research.openparliament.tv/updates/#2023-12-04-arangur-to-transcribe-the-debates-of-the-cortes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-12-04-arangur-to-transcribe-the-debates-of-the-cortes</guid>
+<pubDate>Mon, 04 Dec 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-12-04 · Planned · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The Secretaría General awarded José Luis Pérez Pérez (Arangur Servicios Lingüísticos) the transcription and correction of the debates of the sittings of the bodies of the Cortes (contract 32/2023, tendered on 2023-10-09).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://contrataciondelestado.es/wps/poc?uri=deeplink%3Adetalle_licitacion&amp;amp;idEvl=KJiNpRtkiUnIGlsa0Wad%2Bw%3D%3D"&gt;Public Sector Contracting Platform, contract 32/2023&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Cortes open a YouTube channel with live sittings</title>
+<link>https://research.openparliament.tv/updates/#2019-11-13-cortes-open-a-youtube-channel-with-live-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-11-13-cortes-open-a-youtube-channel-with-live-sittings</guid>
+<pubDate>Wed, 13 Nov 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-11-13 · New · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The Cortes started a YouTube channel that streams the plenary sittings, committee meetings and institutional events live, as Facebook and the website do, and holds the videos of the press office. The same day the front page of the website was redesigned with a video section; its content stayed the same.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/544-diseno-web"&gt;Cortes de Castilla-La Mancha press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Plenary sittings interpreted into sign language</title>
+<link>https://research.openparliament.tv/updates/#2019-10-11-plenary-sittings-interpreted-into-sign-language</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-10-11-plenary-sittings-interpreted-into-sign-language</guid>
+<pubDate>Fri, 11 Oct 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-10-11 · New · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The first three plenary sittings of the session period were interpreted into sign language. Later statements of the Cortes say that every plenary sitting and the main institutional events have been interpreted since the start of the legislature in 2019.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/532-2019-11oct-convenioaccesibilidad"&gt;Cortes de Castilla-La Mancha press release&lt;/a&gt;, &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/912-accesibilidad-cermi"&gt;Cortes de Castilla-La Mancha press release of 2022-04-13&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Castilla-La Mancha, Spain: Analogue audiovisual system replaced with digital equipment</title>
+<link>https://research.openparliament.tv/updates/#2019-04-08-analogue-audiovisual-system-replaced-with-digital-equipment</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-04-08-analogue-audiovisual-system-replaced-with-digital-equipment</guid>
+<pubDate>Mon, 08 Apr 2019 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2019-04-08 · Changed · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The Cortes began replacing the analogue audiovisual equipment of 1996 in the plenary chamber, the committee room and the press rooms with digital equipment, to stream live video in better quality and distribute the recordings of appearances as files in the cloud. The works were due to end within the month.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20190823185152/https://www.cortesclm.es/index.php/8-noticias-general/494-2019-audiovisual"&gt;Cortes de Castilla-La Mancha press release (archived)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

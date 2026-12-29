@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Croatian Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/HR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/HR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Croatian Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sat, 07 Nov 2026 14:17:10 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: ParlaSpeech 4.0 adds the Slovenian parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
+<pubDate>Sat, 07 Nov 2026 14:17:10 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1885"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Croatian Parliament, National Assembly of Serbia: ParlaSpeech 3.0 adds precise word alignment</title>
+<link>https://research.openparliament.tv/updates/#2025-06-12-parlaspeech-3-0-adds-precise-word-alignment</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-12-parlaspeech-3-0-adds-precise-word-alignment</guid>
+<pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-12 · New · Croatian Parliament, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;ParlaSpeech 3.0 was published at CLARIN.SI (CC BY-SA 4.0) for the Croatian, Czech, Polish and Serbian corpora, on the audio of the earlier versions. For Croatia and Serbia it adds a precise word- and grapheme-level alignment next to the earlier word timings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.si/repository/xmlui/handle/11356/1833"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Croatian Parliament: ParlaSpeech-HR 2.0 aligned speech corpus released</title>
+<link>https://research.openparliament.tv/updates/#2024-01-25-parlaspeech-hr-2-0-aligned-speech-corpus-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-01-25-parlaspeech-hr-2-0-aligned-speech-corpus-released</guid>
+<pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-01-25 · New · Croatian Parliament&lt;/p&gt;&lt;p&gt;ParlaSpeech-HR 2.0 was published at CLARIN.SI (CC BY-SA 4.0): 3,061 hours of Sabor speech from the parliament's YouTube channel, cut into segments that correspond to sentences of the ParlaMint-HR 4.0 transcripts, with word-level alignments. It replaces version 1.0.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.si/repository/xmlui/handle/11356/1914"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: ParlEE plenary speeches V2 adds six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments</guid>
+<pubDate>Tue, 14 Feb 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-02-14 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VOPK0E"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliamentary Assembly of Bosnia and Herzegovina, Croatian Parliament, National Assembly of Serbia: BiHCorp, CROCorp and SRBCorp debate corpora</title>
+<link>https://research.openparliament.tv/updates/#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora</guid>
+<pubDate>Mon, 09 May 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-05-09 · New · Parliamentary Assembly of Bosnia and Herzegovina, Croatian Parliament, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;Michal Mochtak, Josip Glaurdić and Christophe Lesschaeve published cleaned corpora of parliamentary debates on Zenodo, with metadata on the members and their parties: the Parliamentary Assembly of Bosnia and Herzegovina 1998–2018 (127,000 speeches), the Croatian Parliament 2003–2020 (500,000) and the National Assembly of Serbia 1997–2020 (300,000).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/6517698"&gt;BiHCorp Zenodo record&lt;/a&gt;, &lt;a href="https://zenodo.org/records/6521373"&gt;CROCorp Zenodo record&lt;/a&gt;, &lt;a href="https://zenodo.org/records/6521649"&gt;SRBCorp Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Croatian Parliament: ParlaSpeech-HR aligned speech corpus released</title>
+<link>https://research.openparliament.tv/updates/#2022-04-04-parlaspeech-hr-aligned-speech-corpus-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-04-parlaspeech-hr-aligned-speech-corpus-released</guid>
+<pubDate>Mon, 04 Apr 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-04-04 · New · Croatian Parliament&lt;/p&gt;&lt;p&gt;ParlaSpeech-HR 1.0 was published at CLARIN.SI (CC BY-SA 4.0): 1,816 hours of Sabor recordings aligned with the ParlaMint transcripts, as segments for speech recognition training.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.si/repository/xmlui/handle/11356/1494"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: ParlaMint 1.0 corpora of four parliaments</title>
+<link>https://research.openparliament.tv/updates/#2020-10-15-parlamint-1-0-corpora-of-four-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-10-15-parlamint-1-0-corpora-of-four-parliaments</guid>
+<pubDate>Thu, 15 Oct 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-10-15 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 1.0 was published at CLARIN.SI (CC BY 4.0): the debates of the parliaments of Bulgaria, Croatia, Poland and Slovenia from the end of 2015 to mid-2020 in the ParlaMint TEI encoding (a stricter form of Parla-CLARIN), with each speech marked by its speaker and role, speaker metadata (name, gender, party, MP status) and a linguistically annotated variant.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/1345"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Croatian Parliament, National Assembly of Slovenia: ParlaMeter corpora for Croatia and Slovenia</title>
+<link>https://research.openparliament.tv/updates/#2019-01-08-parlameter-corpora-for-croatia-and-slovenia</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-01-08-parlameter-corpora-for-croatia-and-slovenia</guid>
+<pubDate>Tue, 08 Jan 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-01-08 · New · Croatian Parliament, National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaMeter-sl 1.0 and ParlaMeter-hr 1.0 (CC BY-SA 4.0): the minutes of the Slovenian National Assembly from 2014-08-01 to 2018-06-22 and of the Croatian Parliament from 2016-11-15 to 2018-11-21, with speaker metadata and linguistic annotation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1208"&gt;ParlaMeter-sl CLARIN.SI record&lt;/a&gt;, &lt;a href="http://hdl.handle.net/11356/1209"&gt;ParlaMeter-hr CLARIN.SI record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

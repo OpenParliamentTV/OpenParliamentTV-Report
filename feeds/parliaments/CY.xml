@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: House of Representatives of Cyprus · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/CY/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/CY.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the House of Representatives of Cyprus, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 11:47:49 +0100</lastBuildDate>
+<item>
+<title>House of Representatives of Cyprus: Tender for live streaming systems in committee rooms</title>
+<link>https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</guid>
+<pubDate>Mon, 28 Dec 2026 11:47:49 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-11 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House of Representatives opened a tender for four systems that record committee meetings and stream them live online, one for each room in which its committees meet; the plenary hall already has such a system. Which committee meetings are streamed is to be decided case by case under the rules amended in 2026-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.reporter.com.cy/article/1495408"&gt;Reporter article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Rules allow live broadcasts of committee meetings</title>
+<link>https://research.openparliament.tv/updates/#2026-04-03-rules-allow-live-broadcasts-of-committee-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-03-rules-allow-live-broadcasts-of-committee-meetings</guid>
+<pubDate>Fri, 03 Apr 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-04-03 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House amended its Rules of Procedure so that committee meetings on own-initiative topics, and on bills at the stage of debate in principle, can be broadcast live by the House, if the President of the House approves after a majority of the committee members agree.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://en.politis.com.cy/politics/994738/parliament-proposes-new-rules-on-speaker-election-and-committee-procedures"&gt;Politis article on the proposal&lt;/a&gt;, &lt;a href="https://en.sigmalive.com/lawmakers-approve-new-parliamentary-regulations/"&gt;Sigmalive article on the vote&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: AI tool planned for records, translation and search</title>
+<link>https://research.openparliament.tv/updates/#2025-11-19-ai-tool-planned-for-records-translation-and-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-19-ai-tool-planned-for-records-translation-and-search</guid>
+<pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-11-19 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House completed a study on an artificial intelligence tool for producing the verbatim records of sittings, for simultaneous translation and for searching its material, according to its 2024–2025 activity report.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.cy/images/media/redirectfile/PARTA21Nov2025.pdf"&gt;House activity report 2024–2025, volume A&lt;/a&gt;, &lt;a href="https://www.parliament.cy/el/%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF/%CE%B5%CE%BA%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD/%CE%AD%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD-2025"&gt;House page on its presentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Plenary TV broadcasts move to RIK HD</title>
+<link>https://research.openparliament.tv/updates/#2023-11-13-plenary-tv-broadcasts-move-to-rik-hd</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-11-13-plenary-tv-broadcasts-move-to-rik-hd</guid>
+<pubDate>Mon, 13 Nov 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-11-13 · Changed · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;RIK moved its live broadcasts of the plenary sittings from RIK 2 to RIK HD. The sittings are still streamed live on the House's YouTube channel and website, and the channel keeps earlier sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.cy/el/activities/%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-%CF%84%CE%B7%CF%82-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE%CF%82/%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-%CF%84%CE%B7%CF%82-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE%CF%82-2023/%CE%B6%CF%89%CE%BD%CF%84%CE%B1%CE%BD%CE%AD%CF%82-%CE%BC%CE%B5%CF%84%CE%B1%CE%B4%CF%8C%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CE%B7%CF%82-%CE%BF%CE%BB%CE%BF%CE%BC%CE%AD%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CF%84%CE%B7%CF%82-%CE%B2%CE%BF%CF%85%CE%BB%CE%AE%CF%82-13112023"&gt;House announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: ParlEE plenary speeches V3 adds six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments</guid>
+<pubDate>Fri, 05 May 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-05-05 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V3 on Harvard Dataverse adds the plenary speeches of Cyprus, Czechia, Italy, Slovenia, Spain and Sweden from 2009 to 2019, split into sentences, bringing the dataset to 20 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/IETNNB"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Plenary streams produced in-house instead of CNA</title>
+<link>https://research.openparliament.tv/updates/#2022-plenary-streams-produced-in-house-instead-of-cna</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-plenary-streams-produced-in-house-instead-of-cna</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2022 · Changed · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;After three years of cooperation with the Cyprus News Agency, the House installed its own live-streaming equipment in the plenary chamber, and its own service streamed the last sittings of the 2021–2022 session, after the return from the Filoxenia conference centre to the main building in 2022-06.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.cy/images/media/redirectfile/Apologismos2022-A.pdf"&gt;House activity report 2021–2022, volume A&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Website relaunched with regrouped content</title>
+<link>https://research.openparliament.tv/updates/#2022-11-23-website-relaunched-with-regrouped-content</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-11-23-website-relaunched-with-regrouped-content</guid>
+<pubDate>Wed, 23 Nov 2022 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2022-11-23 · Changed · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;Presenting the 2021–2022 activity report, the President of the House announced the upgraded website, put into operation shortly before, with material regrouped and reclassified and sections added such as press releases; the laws passed were to follow.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.cy/el/%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF/%CE%B5%CE%BA%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD/-%CE%B5%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD-2022"&gt;House announcement on the 2021–2022 activity report&lt;/a&gt;, &lt;a href="https://www.parliament.cy/images/media/redirectfile/Apologismos2022-A.pdf"&gt;House activity report 2021–2022, volume A&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Digitised plenary records 1960–1998 online</title>
+<link>https://research.openparliament.tv/updates/#2020-11-25-digitised-plenary-records-1960-1998-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-11-25-digitised-plenary-records-1960-1998-online</guid>
+<pubDate>Wed, 25 Nov 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-11-25 · New · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House completed the digitisation of the plenary records of the 39 sessions from 1960 to 1998 and put them on its website as searchable PDFs (OCR); the records of the later sittings up to 2019 were merged into one file per session.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.cy/images/media/redirectfile/Apologismos2020-A.pdf"&gt;House activity report 2019–2020, volume A&lt;/a&gt;, &lt;a href="https://www.parliament.cy/el/%CE%B1%CF%81%CF%87%CE%B5%CE%AF%CE%BF/%CE%B5%CE%BA%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD/-%CE%B5%CE%BA%CE%B8%CE%B5%CF%83%CE%B7-%CF%80%CE%B5%CF%80%CF%81%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CF%89%CE%BD-2020"&gt;House announcement on its presentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Contract for a records transcription system</title>
+<link>https://research.openparliament.tv/updates/#2019-06-contract-for-a-records-transcription-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-06-contract-for-a-records-transcription-system</guid>
+<pubDate>Sun, 30 Jun 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-06 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House tendered and awarded a contract for a modern system for transcribing the shorthand records of the sittings (σύστημα αποστενογράφησης πρακτικών). The next activity report says that it was installed in autumn 2019.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.cy/images/media/redirectfile/%CE%95%CE%9A%CE%98%CE%95%CE%A3%CE%97%20%CE%A0%CE%95%CE%A0%CE%A1%CE%91%CE%93%CE%9C%CE%95%CE%9D%CE%A9%CE%9D%202018-2019%20%CF%84.%20%CE%91%CE%84-%20%CE%9C%CE%95%CE%A1%CE%9F%CE%A3%20%CE%91%CE%84.pdf"&gt;House activity report 2018–2019, volume A part A&lt;/a&gt;, &lt;a href="https://www.parliament.cy/images/media/redirectfile/Apologismos2020-A.pdf"&gt;House activity report 2019–2020, volume A&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

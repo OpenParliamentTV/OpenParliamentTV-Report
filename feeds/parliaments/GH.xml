@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Ghana · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/GH/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/GH.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Ghana, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 22:06:16 +0100</lastBuildDate>
+<item>
+<title>Parliament of Ghana: KNUST prototype searches the Hansard in Ghanaian languages</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages</guid>
+<pubDate>Mon, 28 Dec 2026 22:06:16 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-22 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;At the African Statistics Day celebration in Parliament, a team of the Kwame Nkrumah University of Science and Technology (KNUST) showed Amaneɛbɔ, a prototype that answers typed or spoken questions on the Hansard in English, Twi, Ga and Ewe, with citations to the records. A rebuild and a pilot with the Hansard Department are to follow. At the same event, the Government Statistician said the Ghana Statistical Service supports Parliament in digitising its Hansards to make the proceedings searchable.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://omanghana.com/news/knust-team-builds-ai-tool-that-lets-ghanaians-search-parliament-debates-in-twi-ga-and-ewe/"&gt;Oman Ghana report&lt;/a&gt;, &lt;a href="https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/"&gt;Ghanaian Times report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>5 parliaments: African parliaments join the Digital Parliaments Project</title>
+<link>https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</guid>
+<pubDate>Thu, 24 Dec 2026 17:31:10 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-27 · Planned · 5 parliaments&lt;/p&gt;&lt;p&gt;POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.popvox.org/blog/dpp-launches-in-africa"&gt;POPVOX Foundation blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: AfriSpeech-Parliament speech test set</title>
+<link>https://research.openparliament.tv/updates/#2025-afrispeech-parliament-speech-test-set</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-afrispeech-parliament-speech-test-set</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;Intron Health published AfriSpeech-Parliament on Hugging Face (gated, CC BY-NC-SA 4.0): 16-second clips from the YouTube channels of the parliaments of Ghana, Kenya, Nigeria and South Africa, with manual transcripts. It is a test set without video IDs or offsets.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2511.14255v1"&gt;Intron Health paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Parliament TV in test transmission on DTT</title>
+<link>https://research.openparliament.tv/updates/#2025-09-25-parliament-tv-in-test-transmission-on-dtt</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-25-parliament-tv-in-test-transmission-on-dtt</guid>
+<pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-25 · New · Parliament of Ghana&lt;/p&gt;&lt;p&gt;Parliament has set up its own television station, Parliament TV, on a channel rented on the GBC digital terrestrial television (DTT) platform. As of 2025-09-25 it had been in test transmission for some months, with programmes that include committee sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.graphic.com.gh/features/thinking-aloud/ghana-news-parliament-tv-luxury-or-essential.html"&gt;Graphic Online column&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Parliament plans AI in Hansard production</title>
+<link>https://research.openparliament.tv/updates/#2025-08-11-parliament-plans-ai-in-hansard-production</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-11-parliament-plans-ai-in-hansard-production</guid>
+<pubDate>Mon, 11 Aug 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-08-11 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;At the opening of the conference of the Commonwealth Hansard Editors Association Africa Region in Accra, the Clerk to Parliament outlined a plan to bring artificial intelligence into the recording processes of the Hansard Department.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.classfmonline.com/news/politics/Parliament-to-integrate-Artificial-Intelligence-into-Hansard-operations-64376"&gt;Class FM report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Open Parliament Action Plan names a broadcasting channel</title>
+<link>https://research.openparliament.tv/updates/#2025-06-30-open-parliament-action-plan-names-a-broadcasting-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-30-open-parliament-action-plan-names-a-broadcasting-channel</guid>
+<pubDate>Mon, 30 Jun 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-06-30 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;Parliament launched its Open Parliament Action Plan 2025–2028 and inaugurated a steering committee for it. Its actions include a parliamentary broadcasting channel, regular live and on-demand broadcasts of the proceedings, the digitisation of historical Hansards and audiovisual records, and parliamentary information in open, structured formats.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parliamentafrica.com/ghanas-parliament-launches-open-parliament-action-plan-on-international-day-of-parliamentarianism/"&gt;PN Africa report&lt;/a&gt;, &lt;a href="https://www.parliament.gh/epanel/docs/OPAPlan.pdf"&gt;Open Parliament Action Plan&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Parliament plans portal for parliamentary activity datasets</title>
+<link>https://research.openparliament.tv/updates/#2025-02-17-parliament-plans-portal-for-parliamentary-activity-datasets</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-17-parliament-plans-portal-for-parliamentary-activity-datasets</guid>
+<pubDate>Mon, 17 Feb 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-02-17 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;The Data Management Department of the Parliamentary Service reviewed a draft data-sharing policy and a memorandum of understanding with the Ghana Statistical Service, and reported that it is developing an interactive interface through which the public can view and download datasets on parliamentary activities. The policy sets the conditions and formats for releasing parliamentary data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://mybrytfmonline.com/parliament-partners-gss-to-develop-draft-on-data-sharing-policy/"&gt;Bryt FM report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana, Parliament of South Africa: HOME corpora of Ghanaian and South African speeches</title>
+<link>https://research.openparliament.tv/updates/#2024-10-09-home-corpora-of-ghanaian-and-south-african-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-09-home-corpora-of-ghanaian-and-south-african-speeches</guid>
+<pubDate>Wed, 09 Oct 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-10-09 · New · Parliament of Ghana, Parliament of South Africa&lt;/p&gt;&lt;p&gt;Researchers of the HOME project (Institute of Social Sciences, University of Lisbon) published on Harvard Dataverse (CC0 1.0) the plenary speeches of the Parliament of Ghana from 2005-01 to 2024-07 and of the South African Parliament from 1999-06 to 2024-05, extracted from the Hansards, one CSV row per utterance with speaker, party and gender. A third dataset holds the South African parliamentary questions from 2006 to 2024.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/HISX4G"&gt;HOME Project dataset record on Harvard Dataverse&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Parliament plans its own television station</title>
+<link>https://research.openparliament.tv/updates/#2024-08-13-parliament-plans-its-own-television-station</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-13-parliament-plans-its-own-television-station</guid>
+<pubDate>Tue, 13 Aug 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-08-13 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;At the inauguration of the GBC board, the chairman of the National Media Commission criticised Parliament's intention to set up and run its own television station and proposed a dedicated GBC channel for Parliament instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.graphic.com.gh/news/general-news/ghana-news-parliament-tv-station-misplaced-priority-nmc.html"&gt;Graphic Online report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Ghana: Sign-language interpretation of sittings begins</title>
+<link>https://research.openparliament.tv/updates/#2018-10-30-sign-language-interpretation-of-sittings-begins</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-10-30-sign-language-interpretation-of-sittings-begins</guid>
+<pubDate>Tue, 30 Oct 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-10-30 · New · Parliament of Ghana&lt;/p&gt;&lt;p&gt;Speaker Mike Oquaye announced at the first sitting after the recess that Parliament had employed sign-language interpreters to communicate its proceedings to people with hearing disabilities, starting that day.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://starrfm.com.gh/parliament-to-use-sign-language-interpreters/"&gt;Starr FM report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

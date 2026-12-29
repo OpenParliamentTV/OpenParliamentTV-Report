@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Algeria · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/DZ/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/DZ.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Algeria, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: APN shown AI transcription of sitting recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-03-15-apn-shown-ai-transcription-of-sitting-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-15-apn-shown-ai-transcription-of-sitting-recordings</guid>
+<pubDate>Sun, 15 Mar 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-03-15 · Planned · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The APN Bureau was shown an application by the research centre CERIST that uses artificial intelligence to turn the audio and video recordings of plenary sittings and committee meetings into text, to speed up the preparation of the minutes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.awras.com/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d9%8a%d8%af%d8%b1%d8%b3-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%b9%d9%84%d9%89-%d8%aa%d9%82%d9%86%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0/"&gt;Awras report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: Council of the Nation relaunches its website</title>
+<link>https://research.openparliament.tv/updates/#2025-05-18-council-of-the-nation-relaunches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-18-council-of-the-nation-relaunches-its-website</guid>
+<pubDate>Sun, 18 May 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-05-18 · Changed · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The Council of the Nation put a redesigned version of its website majliselouma.dz online. The site holds the Council's Journal officiel des débats as PDF files.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.majliselouma.dz/ara/articles/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B5%D8%A7%D9%84%D8%AD-%DA%A8%D9%88%D8%AC%D9%8A%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B5%D8%A8%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-18-%D9%85%D8%A7%D9%8A-2025-%D8%B9%D9%84%D9%89-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D9%86%D8%B3%D8%AE%D8%AA%D9%87-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-HRZzfBID"&gt;Council of the Nation news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: APN plans AI transcription with research centre CERIST</title>
+<link>https://research.openparliament.tv/updates/#2024-10-apn-plans-ai-transcription-with-research-centre-cerist</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-apn-plans-ai-transcription-with-research-centre-cerist</guid>
+<pubDate>Thu, 31 Oct 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-10 · Planned · Parliament of Algeria&lt;/p&gt;&lt;p&gt;In a contribution to the ASGP session in Geneva, the Secretary General of the APN said the Assembly was negotiating a partnership with the research centre CERIST to develop speech-to-text tools for the national language and its dialects, trained on hundreds of hours of recordings of plenary sittings and committee meetings and run in the Assembly's own data centre. The APN signed a framework agreement with CERIST on 2025-01-21.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://asgp.co/wp-content/uploads/2024/10/Wed-16-Oct-PM-Algeria-Salim-ENG.pdf"&gt;APN contribution to the ASGP&lt;/a&gt;, &lt;a href="https://www.echoroukonline.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%88%D9%82%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D9%85%D8%B9"&gt;Echorouk report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: Public television launches its parliamentary channel</title>
+<link>https://research.openparliament.tv/updates/#2022-05-26-public-television-launches-its-parliamentary-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-05-26-public-television-launches-its-parliamentary-channel</guid>
+<pubDate>Thu, 26 May 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-05-26 · New · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The public broadcaster EPTV started its ninth channel, the parliamentary channel "Ettassiaa" (التاسعة), which it runs under the supervision of both chambers. Its stated mission is to carry the sittings and other activities of the APN and the Council of the Nation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://news.radioalgerie.dz/fr/node/9833"&gt;Radio Algérie report (APS)&lt;/a&gt;, &lt;a href="https://www.awras.com/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%ab-%d9%82%d9%86%d8%a7%d8%a9-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/"&gt;Awras report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: Study day on the planned parliamentary TV channel</title>
+<link>https://research.openparliament.tv/updates/#2021-04-05-study-day-on-the-planned-parliamentary-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-04-05-study-day-on-the-planned-parliamentary-tv-channel</guid>
+<pubDate>Mon, 05 Apr 2021 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2021-04-05 · Event · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The Council of the Nation held a parliamentary study day on the planned parliamentary channel, with the communication minister, the director general of the public broadcaster EPTV and the head of the audiovisual regulator.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.majliselouma.dz/ara/articles/%D9%8A%D9%88%D9%85-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AC%D8%B3%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%88%D9%85%D9%85%D8%AB%D9%84%D9%8A%D9%87-%D9%88%D8%B1%D9%87%D8%A7%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-HCzQ5TQP"&gt;Council of the Nation news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: President orders a parliamentary TV channel</title>
+<link>https://research.openparliament.tv/updates/#2020-02-23-president-orders-a-parliamentary-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-02-23-president-orders-a-parliamentary-tv-channel</guid>
+<pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-02-23 · Planned · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The Council of Ministers communiqué records that President Abdelmadjid Tebboune ordered the immediate launch of a parliamentary television channel, to bring citizens closer to the legislature.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://algerie-eco.com/2020/02/24/communique-du-conseil-des-ministres-texte-integral-2/"&gt;Algérie Eco text of the Council of Ministers communiqué&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: UNDP project buys automatic debate transcription system</title>
+<link>https://research.openparliament.tv/updates/#2015-undp-project-buys-automatic-debate-transcription-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-undp-project-buys-automatic-debate-transcription-system</guid>
+<pubDate>Thu, 31 Dec 2015 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2015 · Planned · Parliament of Algeria&lt;/p&gt;&lt;p&gt;A UNDP evaluation reports that the project Appui au Parlement algérien (2009–2013), run with the Council of the Nation and the APN, bought a system for the automatic transcription of debates, meant to cut the transcription time from several weeks to a few hours. The system was due to work by the end of 2011 but was still experimental at the end of 2013.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://erc.undp.org/evaluation/documents/download/8559"&gt;UNDP evaluation report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Algeria: APN website relaunched with live plenary broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2014-03-12-apn-website-relaunched-with-live-plenary-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-03-12-apn-website-relaunched-with-live-plenary-broadcasts</guid>
+<pubDate>Wed, 12 Mar 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-03-12 · Changed · Parliament of Algeria&lt;/p&gt;&lt;p&gt;The People's National Assembly (APN) relaunched its multimedia website, built with the news agency APS, with live television broadcasts from the plenary hall, downloadable videos of the Assembly's work and a photo library. A studio run with APS streams interviews and round tables as a precursor to a parliamentary TV channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ennaharonline.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88/"&gt;Ennahar report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

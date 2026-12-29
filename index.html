@@ -13,7 +13,7 @@
   <meta property="og:title" content="Welcome to our Research Hub!">
   <meta property="og:description" content="Read our Integration Feasibility Report, our findings across all national parliaments and our updates on video technology and open data in parliaments.">
   <meta property="og:url" content="https://research.openparliament.tv/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/intro.jpg?v=f60c729a0e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/intro.jpg?v=bbc88c30de">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research: the Integration Feasibility Report, with its filters and the world map of the parliaments in the colour of their feasibility score">
@@ -21,7 +21,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Welcome to our Research Hub!">
   <meta name="twitter:description" content="Read our Integration Feasibility Report, our findings across all national parliaments and our updates on video technology and open data in parliaments.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/intro.jpg?v=f60c729a0e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/intro.jpg?v=bbc88c30de">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -177,7 +177,7 @@
           <!-- The newest entries of the Updates page as its cards, filled in by site.js -->
           <div class="updates-list latest-updates" id="latestUpdates"></div>
           <a class="btn-link" href="updates/"><span class="icon-right-open-big" aria-hidden="true"></span>All updates</a>
-          <a class="btn-link" href="feeds/updates.xml" type="application/rss+xml"><span class="icon-rss" aria-hidden="true"></span>RSS feed</a>
+          <a class="btn-link" href="feeds/updates.xml" type="application/rss+xml" data-feeds><span class="icon-rss" aria-hidden="true"></span>RSS feeds</a>
           <!-- The accounts on which new updates are posted: icons without a label, named by title and aria-label -->
           <a class="btn-link" href="https://mstdn.social/@OpenParlTV" target="_blank" rel="me noopener" title="Open Parliament TV on Mastodon" aria-label="Open Parliament TV on Mastodon"><span class="icon-logo-mastodon" aria-hidden="true"></span></a>
           <a class="btn-link" href="https://bsky.app/profile/openparliament.tv" target="_blank" rel="me noopener" title="Open Parliament TV on Bluesky" aria-label="Open Parliament TV on Bluesky"><span class="icon-bluesky" aria-hidden="true"></span></a>
@@ -185,7 +185,7 @@
         <hr>
         <section class="sidebar-section">
           <h3>Integration Feasibility Report</h3>
-          <a class="intro-image" href="report/"><img src="img/feasibility-report.webp?v=f4e24f89fa" width="1600" height="879" alt="The Integration Feasibility Report: filters by criterion, a world map of parliaments coloured by feasibility score, and the score explanation"></a>
+          <a class="intro-image" href="report/"><img src="img/feasibility-report.webp?v=cebba9e3fb" width="1600" height="877" alt="The Integration Feasibility Report: filters by criterion, a world map of parliaments coloured by feasibility score, and the score explanation"></a>
           <a class="btn-link" href="report/"><span class="icon-right-open-big" aria-hidden="true"></span>Open report</a>
         </section>
         <hr>
@@ -200,9 +200,9 @@
 
   <footer class="app-footer">
     <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates belong to their publishers</p>
-    <!-- The RSS feed of the updates is built by scripts/build_report.py. Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
-    <nav class="app-footer-links" aria-label="Feed and legal">
-      <a href="feeds/updates.xml">RSS feed</a>
+    <!-- The RSS feeds of the updates are built by scripts/build_report.py; the link opens the dialog that lists them (data-feeds, site.js). Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
+    <nav class="app-footer-links" aria-label="Feeds and legal">
+      <a href="feeds/updates.xml" data-feeds>RSS feeds</a>
       <a href="https://openparliament.tv/imprint/">Imprint</a>
       <a href="https://openparliament.tv/data-policy/">Data Policy</a>
       <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>

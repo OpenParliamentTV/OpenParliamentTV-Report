@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Streams &amp; Recordings · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/?topic=streams</link>
+<atom:link href="https://research.openparliament.tv/feeds/topics/streams.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments (topic: Streams &amp; Recordings), as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 13:55:50 +0100</lastBuildDate>
+<item>
+<title>UK Parliament: Parliament Connect clips every speech with transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-parliament-connect-clips-every-speech-with-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-parliament-connect-clips-every-speech-with-transcripts</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · UK Parliament&lt;/p&gt;&lt;p&gt;Veedoo released the app of Parliament Connect, a subscription service that cuts the sittings of both Houses, Westminster Hall and the committees into one clip per speech, usually within an hour, with an automatic transcript, the speaker and a summary, and searches the transcripts by text or by meaning. An MCP connector gives AI assistants access to an account's library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://apps.apple.com/gb/app/parliament-connect/id6815813737"&gt;Parliament Connect App Store listing&lt;/a&gt;, &lt;a href="https://www.parliamentconnect.com/"&gt;Parliament Connect website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Tender for live streaming systems in committee rooms</title>
+<link>https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</guid>
+<pubDate>Mon, 28 Dec 2026 11:47:49 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-11 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House of Representatives opened a tender for four systems that record committee meetings and stream them live online, one for each room in which its committees meet; the plenary hall already has such a system. Which committee meetings are streamed is to be decided case by case under the rules amended in 2026-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.reporter.com.cy/article/1495408"&gt;Reporter article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: Website relaunched with integrated video library</title>
+<link>https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</guid>
+<pubDate>Wed, 23 Dec 2026 10:49:05 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-02 · Changed · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The parliament launched a new website that brings its legislative activity and its institutional video library together in one portal. Some content and functions were still being extended at the launch.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ifomo.es/articulo/cantabria/cantabria-parlamento-cantabria-estrena-web-mejoras-diseno-uso-capacidad-tecnologica/20260702145907353687.html"&gt;ifomo article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: House of Representatives Internet TV relaunched with subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-20 · Changed · National Diet of Japan&lt;/p&gt;&lt;p&gt;The House of Representatives relaunched its Internet TV site with subtitles from automatic speech recognition for the deliberations from 2026-12-20, playback of live streams from their start, keyword search and a layout for smartphones. The Japanese pages moved from shugiintv.go.jp/jp/index.php to shugiintv.go.jp/index.php, and the address of every Japanese page changed; the old addresses are forwarded for the time being.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.shugiintv.go.jp/index.php"&gt;House of Representatives Internet TV notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: C-SPAN to modernise its Video Library</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</guid>
+<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-09 · Planned · United States Congress&lt;/p&gt;&lt;p&gt;A grant of the Lilly Endowment funds a modernisation of the C-SPAN Video Library, which holds C-SPAN's floor coverage of both chambers: a redesigned website, AI-assisted search with questions in everyday language, more transcripts, and content authentication tools. The work is to be carried out in phases from 2027.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.newscaststudio.com/2026/12/10/c-span-lilly-grant/"&gt;NewscastStudio report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Senate website update links live floor video</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-senate-website-update-links-live-floor-video</guid>
+<pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-29 · Changed · United States Congress&lt;/p&gt;&lt;p&gt;The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/"&gt;Congressional Data Coalition meeting recap&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Assembly of Syria: Assembly streams its sittings live on Facebook</title>
+<link>https://research.openparliament.tv/updates/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-12-assembly-streams-its-sittings-live-on-facebook</guid>
+<pubDate>Sun, 15 Nov 2026 20:11:54 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-12 · New · People's Assembly of Syria&lt;/p&gt;&lt;p&gt;The People's Assembly streamed its first sitting live on its official Facebook page and posted the link in its Telegram channel; it streamed the legislative sitting of 2026-11-09 the same way. The Facebook page shows the recordings only after login, so they cannot be retrieved without an account.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://t.me/syriapam/8838"&gt;Assembly Telegram post&lt;/a&gt;, &lt;a href="https://t.me/syriapam/9410"&gt;Assembly Telegram post of 2026-11-09&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Senegal: Inquiry committee hearings streamed live</title>
+<link>https://research.openparliament.tv/updates/#2026-10-05-inquiry-committee-hearings-streamed-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-05-inquiry-committee-hearings-streamed-live</guid>
+<pubDate>Thu, 12 Nov 2026 12:58:31 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-05 · New · National Assembly of Senegal&lt;/p&gt;&lt;p&gt;The National Assembly broadcast the hearings of its parliamentary inquiry committees live on its official platforms, starting with the committee on the programme "Un étudiant, un ordinateur". The press reported the live broadcast of committee hearings as a first.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.assemblee.sn/fr/actualite/communique-commission-denquete-parlementaire--debut-des-auditions-sur-le-programme--un-etudiant-un-ordinateur-"&gt;Assembly communiqué&lt;/a&gt;, &lt;a href="https://senego.com/retransmission-des-auditions-babacar-gaye-conteste-la-legalite-lassemblee-precise-les-regles_2010895.html"&gt;Senego article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Kurultai of Kazakhstan: Rules of Procedure require stenograms and video online</title>
+<link>https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-10-rules-of-procedure-require-stenograms-and-video-online</guid>
+<pubDate>Sun, 08 Nov 2026 04:43:08 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-10 · Changed · Kurultai of Kazakhstan&lt;/p&gt;&lt;p&gt;The Kuryltai adopted its Rules of Procedure, which provide for stenograms and video recordings of its sittings, hearings and government hours and for their publication on the Kuryltai website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://quryltai.kz/ru/multimedia-center/news/51"&gt;Kuryltai press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Saeima of Latvia: Tender for sitting streams and video archive</title>
+<link>https://research.openparliament.tv/updates/#2026-05-21-tender-for-sitting-streams-and-video-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-21-tender-for-sitting-streams-and-video-archive</guid>
+<pubDate>Thu, 05 Nov 2026 19:00:35 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-05-21 · Planned · Saeima of Latvia&lt;/p&gt;&lt;p&gt;The Saeima tendered the live streaming of its sittings and other events on its website, together with taking over, maintaining, extending and publishing the existing audiovisual archive there, for 24 months with an option of 12 more. The contract was signed on 2026-07-31.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://eformsb.pvs.iub.gov.lv/show/d91a4746-728f-4c3a-bd15-73cc2b50caaa"&gt;Saeima contract notice&lt;/a&gt;, &lt;a href="https://www.eis.gov.lv/EKEIS/Supplier/Procurement/173391"&gt;EIS procurement record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Tender for audiovisual material management system</title>
+<link>https://research.openparliament.tv/updates/#2026-06-02-tender-for-audiovisual-material-management-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-02-tender-for-audiovisual-material-management-system</guid>
+<pubDate>Mon, 02 Nov 2026 07:31:39 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-02 · Planned · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Parliamentary Office tendered a SaaS system to manage its video, audio, image and graphics material as one archive, including the plenary recordings with their timecoded speaker data, with migration from the current sources, transfer to long-term preservation and interfaces for publishing.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/376391-2026"&gt;TED contract notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Mediathek videos carry C2PA content credentials</title>
+<link>https://research.openparliament.tv/updates/#2026-09-23-mediathek-videos-carry-c2pa-content-credentials</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-23-mediathek-videos-carry-c2pa-content-credentials</guid>
+<pubDate>Mon, 02 Nov 2026 00:43:36 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-23 · Changed · Austrian Parliament&lt;/p&gt;&lt;p&gt;All newly produced content of the Parliament's video-on-demand platform carries C2PA content credentials, signed metadata on source and processing that show whether a video was altered on its way to publication. Big Blue Marble, which has provided the Parliament's streaming and video services since 2020, implemented them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk0836"&gt;Parlamentskorrespondenz 836/2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rhineland-Palatinate State Parliament, Germany: Tender for a cloud video platform for sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-06-19-tender-for-a-cloud-video-platform-for-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-19-tender-for-a-cloud-video-platform-for-sittings</guid>
+<pubDate>Sun, 01 Nov 2026 20:38:18 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-19 · Planned · Rhineland-Palatinate State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Landtag put out to EU-wide tender a cloud-based video platform for the live transmission and recording of plenary sittings, some committee meetings and other events, the publication of the recordings and the supply of material for further editing. The contract is to start on 2027-01-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/424053-2026"&gt;TED contract notice 424053-2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Saeima of Latvia: New website with sitting archive from 2006</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-new-website-with-sitting-archive-from-2006</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-new-website-with-sitting-archive-from-2006</guid>
+<pubDate>Wed, 28 Oct 2026 08:50:29 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-26 · Changed · Saeima of Latvia&lt;/p&gt;&lt;p&gt;The Saeima relaunched saeima.lv. Stenograms and video recordings of the sittings from 2006 are on new sitting and stenogram pages, and all events are in a calendar view; the English version is still being prepared, so the content is in Latvian only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.saeima.lv/lv/aktualitates/saeima-atklaj-jaunu-timeklvietni-ertaku-un-pieejamaku-ikvienam/"&gt;Saeima press release&lt;/a&gt;, &lt;a href="https://www.saeima.lv/en/"&gt;notice on the English website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Saxony-Anhalt State Parliament, Germany: Videos of the 8th electoral period taken offline</title>
+<link>https://research.openparliament.tv/updates/#2026-10-videos-of-the-8th-electoral-period-taken-offline</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-videos-of-the-8th-electoral-period-taken-offline</guid>
+<pubDate>Tue, 27 Oct 2026 16:57:10 +0100</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-10 · Discontinued · Saxony-Anhalt State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Landtag's video archive holds only the sittings from 2026-10 on. The per-speech videos of the 8th electoral period (2021-07 to 2026-06) are available only on request from the Landtag archive; since at least 2022 the online archive has kept only the electoral period in progress.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.landtag.sachsen-anhalt.de/archiv"&gt;Landtag video archive notice&lt;/a&gt;, &lt;a href="https://www.landtag.sachsen-anhalt.de/fileadmin/Downloads/Pressemitteilungen_2022/20220429_PM_2_neue_Monitore_im_Plenum.pdf"&gt;Landtag press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

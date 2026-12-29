@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Argentine National Congress · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/AR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/AR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Argentine National Congress, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 21 Dec 2026 12:34:14 +0100</lastBuildDate>
+<item>
+<title>Argentine National Congress: Speaker-attributed corpus of Senate stenographic records</title>
+<link>https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</guid>
+<pubDate>Mon, 21 Dec 2026 12:34:14 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-08 · New · Argentine National Congress&lt;/p&gt;&lt;p&gt;Juan Pablo Ripamonti published on Zenodo a corpus of the Senate's stenographic records (versiones taquigráficas) of 2000 to 2024, parsed from the Senate's PDFs into passages of speech, each with the printed speaker label, the senator it resolves to and that senator's caucus on the day of the sitting. Version 0.5.8 of 2026-09-25 covers 1998 to 2026-09; the added structure is CC BY 4.0, while the text remains the Senate's.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22661020"&gt;Zenodo record of version 0.4.37&lt;/a&gt;, &lt;a href="https://zenodo.org/records/22959187"&gt;Zenodo record of version 0.5.8&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: UBA monitor of votes and speeches in Congress</title>
+<link>https://research.openparliament.tv/updates/#2026-10-29-uba-monitor-of-votes-and-speeches-in-congress</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-uba-monitor-of-votes-and-speeches-in-congress</guid>
+<pubDate>Fri, 06 Nov 2026 00:01:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-29 · New · Argentine National Congress&lt;/p&gt;&lt;p&gt;The political science degree of the University of Buenos Aires added the Monitor de Actividad del Congreso to its Data CP platform: roll-call votes, bills, floor speeches and official trips of deputies and senators since 1993, with CSV, Excel and JSON downloads and a documented API. The speeches are taken from the stenographic records of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.c5n.com/politica/la-uba-creo-una-plataforma-ver-los-votos-proyectos-e-intervenciones-senadores-y-diputados-n252965"&gt;C5N report&lt;/a&gt;, &lt;a href="https://www.elsol.com.ar/mendoza/presentismo-pasajes-y-discursos-la-radiografia-de-los-legisladores-mendocinos/"&gt;El Sol report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Diputados TV leaves TV line-ups for YouTube</title>
+<link>https://research.openparliament.tv/updates/#2024-01-05-diputados-tv-leaves-tv-line-ups-for-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-01-05-diputados-tv-leaves-tv-line-ups-for-youtube</guid>
+<pubDate>Fri, 05 Jan 2024 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2024-01-05 · Discontinued · Argentine National Congress&lt;/p&gt;&lt;p&gt;The new director of Diputados TV, the Chamber of Deputies' channel, announced for budget reasons that it leaves the free-to-air digital TV and cable line-ups and streams live on YouTube on weekdays only; since 2023-12-29 it had shown recorded programmes. On 2024-01-04 the year's first committee meetings were streamed only on the Chamber's own YouTube channel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlamentario.com/2024/01/08/dtv-reanuda-su-transmision-en-vivo-con-un-cambio-sustancial/"&gt;Parlamentario.com report&lt;/a&gt;, &lt;a href="https://www.pagina12.com.ar/703795-el-canal-diputadostv-sale-del-aire-y-queda-solo-en-youtube"&gt;Página/12 report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Chamber plans digitisation of pre-2005 stenographic records</title>
+<link>https://research.openparliament.tv/updates/#2022-08-chamber-plans-digitisation-of-pre-2005-stenographic-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-08-chamber-plans-digitisation-of-pre-2005-stenographic-records</guid>
+<pubDate>Wed, 31 Aug 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-08 · Planned · Argentine National Congress&lt;/p&gt;&lt;p&gt;In its Congress Open action plan report, the Chamber of Deputies announced a public tender for a firm to digitise its parliamentary archive, including the stenographic records of plenary sittings before 2005, which exist only on paper, for publication on the web from 2022-09. With a CONICET team it had turned the records of 2005 to 2020 into an editable database for topic analysis.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www3.hcdn.gob.ar/institucional/congreso_abierto/Plan1/Compromiso2/LINEADETIEMPOCOMPROMISO2ACT%202.pdf"&gt;Chamber of Deputies Congress Open report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Senate relaunches its website for mobile devices</title>
+<link>https://research.openparliament.tv/updates/#2020-07-02-senate-relaunches-its-website-for-mobile-devices</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-07-02-senate-relaunches-its-website-for-mobile-devices</guid>
+<pubDate>Thu, 02 Jul 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-07-02 · Changed · Argentine National Congress&lt;/p&gt;&lt;p&gt;The Senate put an updated website online, designed for mobile devices, with the access to sittings, committees and bills moved to the centre of the home page.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.gob.ar/prensa/18456/noticias"&gt;Senate press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Second Datatón Legislativo on Chamber open data</title>
+<link>https://research.openparliament.tv/updates/#2019-09-05-second-dataton-legislativo-on-chamber-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-09-05-second-dataton-legislativo-on-chamber-open-data</guid>
+<pubDate>Thu, 05 Sep 2019 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2019-09-05 · Event · Argentine National Congress&lt;/p&gt;&lt;p&gt;The Chamber of Deputies held a second Datatón Legislativo, in which mixed teams built analyses and visualisations from the datasets of its open data portal.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.hcdn.gob.ar/prensa/noticia/DATATON-LEGISLATIVO-UNA-NUEVA-JORNADA-DE-TRABAJO-CON-DATOS-ABIERTOS/"&gt;Chamber of Deputies press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: First Datatón Legislativo on Chamber open data</title>
+<link>https://research.openparliament.tv/updates/#2019-07-11-first-dataton-legislativo-on-chamber-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-07-11-first-dataton-legislativo-on-chamber-open-data</guid>
+<pubDate>Thu, 11 Jul 2019 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2019-07-11 · Event · Argentine National Congress&lt;/p&gt;&lt;p&gt;The Chamber of Deputies held its first Datatón Legislativo: volunteer teams worked with the datasets of its open data portal, among them roll-call votes and bills, and a jury awarded three projects.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.hcdn.gob.ar/prensa/noticia/DATATON-LEGISLATIVO-UNA-JORNADA-DE-TRABAJO-CON-DATOS-ABIERTOS-DE-DIPUTADOS/"&gt;Chamber of Deputies press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Senate to publish committee stenographic records online</title>
+<link>https://research.openparliament.tv/updates/#2019-01-17-senate-to-publish-committee-stenographic-records-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-01-17-senate-to-publish-committee-stenographic-records-online</guid>
+<pubDate>Thu, 17 Jan 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-01-17 · Planned · Argentine National Congress&lt;/p&gt;&lt;p&gt;The Senate reported additions to its website (a site search, the Cabinet Chief's reports, the staff of each committee and bloc) and announced that the stenographic records of committee meetings would soon be available on it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.gob.ar/prensa/17129/noticias"&gt;Senate press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

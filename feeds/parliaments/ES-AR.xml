@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Cortes of Aragon, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-AR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-AR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Cortes of Aragon, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: Parvel transcribes Parliament of Catalonia sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</guid>
+<pubDate>Fri, 09 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-09 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: Etiqmedia speech recognition subtitles the plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2023-03-26-etiqmedia-speech-recognition-subtitles-the-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-03-26-etiqmedia-speech-recognition-subtitles-the-plenary-sittings</guid>
+<pubDate>Sun, 26 Mar 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-03-26 · New · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;The Zaragoza company Etiqmedia stated that its speech recognition makes the plenary sittings of the Cortes accessible to deaf viewers, a task done by hand before: it gives the agenda item, the speaker and the words spoken. Its model was trained with specific texts to recognise the parliament's own terms.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://redaccion.camarazaragoza.com/antonio-leon-ceo-etiqmedia-aragon-tenemos-mejores-televisiones-nivel-autonomico/"&gt;Cámara de Zaragoza interview with the CEO of Etiqmedia&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: Committee backs study of subtitled plenary videos</title>
+<link>https://research.openparliament.tv/updates/#2021-06-09-committee-backs-study-of-subtitled-plenary-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-06-09-committee-backs-study-of-subtitled-plenary-videos</guid>
+<pubDate>Wed, 09 Jun 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-06-09 · Planned · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;The Committee on Citizenship and Social Rights unanimously adopted a motion (proposición no de ley) to study whether the videos of the plenary sittings can be published with subtitles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=15521"&gt;Cortes de Aragón press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: Sign language interpretation extended to more debates</title>
+<link>https://research.openparliament.tv/updates/#2020-12-22-sign-language-interpretation-extended-to-more-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-12-22-sign-language-interpretation-extended-to-more-debates</guid>
+<pubDate>Tue, 22 Dec 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-12-22 · Changed · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;A renewed agreement with the deaf association ASZA adds Spanish Sign Language interpreters to the monographic and budget debates. Since 2006 they had interpreted the constitutive sitting, the investiture, the general policy debate and motions of censure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=15023"&gt;Cortes de Aragón press release&lt;/a&gt;, &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=14894"&gt;Cortes de Aragón press release on the earlier agreements&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: Committee meetings streamed on YouTube during lockdown</title>
+<link>https://research.openparliament.tv/updates/#2020-04-24-committee-meetings-streamed-on-youtube-during-lockdown</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-04-24-committee-meetings-streamed-on-youtube-during-lockdown</guid>
+<pubDate>Fri, 24 Apr 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-04-24 · Changed · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;During the state of alarm declared on 2020-03-14, the Cortes streamed their committee meetings on their YouTube channel instead of the Mediateca of their website. Aragón Televisión broadcast the first plenary sitting held under the state of alarm, on 2020-04-15, live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=14391"&gt;Cortes de Aragón press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: New website of the Cortes goes online</title>
+<link>https://research.openparliament.tv/updates/#2019-03-20-new-website-of-the-cortes-goes-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-03-20-new-website-of-the-cortes-goes-online</guid>
+<pubDate>Wed, 20 Mar 2019 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2019-03-20 · Changed · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;The Cortes replaced their website with one built on free software by their own staff, with a new presentation of the parliamentary activity, the transparency information and the participation forms.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=13758"&gt;Cortes de Aragón press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Cortes of Aragon, Spain: Cortes open a YouTube channel</title>
+<link>https://research.openparliament.tv/updates/#2011-07-12-cortes-open-a-youtube-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2011-07-12-cortes-open-a-youtube-channel</guid>
+<pubDate>Tue, 12 Jul 2011 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2011-07-12 · New · Cortes of Aragon, Spain&lt;/p&gt;&lt;p&gt;With the investiture debate of 2011-07-12 the Cortes opened accounts on Twitter, Facebook, Flickr and YouTube, the first time they spread parliamentary activity on such platforms. The YouTube channel carries videos with parts of the speeches.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=4136"&gt;Cortes de Aragón press release&lt;/a&gt;, &lt;a href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=4589"&gt;Cortes de Aragón press release on the first six months&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

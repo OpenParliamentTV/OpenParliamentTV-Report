@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Diet of Japan · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/JP/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/JP.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Diet of Japan, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: Team Mirai publishes AI transcripts of Diet meetings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings</guid>
+<pubDate>Mon, 28 Dec 2026 12:32:39 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-04 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;The party Team Mirai opened Kokkai Chōsokuhō (chosokuho.team-mir.ai) to the public, an unofficial beta site that transcribes the Internet broadcasts of meetings of both Houses with AI and publishes the text about two hours after adjournment. Each meeting has a summary, its questions and answers by topic and the full text by speaker, and each statement links to its point in the broadcast video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://note.com/team_mirai_jp/n/n0a7b6538857e"&gt;Team Mirai press conference transcript&lt;/a&gt;, &lt;a href="https://chosokuho.team-mir.ai/about/"&gt;Kokkai Chōsokuhō about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: House of Representatives Internet TV relaunched with subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-20 · Changed · National Diet of Japan&lt;/p&gt;&lt;p&gt;The House of Representatives relaunched its Internet TV site with subtitles from automatic speech recognition for the deliberations from 2026-12-20, playback of live streams from their start, keyword search and a layout for smartphones. The Japanese pages moved from shugiintv.go.jp/jp/index.php to shugiintv.go.jp/index.php, and the address of every Japanese page changed; the old addresses are forwarded for the time being.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.shugiintv.go.jp/index.php"&gt;House of Representatives Internet TV notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: jp-law-mcp server for laws and Diet minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-jp-law-mcp-server-for-laws-and-diet-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-jp-law-mcp-server-for-laws-and-diet-minutes</guid>
+<pubDate>Thu, 05 Nov 2026 02:12:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;jp-law-mcp (Apache 2.0) was published on npm and GitHub, an MCP server for public administration staff that reads and checks Japanese laws through the e-Gov law API and searches speeches through the Kokkai Minutes Search System API. A hosted endpoint runs as a trial.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.npmjs.com/package/jp-law-mcp"&gt;npm package&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: Pipeworx MCP server for Diet speech search</title>
+<link>https://research.openparliament.tv/updates/#2026-09-24-pipeworx-mcp-server-for-diet-speech-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-pipeworx-mcp-server-for-diet-speech-search</guid>
+<pubDate>Thu, 05 Nov 2026 02:12:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-24 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;Pipeworx published @pipeworx/mcp-kokkai-diet (MIT) on npm, an unofficial MCP server, part of its MCP gateway, with tools that search the speeches and meetings of both Houses since 1947 and fetch single speeches through the Kokkai Minutes Search System API without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.npmjs.com/package/@pipeworx/mcp-kokkai-diet"&gt;npm package&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: Senate website redesigned, first time since 2009</title>
+<link>https://research.openparliament.tv/updates/#2026-08-28-senate-website-redesigned-first-time-since-2009</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-28-senate-website-redesigned-first-time-since-2009</guid>
+<pubDate>Thu, 05 Nov 2026 02:12:24 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-08-28 · Changed · National Diet of Japan&lt;/p&gt;&lt;p&gt;The House of Councillors (Senate from 2026-08) redesigned its website for the first time since 2009, with button navigation and layouts adapted to smartphones and other devices. The address www.sangiin.go.jp stays the same.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.sangiin.go.jp/jpn/annai/jimukyoku/r8/r080828-2.html"&gt;Senate Secretariat notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: Tender for House of Representatives information systems</title>
+<link>https://research.openparliament.tv/updates/#2026-07-17-tender-for-house-of-representatives-information-systems</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-17-tender-for-house-of-representatives-information-systems</guid>
+<pubDate>Thu, 05 Nov 2026 02:12:24 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-07-17 · Planned · National Diet of Japan&lt;/p&gt;&lt;p&gt;The House of Representatives put out to tender the first development phase of its legislative information network system and of the search system for the information it publishes on the internet, with bids due 2026-10-22; the notice leaves the specification to the tender documents. A tender for project management support of the development followed on 2026-07-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.jetro.go.jp/gov_procurement/national/articles/398388/2026071700010001.html"&gt;JETRO procurement record of 2026-07-17&lt;/a&gt;, &lt;a href="https://www.jetro.go.jp/gov_procurement/national/articles/398970/2026072400010001.html"&gt;JETRO procurement record of 2026-07-24&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: houan-mcp server for Diet bills and committee records</title>
+<link>https://research.openparliament.tv/updates/#2026-04-25-houan-mcp-server-for-diet-bills-and-committee-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-25-houan-mcp-server-for-diet-bills-and-committee-records</guid>
+<pubDate>Sat, 25 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-25 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;houan-mcp (MIT) was published on npm under the scope codeagentjp, an MCP server through which AI assistants search committee speeches and retrieve whole committee transcripts through the Kokkai Minutes Search System API, and search the bills of the current session on the websites of both Houses.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.npmjs.com/package/@codeagentjp/houan-mcp"&gt;npm package&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: PEP prototype transcribes Diet broadcasts in real time</title>
+<link>https://research.openparliament.tv/updates/#2026-02-27-pep-prototype-transcribes-diet-broadcasts-in-real-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-27-pep-prototype-transcribes-diet-broadcasts-in-real-time</guid>
+<pubDate>Fri, 27 Feb 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-02-27 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;The Policy Entrepreneur Platform (PEP), a programme of the International House of Japan, published Kokkai Real-Time Analysis (dietwatch.replit.app), a public prototype that transcribes the audio of the live Internet broadcasts of the House of Representatives and the House of Councillors with speech recognition and keeps the transcripts of past meetings. It also estimates the speaker and, in beta, points to related past statements; the tool says its transcripts are not the official record.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://peplatform.org/ja/latest/pep-by-tech-diet-watch"&gt;PEP announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

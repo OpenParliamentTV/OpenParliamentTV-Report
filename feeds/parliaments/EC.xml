@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Ecuador · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/EC/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/EC.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Ecuador, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 01 Nov 2026 16:36:18 +0100</lastBuildDate>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Chile's Chamber to share archive search tool ArchileBot</title>
+<link>https://research.openparliament.tv/updates/#2026-04-20-chiles-chamber-to-share-archive-search-tool-archilebot</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-20-chiles-chamber-to-share-archive-search-tool-archilebot</guid>
+<pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-04-20 · Planned · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The Assembly signed a memorandum of understanding with the Chamber of Deputies of Chile on free technology transfer and support for legislative systems. As a first step, the Assembly is to use ArchileBot, the Chilean Chamber's tool for access to and search of historical archives.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/node/115904"&gt;Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Open State microsite with legislative data catalogue</title>
+<link>https://research.openparliament.tv/updates/#2024-12-24-open-state-microsite-with-legislative-data-catalogue</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-24-open-state-microsite-with-legislative-data-catalogue</guid>
+<pubDate>Tue, 24 Dec 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-12-24 · New · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The Assembly opened its Open State microsite (Micrositio de Estado Abierto), the outcome of its open government commitment, with a catalogue of information on the plenary, the Council of Legislative Administration, the committees and the members, including votes, resolutions and interventions in the plenary. As of 2026-11 the microsite (gobiernoabierto.asambleanacional.gob.ec) offers the catalogue's datasets as CSV files, among them the plenary votes and the requests for and granting of the floor in the plenary.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/102434-la-asamblea-nacional-pone-disposicion-de-la-ciudadania"&gt;Assembly press release&lt;/a&gt;, &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/102522-viviana-veloz-resalto-acreditacion-del-100-de-la"&gt;Assembly press release of 2024-12-26&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Sign-language interpreter promised for plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2024-11-15-sign-language-interpreter-promised-for-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-15-sign-language-interpreter-promised-for-plenary-sittings</guid>
+<pubDate>Fri, 15 Nov 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-11-15 · Planned · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;After meeting the national federation of deaf people (FENASEC) and the association of sign-language interpreters (ANILSEC), the President of the Assembly committed to having a sign-language interpreter at the plenary sittings. On 2024-12-18 she repeated that the plenary sittings would soon have sign-language interpreters.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/101441-asamblea-nacional-ratifica-su-compromiso-de-trabajar-en"&gt;Assembly press release&lt;/a&gt;, &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/102321-asamblea-nacional-e-instituto-superior-tecnologico-cre"&gt;Assembly press release of 2024-12-18&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Open government plan commits Assembly to data catalogue</title>
+<link>https://research.openparliament.tv/updates/#2022-12-open-government-plan-commits-assembly-to-data-catalogue</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-open-government-plan-commits-assembly-to-data-catalogue</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-12 · Planned · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;Ecuador's second Open Government action plan (2022–2024) commits the National Assembly to define, with civil society, a catalogue of legislative open data in line with international standards and to publish it on its website, between 2023-01 and 2024-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.opengovpartnership.org/wp-content/uploads/2023/01/Ecuador_Action-Plan_2022-2024.pdf"&gt;Open Government Partnership action plan&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Talk on open parliament and legislative open data</title>
+<link>https://research.openparliament.tv/updates/#2019-08-27-talk-on-open-parliament-and-legislative-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-08-27-talk-on-open-parliament-and-legislative-open-data</guid>
+<pubDate>Tue, 27 Aug 2019 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2019-08-27 · Event · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The President of the Assembly opened a public talk on open parliament and open legislative data, organised by the Observatorio Legislativo during the ConDatos and AbreLatam conferences, with speakers from Ecuador and abroad, among them the Latin American Open Data Initiative (ILDA) and UNESCO.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/62876-la-transparencia-es-el-eje-fundamental-del-parlamento"&gt;Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: TVL broadcasts reach three more provinces</title>
+<link>https://research.openparliament.tv/updates/#2018-01-18-tvl-broadcasts-reach-three-more-provinces</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-01-18-tvl-broadcasts-reach-three-more-provinces</guid>
+<pubDate>Thu, 18 Jan 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-01-18 · Changed · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The regulator Arcotel granted the Assembly the licences for TVL repeaters, so that the channel, until then on air in Quito, can be received in Guayas (Guayaquil), Manabí (Manta and Portoviejo) and Azuay.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/53535-senal-de-la-television-legislativa-tvl-se-amplia-guayas"&gt;Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: TVL and La Radio get websites with streams</title>
+<link>https://research.openparliament.tv/updates/#2016-05-17-tvl-and-la-radio-get-websites-with-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-05-17-tvl-and-la-radio-get-websites-with-streams</guid>
+<pubDate>Tue, 17 May 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-05-17 · New · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;TVL and the Assembly's radio station La Radio each got a website with its own live stream (tvl.asambleanacional.gob.ec, laradio.asambleanacional.gob.ec). The TVL site publishes its main programmes and the programme schedule; live broadcasts of the plenary sittings are among TVL's main content.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/43752-los-medios-legislativos-se-renuevan-la-radio-y-tvl"&gt;Assembly news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: Contract for TV transmitters in Guayaquil and Cuenca</title>
+<link>https://research.openparliament.tv/updates/#2014-12-22-contract-for-tv-transmitters-in-guayaquil-and-cuenca</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-12-22-contract-for-tv-transmitters-in-guayaquil-and-cuenca</guid>
+<pubDate>Mon, 22 Dec 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-12-22 · Planned · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The Assembly contracted Ecuatronix to rent two analogue UHF television and internet transmission systems with coverage of Guayaquil and Cuenca.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/contenido/contratos_suscritos"&gt;Assembly list of signed contracts&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Ecuador: CONATEL authorises TVL to operate as TV station</title>
+<link>https://research.openparliament.tv/updates/#2014-03-28-conatel-authorises-tvl-to-operate-as-tv-station</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-03-28-conatel-authorises-tvl-to-operate-as-tv-station</guid>
+<pubDate>Fri, 28 Mar 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-03-28 · Changed · National Assembly of Ecuador&lt;/p&gt;&lt;p&gt;The telecommunications council CONATEL authorised the temporary operation of TVL as a television station. The Assembly planned to install TVL repeaters in the provinces during 2014.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.asambleanacional.gob.ec/es/noticia/ministro-de-telecomunicaciones-entrega-presidenta-de-asamblea-resolucion-del-conatel-que"&gt;Assembly press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

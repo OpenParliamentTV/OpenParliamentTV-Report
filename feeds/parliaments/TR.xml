@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Grand National Assembly of Türkiye · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/TR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/TR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Grand National Assembly of Türkiye, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 09 Dec 2026 13:30:16 +0100</lastBuildDate>
+<item>
+<title>Grand National Assembly of Türkiye: Morfagen corpus of plenary journals since 1937</title>
+<link>https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-18 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Morfagen published on Hugging Face the plenary journals (tutanak dergisi) of the Grand National Assembly from 1937 to 2024, and of the Senate of the Republic and the other legislative bodies of 1960 to 1983, converted from the PDFs of tbmm.gov.tr to Markdown (CC BY-NC 4.0) for language model training: 34,427 records from 9,628 PDFs, one per document. The PDFs are a separate dataset.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/morfagen/Morfagen_TBMM_Tutanak"&gt;Morfagen dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Plenary transcripts dataset by speech, 1996–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-11-05-plenary-transcripts-dataset-by-speech-1996-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-05-plenary-transcripts-dataset-by-speech-1996-2026</guid>
+<pubDate>Sat, 07 Nov 2026 01:55:55 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-05 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Ege (birtohum) published on Hugging Face the plenary transcripts of the Grand National Assembly from the 20th term (1996) to 2026, split into 992,319 speeches of 3,731 sittings. Each row gives term, legislative year, sitting number, date, the speaker as written in the transcript, the text and a link to the transcript page on tbmm.gov.tr; the data also feeds the site Meclis'in Dili, which charts word frequencies by year.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/egenksban10/tbmm-tutanaklari"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: TBMM TV tape archive of 15,000 hours digitised</title>
+<link>https://research.openparliament.tv/updates/#2026-tbmm-tv-tape-archive-of-15-000-hours-digitised</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-tbmm-tv-tape-archive-of-15-000-hours-digitised</guid>
+<pubDate>Sat, 07 Nov 2026 01:55:55 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026 · Planned · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;The parliament's administration reported that TBMM TV finished in 2025 the digitisation of about 15,000 hours of recordings on 10,000 Betacam tapes, begun in 2023. The report does not say whether the recordings are open to the public.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cdn.tbmm.gov.tr/TbmmWeb/Icerik/Dosya/ff29a0b9-e339-40c3-92ee-11bef962a32a.pdf"&gt;TBMM administration activity report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Plan and Budget Committee corpus, 2009–2025</title>
+<link>https://research.openparliament.tv/updates/#2026-05-30-plan-and-budget-committee-corpus-2009-2025</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-30-plan-and-budget-committee-corpus-2009-2025</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-30 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Emre Özyerden published on Zenodo (CC BY 4.0) a corpus of the budget debates of the Grand National Assembly's Plan and Budget Committee for the budget years 2009 to 2025: 223,408 speaker turns from 294 PDF records, with the speaker's role (MP, minister, chair, official) and party.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/20457566"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: TBMM corpus and web platform for speech analysis</title>
+<link>https://research.openparliament.tv/updates/#2026-05-tbmm-corpus-and-web-platform-for-speech-analysis</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-tbmm-corpus-and-web-platform-for-speech-analysis</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;A paper at ParlaCLARIN V presents a machine-readable corpus of 26,648 session transcripts of ten parliamentary bodies of the Grand National Assembly from 1920 onwards, and an open-access web platform for speech-level analysis of the debates from 1983 to 2024, with named entities, topics and semantic shift over time.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://aclanthology.org/2026.parlaclarin-1.6/"&gt;paper in the ACL Anthology&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: TBMM Watch dataset of the 28th term</title>
+<link>https://research.openparliament.tv/updates/#2026-07-23-tbmm-watch-dataset-of-the-28th-term</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-23-tbmm-watch-dataset-of-the-28th-term</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-23 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Atilla Yardaş published TBMM Watch on Zenodo, a versioned dataset of the 28th term of the Grand National Assembly built from its official records. Version 0.1.0 holds 358 plenary sessions with 217,565 speaker segments, roll-call votes, written questions and a reference table of the members.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/21505402"&gt;TBMM Watch Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: TBMM proceedings corpus with speaker turns, 1950–2023</title>
+<link>https://research.openparliament.tv/updates/#2026-04-23-tbmm-proceedings-corpus-with-speaker-turns-1950-2023</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-23-tbmm-proceedings-corpus-with-speaker-turns-1950-2023</guid>
+<pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-23 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Erdem Demirtas published a speech-level corpus of the proceedings of the Grand National Assembly from 1950-01-04 to 2023-04-23 on Zenodo: 2,418,313 speaker turns across five chambers, 702,503 of them linked to members and parties.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/19713325"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: GNACT corpus of Turkish parliamentary transcripts since 1920</title>
+<link>https://research.openparliament.tv/updates/#2026-03-18-gnact-corpus-of-turkish-parliamentary-transcripts-since-1920</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-18-gnact-corpus-of-turkish-parliamentary-transcripts-since-1920</guid>
+<pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-18 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;TABILAB (boun-tabilab) published the Grand National Assembly Corpus of Türkiye (GNACT) on Hugging Face (CC BY-NC-SA 4.0): the transcripts of 10 legislative bodies from 1920 onwards, including the Ottoman Turkish texts of 1920–1928.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/boun-tabilab/turkish_parliamentary_data"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Parliament archive digitisation reaches 12 million images</title>
+<link>https://research.openparliament.tv/updates/#2024-11-25-parliament-archive-digitisation-reaches-12-million-images</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-25-parliament-archive-digitisation-reaches-12-million-images</guid>
+<pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-11-25 · Planned · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;The Library and Archive Services Presidency reported that close to 30 million archive documents had been catalogued and 12 million digitised into an in-house archive management system with full-text search, open to users on the parliament campus, with remote access as the aim. The archive holds plenary transcripts, secret session minutes and committee files of the Grand National Assembly and of the earlier Ottoman and Republican chambers.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://tbmm.gov.tr/Haber/Detay?Id=682bdb77-b056-47ca-8212-019362c9e364"&gt;TBMM news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

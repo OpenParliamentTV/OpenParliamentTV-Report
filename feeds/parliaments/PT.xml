@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Assembly of the Republic of Portugal · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Assembly of the Republic of Portugal, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 09 Dec 2026 13:30:16 +0100</lastBuildDate>
+<item>
+<title>Assembly of the Republic of Portugal: Democrac_IA corpus of plenary debates by speech</title>
+<link>https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-23 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;Democrac_IA was published on Hugging Face: the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: FalAR aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-26-falar-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-26-falar-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 13:44:53 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-26 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;INESC-ID published FalAR on Hugging Face (CC BY 4.0): about 5,800 hours of Assembly of the Republic plenary speech from about 20 years, cut from the per-intervention videos of the audiovisual archive into segments of up to 30 seconds and aligned with the Diário text, with speaker metadata for 4,850 hours.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.27062"&gt;INESC-ID paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: Upgrade of on-the-fly video segmentation contracted</title>
+<link>https://research.openparliament.tv/updates/#2026-04-14-upgrade-of-on-the-fly-video-segmentation-contracted</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-14-upgrade-of-on-the-fly-video-segmentation-contracted</guid>
+<pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-04-14 · Planned · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;The Assembly bought from Clustermedia Labs (direct award) an upgrade of the on-the-fly video segmentation solution it uses. Clustermedia Labs also maintains the ARTV online video platform under contracts of 2021 and 2024.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;amp;id=14610865"&gt;base.gov.pt contract record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: Portuguese Parliament plenary speeches, 1976–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-02-11-portuguese-parliament-plenary-speeches-1976-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-11-portuguese-parliament-plenary-speeches-1976-2026</guid>
+<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-02-11 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;Manuel João Cruz published the speaker turns of the plenary sessions of the Assembly of the Republic from 1976 to 2026-01 on Harvard Dataverse (CC BY 4.0), with speaker, party, date and full text per intervention.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/H2FEKM"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: STAAR transcribes plenary and committee meetings</title>
+<link>https://research.openparliament.tv/updates/#2024-11-21-staar-transcribes-plenary-and-committee-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-21-staar-transcribes-plenary-and-committee-meetings</guid>
+<pubDate>Thu, 21 Nov 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-11-21 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;STAAR, an automatic transcription system designed by the Assembly's IT directorate with OpenAI technology, transcribes plenary and committee meetings as a first draft that the editors of the Diário revise. It runs on internal servers and its output is not published. The Assembly's 2024 management report states that STAAR was extended to all committees that year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://pplware.sapo.pt/internet/assembleia-da-republica-ja-tem-sistema-de-transcricao-atraves-de-ia/"&gt;Pplware article&lt;/a&gt;, &lt;a href="https://www.parlamento.pt/GestaoAR/Documents/oar/RelCGAR2024.pdf"&gt;Assembly management report 2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: GPUs bought for transcribing parliamentary debates</title>
+<link>https://research.openparliament.tv/updates/#2024-01-04-gpus-bought-for-transcribing-parliamentary-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-01-04-gpus-bought-for-transcribing-parliamentary-debates</guid>
+<pubDate>Thu, 04 Jan 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-01-04 · Planned · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;The Assembly bought enterprise GPUs for the transcription of parliamentary debates from Digibéria (prior consultation).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;amp;id=10430719"&gt;base.gov.pt contract record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: Canal Parlamento plans AI transcription and live subtitles</title>
+<link>https://research.openparliament.tv/updates/#2023-07-canal-parlamento-plans-ai-transcription-and-live-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-canal-parlamento-plans-ai-transcription-and-live-subtitles</guid>
+<pubDate>Mon, 31 Jul 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-07 · Planned · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;In an account of the channel's history, the Assembly's ComunicAR newsletter states that an audio version of Canal Parlamento and AI tools for production and archive are planned: speech-to-text, live subtitling and keywords for automatic cataloguing and indexing.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://app.parlamento.pt/comunicar/V1/202307/91/artigos/art1.html"&gt;ComunicAR newsletter&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

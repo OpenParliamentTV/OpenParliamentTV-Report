@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Norwegian Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/NO/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/NO.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Norwegian Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 12:21:58 +0100</lastBuildDate>
+<item>
+<title>Norwegian Parliament: AI assistant skills read Storting debates and proceedings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Stian Øby Johansen added the skill stortinget to his GPL-3.0 collection of legal skills for an AI assistant on GitHub: it reads the Storting's documents, cases, decisions, written questions and debates (Stortingstidende, referater) from 1993–94 on, live from stortinget.no and data.stortinget.no, with printed-page references. The skill stortinget-historisk, released the same day, reads the scanned Stortingsforhandlinger of 1814–2005.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-284"&gt;GitHub release with stortinget 0.1.0&lt;/a&gt;, &lt;a href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-293"&gt;GitHub release with stortinget-historisk 0.1.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: Statistics and publication downloads move to stortinget.no</title>
+<link>https://research.openparliament.tv/updates/#2025-02-statistics-and-publication-downloads-move-to-stortinget-no</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-02-statistics-and-publication-downloads-move-to-stortinget-no</guid>
+<pubDate>Fri, 28 Feb 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-02 · Changed · Norwegian Parliament&lt;/p&gt;&lt;p&gt;The Stortinget moved six statistics services from data.stortinget.no to stortinget.no, among them the speaking time statistics and the download of publications (Referats and other documents as XML). data.stortinget.no stays the source of the open parliamentary data for the time being.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://data.stortinget.no/nyhetsoversikt/statistikktjenester-flyttet/"&gt;data.stortinget.no news item&lt;/a&gt;, &lt;a href="https://www.stortinget.no/no/Stortinget-og-demokratiet/statistikktjenester/"&gt;stortinget.no statistics services page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: Norwegian Parliamentary Debates Dataset, 1945–2024</title>
+<link>https://research.openparliament.tv/updates/#2025-01-02-norwegian-parliamentary-debates-dataset-1945-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-01-02-norwegian-parliamentary-debates-dataset-1945-2024</guid>
+<pubDate>Thu, 02 Jan 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-01-02 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Jon H. Fiva, Oda Nedregård and Henning Øien presented in Scientific Data the Norwegian Parliamentary Debates Dataset (CC BY, on figshare): close to one million Storting speeches from 1945 to 2024 with full text, date and chamber, and the speaker's status, party, committee, district, gender and birth year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nature.com/articles/s41597-024-04142-x"&gt;paper in Scientific Data&lt;/a&gt;, &lt;a href="https://doi.org/10.6084/m9.figshare.27118044"&gt;figshare dataset&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: Parliamentary questions get other IDs in the API</title>
+<link>https://research.openparliament.tv/updates/#2024-12-20-parliamentary-questions-get-other-ids-in-the-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-20-parliamentary-questions-get-other-ids-in-the-api</guid>
+<pubDate>Fri, 20 Dec 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-12-20 · Changed · Norwegian Parliament&lt;/p&gt;&lt;p&gt;As part of the renewal of its data systems, the Stortinget gave parliamentary questions other IDs in the open data service. The question, question time and agenda endpoints changed; requests with old IDs are redirected (HTTP 301), and the old IDs stay in a legacy_id field.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://data.stortinget.no/nyhetsoversikt/endring-i-id-er/"&gt;data.stortinget.no news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: People &amp; Parliament interface for comparative debate research</title>
+<link>https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</guid>
+<pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: Stortinget Speech Corpus released</title>
+<link>https://research.openparliament.tv/updates/#2023-11-15-stortinget-speech-corpus-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-11-15-stortinget-speech-corpus-released</guid>
+<pubDate>Wed, 15 Nov 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-11-15 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Språkbanken at the National Library of Norway published the Stortinget Speech Corpus 1.0 (CC0): 5,190 hours of audio segments of up to 30 seconds from the plenary videos of 2010 to 2022, matched to the proceedings text of ParlaMint-NO.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-91/"&gt;Språkbanken resource catalogue entry&lt;/a&gt;, &lt;a href="https://aclanthology.org/2023.resourceful-1.7.pdf"&gt;Språkbanken paper in the ACL Anthology&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: NPSC 2.0 with revised transcriptions</title>
+<link>https://research.openparliament.tv/updates/#2023-07-13-npsc-2-0-with-revised-transcriptions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-13-npsc-2-0-with-revised-transcriptions</guid>
+<pubDate>Thu, 13 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-13 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Språkbanken published version 2.0 of the Norwegian Parliamentary Speech Corpus (Stortingskorpuset, CC0), with revised transcriptions and corrected errors. It covers 140 hours of plenary meetings from 2017 and 2018, with one audio file per sentence.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-84/"&gt;Språkbanken resource catalogue entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: Språkbanken releases ParlaMint-NO with Storting Referats</title>
+<link>https://research.openparliament.tv/updates/#2023-02-09-sprakbanken-releases-parlamint-no-with-storting-referats</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-02-09-sprakbanken-releases-parlamint-no-with-storting-referats</guid>
+<pubDate>Thu, 09 Feb 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-02-09 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Språkbanken at the National Library published ParlaMint-NO (CC0): the Referats of the Storting from 1998-10 to 2022-05 in TEI XML with speaker metadata, and a version annotated at word and sentence level, about 400,000 speeches from 3,267 meetings. It is the Norwegian part of the ParlaMint project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-77/"&gt;Språkbanken resource catalogue entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

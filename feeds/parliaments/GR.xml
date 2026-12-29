@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Hellenic Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/GR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/GR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Hellenic Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 13:55:50 +0100</lastBuildDate>
+<item>
+<title>Hellenic Parliament: Eleni corpus of parliamentary debates, 1862–1967</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;The National Centre for Social Research (EKKE) put Eleni online, the debates of the Greek Parliament from 1862 to 1967 as corrected full text: 7,347 sittings split into 1,191,669 interventions of members. Words and speakers can be searched, and sittings and interventions downloaded as text files under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ekke.gr/en/announcement-front/i-eleni-inai-ston-aera"&gt;EKKE announcement&lt;/a&gt;, &lt;a href="https://eleni.ekke.gr/"&gt;Eleni website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: AI@Parliament to link minutes and sitting video</title>
+<link>https://research.openparliament.tv/updates/#2026-08-02-ai-parliament-to-link-minutes-and-sitting-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-02-ai-parliament-to-link-minutes-and-sitting-video</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-02 · Planned · Hellenic Parliament&lt;/p&gt;&lt;p&gt;Carrying out the AI memorandum of 2025, the Ministry of Digital Governance and Artificial Intelligence is building AI@Parliament for the parliament: the platform is to recognise the speakers in the sitting recordings, turn the speech into text, link each phrase to its point in the video and allow searches of speeches by member or subject. A gradual launch was scheduled for 2026-10 and 2026-11.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mononews.gr/politics/i-vouli-stin-epochi-tis-technitis-noimosynis-aftomatopoiountai-dioikitikes-diadikasies-kai-dimiourgeitai-to-aiparliament"&gt;Mononews article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: HelParl corpus of the Hellenic Parliament's plenary debates</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-helparl-corpus-of-the-hellenic-parliaments-plenary-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-helparl-corpus-of-the-hellenic-parliaments-plenary-debates</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;Grigorios Kavvadias published HelParl on Zenodo: the plenary debates of the Hellenic Parliament from 1989-07-03 to 2026-10-05, compiled from the official minutes, with 1,556,862 speeches in 6,472 sittings, encoded in TEI. 99.82 % of the speeches are linked to an identified person with party, government role and gender.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/23557428"&gt;HelParl Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: AI memorandum plans speech search and video clipping</title>
+<link>https://research.openparliament.tv/updates/#2025-05-30-ai-memorandum-plans-speech-search-and-video-clipping</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-30-ai-memorandum-plans-speech-search-and-video-clipping</guid>
+<pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-05-30 · Planned · Hellenic Parliament&lt;/p&gt;&lt;p&gt;The parliament signed a memorandum with the Ministry of Digital Governance on AI applications: it provides its archive and daily output to the AI Factory Pharos for a Greek language model, and plans a search of speakers and subject terms across the parliamentary archive since 1844 and the automatic cutting of the video recordings into speeches.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.hellenicparliament.gr/Enimerosi/Grafeio-Typou/Deltia-Typou/?press=65f8f6c0-64f8-4e52-bc03-b2ed0106adf0"&gt;Hellenic Parliament press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: Library repository puts parliamentary collection online</title>
+<link>https://research.openparliament.tv/updates/#2025-05-08-library-repository-puts-parliamentary-collection-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-08-library-repository-puts-parliamentary-collection-online</guid>
+<pubDate>Thu, 08 May 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-05-08 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;The parliament presented the digital repository of its Library (digitallibrary.parliament.gr), built by the OTE group. It holds the parliamentary collection, from the minutes of the national assemblies and the Senate's debates journal to the plenary minutes, bill files and constitutional revisions, as high-resolution scans with full-text search, among 795,000 pages of parliamentary archive and 14 million newspaper captures.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.hellenicparliament.gr/Enimerosi/Grafeio-Typou/Deltia-Typou/?press=41af2a10-6b4e-436a-892d-b2d700f4fd88"&gt;Hellenic Parliament press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches V4 adds eight parliaments</title>
+<link>https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</guid>
+<pubDate>Mon, 12 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-12 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/TLKVWY"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: HParl speech corpus of Hellenic Parliament sessions</title>
+<link>https://research.openparliament.tv/updates/#2022-12-31-hparl-speech-corpus-of-hellenic-parliament-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-31-hparl-speech-corpus-of-hellenic-parliament-sessions</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-12-31 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;HParl, collected for a paper on Greek speech recognition, is a 120-hour speech corpus of plenary sessions of the Hellenic Parliament.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2301.00304"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

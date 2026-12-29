@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Rhineland-Palatinate State Parliament, Germany">
   <meta property="og:description" content="27 updates on video technology, transcripts and open data of the Rhineland-Palatinate State Parliament, Germany: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/DE-RP/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DE-RP.jpg?v=83291b66ef">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DE-RP.jpg?v=47d4317689">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Rhineland-Palatinate State Parliament, Germany, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Rhineland-Palatinate State Parliament, Germany">
   <meta name="twitter:description" content="27 updates on video technology, transcripts and open data of the Rhineland-Palatinate State Parliament, Germany: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DE-RP.jpg?v=83291b66ef">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DE-RP.jpg?v=47d4317689">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -87,12 +87,13 @@
 
   <main class="app-main app-layout">
     <h1 class="visually-hidden" id="updatesTitle">Updates concerning the Rhineland-Palatinate State Parliament, Germany</h1>
-    <section class="panel filter-bar" id="filterBar" aria-label="Filters">
+    <section class="panel filter-bar updates-bar" id="filterBar" aria-label="Filters">
       <div class="filter-bar-top">
         <button class="filter-toggle" id="filterToggle" type="button" aria-controls="filterContent" aria-expanded="false">
           Filters <span class="filter-count" id="filterCount"></span>
           <span class="icon-down-open" aria-hidden="true"></span>
         </button>
+        <span class="updates-count" id="updatesCount" aria-live="polite" data-await></span>
       </div>
       <div class="filter-content" id="filterContent" data-await>
         <div class="filter-row updates-filters">
@@ -110,12 +111,18 @@
               Timeline
             </button>
           </div>
-          <div class="filter-group" data-filter-box="code">
+          <div class="filter-group updates-region" data-filter-box="region">
+            <label class="score-slider-label" for="regionSelect">Region</label>
+            <select id="regionSelect">
+              <option value="">Any</option>
+            </select>
+            <button type="button" class="filter-clear" data-clear="region" title="Remove this filter" aria-label="Remove filter Region">&times;</button>
+          </div>
+          <div class="filter-group updates-parliaments" data-filter-box="code">
             <label class="score-slider-label" for="parliamentInput">Parliament</label>
             <div class="combo" id="parliamentCombo">
               <input class="text-input combo-input" id="parliamentInput" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="parliamentList" placeholder="All parliaments" autocomplete="off" spellcheck="false">
               <button class="combo-clear" id="parliamentClear" type="button" aria-label="Show all parliaments" hidden>&times;</button>
-              <span class="combo-arrow icon-down-open" aria-hidden="true"></span>
               <ul class="combo-list" id="parliamentList" role="listbox" aria-label="Parliaments" hidden></ul>
             </div>
           </div>
@@ -126,24 +133,26 @@
               <button type="button" class="filter-clear" data-clear="q" title="Remove this filter" aria-label="Remove the search words">&times;</button>
             </div>
           </div>
-          <div class="filter-group">
-            <label class="score-slider-label" for="sortSelect">Order</label>
-            <select id="sortSelect">
-              <option value="new">Newest first</option>
-              <option value="old">Oldest first</option>
-            </select>
-          </div>
-          <div class="filter-group filter-group-right updates-actions">
-            <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
-            <button class="btn-reset" id="resetFilters" type="button">Reset filters</button>
+          <div class="updates-end">
+            <div class="filter-group">
+              <label class="score-slider-label" for="sortSelect">Order</label>
+              <select id="sortSelect">
+                <option value="new">Newest first</option>
+                <option value="old">Oldest first</option>
+              </select>
+            </div>
+            <button class="btn-reset" id="resetFilters" type="button"><span class="icon-cancel" aria-hidden="true"></span>Reset filters</button>
           </div>
         </div>
         <div class="filter-row updates-years-row">
           <div class="filter-group years-filter" role="group" aria-labelledby="yearsLabel" data-filter-box="years">
-            <span class="years-head">
-              <span class="score-slider-label" id="yearsLabel">Time period <span class="years-value filter-value" id="yearsValue"></span></span>
-              <button type="button" class="filter-clear" data-clear="years" title="Remove this filter" aria-label="Show all years">&times;</button>
-            </span>
+            <div class="years-side">
+              <span class="filter-summary" id="filterSummary" aria-live="polite"></span>
+              <span class="years-head">
+                <span class="score-slider-label" id="yearsLabel">Time period <span class="years-value filter-value" id="yearsValue"></span></span>
+                <button type="button" class="filter-clear" data-clear="years" title="Remove this filter" aria-label="Show all years">&times;</button>
+              </span>
+            </div>
             <div class="years" id="years">
               <div class="years-cols" id="yearsCols"></div>
               <div class="years-track"><span class="years-fill" id="yearsFill"></span></div>
@@ -176,9 +185,9 @@
       </button>
       <section class="sidebar-section about-content" id="aboutContent">
         <p class="updates-about" id="updatesAbout">We automatically monitor <strong>1,054</strong> feeds, <strong>2,465</strong> web pages and <strong>4,878</strong> search queries in <strong>117</strong> languages for news about video technology, transcripts and open data of <strong>229</strong> parliaments in <strong>195</strong> countries. The archive dates back to <strong>2010</strong>.</p>
-        <p class="updates-about">This is our internal dashboard of research updates made public. We check and verify every source. The title and summary are drafted by AI. Once a week we curate, verify and publish a round of new updates.</p>
+        <p class="updates-about">This is our internal dashboard of research updates made public. We check and verify every source. The title and summary are drafted by AI. <strong>Once a week</strong> we curate, verify and publish a round of new updates.</p>
         <p class="updates-about">
-          <a class="btn-link" href="../../feeds/updates.xml" type="application/rss+xml"><span class="icon-rss" aria-hidden="true"></span>RSS feed</a>
+          <a class="btn-link" href="../../feeds/updates.xml" type="application/rss+xml" data-feeds><span class="icon-rss" aria-hidden="true"></span>RSS feeds</a>
           <a class="btn-link" href="https://mstdn.social/@OpenParlTV" target="_blank" rel="me noopener" title="Open Parliament TV on Mastodon" aria-label="Open Parliament TV on Mastodon"><span class="icon-logo-mastodon" aria-hidden="true"></span></a>
           <a class="btn-link" href="https://bsky.app/profile/openparliament.tv" target="_blank" rel="me noopener" title="Open Parliament TV on Bluesky" aria-label="Open Parliament TV on Bluesky"><span class="icon-bluesky" aria-hidden="true"></span></a>
         </p>
@@ -195,7 +204,6 @@
     </aside>
     <section class="updates-panel">
       <p class="updates-context" id="updatesContext"><span>Updates concerning <strong>Rhineland-Palatinate State Parliament, Germany</strong>.</span><a class="btn-link" href="../../report/DE-RP/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the Research Profile</a><a class="filter-clear" href="../" title="Remove this filter" aria-label="Show the updates of all parliaments">&times;</a></p>
-      <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
       <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-data has-image" id="2026-11-25-interface-to-the-parliamentary-data-planned" style="--image-width:800;--image-height:492">
@@ -506,8 +514,8 @@
 
   <footer class="app-footer">
     <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates belong to their publishers</p>
-    <nav class="app-footer-links" aria-label="Feed and legal">
-      <a href="../../feeds/updates.xml">RSS feed</a>
+    <nav class="app-footer-links" aria-label="Feeds and legal">
+      <a href="../../feeds/updates.xml" data-feeds>RSS feeds</a>
       <a href="https://openparliament.tv/imprint/">Imprint</a>
       <a href="https://openparliament.tv/data-policy/">Data Policy</a>
       <a href="https://stats.openparliament.tv/index.php?module=CoreAdminHome&amp;action=optOut&amp;language=en">Matomo opt-out</a>

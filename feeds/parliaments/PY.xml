@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Congress of Paraguay · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PY/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PY.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Congress of Paraguay, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 17:28:24 +0100</lastBuildDate>
+<item>
+<title>Congress of Paraguay: Congreso Abierto adds Deputies' debates and session videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-26 · New · Congress of Paraguay&lt;/p&gt;&lt;p&gt;The independent site Congreso Abierto (congresoabiertopy.com) added a Debate section that splits the Diarios de Sesiones of the Chamber of Deputies from 2023-07 into contributions by speaker, searchable and each linked to its page in the PDF; the split text is in the project's GitHub repository. The section also links the official audio of the Deputies' sittings since 2025-01 and the YouTube videos of the sittings of both chambers since 2023-07, matched to the sittings by clock time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/235"&gt;Congreso Abierto pull request on the debates&lt;/a&gt;, &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/238"&gt;Congreso Abierto pull request on audio and video&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Senado TV joins the Tigo Star cable line-up</title>
+<link>https://research.openparliament.tv/updates/#2023-10-16-senado-tv-joins-the-tigo-star-cable-line-up</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-10-16-senado-tv-joins-the-tigo-star-cable-line-up</guid>
+<pubDate>Mon, 16 Oct 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-10-16 · Changed · Congress of Paraguay&lt;/p&gt;&lt;p&gt;Senate president Silvio Ovelar signed an agreement with Tigo under which the cable service Tigo Star carries Senado TV, with live coverage of the Senate's sittings and committee meetings, on digital channel 4.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lanacion.com.py/politica/2023/10/16/senado-tv-cierra-acuerdo-comercial-con-tigo-star-para-transmitir-sus-sesiones-en-vivo/"&gt;La Nación article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Senate plans open data and Diario with video</title>
+<link>https://research.openparliament.tv/updates/#2022-12-28-senate-plans-open-data-and-diario-with-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-12-28-senate-plans-open-data-and-diario-with-video</guid>
+<pubDate>Wed, 28 Dec 2022 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2022-12-28 · Planned · Congress of Paraguay&lt;/p&gt;&lt;p&gt;In the fifth open government action plan 2022–2024, which takes over commitments of the Congress's third open parliament plan, the Senate commits to present the Diario de Sesiones on its website with audio and video of the sittings, to provide transcripts of committee meetings and public hearings, and to open legislative data of both chambers (SILpy, Diario de Sesiones) by 2023-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.opengovpartnership.org/documents/paraguay-action-plan-2022-2024/"&gt;Paraguay open government action plan 2022–2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Senate resolution creates the Senado TV channel</title>
+<link>https://research.openparliament.tv/updates/#2020-06-26-senate-resolution-creates-the-senado-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-06-26-senate-resolution-creates-the-senado-tv-channel</guid>
+<pubDate>Fri, 26 Jun 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-06-26 · Planned · Congress of Paraguay&lt;/p&gt;&lt;p&gt;At the end of his term, Senate president Blas Llano signed a resolution that creates and regulates the channel Senado TV, which is to broadcast the Senate's meetings, including those of the committees, whose meetings leave no records in any format. The rules of procedure and the building still had to be adapted.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bacn.gov.py/noticias/9273/presidente-de-la-camara-de-senadores-establece-creacion-de-senado-tv"&gt;Library and Archive of Congress news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Satellite TV operators must carry TV Cámara</title>
+<link>https://research.openparliament.tv/updates/#2018-10-12-satellite-tv-operators-must-carry-tv-camara</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-10-12-satellite-tv-operators-must-carry-tv-camara</guid>
+<pubDate>Fri, 12 Oct 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-10-12 · Changed · Congress of Paraguay&lt;/p&gt;&lt;p&gt;Conatel Resolution 1735 obliges the satellite pay-TV operators (Tigo, Claro, Personal) to include TV Cámara, the Chamber of Deputies' channel with its sittings, in their channel line-ups where technically feasible. The chamber had asked the regulator for this in April.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ultimahora.com/conatel-obliga-emitir-senal-tv-camara-n2776387"&gt;Última Hora article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Senate drops its planned TV Senado channel</title>
+<link>https://research.openparliament.tv/updates/#2016-06-09-senate-drops-its-planned-tv-senado-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-06-09-senate-drops-its-planned-tv-senado-channel</guid>
+<pubDate>Thu, 09 Jun 2016 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2016-06-09 · Discontinued · Congress of Paraguay&lt;/p&gt;&lt;p&gt;In a note of 9 June to the Ministry of Finance, Congress president Mario Abdo Benítez cancelled the TV Senado channel, for which the 2016 budget held funds, as no institutional priority. The Senate broadcast its sittings through a contract with Paraná TV instead.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.com.py/edicion-impresa/politica/senado-devuelve-g-3000-millones-del-presupuesto-y-no-creara-canal-televisivo-1491828.html"&gt;ABC Color article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Paraná TV broadcasts Senate sittings free-to-air</title>
+<link>https://research.openparliament.tv/updates/#2016-04-parana-tv-broadcasts-senate-sittings-free-to-air</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-04-parana-tv-broadcasts-senate-sittings-free-to-air</guid>
+<pubDate>Sat, 30 Apr 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-04 · New · Congress of Paraguay&lt;/p&gt;&lt;p&gt;From mid-April, the free-to-air channel Paraná TV broadcast the Senate's sittings under a ten-month contract with Congress.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.abc.com.py/edicion-impresa/politica/senado-devuelve-g-3000-millones-del-presupuesto-y-no-creara-canal-televisivo-1491828.html"&gt;ABC Color article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Datos Abiertos Legislativos portal and app launched</title>
+<link>https://research.openparliament.tv/updates/#2015-11-datos-abiertos-legislativos-portal-and-app-launched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-11-datos-abiertos-legislativos-portal-and-app-launched</guid>
+<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2015-11 · New · Congress of Paraguay&lt;/p&gt;&lt;p&gt;The presidents of both chambers presented Datos Abiertos Legislativos (datos.congreso.gov.py), built with the national ICT secretariat SENATICs, which offers data from SILpy on the bills of both chambers. The report of the Library and Archive of Congress of 2015-11-30 dates the presentation to the week before.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.bacn.gov.py/noticias/4396/datos-abiertos-legislativos"&gt;Library and Archive of Congress news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Congress of Chile · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/CL/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/CL.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Congress of Chile, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Senate sittings streamed with sign language and subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-06-02-senate-sittings-streamed-with-sign-language-and-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-02-senate-sittings-streamed-with-sign-language-and-subtitles</guid>
+<pubDate>Sun, 01 Nov 2026 20:38:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-02 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;TV Senado streams the Senate's plenary sittings on its YouTube channel as a permanent accessible signal, with Chilean Sign Language interpretation in a larger format and simultaneous live subtitles. A first test ran at the constituent sitting of 2026-03-11.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.cl/comunicaciones/noticias/senado-conmemoro-avances-en-accesibilidad-para-la-comunidad-sorda-y"&gt;Senado news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Senate opens its Portal Legislativo</title>
+<link>https://research.openparliament.tv/updates/#2026-03-16-senate-opens-its-portal-legislativo</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-16-senate-opens-its-portal-legislativo</guid>
+<pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-16 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Senate opened Portal Legislativo (portallegislativo.senado.cl), which brings together the procedure of bills in the floor and in committees with an advanced search. As of 2026-11 it also lists the floor sittings since 1990, the votes and the committee sittings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.senado.cl/comunicaciones/noticias/nuevo-portal-legislativo"&gt;Senado news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile, Spanish Parliament: Parlamento AI offers its transcripts through APIs</title>
+<link>https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</guid>
+<pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-09-09 · Changed · National Congress of Chile, Spanish Parliament&lt;/p&gt;&lt;p&gt;The Chilean start-up Parlamento AI (as of 2026-11 Parvel) offered researchers, analysts and developers direct access to its transcripts of parliamentary sessions of Chile and Spain, with metadata on sessions, committees and participants, through REST APIs and as JSON or CSV. Access is set up on request.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/blog/2025-09-09-acceso-directo-datos-parlamentarios"&gt;Parlamento AI blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Parlamento IA transcribes Congress sittings in real time</title>
+<link>https://research.openparliament.tv/updates/#2024-12-15-parlamento-ia-transcribes-congress-sittings-in-real-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-15-parlamento-ia-transcribes-congress-sittings-in-real-time</guid>
+<pubDate>Sun, 15 Dec 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-12-15 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The start-up Parlamento IA (later Parlamento AI; as of 2026-11 Parvel) sells subscriptions to a platform that transcribes the sittings of the Senate and the Chamber of Deputies, shows within about 15 minutes who spoke at which minute, and answers searches over the debates. It had entered the market about 45 days before the article.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/press/241215_el_mercurio_parlamento_ai.pdf"&gt;El Mercurio article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Chamber of Deputies relaunches camara.cl</title>
+<link>https://research.openparliament.tv/updates/#2020-03-12-chamber-of-deputies-relaunches-camara-cl</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-03-12-chamber-of-deputies-relaunches-camara-cl</guid>
+<pubDate>Thu, 12 Mar 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-03-12 · Changed · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Chamber of Deputies launched a redesigned website. Its floor view shows the bills under debate, the votes and the deputies' interventions as the sitting goes on, and committee sittings are streamed live on up to eight screens at once.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.camara.cl/cms/2020/03/12/camara-de-diputados-estrena-hoy-nueva-pagina-web/"&gt;Chamber of Deputies news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Chamber of Deputies transcribes its sittings automatically</title>
+<link>https://research.openparliament.tv/updates/#2019-chamber-of-deputies-transcribes-its-sittings-automatically</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-chamber-of-deputies-transcribes-its-sittings-automatically</guid>
+<pubDate>Tue, 31 Dec 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Chamber of Deputies began to transcribe its sittings automatically in 2019, according to Virginia Carmona, executive secretary of the Chamber's commission on AI policy; the pandemic made the tool more necessary. From 2023 the Chamber built its AI project Caminar on this work.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.laestrella.com.pa/panama/nacional/panama-mira-el-modelo-chileno-del-parlamento-digital-JA17248753"&gt;La Estrella de Panamá article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: CDTV and TV Senado start free-to-air digital signals</title>
+<link>https://research.openparliament.tv/updates/#2018-01-12-cdtv-and-tv-senado-start-free-to-air-digital-signals</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-01-12-cdtv-and-tv-senado-start-free-to-air-digital-signals</guid>
+<pubDate>Fri, 12 Jan 2018 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2018-01-12 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The channels of the Chamber of Deputies (CDTV) and of the Senate (TV Senado) started experimental free-to-air digital terrestrial signals in HD, CDTV in Santiago, Valparaíso and Concepción and TV Senado in Santiago, as a step towards permanent digital concessions. Both had broadcast on cable and as streams before.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.camara.cl/cms/2018/01/12/camara-estrena-oficialmente-senal-abierta-en-santiago-valparaiso-y-concepcion/"&gt;Chamber of Deputies news item&lt;/a&gt;, &lt;a href="https://www.senado.cl/comunicaciones/noticias/en-senal-abierta-y-gratuita-tv-senado-da-paso-la-television-digital-en-la"&gt;Senado news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

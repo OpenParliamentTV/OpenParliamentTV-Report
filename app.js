@@ -172,6 +172,7 @@ function updateFilterCount() {
   const count = countActiveFilters();
   const el = document.getElementById('filterCount');
   el.textContent = count > 0 ? count : '';
+  document.getElementById('resetFilters').disabled = !count;
 }
 
 function updateFilterSummary() {

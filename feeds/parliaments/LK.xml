@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Sri Lanka · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/LK/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/LK.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Sri Lanka, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Thu, 24 Dec 2026 16:58:57 +0100</lastBuildDate>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Parliament website relaunched</title>
+<link>https://research.openparliament.tv/updates/#2025-11-27-parliament-website-relaunched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-27-parliament-website-relaunched</guid>
+<pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-11-27 · Changed · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;The Parliament of Sri Lanka relaunched parliament.lk, its third major redesign since 2006, with a registration portal for citizens (My Parliament). The site holds the Hansard PDFs and the on-demand plenary video archive.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/4971"&gt;Parliament of Sri Lanka news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Sri Lanka Document Datasets include the Hansards</title>
+<link>https://research.openparliament.tv/updates/#2025-10-05-sri-lanka-document-datasets-include-the-hansards</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-05-sri-lanka-document-datasets-include-the-hansards</guid>
+<pubDate>Sun, 05 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-05 · New · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;The Sri Lanka Document Datasets publish parliamentary proceedings (Hansards), court judgments, government publications and news as machine-readable datasets in Sinhala, Tamil and English. They are updated daily and mirrored on GitHub and Hugging Face.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.04124"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: AI pilot for Hansard and committee minutes</title>
+<link>https://research.openparliament.tv/updates/#2025-07-15-ai-pilot-for-hansard-and-committee-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-07-15-ai-pilot-for-hansard-and-committee-minutes</guid>
+<pubDate>Tue, 15 Jul 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-07-15 · Planned · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;At a meeting of the Committee on Public Finance, Parliament ran a pilot of a secure AI platform that converts voice recordings to text for the Hansard reports and committee minutes, a Google AI integration implemented by FinetechHQ. The performance report for 2025 puts the preparation of the Hansard with AI at 20% complete at the end of the year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/4669"&gt;Parliament of Sri Lanka news item&lt;/a&gt;, &lt;a href="https://www.dailymirror.lk/breaking-news/Parliament-to-use-AI-to-prepare-Hansard/108-314327"&gt;Daily Mirror report&lt;/a&gt;, &lt;a href="https://www.parliament.lk/uploads/businessdocs/english/24016_english_2026-07-24.pdf"&gt;Annual Performance Report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Sign-language interpretation in budget debate telecast</title>
+<link>https://research.openparliament.tv/updates/#2021-11-12-sign-language-interpretation-in-budget-debate-telecast</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-11-12-sign-language-interpretation-in-budget-debate-telecast</guid>
+<pubDate>Fri, 12 Nov 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-11-12 · New · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;The live telecast of the 2022 budget debate carried a simultaneous sign-language interpretation, for the first time in the Parliament's history. The sittings were streamed live on the Parliament's Facebook page and YouTube channel and on PEO TV channel 91.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/2334"&gt;Parliament of Sri Lanka news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Sittings streamed live on YouTube and Facebook</title>
+<link>https://research.openparliament.tv/updates/#2020-08-20-sittings-streamed-live-on-youtube-and-facebook</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-08-20-sittings-streamed-live-on-youtube-and-facebook</guid>
+<pubDate>Thu, 20 Aug 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-08-20 · New · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;With the first sitting of the Ninth Parliament, the Department of Communication started streaming the sittings live on the Parliament's YouTube channel and Facebook page, on 51 sitting days in 2020.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parliament.lk/uploads/documents/paperspresented/1650359815038174.pdf"&gt;Annual Performance Report 2020&lt;/a&gt;, &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/1881"&gt;Parliament of Sri Lanka news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Media allowed to broadcast COPA sittings live</title>
+<link>https://research.openparliament.tv/updates/#2019-08-21-media-allowed-to-broadcast-copa-sittings-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-08-21-media-allowed-to-broadcast-copa-sittings-live</guid>
+<pubDate>Wed, 21 Aug 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-08-21 · New · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;The media were allowed to broadcast the proceedings of the Committee on Public Accounts (COPA) live, twelve days after the Committee on Public Enterprises (COPE) was opened to the media.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://adaderana.lk/news/57176"&gt;Ada Derana report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Broadcast cameras open COPE sittings to media</title>
+<link>https://research.openparliament.tv/updates/#2019-08-09-broadcast-cameras-open-cope-sittings-to-media</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-08-09-broadcast-cameras-open-cope-sittings-to-media</guid>
+<pubDate>Fri, 09 Aug 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-08-09 · New · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;A broadcast-quality camera system was installed in the room of the Committee on Public Enterprises (COPE), and COPE sittings were opened to the media from then on.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/1756"&gt;Parliament of Sri Lanka news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Sri Lanka: Parliament Live adds simultaneous interpretation</title>
+<link>https://research.openparliament.tv/updates/#2018-06-05-parliament-live-adds-simultaneous-interpretation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-06-05-parliament-live-adds-simultaneous-interpretation</guid>
+<pubDate>Tue, 05 Jun 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-06-05 · Changed · Parliament of Sri Lanka&lt;/p&gt;&lt;p&gt;The live stream on the website and in the mobile app carries the simultaneous interpretation of the speeches: users switch between the original language and Sinhala, Tamil or English.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.lk/en/home/parliament-news/view/1532"&gt;Parliament of Sri Lanka news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

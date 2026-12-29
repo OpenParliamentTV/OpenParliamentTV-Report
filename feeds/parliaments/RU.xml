@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Federal Assembly of Russia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/RU/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/RU.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Federal Assembly of Russia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 22:39:37 +0100</lastBuildDate>
+<item>
+<title>Federal Assembly of Russia: DumaSpeech corpus of plenary speeches, 2008–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</guid>
+<pubDate>Wed, 16 Dec 2026 22:39:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-13 · New · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;Manuel Asratian (Freie Universität Berlin) published DumaSpeech on Harvard Dataverse (CC0 1.0): about 280,000 plenary speeches of the State Duma from 2008-01 to 2026-06 (5th to 8th convocation), taken from the transcript fragments of the plenary debates on individual bills on duma.gov.ru. Each row is one speech with the original text, the speaker's surname and initials, the faction or role, and the bill under which it was debated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/A3JPMU"&gt;DumaSpeech record on Harvard Dataverse&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: Full-text corpus of State Duma stenograms, 1994–2023</title>
+<link>https://research.openparliament.tv/updates/#2024-10-29-full-text-corpus-of-state-duma-stenograms-1994-2023</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-29-full-text-corpus-of-state-duma-stenograms-1994-2023</guid>
+<pubDate>Tue, 29 Oct 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-10-29 · New · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;Giorgio Comai (OBC Transeuropa) published the Russian state institutions full-text datasets on Discuss Data and in the DARIAH-DE repository, under ODC-By 1.0. One of them holds 6,032 stenograms of transcript.duma.gov.ru from 1994-01-11 to 2023-12-15 as compressed CSV and ODS, with text, title, date and URL per stenogram.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://discuss-data.net/dataset/0578d7fe-35f7-4e9e-a29d-926618a5c6bd/"&gt;Discuss Data record&lt;/a&gt;, &lt;a href="https://doi.org/10.20375/0000-0013-BE18-B"&gt;DARIAH-DE repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: State Duma resumes online broadcasts of plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2023-03-21-state-duma-resumes-online-broadcasts-of-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-03-21-state-duma-resumes-online-broadcasts-of-plenary-sittings</guid>
+<pubDate>Tue, 21 Mar 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-03-21 · Changed · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;The State Duma decided to broadcast its plenary sittings online again, on duma.gov.ru and the channels of Duma TV, five months after it had stopped. The first item of each sitting, the discussion of the agenda, is not broadcast.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://duma.gov.ru/news/56666/"&gt;State Duma news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: YouTube removes the Federation Council's channels</title>
+<link>https://research.openparliament.tv/updates/#2022-10-18-youtube-removes-the-federation-councils-channels</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-10-18-youtube-removes-the-federation-councils-channels</guid>
+<pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2022-10-18 · Discontinued · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;YouTube blocked the channels of the Federation Council and of its television channel Vmeste-RF and deleted all their videos without a possibility of restoring them. The Council's broadcasts remain available on VK, Odnoklassniki, Rutube, Telegram and Yandex Zen.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://tass.com/society/1524137"&gt;TASS news item&lt;/a&gt;, &lt;a href="http://council.gov.ru/events/news/139188/"&gt;Federation Council news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: State Duma stops online broadcasts of plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-10-17-state-duma-stops-online-broadcasts-of-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-10-17-state-duma-stops-online-broadcasts-of-plenary-sittings</guid>
+<pubDate>Mon, 17 Oct 2022 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2022-10-17 · Discontinued · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;The Council of the State Duma ended the live internet broadcasts of plenary sittings on the Duma's website, citing the legislation on the war. The live picture remained available only in deputies' offices and to accredited journalists in the press centre; the sittings stayed available as recordings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.kommersant.ru/doc/5887558"&gt;Kommersant article&lt;/a&gt;, &lt;a href="https://www.currenttime.tv/a/gosduma-onlayn-translyatsii/32089710.html"&gt;Current Time news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: YouTube blocks the Duma TV channel</title>
+<link>https://research.openparliament.tv/updates/#2022-04-09-youtube-blocks-the-duma-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-09-youtube-blocks-the-duma-tv-channel</guid>
+<pubDate>Sat, 09 Apr 2022 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2022-04-09 · Discontinued · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;YouTube blocked Duma TV, the State Duma's television channel. The Duma's own website keeps publishing a recording of each plenary sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zona.media/news/2022/04/09/yt"&gt;Mediazona news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: dekoder corpus of 385,000 State Duma speeches</title>
+<link>https://research.openparliament.tv/updates/#2021-10-08-dekoder-corpus-of-385-000-state-duma-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-10-08-dekoder-corpus-of-385-000-state-duma-speeches</guid>
+<pubDate>Fri, 08 Oct 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-10-08 · New · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;dekoder published on Discuss Data the data behind Die Duma spricht, its term frequency tool made with Novaya Gazeta: more than 385,000 speeches and oral contributions in the State Duma from 1994-01-11 to 2021-06-17, taken from the Duma API, and a database of the deputies and Federation Council members since 1994.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://discuss-data.net/dataset/fb52dac2-66e3-47a3-86c5-b2a3dadf41bf/"&gt;Discuss Data record&lt;/a&gt;, &lt;a href="https://duma.dekoder.org/en"&gt;Die Duma spricht tool page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: Redesigned duma.gov.ru goes online in test mode</title>
+<link>https://research.openparliament.tv/updates/#2018-04-02-redesigned-duma-gov-ru-goes-online-in-test-mode</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-04-02-redesigned-duma-gov-ru-goes-online-in-test-mode</guid>
+<pubDate>Mon, 02 Apr 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-04-02 · Changed · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;The State Duma put a redesigned duma.gov.ru online, with a layout for all devices, to run in test mode for several months. Stenograms and legal databases are reached through the services section.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://vz.ru/news/2018/4/2/915457.html"&gt;Vzglyad news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: State Duma establishes its own parliamentary television</title>
+<link>https://research.openparliament.tv/updates/#2017-07-20-state-duma-establishes-its-own-parliamentary-television</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-07-20-state-duma-establishes-its-own-parliamentary-television</guid>
+<pubDate>Thu, 20 Jul 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-07-20 · Planned · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;The State Duma adopted a resolution establishing the state federal mass medium Parliamentary Television of the State Duma, which was to start broadcasting in 2018-01.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://duma.gov.ru/news/14124/"&gt;State Duma news item&lt;/a&gt;, &lt;a href="https://www.pnp.ru/social/gosduma-sozdayot-sobstvennoe-televidenie.html"&gt;Parlamentskaya Gazeta article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

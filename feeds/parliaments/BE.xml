@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Belgian Federal Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/BE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/BE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Belgian Federal Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 14:07:24 +0100</lastBuildDate>
+<item>
+<title>Belgian Federal Parliament: Chamber ends its analytical record</title>
+<link>https://research.openparliament.tv/updates/#2026-07-16-chamber-ends-its-analytical-record</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-16-chamber-ends-its-analytical-record</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-07-16 · Discontinued · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;The Chamber adopted a reform of its records: once the rule change is in force, the analytical record (Compte rendu analytique / Beknopt Verslag), its translated summary of the debates, is no longer distributed, and translations of speeches exist only as simultaneous interpretation in the digital record. A provisional record in the speakers' languages follows each sitting; the final full record will be bilingual, translated with AI, once a new application for it is operational.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;amp;language=fr&amp;amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?legislist=legisnr&amp;amp;dossierID=1634"&gt;Chamber file 56K1634&lt;/a&gt;, &lt;a href="https://www.dekamer.be/flwb/pdf/56/1634/56K1634001.pdf"&gt;Proposal DOC 56 1634/001&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: The Chamber Better transcribes Chamber meetings automatically</title>
+<link>https://research.openparliament.tv/updates/#2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically</guid>
+<pubDate>Mon, 28 Dec 2026 13:02:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-15 · New · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;The Chamber Better, an independent commercial platform, released its first version with the recordings of the Chamber's plenary and committee meetings since 2025-02-03, the live streams, the agenda and the documents. Automatic transcripts are linked to the video with speaker and time; without an account only the first five minutes of a transcript are shown, and full transcripts, downloads and subtitle files need a subscription.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.dekamer-better.be/en/release-notes"&gt;The Chamber Better release notes&lt;/a&gt;, &lt;a href="https://www.dekamer-better.be/en/faq"&gt;The Chamber Better FAQ&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: zijwerkenvooru.be shows plenary questions and votes</title>
+<link>https://research.openparliament.tv/updates/#2025-05-zijwerkenvooru-be-shows-plenary-questions-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-zijwerkenvooru-be-shows-plenary-questions-and-votes</guid>
+<pubDate>Sat, 31 May 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-05 · New · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;Alexander Ameye presented zijwerkenvooru.be, a Dutch-language site built by a scraper of the Chamber's HTML plenary records that shows the oral questions with their discussion, the votes of each member and the bills, by member, party, meeting and topic, and is to be updated each week with the new record. Members' declared incomes come from public.regimand.be.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20250502144551/https://ameye.dev/notes/zij-werken-voor-u/"&gt;Alexander Ameye blog post (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: Plenum.be archive of Chamber debates rebuilt</title>
+<link>https://research.openparliament.tv/updates/#2022-plenum-be-archive-of-chamber-debates-rebuilt</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-plenum-be-archive-of-chamber-debates-rebuilt</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2022 · Changed · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;Textgain rebuilt Plenum.be for the history department of the University of Antwerp: the full-text archive of the Chamber's plenary and committee debates since 1830, made by OCR of the printed proceedings (183 million words, Dutch and French). The rebuilt site adds a search and speaker and intervention-type metadata, and serves the texts from a database through an API.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.textgain.com/projects/making-parliamentary-proceedings-more-accessible/"&gt;Textgain project page&lt;/a&gt;, &lt;a href="https://plenum.be/"&gt;Plenum.be home page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches dataset of eight chambers</title>
+<link>https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</guid>
+<pubDate>Fri, 09 Sep 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-09-09 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;Christine Sylvester, Zachary Greene and Benedikt Ebing published ParlEE Plenary Speeches on Harvard Dataverse: the plenary speeches of the legislative chambers of Austria, Belgium, France, Germany, Hungary, Ireland, Portugal and the United Kingdom from 2009 to 2019, split into sentences with date, speaker and party.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/ZY3RV7"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>12 parliaments: ParlaMint 2.0 adds twelve parliaments</title>
+<link>https://research.openparliament.tv/updates/#2021-05-10-parlamint-2-0-adds-twelve-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-05-10-parlamint-2-0-adds-twelve-parliaments</guid>
+<pubDate>Mon, 10 May 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-05-10 · New · 12 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers' Wikipedia articles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/1388"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: Federal Parliament API built from plenary records</title>
+<link>https://research.openparliament.tv/updates/#2021-05-07-federal-parliament-api-built-from-plenary-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-05-07-federal-parliament-api-built-from-plenary-records</guid>
+<pubDate>Fri, 07 May 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-05-07 · New · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;Laurens Debackere and four other Ghent University computer science students published the Federal Parliament API (parlement.thundr.be), built by an open-source scraper of the Chamber's HTML plenary records: per legislature from 52 (2007), the members and the plenary meetings with their votes, rebuilt every weekday. Visualisations of the data are at parlement-in-data.thundr.be.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.thundr.be/blog/2021-05-07-parliament/"&gt;Thundr blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: Sign language interpretation of plenary question time</title>
+<link>https://research.openparliament.tv/updates/#2021-03-sign-language-interpretation-of-plenary-question-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-03-sign-language-interpretation-of-plenary-question-time</guid>
+<pubDate>Wed, 31 Mar 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-03 · New · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;From the start of 2021-03, two interpreters, for French Belgian Sign Language (LSFB) and Flemish Sign Language (VGT), appear in the picture of the oral questions to the government at the start of each Thursday plenary sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.lachambre.be/kvvcr/pdf_sections/pri/magazine/027_Magazine_FR_WEB.pdf"&gt;Chamber magazine 27&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>13 parliaments: ParlaMint grants for thirteen more parliaments</title>
+<link>https://research.openparliament.tv/updates/#2020-11-20-parlamint-grants-for-thirteen-more-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-11-20-parlamint-grants-for-thirteen-more-parliaments</guid>
+<pubDate>Fri, 20 Nov 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-11-20 · Planned · 13 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/content/parlamint-call-new-languages"&gt;CLARIN call page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Belgian Federal Parliament: Tender for a media asset management system</title>
+<link>https://research.openparliament.tv/updates/#2020-04-10-tender-for-a-media-asset-management-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-04-10-tender-for-a-media-asset-management-system</guid>
+<pubDate>Fri, 10 Apr 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-04-10 · Planned · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;The Chamber tendered a four-year framework agreement with one supplier for a professional audiovisual media asset management (MAM) solution and related services. It awarded the contract to Videohouse on 2021-10-19, out of five offers.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/170783-2020"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/541504-2021"&gt;TED award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

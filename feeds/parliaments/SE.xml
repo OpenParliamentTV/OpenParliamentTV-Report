@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Swedish Riksdag · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/SE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/SE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Swedish Riksdag, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: MCP servers for records of five parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1"&gt;Canada server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1"&gt;Switzerland server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1"&gt;EU server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md"&gt;EU server changelog&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1"&gt;UK server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1"&gt;Sweden server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: AI subtitles for Webb-TV videos</title>
+<link>https://research.openparliament.tv/updates/#2026-06-11-ai-subtitles-for-webb-tv-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-11-ai-subtitles-for-webb-tv-videos</guid>
+<pubDate>Mon, 26 Oct 2026 21:04:22 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-11 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The Riksdag adds subtitles made with speech-to-text models from KBLab (including KB-Whisper) to a selection of new Webb-TV videos of plenary sittings, introduced step by step; live streams have none. The video data of a debate in the open data API gives the WebVTT file URL and marks it as AI-generated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riksdagen.se/sv/om-webbplatsen/hjalp-och-support/sa-fungerar-webb-tv/"&gt;Riksdag help page on Webb-TV&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: MCP server for Riksdag documents and speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-05-06-mcp-server-for-riksdag-documents-and-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-06-mcp-server-for-riksdag-documents-and-speeches</guid>
+<pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-06 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;Magnus Kolsjö published mcp-for-riksdagens-oppna-data (AGPL-3.0) on GitHub, with 2.0.0 as its first release: an MCP server over the Riksdag's open data API that searches documents from 1867 on, among them the protocols, with semantic search within a document, and returns the full text of debate speeches (anföranden), votes and members. Scanned documents carry their OCR text and a link to the PDF.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/MagnusKolsjo/mcp-for-riksdagens-oppna-data/releases/tag/v2.0.0"&gt;GitHub release v2.0.0&lt;/a&gt;, &lt;a href="https://github.com/MagnusKolsjo/mcp-for-riksdagens-oppna-data"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: SVT Forum ends its scheduled Riksdag broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2026-03-30-svt-forum-ends-its-scheduled-riksdag-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-30-svt-forum-ends-its-scheduled-riksdag-broadcasts</guid>
+<pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-03-30 · Discontinued · Swedish Riksdag&lt;/p&gt;&lt;p&gt;SVT announced cost cuts in which SVT Forum, the public broadcaster's live coverage of Riksdag debates, press conferences and seminars, disappears as a brand and merges into SVT Nyheter. Its scheduled Tuesday-to-Friday broadcasts ended in the autumn of 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://omoss.svt.se/arkiv/bloggarkiv/2026-03-30-sa-bidrar-divisionen-for-nyheter-och-sport-till-svts-kostnadssankning.html"&gt;SVT blog post&lt;/a&gt;, &lt;a href="https://www.svt.se/kontakt/svt-forum"&gt;SVT help page on SVT Forum&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: Riksdag &amp; Regering MCP server for open data</title>
+<link>https://research.openparliament.tv/updates/#2025-11-19-riksdag-regering-mcp-server-for-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-19-riksdag-regering-mcp-server-for-open-data</guid>
+<pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-11-19 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;Isak Skogstad published Riksdag &amp;amp; Regering MCP (MIT) on npm and GitHub, an MCP server through which AI assistants query the Riksdag's open data API, including the speeches (anföranden) of the Chamber, members, documents and votes, and documents of the Government Offices through g0v.se.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/isakskogstad/Riksdag-Regering-MCP"&gt;GitHub README&lt;/a&gt;, &lt;a href="https://registry.npmjs.org/riksdag-regering-mcp"&gt;npm registry record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: RixVox-v2 aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-05-23-rixvox-v2-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-05-23-rixvox-v2-aligned-speech-corpus</guid>
+<pubDate>Fri, 23 May 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-05-23 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;KBLab published RixVox-v2 on Hugging Face: about 23,000 hours of Riksdag debate audio from 1966 to 2024, force-aligned at sentence level with the protocols and speeches (ODC-BY 1.0).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2505.17538v1"&gt;KBLab paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: People &amp; Parliament interface for comparative debate research</title>
+<link>https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</guid>
+<pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: Pre-study on subtitling Riksdag broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2024-02-15-pre-study-on-subtitling-riksdag-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-15-pre-study-on-subtitling-riksdag-broadcasts</guid>
+<pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-02-15 · Planned · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The Riksdag administration reported a pre-study on subtitling the broadcasts and videos from the Riksdag, with the expected result that by 2026 they meet the subtitling requirements of the Swedish law on accessible digital public services.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_hb04rs1/"&gt;Riksdag administration annual report 2023&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: Open data documentation moves to riksdagen.se</title>
+<link>https://research.openparliament.tv/updates/#2023-09-18-open-data-documentation-moves-to-riksdagen-se</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-09-18-open-data-documentation-moves-to-riksdagen-se</guid>
+<pubDate>Mon, 18 Sep 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-09-18 · Changed · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The information and documentation of the Riksdag's open data (API, datasets and reports) moved from data.riksdagen.se into riksdagen.se. Integrations built on the open data keep working.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2023/sep/18/riksdagens-oppna-data-hittas-nu-via-riksdagen-se_cmsb439c6a7-72a0-48df-933f-d7642f7dcac7sv/"&gt;Riksdag news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: People's Majlis, Maldives · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MV/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MV.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the People's Majlis, Maldives, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 09 Dec 2026 13:30:16 +0100</lastBuildDate>
+<item>
+<title>People's Majlis, Maldives: Majlis Dhivehi speech recognition corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-06 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;Majlis Dhivehi ASR (CC BY 4.0) was published on Hugging Face: about 32 hours from 31 plenary sittings of the 20th People's Majlis, cut into short clips, each with the spoken words in Thaana script. Dhivehi Majlis Speech followed on 2026-12-25, behind an access request: about 676 hours from 621 sittings of the 19th and 20th Majlis, force-aligned from the published sitting records, each clip with its speaker label, YouTube video and start and end time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/mohamedhussain87/majlis-dhivehi-asr"&gt;Majlis Dhivehi ASR dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/mohamedhussain87/dhivehi-majlis-speech"&gt;Dhivehi Majlis Speech dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Hansard unit introduces Dhivehi speech-to-text software</title>
+<link>https://research.openparliament.tv/updates/#2024-05-hansard-unit-introduces-dhivehi-speech-to-text-software</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-05-hansard-unit-introduces-dhivehi-speech-to-text-software</guid>
+<pubDate>Fri, 31 May 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-05 · Planned · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;The CPA Benchmarks report on the People's Majlis (self-assessment of 2024-02-12 to 2024-02-16) states that the Hansard Department is introducing software that transcribes the proceedings from spoken Dhivehi to text in real time. According to the report, the department reports plenary sittings within 36 hours and committee proceedings within five days, and the Hansard transcripts are uploaded to the website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cpahq.org/media/ierp210t/cpa_benchmarks_report_maldives_may_2024.pdf"&gt;CPA Benchmarks report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Dhivehi Majlis Speech dataset from six sessions</title>
+<link>https://research.openparliament.tv/updates/#2023-07-22-dhivehi-majlis-speech-dataset-from-six-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-22-dhivehi-majlis-speech-dataset-from-six-sessions</guid>
+<pubDate>Sat, 22 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-22 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;Javaabu published Dhivehi Majlis Speech 1.0 on Hugging Face (Apache 2.0, gated): 5,807 utterances (10.8 hours) from six sessions of the People's Majlis, with transcripts annotated by Javaabu from data the Majlis provided, split for speech recognition training. The card does not name the sessions or give the positions of the utterances in the recordings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/javaabu/dhivehi-majlis-speech"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Sign language interpretation of all sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-04-18-sign-language-interpretation-of-all-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-18-sign-language-interpretation-of-all-sittings</guid>
+<pubDate>Mon, 18 Apr 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-04-18 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;The Majlis began to interpret all sittings, and major interviews, into sign language, with an interpreter hired by the secretariat. Committee meetings were to follow.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://southasiamonitor.org/maldives/maldives-includes-sign-language-broadcasting-parliament-session"&gt;South Asia Monitor report&lt;/a&gt;, &lt;a href="https://psmnews.mv/en/101359"&gt;PSM News item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Majlis Library and Digital Archive opened</title>
+<link>https://research.openparliament.tv/updates/#2021-02-04-majlis-library-and-digital-archive-opened</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-02-04-majlis-library-and-digital-archive-opened</guid>
+<pubDate>Thu, 04 Feb 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-02-04 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;President Ibrahim Mohamed Solih opened the Library and Digital Archive of the People's Majlis. The digital archive holds documents on the history of the parliament, the records of the sittings, presidential addresses and budget documents, which the Majlis had been digitising since 2019.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://majlis.gov.mv/en/news-event/45"&gt;People's Majlis news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: New website presented at 19th Majlis orientation</title>
+<link>https://research.openparliament.tv/updates/#2019-05-27-new-website-presented-at-19th-majlis-orientation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-05-27-new-website-presented-at-19th-majlis-orientation</guid>
+<pubDate>Mon, 27 May 2019 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2019-05-27 · Changed · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;The People's Majlis presented the features of its new website at the opening of the orientation programme for the members elected to the 19th Majlis. On the site, majlis.gov.mv, each sitting from the 19th Majlis on has a page with its agenda and its verbatim sitting record as PDF.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://old.majlis.gov.mv/di/18938"&gt;People's Majlis news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: PSM launches Majlis TV, a parliamentary channel</title>
+<link>https://research.openparliament.tv/updates/#2016-06-22-psm-launches-majlis-tv-a-parliamentary-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-06-22-psm-launches-majlis-tv-a-parliamentary-channel</guid>
+<pubDate>Wed, 22 Jun 2016 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2016-06-22 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;The state broadcaster PSM had launched Majlis TV, the channel on parliamentary affairs announced in 2015-07; the reports give no launch date. PSM describes it as a channel for content on parliament and its proceedings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://maldivesindependent.com/business/state-broadcaster-to-provide-cable-tv-service-124966"&gt;Maldives Independent report&lt;/a&gt;, &lt;a href="https://psmnews.mv/en/23277"&gt;PSM News item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: PSM announces a channel on parliamentary affairs</title>
+<link>https://research.openparliament.tv/updates/#2015-07-psm-announces-a-channel-on-parliamentary-affairs</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-07-psm-announces-a-channel-on-parliamentary-affairs</guid>
+<pubDate>Fri, 31 Jul 2015 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2015-07 · Planned · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;Public Service Media (PSM), the state broadcaster set up in 2015-04, announced plans for a television channel on parliamentary affairs, named Majlis, and for an English news channel.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://maldivesindependent.com/politics/chairman-of-state-broadcaster-now-heads-ppms-tv-station-and-news-website-117528"&gt;Maldives Independent report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Live feed to TV stations resumes after protests</title>
+<link>https://research.openparliament.tv/updates/#2015-04-07-live-feed-to-tv-stations-resumes-after-protests</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-04-07-live-feed-to-tv-stations-resumes-after-protests</guid>
+<pubDate>Tue, 07 Apr 2015 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2015-04-07 · Changed · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;The parliament secretariat resumed the live feed of the sittings to television stations. It had stopped the feed after the first sitting of the year (2015-03-02), for the five weeks in which opposition MPs protested in the chamber with whistles, sirens and megaphones.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://transparency.mv/?p=188"&gt;Transparency Maldives parliament update&lt;/a&gt;, &lt;a href="https://maldivesindependent.com/politics/mdp-mps-suspend-protest-for-talks-with-speaker-95813"&gt;Minivan News report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

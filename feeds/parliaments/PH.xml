@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Congress of the Philippines · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PH/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PH.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Congress of the Philippines, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 18:47:59 +0100</lastBuildDate>
+<item>
+<title>Congress of the Philippines: Working Draft publishes timed transcripts of impeachment trial</title>
+<link>https://research.openparliament.tv/updates/#2026-08-21-working-draft-publishes-timed-transcripts-of-impeachment-trial</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-21-working-draft-publishes-timed-transcripts-of-impeachment-trial</guid>
+<pubDate>Mon, 28 Dec 2026 18:47:59 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-21 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;Journalist Jaemark Tordecilla opened Working Draft, a site with an AI-made transcript of each session of the Senate impeachment trial of Vice President Sara Duterte, timed to the official Senate video, with digests and audio overviews. The package of each session on GitHub holds the transcript as JSON, Markdown, WebVTT and SRT.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.manilatimes.net/2026/08/27/campus-press/website-tracks-down-vp-impeachment-trial/2412422"&gt;Manila Times article&lt;/a&gt;, &lt;a href="https://github.com/tordecilla/duterte-impeachment-working-draft/releases/tag/hearing-2026-12-16"&gt;Working Draft release on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Senate TV channel launches on IBC-13</title>
+<link>https://research.openparliament.tv/updates/#2026-10-27-senate-tv-channel-launches-on-ibc-13</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-27-senate-tv-channel-launches-on-ibc-13</guid>
+<pubDate>Thu, 12 Nov 2026 12:30:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-27 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The Senate and the state broadcaster IBC-13 launched Senate TV, a high-definition channel on IBC digital channel 13.3 that carries plenary debates, committee hearings and other proceedings without commentary, daily from 9 am to 9 pm. Cable distribution is to follow.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ibctv13.com/senate-tv-inilunsad-sa-ibc-13-layong-ihatid-ang-mga-pagdinig-at-gawain-ng-senado-sa-publiko/"&gt;IBC-13 article&lt;/a&gt;, &lt;a href="https://newsinfo.inquirer.net/2331315/senate-ibc-launch-senate-tv-channel"&gt;Inquirer article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Impeachment court publishes trial records online</title>
+<link>https://research.openparliament.tv/updates/#2026-07-06-impeachment-court-publishes-trial-records-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-06-impeachment-court-publishes-trial-records-online</guid>
+<pubDate>Thu, 12 Nov 2026 12:30:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-06 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;Francis Escudero, presiding officer of the Senate impeachment court, directed the Clerk of Court to publish the pleadings, motions and other filings in the trial of Vice President Sara Duterte on the Senate website as they are filed, and the journal of proceedings once the court approves it. The articles of impeachment and the answer with their annexes were already online.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cebudailynews.inquirer.net/744901/public-to-get-online-access-to-impeachment-trial-records"&gt;Philippine News Agency report in Cebu Daily News&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Budget conference committee streamed live for first time</title>
+<link>https://research.openparliament.tv/updates/#2025-12-13-budget-conference-committee-streamed-live-for-first-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-13-budget-conference-committee-streamed-live-for-first-time</guid>
+<pubDate>Sat, 13 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-12-13 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The bicameral conference committee on the 2026 budget streamed its deliberations live for the first time, as the House had committed in 2025-08 before the budget deliberations started.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.congress.gov.ph/media/press-releases/9549"&gt;House press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Senate relaunches its website</title>
+<link>https://research.openparliament.tv/updates/#2025-11-11-senate-relaunches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-11-senate-relaunches-its-website</guid>
+<pubDate>Tue, 11 Nov 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-11-11 · Changed · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The Senate of the Philippines launched a redesigned website at senate.gov.ph with its documents, bills and resolutions and the live broadcasts of its sessions and events. The site lists the Senate Journals as PDFs and the YouTube recordings of sittings and hearings; the verbatim transcripts of the sessions are not on it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://tribune.net.ph/2025/11/11/new-senate-website-launched"&gt;Daily Tribune article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Senate opens budget transparency portal</title>
+<link>https://research.openparliament.tv/updates/#2025-09-01-senate-opens-budget-transparency-portal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-01-senate-opens-budget-transparency-portal</guid>
+<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-01 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The Senate opened its Budget Transparency Portal (budget-transparency-portal.senate.gov.ph) for the 2026 budget, with the documents from the National Expenditure Program to the bicameral conference report and a form for public comments. The portal also holds the transcripts of the Senate's budget hearings, whose recordings are on the Senate website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://asianews.network/philippine-senate-launches-national-budget-transparency-online-portal/"&gt;Asia News Network article&lt;/a&gt;, &lt;a href="https://pinglacson.net/2025/12/06/transparency-in-action-lacson-encourages-public-to-check-2026-budget-bill-on-senate-website"&gt;Senator Lacson press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Senate resolution requires budget transcripts and live streams</title>
+<link>https://research.openparliament.tv/updates/#2025-08-13-senate-resolution-requires-budget-transcripts-and-live-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-13-senate-resolution-requires-budget-transcripts-and-live-streams</guid>
+<pubDate>Wed, 13 Aug 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-08-13 · Planned · Congress of the Philippines&lt;/p&gt;&lt;p&gt;The Senate adopted Concurrent Resolution No. 4 on the 2026 budget process. Both chambers are to publish the committee reports, plenary records, amendments and the transcripts of hearings and bicameral conference meetings on their websites in machine-readable formats, and to stream all budget briefings, hearings, plenary debates and bicameral meetings live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://tribune.net.ph/2025/08/13/senate-adopts-reso-for-transparency-in-2026-budget-process"&gt;Daily Tribune article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

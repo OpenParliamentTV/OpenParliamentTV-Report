@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: House of Representatives of Malta · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MT/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MT.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the House of Representatives of Malta, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 06 May 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>House of Representatives of Malta: Tender for a Maltese speech-to-text engine</title>
+<link>https://research.openparliament.tv/updates/#2026-05-06-tender-for-a-maltese-speech-to-text-engine</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-06-tender-for-a-maltese-speech-to-text-engine</guid>
+<pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-05-06 · Planned · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;The Ministry for Justice's Sectoral Procurement Directorate tendered a central speech-to-text engine for Maltese, English and mixed Maltese-English speech, with an editor for correcting the transcripts and a public transcription portal. According to Times of Malta, the tender names court sittings and parliamentary proceedings as its uses and requires the engine to handle parliamentary audio with several speakers; the contractor has eight months to deploy it.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/308409-2026/html"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://timesofmalta.com/article/ai-soon-transcribe-court-parliament-sittings-maltese.1128181"&gt;Times of Malta article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches V4 adds eight parliaments</title>
+<link>https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</guid>
+<pubDate>Mon, 12 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-12 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/TLKVWY"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: New parliament building with recording and web streaming</title>
+<link>https://research.openparliament.tv/updates/#2015-new-parliament-building-with-recording-and-web-streaming</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-new-parliament-building-with-recording-and-web-streaming</guid>
+<pubDate>Thu, 31 Dec 2015 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2015 · New · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;Telmaco completed the audiovisual systems of the new parliament building in Valletta, with robotic cameras in the chamber and committee rooms. Plenary and committee sittings are recorded and streamed with Arbor Media LogDepot, with metadata search and web access through ConnectedViews, live and on demand.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.telmaco.gr/projects/audiovisual-parliament-malta-new-malta-parliament-audiovisual-systems-integration"&gt;Telmaco project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: Television broadcasts of sittings become free-to-air</title>
+<link>https://research.openparliament.tv/updates/#2015-10-12-television-broadcasts-of-sittings-become-free-to-air</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-10-12-television-broadcasts-of-sittings-become-free-to-air</guid>
+<pubDate>Mon, 12 Oct 2015 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2015-10-12 · Changed · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;From budget day, the parliament's TV channel broadcast the sittings free-to-air on UHF channel 66; until then only Melita and GO Interactive customers could watch it. The Speaker had announced the change on 5 October, following an agreement between the House, the public broadcaster PBS and the Malta Broadcasting Authority.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlament.mt/media/96259/pr152238.pdf"&gt;Office of the Speaker press release&lt;/a&gt;, &lt;a href="https://timesofmalta.com/articles/view/20151005/local/free-to-air-broadcasts-from-parliament.587079"&gt;Times of Malta article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: Parliament TV and live plenary web stream start</title>
+<link>https://research.openparliament.tv/updates/#2015-05-04-parliament-tv-and-live-plenary-web-stream-start</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2015-05-04-parliament-tv-and-live-plenary-web-stream-start</guid>
+<pubDate>Mon, 04 May 2015 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2015-05-04 · New · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;With the move to the new parliament building, the House of Representatives started a dedicated television channel, Parlament TV, and from the first sitting there on 2015-05-04 streamed the plenary sittings live as video on its website. The cable operator Melita added the channel as channel 109 for its digital and interactive TV customers.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://web.archive.org/web/20191020190143/https://www.melita.com/parliament-tv-channel-available-to-melita-tv-digital-customers/"&gt;Melita press release (archived copy)&lt;/a&gt;, &lt;a href="https://parlament.mt/media/84298/mill-parlament-nru-9-final.pdf"&gt;mill-Parlament issue 9&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: Live plenary streaming planned for new building</title>
+<link>https://research.openparliament.tv/updates/#2014-06-live-plenary-streaming-planned-for-new-building</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-06-live-plenary-streaming-planned-for-new-building</guid>
+<pubDate>Mon, 30 Jun 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-06 · Planned · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;In his Sette Giugno speech, printed in the Speaker's periodical mill-Parlament, the Speaker said that the plenary sittings would be streamed as video once the House met in its new building, as the committee meetings had been since 2012. During 2014 the Speaker, with the approval of the House Business Committee, reached an agreement with a TV service provider for the live transmission of the debates from the new building.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlament.mt/media/83587/mill-parlament-nru-5-final-online-version.pdf"&gt;mill-Parlament issue 5&lt;/a&gt;, &lt;a href="https://parlament.mt/media/90528/annual-report-2014-mt_en.pdf"&gt;House of Representatives annual report 2014&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: Parliament starts testing live video streams</title>
+<link>https://research.openparliament.tv/updates/#2012-05-07-parliament-starts-testing-live-video-streams</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2012-05-07-parliament-starts-testing-live-video-streams</guid>
+<pubDate>Mon, 07 May 2012 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2012-05-07 · New · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;The House of Representatives started testing live video streaming with a webcam, beginning with a select committee; until then its proceedings had no video. According to the Speaker, the streaming of plenary sittings was to follow once the quality was satisfactory.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.maltatoday.com.mt/news/national/17988/parliament-tests-live-video-streaming-starting-with-franco-debono-s-committee-20120507"&gt;MaltaToday article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Malta: Video streaming of committee meetings approved</title>
+<link>https://research.openparliament.tv/updates/#2011-09-28-video-streaming-of-committee-meetings-approved</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2011-09-28-video-streaming-of-committee-meetings-approved</guid>
+<pubDate>Wed, 28 Sep 2011 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2011-09-28 · Planned · House of Representatives of Malta&lt;/p&gt;&lt;p&gt;The House Business Committee approved the Speaker's proposal of 25 May to stream the meetings of the parliamentary committees as video on the parliament's website, expected in early 2012; until then sittings and meetings were streamed as audio only. Earlier, the Prime Minister had asked the Speaker to start discussions on webcam broadcasts of the plenary sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlament.mt/media/83012/annual-report-2011_en-220212.pdf"&gt;House of Representatives annual report 2011&lt;/a&gt;, &lt;a href="https://www.maltatoday.com.mt/news/national/10715/parliament-committee-to-discuss-web-tv-broadcasts-of-debates"&gt;MaltaToday article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

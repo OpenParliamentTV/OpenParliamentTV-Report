@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Landtag of Liechtenstein · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/LI/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/LI.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Landtag of Liechtenstein, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly, Landtag of Liechtenstein: OpenParlData API declared stable</title>
+<link>https://research.openparliament.tv/updates/#2026-03-openparldata-api-declared-stable</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-openparldata-api-declared-stable</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-03 · Changed · Swiss Federal Assembly, Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;OpenParlData.ch, a project of Opendata.ch, declared its documented API for harmonised Swiss parliamentary data stable (version 1.0). For the Federal Assembly it offers the speech records of the parliament's OData service with links to the Bulletin and video pages, and Wikidata IDs for the speakers. For the Landtag of Liechtenstein it lists the sittings and, per sitting day, the agenda items with links to their protocol pages.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://gitlab.com/opendata.ch/openparldatach"&gt;OpenParlData.ch group README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly, Landtag of Liechtenstein: OpenParlData API beta opens for testing</title>
+<link>https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</guid>
+<pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-08-14 · New · Swiss Federal Assembly, Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;Opendata.ch opened the beta of the OpenParlData API (api.openparldata.ch) for public testing, with documentation and a minimal preview interface. It imports the data of 74 national, cantonal and municipal parliaments in Switzerland and Liechtenstein, from their APIs or websites, and publishes it cleaned and partly harmonised.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://opendata.ch/news/test-our-open-parl-data-api/"&gt;Opendata.ch news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>20 parliaments: GerParCor corpus of German-language parliamentary protocols</title>
+<link>https://research.openparliament.tv/updates/#2022-04-21-gerparcor-corpus-of-german-language-parliamentary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-21-gerparcor-corpus-of-german-language-parliamentary-protocols</guid>
+<pubDate>Thu, 21 Apr 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-04-21 · New · 20 parliaments&lt;/p&gt;&lt;p&gt;The Text Technology Lab of Goethe University Frankfurt published GerParCor: the protocols of the Bundestag, the Bundesrat, all 16 Landtage, the Austrian and the Swiss Nationalrat and the Landtag of Liechtenstein, from three centuries. Scanned protocols, some in Fraktur, were converted by OCR; the corpus is in the UIMA XMI format.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2204.10422"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Landtag of Liechtenstein: Video archive on Vimeo Pro replaces audio archive</title>
+<link>https://research.openparliament.tv/updates/#2017-10-video-archive-on-vimeo-pro-replaces-audio-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-10-video-archive-on-vimeo-pro-replaces-audio-archive</guid>
+<pubDate>Tue, 31 Oct 2017 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2017-10 · New · Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;The Landtag publishes its sittings as video from 2017-10: the video archive on landtag.li links one Vimeo Pro page per sitting, with one video per recording block. The audio archive, which holds the sittings from 2011 to the end of 2017 as audio files, is no longer updated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.landtag.li/videoarchiv"&gt;Landtag video archive notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Landtag of Liechtenstein: Website relaunched with accessible version</title>
+<link>https://research.openparliament.tv/updates/#2013-03-22-website-relaunched-with-accessible-version</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2013-03-22-website-relaunched-with-accessible-version</guid>
+<pubDate>Fri, 22 Mar 2013 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2013-03-22 · Changed · Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;For the start of the new legislative term the Landtag relaunched landtag.li with a new design, a new structure and revised and extended content, and added an accessible version of the website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.landtag.li/news/11134/Neuer-Internetauftritt"&gt;Landtag news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Landtag of Liechtenstein: Landtag protocols 1862–1949 online as scans</title>
+<link>https://research.openparliament.tv/updates/#2012-landtag-protocols-1862-1949-online-as-scans</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2012-landtag-protocols-1862-1949-online-as-scans</guid>
+<pubDate>Mon, 31 Dec 2012 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2012 · New · Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;The Liechtenstein State Archives (Landesarchiv) published the Landtag protocols of 1862 to 1949 as scans of the originals on e-archiv.li, its contribution to the 150th anniversary of the Landtag, prepared from autumn 2011 to summer 2012. The protocols of these years were never printed (handwritten until 1900, then also as typed copies) and are not transcribed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.e-archiv.li/editionHome.aspx?eid=9"&gt;Landesarchiv e-archiv notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

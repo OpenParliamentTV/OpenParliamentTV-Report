@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Finland · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/FI/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/FI.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Finland, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 02 Nov 2026 07:31:39 +0100</lastBuildDate>
+<item>
+<title>Parliament of Finland: Tender for audiovisual material management system</title>
+<link>https://research.openparliament.tv/updates/#2026-06-02-tender-for-audiovisual-material-management-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-02-tender-for-audiovisual-material-management-system</guid>
+<pubDate>Mon, 02 Nov 2026 07:31:39 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-02 · Planned · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Parliamentary Office tendered a SaaS system to manage its video, audio, image and graphics material as one archive, including the plenary recordings with their timecoded speaker data, with migration from the current sources, transfer to long-term preservation and interfaces for publishing.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/376391-2026"&gt;TED contract notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Pre-2015 parliamentary documents to enter open data</title>
+<link>https://research.openparliament.tv/updates/#2026-pre-2015-parliamentary-documents-to-enter-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-pre-2015-parliamentary-documents-to-enter-open-data</guid>
+<pubDate>Mon, 02 Nov 2026 07:31:39 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026 · Planned · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Parliamentary Office reported that it started a project in 2025 to bring the parliamentary documents from before 2015 into its open data, which held the documents from 2015 on.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2025.pdf"&gt;Parliamentary Office activity report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Workshop on parliamentary video and minutes as data</title>
+<link>https://research.openparliament.tv/updates/#2026-05-19-workshop-on-parliamentary-video-and-minutes-as-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-19-workshop-on-parliamentary-video-and-minutes-as-data</guid>
+<pubDate>Tue, 19 May 2026 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-05-19 · Event · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Finnish Conference of Linguistics (Kielitieteen päivät) in Joensuu held a workshop on the video recordings and minutes of parliaments as research material. Most talks used the plenary minutes of the Eduskunta, among them one on how the minutes are edited, and the Eduskunta presented the plenary speeches as open data in its renewed web service; other talks used the records of the French, German, British, Belgian and Swiss parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://sites.uef.fi/kielitieteenpaivat2026/tyopajat/"&gt;Kielitieteen päivät workshop programme&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Finnish Parliament ASR Dataset of plenary speaker turns</title>
+<link>https://research.openparliament.tv/updates/#2026-04-12-finnish-parliament-asr-dataset-of-plenary-speaker-turns</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-12-finnish-parliament-asr-dataset-of-plenary-speaker-turns</guid>
+<pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-12 · New · Parliament of Finland&lt;/p&gt;&lt;p&gt;Samuli Sillanpää published the Finnish Parliament ASR Dataset (CC BY 4.0) on Hugging Face: 482 hours of speaker turns from 250 plenary sessions of 2016-05 to 2019-02, cut from the web broadcast recordings and aligned with the minutes. Each segment gives the minutes text, a Whisper transcript, the speaker, the party and its start and end second in the session audio; segments with more than 30 % character errors against the minutes are left out.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/samuli/eduskunta-asr"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Website relaunch and open data API</title>
+<link>https://research.openparliament.tv/updates/#2026-03-30-website-relaunch-and-open-data-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-30-website-relaunch-and-open-data-api</guid>
+<pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-30 · New · Parliament of Finland&lt;/p&gt;&lt;p&gt;The parliament relaunched eduskunta.fi and opened api.eduskunta.fi, a documented API with one JSON record per speech (speaker, party, UTC start and end time, text). The old and the new website ran in parallel until 2026-06. The previous open data service avoindata.eduskunta.fi shuts down at the end of 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.solita.fi/news/the-parliament-of-finland-and-solita-renew-the-parliaments-website/"&gt;Solita news&lt;/a&gt;, &lt;a href="https://avoindata.eduskunta.fi/"&gt;avoindata.eduskunta.fi notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Nord-Parl-TTS speech dataset from parliament recordings</title>
+<link>https://research.openparliament.tv/updates/#2025-09-22-nord-parl-tts-speech-dataset-from-parliament-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-22-nord-parl-tts-speech-dataset-from-parliament-recordings</guid>
+<pubDate>Mon, 22 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-22 · New · Parliament of Finland&lt;/p&gt;&lt;p&gt;Aalto University and KTH published Nord-Parl-TTS on Hugging Face (gated, CC BY-NC-ND 4.0) for speech synthesis: 900 hours of Finnish speech from recordings of the Finnish Parliament and 5,090 hours of Swedish speech processed from RixVox-v2.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2509.17988"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Beta website with new open data API</title>
+<link>https://research.openparliament.tv/updates/#2025-08-20-beta-website-with-new-open-data-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-20-beta-website-with-new-open-data-api</guid>
+<pubDate>Wed, 20 Aug 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-08-20 · New · Parliament of Finland&lt;/p&gt;&lt;p&gt;The parliament opened a public beta of its new website at julkinen.beta.eduskunta.fi, with the parliamentary documents published from 2015 on, and an open data API at api.julkinen.beta.eduskunta.fi that returns JSON with documented data structures. Datasets can be downloaded from the search results; older documents were to follow.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.eduskunta.fi/fi/tiedotteet/kokeile-eduskunnan-beta-sivustoa/"&gt;eduskunta.fi press release&lt;/a&gt;, &lt;a href="https://www.eduskunta.fi/fi/tiedotteet/kokeile-uutta-eduskuntafi-sivustoa-ja-anna-palautetta/"&gt;eduskunta.fi press release of 2025-09-22&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Dataset of all plenary speeches 1907–2018</title>
+<link>https://research.openparliament.tv/updates/#2025-06-23-dataset-of-all-plenary-speeches-1907-2018</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-23-dataset-of-all-plenary-speeches-1907-2018</guid>
+<pubDate>Mon, 23 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-23 · New · Parliament of Finland&lt;/p&gt;&lt;p&gt;Salla Simola, Jeremias Nieminen and Janne Tukiainen published on Figshare all plenary speeches of the Finnish Parliament from 1907 to 2018, taken by OCR from the PDF minutes, each with year, source PDF and start page, speaker ID and language (Finnish or Swedish), raw and preprocessed text, and a linked table of speaker characteristics such as party, government membership and electoral district.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-025-05056-y"&gt;Scientific Data paper&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Market consultation for new plenary hall system</title>
+<link>https://research.openparliament.tv/updates/#2025-06-11-market-consultation-for-new-plenary-hall-system</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-11-market-consultation-for-new-plenary-hall-system</guid>
+<pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-06-11 · Planned · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Parliamentary Office asked vendors for technical options and estimates of duration and cost for renewing the plenary hall system (istuntosalijärjestelmä), with a tender, if any, in summer 2026 at the earliest. The renewal, the Sali 2030 project, replaces the hardware and software of the plenary hall and is part of the operating and financial plan 2026–2029.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/376353-2025"&gt;TED planning notice&lt;/a&gt;, &lt;a href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toiminta-ja-talousuunnitelma-2026-2029.pdf"&gt;Parliamentary Office operating and financial plan 2026–2029&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

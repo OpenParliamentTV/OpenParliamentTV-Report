@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: General Assembly of Uruguay · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/UY/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/UY.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the General Assembly of Uruguay, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 21 Dec 2026 11:46:12 +0100</lastBuildDate>
+<item>
+<title>General Assembly of Uruguay: AI search answers questions from parliamentary records</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-ai-search-answers-questions-from-parliamentary-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-ai-search-answers-questions-from-parliamentary-records</guid>
+<pubDate>Mon, 21 Dec 2026 11:46:12 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-09 · New · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Parliament added an AI mode to the search of parlamento.gub.uy that answers questions in plain language from its official records since 1985, such as what a law says, how it was voted or where a bill stands. Each statement in an answer links to the law, Diario de Sesiones or bill file it comes from. The service is free, needs no account and runs on Antel's infrastructure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/1798493"&gt;Parliament news item&lt;/a&gt;, &lt;a href="https://ladiaria.com.uy/politica/articulo/2026/12/parlamento-incorporo-plataforma-de-inteligencia-artificial-que-tipo-de-consultas-pueden-hacerse/"&gt;la diaria article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Workshop on citizens' data needs for Mirador Ciudadano</title>
+<link>https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</guid>
+<pubDate>Mon, 21 Dec 2026 11:46:12 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-12 · Event · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Parliament held a workshop with academics, NGOs and civil society groups to choose the data and visualisations of the Mirador Ciudadano, the open data platform of commitment 15 of Uruguay's sixth national open government plan. The platform is to show attendance at plenary and committee sittings and the bills, requests for information and interpellations, filtered by period, party, location, age and gender.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/982847"&gt;Parliament announcement&lt;/a&gt;, &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/1796385"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Chamber digitises investigative committee minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-03-01-chamber-digitises-investigative-committee-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-01-chamber-digitises-investigative-committee-minutes</guid>
+<pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-03-01 · Planned · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Chamber of Representatives began digitising the minutes of its investigative committees with the General Archive of the University of the Republic, which trained staff and built a scanner for the volumes. The Chamber's President called it the start of digitising all its historical documents for public access.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/960215"&gt;Chamber news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Plan commits Parliament to data platform, diary search</title>
+<link>https://research.openparliament.tv/updates/#2025-10-03-plan-commits-parliament-to-data-platform-diary-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-03-plan-commits-parliament-to-data-platform-diary-search</guid>
+<pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-10-03 · Planned · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;Uruguay presented its sixth open government action plan (2025–2029). Both chambers commit to a Mirador Ciudadano platform with open data on attendance, bills and topics (prototype 2026-06, launch 2027-06), and the Senate to a plain-language query tool over laws, committee reports and session diaries with links to the documents (public tool 2028-03).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/noticias/uruguay-presenta-sexto-plan-gobierno-abierto"&gt;Agesic news item&lt;/a&gt;, &lt;a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/sexto-plan-accion-nacional-gobierno-abierto-2025-2029/linea-accion-13"&gt;plan, commitment 15&lt;/a&gt;, &lt;a href="https://www.gub.uy/agencia-gobierno-electronico-sociedad-informacion-conocimiento/comunicacion/publicaciones/sexto-plan-accion-nacional-gobierno-abierto-2025-2029/linea-accion-16"&gt;plan, commitment 18&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Chamber diary list published as open data</title>
+<link>https://research.openparliament.tv/updates/#2025-06-25-chamber-diary-list-published-as-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-25-chamber-diary-list-published-as-open-data</guid>
+<pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-25 · New · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Chamber of Representatives published the list of its plenary Diarios de Sesiones on the national open data catalogue, in JSON and CSV with a metadata file: legislature, period and period type, session date, diary number and the link to the PDF.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-crr-diario_de_sesiones"&gt;catalogue dataset record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Chamber activity and attendance as open data</title>
+<link>https://research.openparliament.tv/updates/#2024-07-12-chamber-activity-and-attendance-as-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-12-chamber-activity-and-attendance-as-open-data</guid>
+<pubDate>Fri, 12 Jul 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-07-12 · New · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Chamber of Representatives published its plenary and committee activities since 1993 on the national open data catalogue, as JSON and CSV per legislature from an endpoint on parlamento.gub.uy with date parameters. The members' attendance since 2005 followed on 2024-07-15.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-actividades-de-la-camara-de-representantes"&gt;catalogue record of the activities&lt;/a&gt;, &lt;a href="https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-asistencias-a-la-camara-de-representantes"&gt;catalogue record of the attendance&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Senate publishes open datasets</title>
+<link>https://research.openparliament.tv/updates/#2024-06-18-senate-publishes-open-datasets</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-06-18-senate-publishes-open-datasets</guid>
+<pubDate>Tue, 18 Jun 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-06-18 · New · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Senate published datasets on its website and the national open data catalogue under its open government commitment: plenary and committee activities since 1993 with date and time (JSON and CSV per legislature), plenary attendance, committees, distributed documents, bills entered, information requests and laws.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://catalogodatos.gub.uy/dataset/parlamento-del-uruguay-actividades-del-senado"&gt;catalogue dataset record&lt;/a&gt;, &lt;a href="https://parlamento.gub.uy/noticiasyeventos/noticias/senadores/772343"&gt;Senate news item of 2024-06-24&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Senate workshop on open legislative data</title>
+<link>https://research.openparliament.tv/updates/#2023-06-15-senate-workshop-on-open-legislative-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-06-15-senate-workshop-on-open-legislative-data</guid>
+<pubDate>Thu, 15 Jun 2023 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2023-06-15 · Event · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Senate invited journalists, civil society, academia and companies to the workshop "De datos públicos a Datos Abiertos Legislativos", run by Agesic's open data programme, to choose the Senate datasets to publish as open data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamento.gub.uy/noticiasyeventos/noticias/senadores/664315"&gt;Senate news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

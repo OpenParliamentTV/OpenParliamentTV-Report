@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Serbia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/RS/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/RS.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Serbia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 29 Dec 2026 07:37:16 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Serbia: Za ili Protiv places Assembly speeches in recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</guid>
+<pubDate>Tue, 29 Dec 2026 07:37:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-18 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Za ili Protiv (zailiprotiv.rs), started on 12 November, reads the National Assembly's roll calls, laws and stenographic notes since 2012 and gives every speech its own address. From 18 November it places each speech in the recordings of the Assembly's video archive by aligning the notes with the sound. Its code (MIT) and data (CC BY 4.0, CSV and JSON) are published on GitHub.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/javni-uvid/zailiprotiv/blob/main/docs/decisions/log.md"&gt;Za ili Protiv decisions log on GitHub&lt;/a&gt;, &lt;a href="https://zailiprotiv.rs/o-projektu"&gt;Za ili Protiv project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Skupština live splits Assembly sittings into speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 10:14:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-25 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Skupština live (skupstina.live) splits the recordings of the National Assembly's sittings into single speeches, each with the speaker, start time and length, the text from the stenographic notes and the votes of the sitting; a click on the text starts the video at that point. Until the stenographic notes of a sitting are published, it shows an automatic transcript.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sd.rs/vesti/info/skupstina-srbije-uzivo-snimci-sednica-govori-poslanika-opomene-i-rezultati-glasanja-2026-11-25"&gt;Srbija Danas article&lt;/a&gt;, &lt;a href="https://skupstina.live/"&gt;Skupština live website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Aligned speech corpora of the National Assembly, 2013–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-08 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;CAWN published two datasets of the Assembly's plenary sittings on Hugging Face on 8 and 14 December (CC BY-SA 4.0): 910.7 hours from 2023-02-02 to 2026-11-25, and 2,150.7 hours from the sitting days of 2013–2022 that ParlaSpeech-RS lacks. Both cut the sound of the Assembly's video archive and the text of its stenographic records into pieces of one speaker, with the times of every word and letter, in the columns of ParlaSpeech-RS.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2023-2026-aligned"&gt;Hugging Face dataset card, 2023–2026&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned"&gt;Hugging Face dataset card, 2013–2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>5 parliaments: ParlaSpeech 4.0 adds the Slovenian parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
+<pubDate>Sat, 07 Nov 2026 14:17:10 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1885"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Parliament of Montenegro, National Assembly of Serbia: FES PARLY charts the debates of three parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-03-fes-parly-charts-the-debates-of-three-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-fes-parly-charts-the-debates-of-three-parliaments</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03 · New · Houses of the Oireachtas, Parliament of Montenegro, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The Friedrich-Ebert-Stiftung published version 2.0 of PARLY, which searches and charts the plenary speeches of the Dáil Éireann (1919–2025, from the Oireachtas API), the Parliament of Montenegro (2021–2025, from the subtitle data of the sitting videos in the parliament's API) and the National Assembly of Serbia (2013–2025, from otvoreniparlament.rs) by term, speaker, party and gender. A hit opens the speeches that contain the term.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://democracy.fes.de/parly.html"&gt;FES PARLY page&lt;/a&gt;, &lt;a href="https://democracy.fes.de/parly-me"&gt;FES PARLY Montenegro page&lt;/a&gt;, &lt;a href="https://democracy.fes.de/parly-rs.html"&gt;FES PARLY Serbia page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Croatian Parliament, National Assembly of Serbia: ParlaSpeech 3.0 adds precise word alignment</title>
+<link>https://research.openparliament.tv/updates/#2025-06-12-parlaspeech-3-0-adds-precise-word-alignment</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-12-parlaspeech-3-0-adds-precise-word-alignment</guid>
+<pubDate>Thu, 12 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-12 · New · Croatian Parliament, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;ParlaSpeech 3.0 was published at CLARIN.SI (CC BY-SA 4.0) for the Croatian, Czech, Polish and Serbian corpora, on the audio of the earlier versions. For Croatia and Serbia it adds a precise word- and grapheme-level alignment next to the earlier word timings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.si/repository/xmlui/handle/11356/1833"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: ParlaSpeech-RS aligned speech corpus released</title>
+<link>https://research.openparliament.tv/updates/#2024-02-08-parlaspeech-rs-aligned-speech-corpus-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-08-parlaspeech-rs-aligned-speech-corpus-released</guid>
+<pubDate>Thu, 08 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-08 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;ParlaSpeech-RS 1.0 was published at CLARIN.SI (CC BY-SA 4.0). It aligns the transcripts of ParlaMint-RS 4.0 sentence by sentence with the audio of the National Assembly's YouTube channel, with start and end offsets per word.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.si/repository/xmlui/handle/11356/1834"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Open government plan schedules parliament website redesign</title>
+<link>https://research.openparliament.tv/updates/#2023-12-open-government-plan-schedules-parliament-website-redesign</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-12-open-government-plan-schedules-parliament-website-redesign</guid>
+<pubDate>Sun, 31 Dec 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-12 · Planned · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;Serbia's Open Government Partnership action plan 2023–2027 includes a recommendation to the National Assembly to redesign parlament.gov.rs by the end of 2026, with new content, easier search and acts in searchable formats. The revised plan of 2026-08 moves the completion of the redesign to the end of 2027.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.opengovpartnership.org/wp-content/uploads/2024/01/Serbia_Action-Plan_2023-2027_December_EN.pdf"&gt;Serbia OGP action plan 2023–2027&lt;/a&gt;, &lt;a href="https://www.opengovpartnership.org/wp-content/uploads/2024/01/Serbia_Action-Plan_2023-2027_Revision_Aug2026_EN.pdf"&gt;revised OGP action plan&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Swiss Federal Assembly · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/CH/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/CH.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Swiss Federal Assembly, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: MCP servers for records of five parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-21 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1"&gt;Canada server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1"&gt;Switzerland server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1"&gt;EU server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md"&gt;EU server changelog&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1"&gt;UK server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1"&gt;Sweden server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: OpenParlData MCP server for Swiss parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;OpenParlData.ch registered a read-only MCP server at api.openparldata.ch/mcp in the official MCP Registry. Without a login or key, it lets AI assistants search and read the affairs, votes, speeches, meetings and documents of the federal, cantonal and municipal parliaments that OpenParlData harmonises, under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.openparldata.ch/mcp"&gt;OpenParlData.ch MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/ch.openparldata%2Fparliament-data/versions/1.0.0"&gt;MCP Registry record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: Hack Apertus challenges on OpenParlData parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2026-10-01-hack-apertus-challenges-on-openparldata-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-01-hack-apertus-challenges-on-openparldata-parliamentary-data</guid>
+<pubDate>Mon, 21 Dec 2026 13:01:46 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-10-01 · Event · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;Glue AG and Opendata.ch set two challenges on the data of OpenParlData.ch, which gathers the data of 90 Swiss parliaments, at the Hack Apertus hackathon around the open Swiss language model Apertus. Teams were to extract the information of parliamentary business from its documents and PDFs into one format (online, 2026-10-01 to 2026-10-16), and to build an open service that assigns topics to parliamentary business (Liebefeld, 2026-10-18 to 2026-10-19).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.glue.ch/de/2026/09/30/openparldata-hack-apertus/"&gt;Glue AG announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: Open Data Webservice ws.parl.ch released</title>
+<link>https://research.openparliament.tv/updates/#2026-10-28-open-data-webservice-ws-parl-ch-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-28-open-data-webservice-ws-parl-ch-released</guid>
+<pubDate>Mon, 02 Nov 2026 06:37:32 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-28 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The Parliamentary Services released the Open Data Webservice (OWS) at ws.parl.ch, a REST API with an OpenAPI specification that requires a registered API key. Besides business, votes and members it serves the council minutes and their statements with text, speaker and start and end time. It replaces ws-old.parlament.ch, to be shut down by the end of 2027 at the latest, and ws.parlament.ch, by the end of 2028.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ws.parl.ch/doc/changelog.html"&gt;OWS changelog&lt;/a&gt;, &lt;a href="https://www.parlament.ch/de/%C3%BCber-das-parlament/fakten-und-zahlen/open-data-web-services"&gt;Parliamentary Services open data page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: parlament-mcp server for the parliament's OData service</title>
+<link>https://research.openparliament.tv/updates/#2026-04-01-parlament-mcp-server-for-the-parliaments-odata-service</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-01-parlament-mcp-server-for-the-parliaments-odata-service</guid>
+<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-01 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;Hayal Oezkan released parlament-mcp on PyPI, an MCP server that gives AI models access to the business, votes, members, sessions and debate transcripts of the Federal Assembly through the parliament's OData service. Version 0.3.4 of 2026-07-31 added the full text of single speeches with a citation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/malkreide/parlament-mcp/blob/main/CHANGELOG.md"&gt;parlament-mcp changelog&lt;/a&gt;, &lt;a href="https://pypi.org/project/parlament-mcp/"&gt;PyPI project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly, Landtag of Liechtenstein: OpenParlData API declared stable</title>
+<link>https://research.openparliament.tv/updates/#2026-03-openparldata-api-declared-stable</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-openparldata-api-declared-stable</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-03 · Changed · Swiss Federal Assembly, Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;OpenParlData.ch, a project of Opendata.ch, declared its documented API for harmonised Swiss parliamentary data stable (version 1.0). For the Federal Assembly it offers the speech records of the parliament's OData service with links to the Bulletin and video pages, and Wikidata IDs for the speakers. For the Landtag of Liechtenstein it lists the sittings and, per sitting day, the agenda items with links to their protocol pages.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://gitlab.com/opendata.ch/openparldatach"&gt;OpenParlData.ch group README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: Tender to replace parliament website and CMS</title>
+<link>https://research.openparliament.tv/updates/#2026-02-11-tender-to-replace-parliament-website-and-cms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-11-tender-to-replace-parliament-website-and-cms</guid>
+<pubDate>Wed, 11 Feb 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-02-11 · Planned · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The Parliamentary Services tendered the replacement of the parliament's website (parl.ch) and its content management system by the end of 2027, with a redesigned front end for accessibility and mobile use, connected to the existing systems and web services. The website holds the Official Bulletin with the video of each speech. The contract went to Dimando Digital Sàrl of Lausanne (award notice of 2026-06-23).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.simap.ch/de/project-detail/12ca073e-4b1e-4476-a62f-d0e76cd0b3ee"&gt;simap.ch tender and award notices&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: OpenParlData platform opens with web application</title>
+<link>https://research.openparliament.tv/updates/#2026-02-09-openparldata-platform-opens-with-web-application</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-09-openparldata-platform-opens-with-web-application</guid>
+<pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-02-09 · Changed · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;OpenParlData.ch went online with a web application for searching the harmonised data of the Federal Assembly, all 26 cantonal parliaments and over 50 municipal parliaments, next to its free JSON REST API. Open-source ETL scripts extract most of the data from the parliaments' websites, as few of them offer an official interface.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.netzwoche.ch/news/2026-02-17/neue-plattform-buendelt-politische-daten-der-schweiz"&gt;Netzwoche article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: Live streams of both chambers get AI subtitles</title>
+<link>https://research.openparliament.tv/updates/#2025-12-live-streams-of-both-chambers-get-ai-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-live-streams-of-both-chambers-get-ai-subtitles</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-12 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;From the 2025 winter session, the live streams of the National Council and the Council of States on parlament.ch carry subtitles generated automatically by artificial intelligence, in the original language of each speech and without translation. The Official Bulletin remains the authoritative record of the debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://web.archive.org/web/20260419171353/https://www.parlament.ch/de/nr/livestream"&gt;Parliamentary Services live stream notice (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly, Landtag of Liechtenstein: OpenParlData API beta opens for testing</title>
+<link>https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</guid>
+<pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-08-14 · New · Swiss Federal Assembly, Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;Opendata.ch opened the beta of the OpenParlData API (api.openparldata.ch) for public testing, with documentation and a minimal preview interface. It imports the data of 74 national, cantonal and municipal parliaments in Switzerland and Liechtenstein, from their APIs or websites, and publishes it cleaned and partly harmonised.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://opendata.ch/news/test-our-open-parl-data-api/"&gt;Opendata.ch news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

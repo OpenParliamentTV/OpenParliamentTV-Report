@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Australia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/AU/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/AU.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Australia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<item>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Historic Hansard test version extends to 2025</title>
+<link>https://research.openparliament.tv/updates/#2026-12-17-historic-hansard-test-version-extends-to-2025</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-17-historic-hansard-test-version-extends-to-2025</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-17 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;Tim Sherratt put a test version of a rebuilt Historic Hansard online at Wragge Labs, made from his harvest of Commonwealth Hansard to 2025, with processing scripts for the format used after 1980. The test version lacks search and indexes; once complete, it is to replace historichansard.net, which presents the debates of both Houses from 1901 to 1980.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://updates.timsherratt.org/2026/12/17/working-on-a-new-version.html"&gt;Tim Sherratt blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Medianet Hansard Monitoring searches all Australian parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-08 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The media monitoring and distribution company Medianet added Hansard Monitoring to its client platform, at no extra cost on every plan. It searches the debates, speeches and committee proceedings of the Federal Parliament and all state and territory parliaments by exact term or subject, filtered by parliament and date, shows each mention in the context of the debate and exports selected transcripts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://newshub.medianet.com.au/2026/12/medianet-launches-hansard-monitoring-as-part-of-medianet-labs/185712/"&gt;Medianet press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Speech-level Hansard corpus of both chambers released</title>
+<link>https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</guid>
+<pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-13 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The Australian Parliamentary Speech project (Patrick Leslie, Marija Taflaga, Kenneth Benoit, Rohan Alexander, Keith Dowding) published the Hansard of both chambers from 1901 to 2026 on Zenodo as one CSV file per sitting day (CC BY-NC-ND 4.0). Each row is a speech, question, answer, interjection or non-speech item with the speaker, the Parliamentary Handbook identifier where matched, and the debate. The input XML files built from ParlInfo are a separate record (2026-11-09).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/24082347"&gt;Zenodo record of the speech-level CSV&lt;/a&gt;, &lt;a href="https://zenodo.org/records/24077637"&gt;Zenodo record of the input XML&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Analytical database of the Australian parliamentary proceedings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-21-analytical-database-of-the-australian-parliamentary-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-21-analytical-database-of-the-australian-parliamentary-proceedings</guid>
+<pubDate>Sun, 01 Nov 2026 13:36:13 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-21 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;Samuel Hames and Elizabeth Alpert (RAPID-CDL) published the Proceedings of the Australian Federal Parliament on Zenodo as four Parquet tables built from the official XML and SGML transcripts: the recorded text, the speaker where available and the procedural context.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22868754"&gt;RAPID-CDL Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: HouseLive shows live minutes beside captions</title>
+<link>https://research.openparliament.tv/updates/#2026-04-23-houselive-shows-live-minutes-beside-captions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-23-houselive-shows-live-minutes-beside-captions</guid>
+<pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-23 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;HouseLive (live.reps.gov.au) shows the draft live minutes of the House of Representatives and the Federation Chamber beside the live captions of the ParlView broadcast, and marks the Question Time questions in the captions. Later versions add the Votes and Proceedings, Daily Program and Notice Paper of the 48th Parliament and a search; the site calls its minutes and captions unofficial drafts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://live.reps.gov.au/changelog"&gt;HouseLive changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Captions generated by AI</title>
+<link>https://research.openparliament.tv/updates/#2026-02-13-captions-generated-by-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-13-captions-generated-by-ai</guid>
+<pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-02-13 · Changed · Parliament of Australia&lt;/p&gt;&lt;p&gt;The DPS AI transparency statement, last updated on 2026-02-13, states that DPS uses AI to generate captions as an assistive technology for access to the work of the parliament. The live captions introduced in 2016 were written by stenographers and re-speakers.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.aph.gov.au/About_Parliament/Parliamentary_departments/Department_of_Parliamentary_Services/Publications/AI_Transparency_Statement"&gt;DPS AI transparency statement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Chamber proceedings streamed live on YouTube</title>
+<link>https://research.openparliament.tv/updates/#2024-06-28-chamber-proceedings-streamed-live-on-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-06-28-chamber-proceedings-streamed-live-on-youtube</guid>
+<pubDate>Fri, 28 Jun 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-06-28 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;DPS began to stream the parliamentary proceedings directly on its YouTube channel AUSParliamentLive, in up to 4K and with translation into more than 65 languages. Earlier in 2024, Question Time of both chambers was published as a podcast from the first sitting day of the year.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://static.aph.gov.au/-/media/05_About_Parliament/54_Parliamentary_Depts/543_DPS/Publication/AR_23-24/DPS_Annual_Report_2023-24_ACCESSIBLE.pdf"&gt;DPS Annual Report 2023–24&lt;/a&gt;, &lt;a href="https://www.aph.gov.au/News_and_Events/Watch_Read_Listen"&gt;Watch, Read, Listen page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Database of Australian parliamentary debates, 1998–2022</title>
+<link>https://research.openparliament.tv/updates/#2023-04-07-database-of-australian-parliamentary-debates-1998-2022</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-04-07-database-of-australian-parliamentary-debates-1998-2022</guid>
+<pubDate>Fri, 07 Apr 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-04-07 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;A paper on arXiv presents a public, rectangular database of the Australian parliamentary debates (Hansard) from 1998 to 2022, which until then were available only as PDF and XML files.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2304.04561"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Bahrain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/BH/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/BH.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Bahrain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Shura Council transcribes sessions with AI</title>
+<link>https://research.openparliament.tv/updates/#2025-shura-council-transcribes-sessions-with-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-shura-council-transcribes-sessions-with-ai</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025 · New · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The Shura Council introduced an Intelligent Hansard System that converts the speech of its sessions into text with AI and supports the editing and verification of the session records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ipu.org/innovation-tracker/story/continuous-digital-transformation-and-ai-innovation-shura-council-bahrain-towards-fully-integrated-digital-parliament"&gt;IPU Innovation Tracker article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Plan for AI transcription of sitting videos</title>
+<link>https://research.openparliament.tv/updates/#2025-01-22-plan-for-ai-transcription-of-sitting-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-01-22-plan-for-ai-transcription-of-sitting-videos</guid>
+<pubDate>Wed, 22 Jan 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-01-22 · Planned · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The Speaker launched the Council of Representatives' 2025–2026 plan for digital transformation and AI projects, with eight AI projects and 30 e-services. Among them, the Analytical Session platform (الجلسة التحليلية) is to transcribe the video of a sitting, recognise the speakers and divide the debate by topic, and the Smart Researcher (الباحث الذكي) is to search videos, audio recordings and documents together.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nuwab.bh/en/speaker-launches-2025-2026-parliamentary-digital-transformation-plan/"&gt;Council of Representatives news item on the plan&lt;/a&gt;, &lt;a href="https://www.nuwab.bh/%D8%A5%D8%AB%D8%B1-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D8%B4%D9%87/"&gt;Council of Representatives news item on the AI programmes&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Sittings of both councils no longer broadcast live</title>
+<link>https://research.openparliament.tv/updates/#2024-10-15-sittings-of-both-councils-no-longer-broadcast-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-10-15-sittings-of-both-councils-no-longer-broadcast-live</guid>
+<pubDate>Tue, 15 Oct 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-10-15 · Changed · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The Shura Council and the Council of Representatives stopped broadcasting their sittings live on radio and YouTube from the third annual session of the sixth legislative term. The sittings are broadcast two hours after they end.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.gdnonline.com/Details/1335069"&gt;Gulf Daily News report&lt;/a&gt;, &lt;a href="https://akhbar-alkhaleej.com/news/article/1380829"&gt;Akhbar Al Khaleej report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Shura Council relaunches its website</title>
+<link>https://research.openparliament.tv/updates/#2024-02-05-shura-council-relaunches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-05-shura-council-relaunches-its-website</guid>
+<pubDate>Mon, 05 Feb 2024 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2024-02-05 · Changed · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The Chairman of the Shura Council opened the council's redesigned website at shura.bh, with a different design, more content and a changed visual identity. The website holds the council's session pages and minutes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.newsofbahrain.com/bahrain/96679.html"&gt;Daily Tribune report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Electronic minutes database to open to citizens</title>
+<link>https://research.openparliament.tv/updates/#2021-09-21-electronic-minutes-database-to-open-to-citizens</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-09-21-electronic-minutes-database-to-open-to-citizens</guid>
+<pubDate>Tue, 21 Sep 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-09-21 · Planned · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The Secretary-General of the Council of Representatives announced a second phase of the electronic minutes system and said that its database of the text, audio and video of all sittings, of the current and earlier legislative terms, would later be open to all citizens.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nuwab.bh/%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%B1%D9%8A%D8%A8/"&gt;Council of Representatives news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Agreement with Information Ministry on broadcasting sittings</title>
+<link>https://research.openparliament.tv/updates/#2020-01-09-agreement-with-information-ministry-on-broadcasting-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-01-09-agreement-with-information-ministry-on-broadcasting-sittings</guid>
+<pubDate>Thu, 09 Jan 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-01-09 · Planned · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The General Secretariats of the Shura Council and the Council of Representatives signed an agreement with the Ministry of Information Affairs on covering and broadcasting the public sittings of both councils and programmes on the legislature. They signed a further agreement on the coverage of the legislature and the broadcasting of the sittings on 2020-12-10.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nuwab.bh/%D9%81%D9%8A-%D8%A5%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83-%D9%84%D8%A5%D8%A8%D8%B1/"&gt;Council of Representatives news item&lt;/a&gt;, &lt;a href="https://www.nuwab.bh/%D8%A3%D9%85%D8%A7%D9%86%D8%AA%D8%A7-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9/"&gt;Council of Representatives news item on the 2020-12-10 agreement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Bahrain: Electronic minutes drafted with speech recognition</title>
+<link>https://research.openparliament.tv/updates/#2019-11-19-electronic-minutes-drafted-with-speech-recognition</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-11-19-electronic-minutes-drafted-with-speech-recognition</guid>
+<pubDate>Tue, 19 Nov 2019 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2019-11-19 · New · National Assembly of Bahrain&lt;/p&gt;&lt;p&gt;The General Secretariat of the Council of Representatives launched the first version of its electronic minutes (المضبطة الإلكترونية), which halved the time needed to prepare the minutes of a sitting. The system, developed with Al Zayani Commercial Services, converts the speech of the sittings into text for the minutes and gives members and staff a search over the text, audio and video of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.nuwab.bh/%D8%A3%D9%85%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D8%B7%D9%84%D9%82-%D8%AF%D9%84%D9%8A%D9%84-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%88/"&gt;Council of Representatives news item on the launch&lt;/a&gt;, &lt;a href="https://www.nuwab.bh/%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%B1%D9%8A%D8%A8/"&gt;Council of Representatives news item on the system&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

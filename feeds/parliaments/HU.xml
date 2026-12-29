@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Hungary · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/HU/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/HU.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Hungary, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 10:07:43 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
+<link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: Only the Office may film plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</guid>
+<pubDate>Sun, 27 Dec 2026 21:37:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: Parlamonitor adds committee sittings with minutes and video</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-21 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;K-Monitor's Parlamonitor added the committees of the National Assembly: each committee sitting has its agenda, its participants and, where the parliament publishes them, its minutes, split into speeches and searchable, and its video recording. Speeches and bill sections are also tagged with the 21 policy categories of the Comparative Agendas Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://k.blog.hu/2026/10/21/parlamonitor-v2"&gt;K-Monitor blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: Public television resumes live broadcasts of sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-07-public-television-resumes-live-broadcasts-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-07-public-television-resumes-live-broadcasts-of-sittings</guid>
+<pubDate>Mon, 02 Nov 2026 08:34:50 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-07 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;From the start of the autumn session on 2026-09-07, public media again broadcast the sittings of the National Assembly live on M1 and on their online platforms, according to the public media company Duna Médiaszolgáltató. Of the committee sittings, public media report only on those of most public interest.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://adozona.hu/altalanos/Ujraindult_a_parlamenti_kozvetites_a_kozmed_O2S6QG"&gt;MTI report with the Duna Médiaszolgáltató statement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Czech Republic, National Assembly of Hungary, National Council of Slovakia: ParlText speech datasets for three Central European parliaments</title>
+<link>https://research.openparliament.tv/updates/#2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments</guid>
+<pubDate>Tue, 23 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-23 · New · Parliament of the Czech Republic, National Assembly of Hungary, National Council of Slovakia&lt;/p&gt;&lt;p&gt;poltextLAB (ELTE Centre for Social Sciences) published the ParlText speech datasets on Harvard Dataverse (CC0 1.0): the Czech Chamber of Deputies from 1993 to 2024-07, the Hungarian National Assembly from 1990-05 to 2024-12 and the Slovak National Council from 1994-11 to 2023-09. Each row is one speech with the speaker, the agenda item and the bills debated with their CAP topic; Czech and Hungarian rows link to the speech on the parliament's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TOH56E&amp;amp;version=1.0"&gt;ParlText speeches record on Harvard Dataverse, version 1.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: K-Monitor speech search rebuilt at parlament.k-monitor.hu</title>
+<link>https://research.openparliament.tv/updates/#2023-08-07-k-monitor-speech-search-rebuilt-at-parlament-k-monitor-hu</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-08-07-k-monitor-speech-search-rebuilt-at-parlament-k-monitor-hu</guid>
+<pubDate>Mon, 07 Aug 2023 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2023-08-07 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;K-Monitor's volunteer programmers rebuilt its search of the parliamentary speeches since 1990 at parlament.k-monitor.hu, which updates continuously and offers browsing by member, place, keyword and topic.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://k.blog.hu/2023/08/07/megujult_a_k-monitor_parlamenti_keresoprogramja"&gt;K-Monitor blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches dataset of eight chambers</title>
+<link>https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</guid>
+<pubDate>Fri, 09 Sep 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-09-09 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;Christine Sylvester, Zachary Greene and Benedikt Ebing published ParlEE Plenary Speeches on Harvard Dataverse: the plenary speeches of the legislative chambers of Austria, Belgium, France, Germany, Hungary, Ireland, Portugal and the United Kingdom from 2009 to 2019, split into sentences with date, speaker and party.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/ZY3RV7"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>12 parliaments: ParlaMint 2.0 adds twelve parliaments</title>
+<link>https://research.openparliament.tv/updates/#2021-05-10-parlamint-2-0-adds-twelve-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-05-10-parlamint-2-0-adds-twelve-parliaments</guid>
+<pubDate>Mon, 10 May 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021-05-10 · New · 12 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers' Wikipedia articles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/1388"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

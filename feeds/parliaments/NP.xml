@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Federal Parliament of Nepal · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/NP/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/NP.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Federal Parliament of Nepal, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Fri, 06 Nov 2026 16:11:44 +0100</lastBuildDate>
+<item>
+<title>Federal Parliament of Nepal: Digital Parliament project concept paper submitted for approval</title>
+<link>https://research.openparliament.tv/updates/#2026-11-04-digital-parliament-project-concept-paper-submitted-for-approval</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-04-digital-parliament-project-concept-paper-submitted-for-approval</guid>
+<pubDate>Fri, 06 Nov 2026 16:11:44 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-11-04 · Planned · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;The Digital Parliament Project Coordination and Facilitation Committee, formed on 2026-08-31, submitted its concept paper for the Digital Parliament project to the Speaker, the Chair of the National Assembly and the Secretary General of the Federal Parliament for approval.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://hr.parliament.gov.np/en/news/1793872836"&gt;House of Representatives news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: Verbatim transcription of sittings contracted to Diyo AI</title>
+<link>https://research.openparliament.tv/updates/#2026-06-11-verbatim-transcription-of-sittings-contracted-to-diyo-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-11-verbatim-transcription-of-sittings-contracted-to-diyo-ai</guid>
+<pubDate>Fri, 06 Nov 2026 16:11:44 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-06-11 · Planned · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;After a second call for quotations, the Federal Parliament Secretariat announced its intention to award Diyo AI Technology (Lalitpur) a contract to transcribe the members' speeches and the proceedings of the sittings word for word from the audio and video recordings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://hr.parliament.gov.np/en/notices/1781178387"&gt;Federal Parliament Secretariat notice of intent to award&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: Live sign-language interpretation of both chambers' sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-05-11-live-sign-language-interpretation-of-both-chambers-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-11-live-sign-language-interpretation-of-both-chambers-sittings</guid>
+<pubDate>Fri, 06 Nov 2026 16:11:44 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-11 · New · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;The Federal Parliament Secretariat added live sign-language interpretation to the broadcast of the sittings of the House of Representatives and the National Assembly, after demands from disability rights groups. The Secretariat plans to make the arrangement permanent.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://kathmandupost.com/national/2026/05/15/nepal-s-parliament-is-now-accessible-in-sign-language-but-interpreters-face-challenges"&gt;Kathmandu Post report&lt;/a&gt;, &lt;a href="https://ekantipur.com/news/2026/05/15/those-who-interpret-parliament-meetings-in-sign-language-32-59.html"&gt;ekantipur report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: Digital Parliament platform in trial operation</title>
+<link>https://research.openparliament.tv/updates/#2026-09-16-digital-parliament-platform-in-trial-operation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-16-digital-parliament-platform-in-trial-operation</guid>
+<pubDate>Wed, 28 Oct 2026 14:34:12 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-16 · New · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;The Federal Parliament Secretariat started the trial operation of its Digital Parliament platform (digital.parliament.gov.np) for both chambers and their committees. Its sitting pages list each contribution with speaker, party, agenda item and an MP4 clip, for about half of the sittings from 2026-04.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ekantipur.com/news/2026/09/16/en/trial-operation-of-digital-parliament-platform-begins-32-25.html"&gt;ekantipur report&lt;/a&gt;, &lt;a href="https://kathmandupost.com/national/2026/09/28/nepal-parliament-puts-lawmakers-attendance-online"&gt;Kathmandu Post report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: Contract to digitise proceedings cassettes since 1991</title>
+<link>https://research.openparliament.tv/updates/#2024-02-21-contract-to-digitise-proceedings-cassettes-since-1991</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-21-contract-to-digitise-proceedings-cassettes-since-1991</guid>
+<pubDate>Wed, 21 Feb 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-02-21 · Planned · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;The Federal Parliament Secretariat contracted the iGlobe Foundation to convert about 6,500 cassettes with the recorded proceedings of parliament from 1991 to the end of the Constituent Assembly to MP3 for a digital archive. The work was due by the end of Asar 2081 (2024-07).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.technologykhabar.com/2024/02/22/161940/"&gt;Technology Khabar report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: House sittings broadcast live on YouTube</title>
+<link>https://research.openparliament.tv/updates/#2017-house-sittings-broadcast-live-on-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-house-sittings-broadcast-live-on-youtube</guid>
+<pubDate>Sun, 31 Dec 2017 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2017 · New · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;UNDP's Parliament Support Project set up YouTube live broadcasts in the House of Representatives in 2017, for its sittings and meetings. UNDP Nepal names the broadcasts in its list of the digital tools introduced with its support.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://undpnepal.medium.com/digital-solutions-archive-d0340574c04f"&gt;UNDP Nepal article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Parliament of Nepal: Parliament website and mobile app launched</title>
+<link>https://research.openparliament.tv/updates/#2017-07-27-parliament-website-and-mobile-app-launched</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-07-27-parliament-website-and-mobile-app-launched</guid>
+<pubDate>Thu, 27 Jul 2017 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2017-07-27 · New · Federal Parliament of Nepal&lt;/p&gt;&lt;p&gt;Speaker Onsari Gharti Magar launched the website of the Legislature-Parliament (parliament.gov.np) and a mobile app, which give access to the business of the House and the status of the bills registered in Parliament.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://thehimalayantimes.com/kathmandu/parliament-launches-website-mobile-app/"&gt;Himalayan Times report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

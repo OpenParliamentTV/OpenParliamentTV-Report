@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Congress of the Republic of Peru · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/PE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/PE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Congress of the Republic of Peru, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 17:28:24 +0100</lastBuildDate>
+<item>
+<title>Congress of the Republic of Peru: Congress TV goes live with AI-indexed media archive</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-congress-tv-goes-live-with-ai-indexed-media-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-congress-tv-goes-live-with-ai-indexed-media-archive</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-04 · Changed · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;Video Broadcast S.A. put a media asset management system into operation for the Congress's television channel: TMD's Mediaflex handles ingest, production and the digital archive, which holds about 160 TB of historical recordings, and Amplify's Seiri adds automated transcription, text recognition and face recognition as search metadata. The system serves the channel's production staff; the press release names no public access.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.amplifysoft.io/en/perus-congress-goes-live-with-integrated-mediaflex-mam-and-amplify-ai-solution/"&gt;Amplify Software press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: Parvel starts transcribing the Senate of Peru</title>
+<link>https://research.openparliament.tv/updates/#2026-07-27-parvel-starts-transcribing-the-senate-of-peru</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-27-parvel-starts-transcribing-the-senate-of-peru</guid>
+<pubDate>Thu, 05 Nov 2026 21:58:27 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-27 · New · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;Parvel added the Senate of the Republic of Peru to its subscription transcription service, with sessions, alerts and search.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: Parvel's Peru coverage leaves beta</title>
+<link>https://research.openparliament.tv/updates/#2026-06-04-parvels-peru-coverage-leaves-beta</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-04-parvels-peru-coverage-leaves-beta</guid>
+<pubDate>Thu, 05 Nov 2026 21:58:27 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-06-04 · Changed · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;Parvel ended the beta phase of its transcription of the Congress of Peru and added the representation weeks to its legislative calendar for the Chamber of Deputies.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament, Congress of the Republic of Peru: Parlamento AI transcribes Spanish and Peruvian congresses</title>
+<link>https://research.openparliament.tv/updates/#2025-parlamento-ai-transcribes-spanish-and-peruvian-congresses</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-parlamento-ai-transcribes-spanish-and-peruvian-congresses</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025 · New · Spanish Parliament, Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;The Chilean start-up Parlamento AI (as of 2026-11 Parvel) added the Congress of Deputies of Spain and the Congress of Peru to its subscription transcription service in a beta phase. Some of the transcribed debates of both parliaments could be read on its site.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://idealex.press/parlamento-ai-legislaturas-espanolas-y-chilenas-bajo-el-ojo-del-robot/"&gt;Idealex article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: IRTP channel 7.2 tests live Congress broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2025-12-17-irtp-channel-7-2-tests-live-congress-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-17-irtp-channel-7-2-tests-live-congress-broadcasts</guid>
+<pubDate>Wed, 17 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-12-17 · New · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;As a test under the amended Ley 27579, the IRTP digital terrestrial channel 7.2 broadcast the sitting of the Permanent Commission of the Congress live.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://comunicaciones.congreso.gob.pe/noticias/sesion-de-la-comision-permanente-es-transmitida-por-senal-7-2-del-irtp/"&gt;Congress news centre article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: Law orders IRTP to air plenary sittings live</title>
+<link>https://research.openparliament.tv/updates/#2025-12-04-law-orders-irtp-to-air-plenary-sittings-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-04-law-orders-irtp-to-air-plenary-sittings-live</guid>
+<pubDate>Thu, 04 Dec 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-12-04 · Planned · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;The 2026 public debt law (Ley 32515) amended Ley 27579: the state broadcaster IRTP is to carry the plenary and Permanent Commission sittings of the Congress and its chambers live and in full on one of its digital terrestrial channels, and the Congress TV signal on its satellite DTH system. From 2026-01-01, TV Perú and Radio Nacional are to give at least two hours a day to the Congress.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://statics.exitosanoticias.pe/2025/12/693178a880611.pdf"&gt;El Peruano edition with Ley 32515&lt;/a&gt;, &lt;a href="https://canaln.pe/actualidad/irtp-transmitira-todo-pleno-congreso-desde-2026-n488866"&gt;Canal N article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: Digital library holds the Diario de los Debates</title>
+<link>https://research.openparliament.tv/updates/#2024-09-26-digital-library-holds-the-diario-de-los-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-09-26-digital-library-holds-the-diario-de-los-debates</guid>
+<pubDate>Thu, 26 Sep 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-09-26 · New · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;The Congress presented the Hernando Guerra García digital library, part of its 2023–2026 digital government plan, with virtual loans from phones and computers. Its collections, digitised by the library, include the Constitutions of Peru and the Diario de los Debates since the 19th century.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://comunicaciones.congreso.gob.pe/noticias/congreso-de-la-republica-presentara-nueva-biblioteca-digital-para-toda-la-ciudadania/"&gt;Congress news centre article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

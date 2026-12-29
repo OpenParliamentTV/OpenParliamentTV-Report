@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Cantabria, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-CB/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-CB.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Cantabria, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 23 Dec 2026 10:49:05 +0100</lastBuildDate>
+<item>
+<title>Parliament of Cantabria, Spain: Website relaunched with integrated video library</title>
+<link>https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</guid>
+<pubDate>Wed, 23 Dec 2026 10:49:05 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-02 · Changed · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The parliament launched a new website that brings its legislative activity and its institutional video library together in one portal. Some content and functions were still being extended at the launch.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ifomo.es/articulo/cantabria/cantabria-parlamento-cantabria-estrena-web-mejoras-diseno-uso-capacidad-tecnologica/20260702145907353687.html"&gt;ifomo article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: New audiovisual system streams on three channels</title>
+<link>https://research.openparliament.tv/updates/#2026-04-24-new-audiovisual-system-streams-on-three-channels</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-24-new-audiovisual-system-streams-on-three-channels</guid>
+<pubDate>Fri, 24 Apr 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-04-24 · Changed · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The parliament put a new audiovisual system into service, installed by Telefónica Servicios Audiovisuales after a public tender, with robotic HD cameras and a control room. It streams sittings on the website, YouTube and Facebook at the same time and replaces equipment in use for more than two decades.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ifomo.es/articulo/cantabria/cantabria-parlamento-cantabria-renueva-sistema-audiovisual-mas-dos-decadas/20260424123607348010.html"&gt;ifomo article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>4 parliaments: Parvel transcribes Parliament of Catalonia sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions</guid>
+<pubDate>Fri, 09 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-09 · New · 4 parliaments&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: Subtitles added to broadcasts of all sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-09-23-subtitles-added-to-broadcasts-of-all-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-09-23-subtitles-added-to-broadcasts-of-all-sittings</guid>
+<pubDate>Fri, 23 Sep 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-09-23 · New · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The President of the Parliament of Cantabria said that the parliament had introduced subtitles (rotulación) in the broadcasts of the plenary and of all other parliamentary activity.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamento-cantabria.es/publicaciones/noticias/el-presidente-del-parlamento-pide-sensibilidad-y-disposicion-para-romper-las"&gt;Parlamento de Cantabria news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: Tender for subtitles on broadcasts of sittings</title>
+<link>https://research.openparliament.tv/updates/#2021-03-03-tender-for-subtitles-on-broadcasts-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-03-03-tender-for-subtitles-on-broadcasts-of-sittings</guid>
+<pubDate>Wed, 03 Mar 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-03-03 · Planned · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The President of the Parliament of Cantabria announced a tender for subtitling the broadcasts of the plenary, the committees and all other acts in the building, with bids due on 2021-03-05, so that the service would start shortly after.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamento-cantabria.es/publicaciones/noticias/el-parlamento-celebra-el-dia-internacional-de-la-audiologia"&gt;Parlamento de Cantabria news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: Video library linked to search and member pages</title>
+<link>https://research.openparliament.tv/updates/#2014-10-22-video-library-linked-to-search-and-member-pages</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-10-22-video-library-linked-to-search-and-member-pages</guid>
+<pubDate>Wed, 22 Oct 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-10-22 · Changed · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The Parliament of Cantabria joined its digitised video library to the site search, where recordings can be filtered by legislature, type of initiative and member, and to the member pages, which list the recordings of each member's initiatives. During a live stream, viewers can go back to an earlier point with the markers that the system sets for the agenda item and the speaker.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamento-cantabria.es/publicaciones/noticias/el-parlamento-pone-en-marcha-nuevas-mejoras-en-su-pagina-web"&gt;Parlamento de Cantabria news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Cantabria, Spain: Tender for a new web portal</title>
+<link>https://research.openparliament.tv/updates/#2011-10-19-tender-for-a-new-web-portal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2011-10-19-tender-for-a-new-web-portal</guid>
+<pubDate>Wed, 19 Oct 2011 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2011-10-19 · Planned · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The Parliament of Cantabria tendered the creation and maintenance of a new web portal, which its President presented as a portal of communication and services. On 2012-01-25 he stopped the award because of the economic situation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento-cantabria.es/publicaciones/noticias/el-presidente-del-parlamento-destaca-la-transparencia-del-concurso-para-el"&gt;Parlamento de Cantabria news item&lt;/a&gt;, &lt;a href="https://parlamento-cantabria.es/publicaciones/noticias/el-parlamento-pospone-el-proyecto-del-portal-de-comunicacion-y-servicios"&gt;Parlamento de Cantabria news item on the postponement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

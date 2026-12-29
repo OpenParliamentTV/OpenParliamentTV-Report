@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Council of Representatives of Iraq · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/IQ/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/IQ.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Council of Representatives of Iraq, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Council of Representatives of Iraq: Parliament drops Al-Iraqiya for broadcasting its sittings</title>
+<link>https://research.openparliament.tv/updates/#2014-03-16-parliament-drops-al-iraqiya-for-broadcasting-its-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-03-16-parliament-drops-al-iraqiya-for-broadcasting-its-sittings</guid>
+<pubDate>Sun, 16 Mar 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-03-16 · Changed · Council of Representatives of Iraq&lt;/p&gt;&lt;p&gt;Speaker Osama al-Nujaifi barred the crew of the state channel Al-Iraqiya from the sittings after the channel cut off his press conference, and the presidency decided to broadcast the sittings on other frequencies instead of Al-Iraqiya's. The report does not name the replacement channel.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.aljarida.com/articles/1462314045872808500"&gt;Al-Jarida article&lt;/a&gt;, &lt;a href="https://shafaq.com/en/Iraq/iraqi-media-networks-staff-protests-for-preventing-them-from-entering-parliament"&gt;Shafaq News article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Council of Representatives of Iraq: Madarik starts the Iraqi Parliament Monitor</title>
+<link>https://research.openparliament.tv/updates/#2010-madarik-starts-the-iraqi-parliament-monitor</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2010-madarik-starts-the-iraqi-parliament-monitor</guid>
+<pubDate>Fri, 31 Dec 2010 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2010 · New · Council of Representatives of Iraq&lt;/p&gt;&lt;p&gt;The Madarik Foundation started the Iraqi Parliament Monitor at the beginning of the second electoral term (2010–2014). Its observers attend the sittings and record attendance and each member's contributions; miqpm.com has a page per sitting with the agenda items, and monthly, quarterly and term reports.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.miqpm.com/2014/VShop-Images/OReports/Reports%202010.pdf"&gt;Iraqi Parliament Monitor report on the second electoral term&lt;/a&gt;, &lt;a href="https://www.miqpm.com/2026/page.php?ID=3&amp;amp;lang=ar"&gt;Iraqi Parliament Monitor project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Council of Representatives of Iraq: Speaker announces a satellite channel for sittings</title>
+<link>https://research.openparliament.tv/updates/#2010-11-22-speaker-announces-a-satellite-channel-for-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2010-11-22-speaker-announces-a-satellite-channel-for-sittings</guid>
+<pubDate>Mon, 22 Nov 2010 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2010-11-22 · Planned · Council of Representatives of Iraq&lt;/p&gt;&lt;p&gt;Speaker Osama al-Nujaifi announced that the Council would propose building its own satellite channel to broadcast its sittings. Other members proposed a parliamentary committee to oversee the broadcast of the sittings on the state channel Al-Iraqiya.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.aljarida.com/articles/1462314045872808500"&gt;Al-Jarida article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

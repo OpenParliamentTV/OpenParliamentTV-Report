@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Danish Parliament · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/DK/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/DK.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Danish Parliament, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 12:21:58 +0100</lastBuildDate>
+<item>
+<title>Danish Parliament: Folketing documents released as language model training data</title>
+<link>https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-03 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;Rigsarkivet published Folketingets dokumenter - træningsdata (CC BY 4.0), made with the Folketing for training Danish language models: the documents of the Folketing and the Landsting from 1849 on, in Parquet. The printed documents of 1849–2008 are OCR text without correction, the digital documents from 2004 on include bills and the Folketing's minutes, and personal names and other identifying values are replaced by consistent fictitious ones.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.datacite.org/dois/10.5279/dk-ra-14004"&gt;DataCite record&lt;/a&gt;, &lt;a href="https://www.sprogteknologi.dk/dataset/folketingets-dokumenter-traeningsdata"&gt;sprogteknologi.dk dataset page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Clip tool for Folketing TV recordings</title>
+<link>https://research.openparliament.tv/updates/#2025-09-12-clip-tool-for-folketing-tv-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-12-clip-tool-for-folketing-tv-recordings</guid>
+<pubDate>Fri, 12 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-12 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;ft.dk added a clip function to its video player: after verifying an e-mail address, a user selects a start and end time in a live or past meeting of the Chamber or a committee and receives a link to download the clip as a video file. The official launch was planned for the opening of the Folketing in 2025-10.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ft.dk/da/aktuelt/nyheder/2025/09/klippevaerktoej-til-tv-fra-folketinget"&gt;Folketinget news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Simultaneous interpretation for selected debates</title>
+<link>https://research.openparliament.tv/updates/#2024-12-11-simultaneous-interpretation-for-selected-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-11-simultaneous-interpretation-for-selected-debates</guid>
+<pubDate>Wed, 11 Dec 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-12-11 · Planned · Danish Parliament&lt;/p&gt;&lt;p&gt;The Presidium decided to offer simultaneous interpretation between Danish and Greenlandic in a handful of debates a year that concern the Realm in particular and, on notice, in other Chamber debates at the request of Greenlandic members, from 2025, with four interpreters and interpreting booths in the Chamber.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ft.dk/da/aktuelt/nyheder/2024/12/nyhed-om-simultantolkning"&gt;Folketinget news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Trial of Greenlandic–Danish interpretation audio</title>
+<link>https://research.openparliament.tv/updates/#2024-11-26-trial-of-greenlandic-danish-interpretation-audio</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-11-26-trial-of-greenlandic-danish-interpretation-audio</guid>
+<pubDate>Tue, 26 Nov 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-11-26 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;In the extended question time with the Prime Minister, the Folketing tried simultaneous interpretation between Greenlandic and Danish for the questions of the two Greenlandic members and the answers. Viewers on ft.dk could choose the Danish interpretation or the Greenlandic sound.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ft.dk/da/aktuelt/nyheder/2024/11/simultantolkning"&gt;Folketinget news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: People &amp; Parliament interface for comparative debate research</title>
+<link>https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</guid>
+<pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches V4 adds eight parliaments</title>
+<link>https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments</guid>
+<pubDate>Mon, 12 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-12 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/TLKVWY"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Digitised Rigsdagstidende 1850–1953 complete</title>
+<link>https://research.openparliament.tv/updates/#2023-05-17-digitised-rigsdagstidende-1850-1953-complete</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-05-17-digitised-rigsdagstidende-1850-1953-complete</guid>
+<pubDate>Wed, 17 May 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-05-17 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;All 772 volumes of Rigsdagstidende, with the transcripts of the debates in the Landsting and the Folketing from 1850 to 1953 and the documents of appendices A to C, are available as scanned volumes in e-Folketingstidende on folketingstidende.dk, without free-text search.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.folketingstidende.dk/da/nyheder/digitalt-rigsdagstidende-komplet"&gt;Folketingstidende news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Digitisation of Chamber audio tapes 1964–2000</title>
+<link>https://research.openparliament.tv/updates/#2023-03-20-digitisation-of-chamber-audio-tapes-1964-2000</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-03-20-digitisation-of-chamber-audio-tapes-1964-2000</guid>
+<pubDate>Mon, 20 Mar 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-03-20 · Planned · Danish Parliament&lt;/p&gt;&lt;p&gt;The Folketing's Library and the Royal Danish Library began to digitise the 5,255 reel-to-reel tapes on which all Chamber debates from 1964 to 2000 were recorded; the audio is to be published on folketingstidende.dk. The recordings of 2000–2010 are on the Royal Danish Library's website, and the video of the meetings on ft.dk goes back to 2010-10-05.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ft.dk/da/aktuelt/nyheder/2023/03/flere-tusind-lydoptagelser-fra-folketingssalen-bliver-digitaliseret"&gt;Folketinget news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

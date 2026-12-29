@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Houses of the Oireachtas, Ireland · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/IE/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/IE.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Houses of the Oireachtas, Ireland, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sun, 01 Nov 2026 21:46:35 +0100</lastBuildDate>
+<item>
+<title>Houses of the Oireachtas, Ireland: DáilDex alerts on members' speeches and votes</title>
+<link>https://research.openparliament.tv/updates/#2026-09-27-daildex-alerts-on-members-speeches-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-27-daildex-alerts-on-members-speeches-and-votes</guid>
+<pubDate>Sun, 01 Nov 2026 21:46:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-27 · New · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The independent service DáilDex launched. It reads members, divisions, debates and questions from the Houses of the Oireachtas Open Data API, e-mails plain-English alerts with a link to the record when a followed TD or Senator votes, speaks or asks a question, and offers the cleaned data through its own API.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.daildex.com/blog/introducing-daildex"&gt;DáilDex launch post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Parliament of Montenegro, National Assembly of Serbia: FES PARLY charts the debates of three parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-03-fes-parly-charts-the-debates-of-three-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-fes-parly-charts-the-debates-of-three-parliaments</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03 · New · Houses of the Oireachtas, Parliament of Montenegro, National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The Friedrich-Ebert-Stiftung published version 2.0 of PARLY, which searches and charts the plenary speeches of the Dáil Éireann (1919–2025, from the Oireachtas API), the Parliament of Montenegro (2021–2025, from the subtitle data of the sitting videos in the parliament's API) and the National Assembly of Serbia (2013–2025, from otvoreniparlament.rs) by term, speaker, party and gender. A hit opens the speeches that contain the term.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://democracy.fes.de/parly.html"&gt;FES PARLY page&lt;/a&gt;, &lt;a href="https://democracy.fes.de/parly-me"&gt;FES PARLY Montenegro page&lt;/a&gt;, &lt;a href="https://democracy.fes.de/parly-rs.html"&gt;FES PARLY Serbia page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: Video on demand hub with business-item downloads</title>
+<link>https://research.openparliament.tv/updates/#2026-01-20-video-on-demand-hub-with-business-item-downloads</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-20-video-on-demand-hub-with-business-item-downloads</guid>
+<pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-20 · New · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The Houses of the Oireachtas introduced a video on demand hub for the Dáil, the Seanad and committees, covering proceedings from 2025-09. Each item of business has its own video, which can be downloaded as an MP4; earlier proceedings stay in the daily video archive.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.oireachtas.ie/en/press-centre/news-and-features/20260120-watch-the-work-of-parliament-on-demand/"&gt;Houses of the Oireachtas news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: Televising and streaming of proceedings re-tendered</title>
+<link>https://research.openparliament.tv/updates/#2025-09-01-televising-and-streaming-of-proceedings-re-tendered</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-01-televising-and-streaming-of-proceedings-re-tendered</guid>
+<pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-09-01 · Planned · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The Houses of the Oireachtas Commission tendered a four-year framework for running and developing the facilities that televise and stream the proceedings and the Oireachtas TV channel, including wider sign-language coverage and live subtitles for all proceedings. No tenders came in, as the incumbent Pi Communication did not bid; its contract was extended to 2026-12-31, and a five-year contract was tendered again on 2026-07-29.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/567774-2025"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://www.irishexaminer.com/news/politics/arid-41697626.html"&gt;Irish Examiner article&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/60083-2026"&gt;TED contract modification notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/524287-2026"&gt;TED contract notice of 2026&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: Audio recording system for the Debates Office tendered</title>
+<link>https://research.openparliament.tv/updates/#2024-12-09-audio-recording-system-for-the-debates-office-tendered</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-09-audio-recording-system-for-the-debates-office-tendered</guid>
+<pubDate>Mon, 09 Dec 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-12-09 · Planned · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The Houses of the Oireachtas Commission tendered a digital audio recording system and related services for up to five years for the Debates Office, which produces the Official Report of the Dáil, the Seanad and committees in real time from the recorded audio. Digitake Technical Services won the contract on 2025-01-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/750053-2024"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/306210-2025"&gt;TED award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: Tender for speech recognition in debate transcription</title>
+<link>https://research.openparliament.tv/updates/#2024-07-22-tender-for-speech-recognition-in-debate-transcription</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-22-tender-for-speech-recognition-in-debate-transcription</guid>
+<pubDate>Mon, 22 Jul 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-07-22 · Planned · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The Houses of the Oireachtas Commission tendered a framework agreement (2024-09 to 2030-12) for an automatic speech recognition application with dedicated language models to assist the transcription of debates. It followed a market sounding of 2022-06 on speech recognition for the live and recorded video and audio feeds; the award notice of 2026-07-10 reports that the competition closed without a winner because of a change in needs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/437740-2024"&gt;TED notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/339813-2022"&gt;TED market sounding notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/476637-2026"&gt;TED award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: People &amp; Parliament interface for comparative debate research</title>
+<link>https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-03-13-people-parliament-interface-for-comparative-debate-research</guid>
+<pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlEE plenary speeches dataset of eight chambers</title>
+<link>https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers</guid>
+<pubDate>Fri, 09 Sep 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-09-09 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;Christine Sylvester, Zachary Greene and Benedikt Ebing published ParlEE Plenary Speeches on Harvard Dataverse: the plenary speeches of the legislative chambers of Austria, Belgium, France, Germany, Hungary, Ireland, Portugal and the United Kingdom from 2009 to 2019, split into sentences with date, speaker and party.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/ZY3RV7"&gt;Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Houses of the Oireachtas, Ireland: Downloadable clips of Topical Issues and Commencement Matters</title>
+<link>https://research.openparliament.tv/updates/#2022-04-05-downloadable-clips-of-topical-issues-and-commencement-matters</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-05-downloadable-clips-of-topical-issues-and-commencement-matters</guid>
+<pubDate>Tue, 05 Apr 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-04-05 · New · Houses of the Oireachtas, Ireland&lt;/p&gt;&lt;p&gt;The Houses of the Oireachtas began to publish short edited video and audio clips of each Topical Issue in the Dáil and each Commencement Matter in the Seanad on its website. Each clip can be downloaded for two weeks; archived clips are available from the press office.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.oireachtas.ie/en/press-centre/news-and-features/20220405-watch-topical-issues-and-commencement-matters/"&gt;Houses of the Oireachtas news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

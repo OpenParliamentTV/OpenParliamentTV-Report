@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: States General of the Netherlands · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/NL/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/NL.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the States General of the Netherlands, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 12:21:58 +0100</lastBuildDate>
+<item>
+<title>States General of the Netherlands: dutch-data MCP server reads House stenograms and video</title>
+<link>https://research.openparliament.tv/updates/#2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-17 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;dutch-data (MIT) was published on npm and GitHub, an MCP server, a command-line tool and a plugin for an AI coding assistant, for Dutch public data. Its Tweede Kamer tools return the stenogram of a debate speech by speech from the House's open data and, from version 0.2.0 of the same day, a Debat Direct link and an HLS clip for each speech through the undocumented Debat Direct API.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/j3lte/dutch-data/releases/tag/v0.1.0"&gt;GitHub release v0.1.0&lt;/a&gt;, &lt;a href="https://github.com/j3lte/dutch-data/releases/tag/v0.2.0"&gt;GitHub release v0.2.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: Govbot answers questions from House and Senate records</title>
+<link>https://research.openparliament.tv/updates/#2026-12-govbot-answers-questions-from-house-and-senate-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-govbot-answers-questions-from-house-and-senate-records</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;Govbot (EUPL-1.2), a chatbot by Felix Faassen hosted by Rebrave, answers questions on Dutch and EU politics and law from open sources, among them the transcripts and votes of the House and the Senate, with a source link for every answer. The sources it uses are also offered as open MCP servers.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://gov-bot.org/en/"&gt;Govbot home page&lt;/a&gt;, &lt;a href="https://gov-bot.org/en/new"&gt;Govbot list of changes&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: gehoord.de transcripts readable through MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-12-gehoord-de-transcripts-readable-through-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-12-gehoord-de-transcripts-readable-through-mcp</guid>
+<pubDate>Thu, 05 Nov 2026 22:21:09 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-12 · Changed · States General of the Netherlands&lt;/p&gt;&lt;p&gt;gehoord.de/beraadslagingen opened a read-only MCP server at gehoord.de/api/mcp: after logging in, AI assistants can search debates, open a debate, read a transcript and search what was said, with a link to each moment in the video. It held almost 1,000 House debates since 2026-03 and the Senate's plenary sittings since 2026-10.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/wol/status/2109582393921147253"&gt;Jeroen Wollaars post on X&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: gehoord.de transcribes Senate plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-gehoord-de-transcribes-senate-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-gehoord-de-transcribes-senate-plenary-sittings</guid>
+<pubDate>Thu, 05 Nov 2026 22:21:09 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;gehoord.de/beraadslagingen added the plenary sittings of the Senate, taken from the Senate's live subtitles (speech recognition without capitals or punctuation) and shown on a separate page. Senate committee meetings are not covered because they are broadcast without subtitles.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://gehoord.de/beraadslagingen"&gt;gehoord.de/beraadslagingen FAQ&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: gehoord.de follows every House debate live</title>
+<link>https://research.openparliament.tv/updates/#2026-09-17-gehoord-de-follows-every-house-debate-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-17-gehoord-de-follows-every-house-debate-live</guid>
+<pubDate>Thu, 05 Nov 2026 22:21:09 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-09-17 · Changed · States General of the Netherlands&lt;/p&gt;&lt;p&gt;gehoord.de/beraadslagingen relaunched with a live transcript of every debate of the House, full-text search and selections that can be shared within a newsroom or organisation. Nieuwsuur pays for the transcription.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://x.com/wol/status/2100453330640093557"&gt;Jeroen Wollaars post on X&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: Tender for Debat Direct management and development</title>
+<link>https://research.openparliament.tv/updates/#2026-04-30-tender-for-debat-direct-management-and-development</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-30-tender-for-debat-direct-management-and-development</guid>
+<pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-04-30 · Planned · States General of the Netherlands&lt;/p&gt;&lt;p&gt;The House tendered the application management and further development of Debat Direct and its media module Kamerbeelden for four years from 2027-01-01, with two optional one-year extensions. The contract went to Videodock, which has built and run Debat Direct since 2016 (award notice of 2026-08-05).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/298506-2026"&gt;TED contract notice&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/542118-2026"&gt;TED award notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: gehoord.de transcribes House debates in real time</title>
+<link>https://research.openparliament.tv/updates/#2026-04-gehoord-de-transcribes-house-debates-in-real-time</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-gehoord-de-transcribes-house-debates-in-real-time</guid>
+<pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;Journalist Jeroen Wollaars presented gehoord.de, a service that transcribes the debates of the House of Representatives in real time and lets users mark passages. Access requires an account. Its archive goes back to 2026-03.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.jaapvanzessen.nl/cases/jeroen-wollaars-bouwde-deze-tools-om-werk-als-journalist-makkelijker-te-maken/"&gt;Jaap van Zessen article&lt;/a&gt;, &lt;a href="https://x.com/wol/status/2109582393921147253"&gt;Jeroen Wollaars post on X&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: Automatic live subtitles for all debates</title>
+<link>https://research.openparliament.tv/updates/#2026-01-12-automatic-live-subtitles-for-all-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-12-automatic-live-subtitles-for-all-debates</guid>
+<pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-12 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;All debates of the House can be followed with automatic live subtitles on the website and in Debat Direct; the question hour and selected debates keep manual live subtitles. The House stated that the recognition does not yet show all words.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.tweedekamer.nl/nieuws/kamernieuws/alle-debatten-live-ondertiteld"&gt;Tweede Kamer news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: BeleidsRadar AI assistant answers from House debates</title>
+<link>https://research.openparliament.tv/updates/#2025-09-09-beleidsradar-ai-assistant-answers-from-house-debates</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-09-beleidsradar-ai-assistant-answers-from-house-debates</guid>
+<pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-09 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;BeleidsRadar opened an AI assistant, offered in the run-up to the vote of 2025-10-29, that answers questions on the parliamentary work of each member of the House from government documents, among them questions, motions, votes and debates, and links every answer to its source documents.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ioplus.nl/en/posts/ai-tool-searches-through-government-documents-ahead-of-elections"&gt;IO+ article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

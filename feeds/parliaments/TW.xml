@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Legislative Yuan, Taiwan · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/TW/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/TW.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Legislative Yuan, Taiwan, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 12:32:39 +0100</lastBuildDate>
+<item>
+<title>Legislative Yuan, Taiwan: mcp-taiwan-legal-db adds Legislative Yuan Gazette search</title>
+<link>https://research.openparliament.tv/updates/#2026-10-03-mcp-taiwan-legal-db-adds-legislative-yuan-gazette-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-03-mcp-taiwan-legal-db-adds-legislative-yuan-gazette-search</guid>
+<pubDate>Mon, 28 Dec 2026 12:32:39 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-03 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Version 1.5.0 of mcp-taiwan-legal-db (MIT), an MCP server on PyPI for Taiwanese court judgments and laws, added tools that search the Legislative Yuan's bills and the full text of the Legislative Yuan Gazette, whose records of plenary, committee and public hearing meetings hold the remarks of legislators and officials, and return a record in full, for use by AI assistants.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/lawchat-oss/mcp-taiwan-legal-db/releases/tag/v1.5.0"&gt;GitHub release v1.5.0&lt;/a&gt;, &lt;a href="https://github.com/lawchat-oss/mcp-taiwan-legal-db/blob/v1.5.0/README.md"&gt;README of v1.5.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: LY-IVOD-ASR-zhtw speech recognition dataset</title>
+<link>https://research.openparliament.tv/updates/#2026-10-04-ly-ivod-asr-zhtw-speech-recognition-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-04-ly-ivod-asr-zhtw-speech-recognition-dataset</guid>
+<pubDate>Mon, 02 Nov 2026 09:44:09 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-04 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Liang Hsun Huang published LY-IVOD-ASR-zhtw on Hugging Face, gated with manual review for non-commercial research: audio segments of up to 28 seconds from the IVOD speech clips of term 11 listed in open data dataset 421, with uncorrected Breeze-ASR-25 transcripts. Each segment gives its start and end second in the clip, a diarization speaker label and the IVOD ID, legislator and meeting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/lianghsun/ly-ivod-asr-zhtw"&gt;LY-IVOD-ASR-zhtw dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: mcp-tw-ly server for Legislative Yuan data</title>
+<link>https://research.openparliament.tv/updates/#2026-04-06-mcp-tw-ly-server-for-legislative-yuan-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-06-mcp-tw-ly-server-for-legislative-yuan-data</guid>
+<pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-06 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The asgard-ai-platform project released mcp-tw-ly (MIT) on PyPI, an MCP server through which AI assistants query the third-party Legislative Yuan API v2 (ly.govapi.tw): legislators, bills, meetings with their IVOD recordings, and interpellations.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://pypi.org/project/mcp-tw-ly/"&gt;PyPI project page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: lymcp server adds gazette and IVOD tools</title>
+<link>https://research.openparliament.tv/updates/#2025-08-09-lymcp-server-adds-gazette-and-ivod-tools</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-09-lymcp-server-adds-gazette-and-ivod-tools</guid>
+<pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-08-09 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Version 0.2.0 of lymcp (ly-mcp, MIT) on PyPI, an MCP server on the third-party Legislative Yuan API v2 (ly.govapi.tw) that covered only bills since 2025-06-30, added the gazettes and the IVOD recordings with their video URLs, transcripts and gazette text, for use by AI assistants.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://pypi.org/project/lymcp/0.2.0/"&gt;PyPI release 0.2.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: IVOD datasets 148 and 143 replaced</title>
+<link>https://research.openparliament.tv/updates/#2025-01-23-ivod-datasets-148-and-143-replaced</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-01-23-ivod-datasets-148-and-143-replaced</guid>
+<pubDate>Thu, 23 Jan 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-01-23 · Changed · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Open data datasets 148 (speech clips) and 143 (full sitting videos) have no data after 2025-01-23 and point to their successors, dataset 421 (clips) and dataset 401 (full videos). Both successors start with term 10 session 5, are updated daily, and link IVOD player pages instead of stream URLs.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://data.ly.gov.tw/getds.action?id=148"&gt;notice on dataset 148&lt;/a&gt;, &lt;a href="https://data.ly.gov.tw/getds.action?id=143"&gt;notice on dataset 143&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: Open Parliament Hackathon on Legislative Yuan data</title>
+<link>https://research.openparliament.tv/updates/#2024-12-06-open-parliament-hackathon-on-legislative-yuan-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-12-06-open-parliament-hackathon-on-legislative-yuan-data</guid>
+<pubDate>Fri, 06 Dec 2024 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2024-12-06 · Event · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The Global Innovation Hub Taipei of the Friedrich Naumann Foundation organised an Open Parliament Hackathon on the data of the Legislative Yuan on 2024-12-06 and 07: a first day on the problems of its data portal and on existing tools, a second day on which teams built solutions.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.freiheit.org/global-innovation-hub-taipei/register-open-parliament-hackathon-dec-6-7-2024"&gt;FNF event announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: Taiwan Legislator Transcript corpus on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2024-07-22-taiwan-legislator-transcript-corpus-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-22-taiwan-legislator-transcript-corpus-on-hugging-face</guid>
+<pubDate>Mon, 22 Jul 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-07-22 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The aigrant group published Taiwan Legislator Transcript (Apache 2.0) on Hugging Face, sponsored by a g0v programme for Traditional Chinese AI: the gazette text of each IVOD speech clip of the meetings of the Legislative Yuan, one subset per session period of terms 10 and 11. Each row gives the IVOD ID, the legislator, the meeting and the start and end time of the clip in the full video.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/aigrant/taiwan-legislator-transcript"&gt;aigrant dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: g0v Congressthon hackathons on Legislative Yuan data begin</title>
+<link>https://research.openparliament.tv/updates/#2024-06-01-g0v-congressthon-hackathons-on-legislative-yuan-data-begin</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-06-01-g0v-congressthon-hackathons-on-legislative-yuan-data-begin</guid>
+<pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2024-06-01 · Event · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The g0v community held its first Congressthon (國會松, numbered zero), a hackathon on the Legislative Yuan and its data. Four further editions followed from 2024-07 to 2024-10.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://g0v.hackmd.io/saSDZK5zSJyWXP2GbZk07A"&gt;g0v Congressthon notes&lt;/a&gt;, &lt;a href="https://g0vcongressthon.substack.com/archive?sort=new"&gt;g0v Congressthon newsletter&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

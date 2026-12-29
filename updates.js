@@ -1,12 +1,12 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by parliament, topic, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month, in the colours of their topics. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the topics and the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what it means. An update has a main topic, whose colour the card and the bars have, and in some cases a second one; the filter finds it under both. Every topic belongs to a group, whose colour it has everywhere (.topic-{group} in style.css); the types have icons.
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by world region, parliament, topic, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month, in the colours of their topics. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the filters on narrower screens and folded behind an About button on phones, and on wide screens lists the topics and the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what it means. An update has a main topic, whose colour the card and the bars have, and in some cases a second one; the filter finds it under both. Every topic belongs to a group, whose colour it has everywhere (.topic-{group} in style.css); the types have icons.
    Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest, and the months of the row at the top stay in view (initMonths). On the list of all parliaments, the card of an update that concerns several parliaments or none and whose text is longer than four lines is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
-   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list, ?view=timeline for the timeline), and #ID points to one entry, whose own link is /updates/#{ID}.
+   The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/?region=Europe, /updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list, ?view=timeline for the timeline), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCell, topicLabels, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
+  const { loadJSON, escapeHtml, updateCell, topicLabels, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, parliamentName, parliamentOptions, relativeDates, cutTexts, packUpdates } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -27,12 +27,14 @@
   const state = {
     entries: [],
     parliaments: {},
+    regions: [],       // the world regions, as in the Report
+    codes: new Set(),  // the parliaments that have updates
     types: [],
     topics: [],        // key, name, group and meaning of each topic, in their order
     years: [],         // every year from the oldest update to the newest
     view: 'grid',      // grid (the cards), list (one row per update) or timeline (the cards along a time axis)
     wide: false,       // long updates across parliaments are two columns wide (applyFilters)
-    filters: { q: '', topics: new Set(), types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
+    filters: { q: '', topics: new Set(), types: new Set(), region: '', code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
     filtered: [],
     counts: { topics: {}, types: {}, years: {}, months: {}, yearOnly: {}, groups: {} },
     rendered: 0,
@@ -80,6 +82,21 @@
 
   // ---------- Filters ----------
 
+  // An update belongs to every world region that one of its parliaments lies in; one that concerns no single parliament belongs to none
+  const inRegion = (code, region) => state.parliaments[code]?.region === region;
+
+  // The region and the parliament go together: the list of the parliaments offers those of the chosen region, a region removes a chosen parliament that lies elsewhere, and a parliament (chosen from its badge on a card, or named in the address) removes a region it does not lie in
+  function setRegion(region) {
+    const f = state.filters;
+    f.region = region;
+    if (region && f.code && !inRegion(f.code, region)) f.code = '';
+  }
+
+  function setParliament(code) {
+    const f = state.filters;
+    f.code = code;
+    if (code && f.region && !inRegion(code, f.region)) f.region = '';
+  }
 
   // Everything the keyword search looks at, built when an entry is searched for the first time
   function haystack(entry) {
@@ -110,11 +127,12 @@
     const keys = (params.get('topic') || '').split(',');
     f.topics = new Set(state.topics.filter(t => keys.includes(t.key)).map(t => t.name));
     f.types = new Set((params.get('type') || '').split(',').filter(t => state.types.includes(t)));
+    f.region = state.regions.includes(params.get('region')) ? params.get('region') : '';
     f.code = '';
     setPeriod(addressYear(params.get('from')), addressYear(params.get('to')));
     const folder = addressFolder();
-    if (folder === codeFolder(GLOBAL)) f.code = GLOBAL;
-    else if (state.parliaments[folder]) f.code = folder;
+    if (folder === codeFolder(GLOBAL)) setParliament(GLOBAL);
+    else if (state.parliaments[folder]) setParliament(folder);
     f.sort = params.get('sort') === 'old' ? 'old' : 'new';
     state.view = ['list', 'timeline'].includes(params.get('view')) ? params.get('view') : 'grid';
   }
@@ -124,6 +142,7 @@
     const folder = f.code ? `${codeFolder(f.code)}/` : '';
     const params = new URLSearchParams();
     if (state.view !== 'grid') params.set('view', state.view);
+    if (f.region) params.set('region', f.region);
     if (f.topics.size) params.set('topic', state.topics.filter(t => f.topics.has(t.name)).map(t => t.key).join(','));
     if (f.types.size) params.set('type', state.types.filter(t => f.types.has(t)).join(','));
     if (f.q) params.set('q', f.q);
@@ -163,6 +182,7 @@
       if (!terms.every(term => haystack(entry).includes(term))) continue;
       const topic = !f.topics.size || entry.topics.some(name => f.topics.has(name));
       const type = !f.types.size || f.types.has(entry.type);
+      if (f.region && !entry.codes.some(code => inRegion(code, f.region))) continue;
       const code = !f.code || (f.code === GLOBAL ? !entry.codes.length : entry.codes.includes(f.code));
       const year = yearOf(entry);
       const date = !(f.from && year < f.from) && !(f.to && year > f.to);
@@ -259,7 +279,7 @@
 
   function activeFilterCount() {
     const f = state.filters;
-    return (f.q ? 1 : 0) + f.topics.size + f.types.size + (f.code ? 1 : 0) + (f.from || f.to ? 1 : 0);
+    return (f.q ? 1 : 0) + f.topics.size + f.types.size + (f.region ? 1 : 0) + (f.code ? 1 : 0) + (f.from || f.to ? 1 : 0);
   }
 
   // ---------- Rendering ----------
@@ -439,7 +459,7 @@
     el('resetFilters').disabled = !activeFilterCount();
 
     // The place of every filter in use in the form is marked (class filter-on), which shows its × there
-    const on = { q: f.q, code: f.code, years: f.from || f.to };
+    const on = { q: f.q, region: f.region, code: f.code, years: f.from || f.to };
     el('filterContent').querySelectorAll('[data-filter-box]').forEach(box => box.classList.toggle('filter-on', Boolean(on[box.dataset.filterBox])));
 
     // With a parliament selected, the page says so, links to its profile and has a × that removes the filter (bindControls), a link to the page of all updates. The build writes the same (updates_page in scripts/site_pages.py)
@@ -531,6 +551,8 @@
   function renderControls() {
     const f = state.filters;
     el('searchInput').value = f.q;
+    el('regionSelect').value = f.region;
+    picker.options(pickerOptions());
     el('parliamentInput').value = pickerLabel(f.code);
     el('parliamentClear').hidden = !f.code;
     el('sortSelect').value = f.sort;
@@ -560,14 +582,17 @@
 
   // ---------- Parliament picker ----------
 
-  // The searchable list of the parliaments is the picker of site.js (OPTV.parliamentPicker); this is its text for a parliament
+  // The searchable list of the parliaments is the picker of site.js (OPTV.parliamentPicker), as in the dialog of the RSS feeds
   let picker;
 
-  function pickerLabel(code) {
-    if (!code) return '';
-    if (code === GLOBAL) return 'Global (no single parliament)';
-    const p = state.parliaments[code];
-    return p ? `${p.country} · ${p.parliament} (${code})` : code;
+  const pickerLabel = code => parliamentName(code, state.parliaments);
+
+  // All parliaments that have updates, or those of the chosen region, among which the updates that concern no single parliament are not
+  function pickerOptions() {
+    const { region } = state.filters;
+    const codes = [...state.codes].filter(code => !region || inRegion(code, region));
+    const options = parliamentOptions(codes, state.parliaments).filter(option => !region || option.value !== GLOBAL);
+    return [{ value: '', label: 'All parliaments', search: '' }, ...options];
   }
 
   function bindPicker() {
@@ -578,7 +603,7 @@
       value: () => state.filters.code,
       label: pickerLabel,
       choose: value => {
-        state.filters.code = value;
+        setParliament(value);
         update();
       },
       placeholder: 'All parliaments',
@@ -588,21 +613,8 @@
   // ---------- Setup ----------
 
   function buildControls() {
-    const counts = {};
-    for (const entry of state.entries) for (const code of entry.codes) counts[code] = (counts[code] || 0) + 1;
-    const codes = Object.keys(counts).sort((a, b) => {
-      const pa = state.parliaments[a], pb = state.parliaments[b];
-      return pa.country.localeCompare(pb.country) || a.localeCompare(b);
-    });
     bindPicker();
-    picker.options([
-      { value: '', label: 'All parliaments', search: '' },
-      { value: GLOBAL, label: pickerLabel(GLOBAL), search: fold('global no single parliament') },
-      ...codes.map(code => {
-        const p = state.parliaments[code];
-        return { value: code, label: pickerLabel(code), search: fold(`${p.country} ${p.parliament} ${p.native_name || ''} ${code}`) };
-      }),
-    ]);
+    state.regions.forEach(region => el('regionSelect').add(new Option(region, region)));
 
     el('topicChips').innerHTML = state.topics.map(({ name, group }) =>
       `<button type="button" class="type-chip topic-${group}" data-value="${escapeHtml(name)}" aria-pressed="false">${escapeHtml(name)}</button>`
@@ -650,6 +662,7 @@
       else setPeriod(year, year);
       update({ controls: false });
     });
+    el('regionSelect').addEventListener('change', e => { setRegion(e.target.value); update(); });
     el('sortSelect').addEventListener('change', e => { f.sort = e.target.value; update(); });
     el('viewToggle').addEventListener('click', e => {
       const btn = e.target.closest('.view-btn');
@@ -667,15 +680,16 @@
         update();
       });
     }
-    // The × of a filter in the form switches that filter off (the search words or the period; the parliament picker has its own). The × is gone then: the keyboard focus goes to the filter's field
+    // The × of a filter in the form switches that filter off (the region, the search words or the period; the parliament picker has its own). The × is gone then: the keyboard focus goes to the filter's field
     el('filterContent').addEventListener('click', e => {
       const btn = e.target.closest('[data-clear]');
       if (!btn) return;
       clearTimeout(timer);
       if (btn.dataset.clear === 'years') setPeriod(0, 0);
+      else if (btn.dataset.clear === 'region') setRegion('');
       else f.q = '';
       update();
-      btn.closest('[data-filter-box]').querySelector('input')?.focus();
+      btn.closest('[data-filter-box]').querySelector('input, select')?.focus();
     });
     // The × of the line that names the chosen parliament removes that filter and keeps the others; with a modifier key it opens as a link. The line is gone then: the keyboard focus goes to the view toggle, since the field of the parliaments would open its list
     el('updatesContext').addEventListener('click', e => {
@@ -686,7 +700,7 @@
       el('viewToggle').querySelector(`[data-view="${state.view}"]`)?.focus({ preventScroll: true });
     });
     el('resetFilters').addEventListener('click', () => {
-      Object.assign(f, { q: '', topics: new Set(), types: new Set(), code: '', from: '', to: '' });
+      Object.assign(f, { q: '', topics: new Set(), types: new Set(), region: '', code: '', from: '', to: '' });
       update();
     });
 
@@ -723,7 +737,7 @@
         if (badge) {
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
           e.preventDefault();
-          f.code = badge.dataset.code;
+          setParliament(badge.dataset.code);
           update();
           if (state.view !== 'timeline') window.scrollTo({ top: 0, behavior: 'smooth' });
           return;
@@ -809,6 +823,8 @@
       const data = await loadJSON('news.json');
       state.entries = data.entries;
       state.parliaments = data.parliaments;
+      state.regions = data.regions;
+      state.codes = new Set(data.entries.flatMap(entry => entry.codes));
       state.types = data.types;
       state.topics = data.topics;
       const years = data.entries.map(yearOf);

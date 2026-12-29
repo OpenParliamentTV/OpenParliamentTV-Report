@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of the Balearic Islands, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-IB/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-IB.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of the Balearic Islands, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Assembly of Extremadura, Parliament of the Balearic Islands: Parvel transcribes Parliament of the Canary Islands sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</guid>
+<pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-07 · New · Parliament of the Canary Islands, Assembly of Extremadura, Parliament of the Balearic Islands&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of the Canary Islands, the Parliament of the Balearic Islands and the Assembly of Extremadura to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Balearic Islands, Spain: Rules of Procedure require web broadcasts of committees</title>
+<link>https://research.openparliament.tv/updates/#2019-03-19-rules-of-procedure-require-web-broadcasts-of-committees</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-03-19-rules-of-procedure-require-web-broadcasts-of-committees</guid>
+<pubDate>Tue, 19 Mar 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-03-19 · Planned · Parliament of the Balearic Islands, Spain&lt;/p&gt;&lt;p&gt;The plenary approved new Rules of Procedure, in force from the end of the ninth legislature in 2019. Committee sittings are to be broadcast through the Parliament's website as a rule (article 48), and the Parliament guarantees sign language interpreters at plenary sittings (article 2).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.boe.es/ccaa/boib/2019/049/i15456-15506.pdf"&gt;BOIB publication of the Rules of Procedure&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Balearic Islands, Spain: Agreement with IB3 on robotic cameras for sittings</title>
+<link>https://research.openparliament.tv/updates/#2016-12-16-agreement-with-ib3-on-robotic-cameras-for-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-12-16-agreement-with-ib3-on-robotic-cameras-for-sittings</guid>
+<pubDate>Fri, 16 Dec 2016 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2016-12-16 · Planned · Parliament of the Balearic Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament signed an agreement with the public broadcaster IB3, which funds six robotic cameras in the plenary chamber, run from an audiovisual control post, so that IB3 can broadcast the weekly control sessions, other acts and its programme "Parlament". IB3 also advises on a content management system, and the Parliament cedes the exploitation rights of the recordings to IB3.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ultimahora.es/noticias/local/2016/12/16/237218/parlament-tendra-camaras-robotizadas-para-retransmitir-plenos-por-ib3.html"&gt;EFE report in Última Hora&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Balearic Islands, Spain: Website relaunched by the Parliament's own services</title>
+<link>https://research.openparliament.tv/updates/#2014-10-08-website-relaunched-by-the-parliaments-own-services</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-10-08-website-relaunched-by-the-parliaments-own-services</guid>
+<pubDate>Wed, 08 Oct 2014 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2014-10-08 · Changed · Parliament of the Balearic Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament launched a new website at www.parlamentib.es, built by its own technical services. Its contents were reorganised from seven columns into four and linked to each other, and it added the budget, staff and pay data of the chamber.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.menorca.info/balears/noticias/2014/10/08/1481758/nueva-pagina-del-parlament-incluye-retribuciones-parlamentarios.html"&gt;Menorca.info article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Balearic Islands, Spain: Recorded plenary sittings to go online</title>
+<link>https://research.openparliament.tv/updates/#2014-04-01-recorded-plenary-sittings-to-go-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-04-01-recorded-plenary-sittings-to-go-online</guid>
+<pubDate>Tue, 01 Apr 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-04-01 · Planned · Parliament of the Balearic Islands, Spain&lt;/p&gt;&lt;p&gt;The President of the Parliament announced that the plenary sittings recorded since 2014-02 with a new streaming system would be available on the website and on mobile devices from the following week; a live stream was still to come. A new website was planned for the end of the year.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mallorcadiario.com/duran-responde-la-falta-de-transparencia-del-parlament-con-plenos-en-diferido"&gt;mallorcadiario.com article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

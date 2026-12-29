@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of Morocco · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/MA/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/MA.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of Morocco, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Tue, 27 Oct 2026 22:59:46 +0100</lastBuildDate>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House streams committee debates live again</title>
+<link>https://research.openparliament.tv/updates/#2025-11-07-house-streams-committee-debates-live-again</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-07-house-streams-committee-debates-live-again</guid>
+<pubDate>Fri, 07 Nov 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-11-07 · Changed · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The president of the House of Representatives said that the amended rules of procedure open the general debates of standing committees to live broadcast, without detailed discussion or votes on amendments. The committee debates on the 2026 budget bill were streamed on YouTube and Facebook.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://al3omk.com/1115081.html"&gt;Al3omk article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House plan promises legislative open data portal</title>
+<link>https://research.openparliament.tv/updates/#2025-07-18-house-plan-promises-legislative-open-data-portal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-07-18-house-plan-promises-legislative-open-data-portal</guid>
+<pubDate>Fri, 18 Jul 2025 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2025-07-18 · Planned · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The House of Representatives' third Open Government Partnership action plan (2025-07 to 2028-06) has three commitments. The legal security commitment promises committee reports in open, reusable formats, an open data dashboard of the progress of bills and amendments, and an open data portal with real-time access to legislative data; the AI commitment covers tools for legislative analysis and an assistant linked to the parliamentary archive databases.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.chambredesrepresentants.ma/ar/OGP2025"&gt;House news item&lt;/a&gt;, &lt;a href="https://www.opengovpartnership.org/members/morocco/commitments/MO0067/"&gt;Open Government Partnership commitment MO0067&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House of Councillors adds Amazigh interpretation</title>
+<link>https://research.openparliament.tv/updates/#2023-04-14-house-of-councillors-adds-amazigh-interpretation</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-04-14-house-of-councillors-adds-amazigh-interpretation</guid>
+<pubDate>Fri, 14 Apr 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-04-14 · New · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The President of the House of Councillors announced simultaneous interpretation into Amazigh of the oral question sittings from the session that opened on 2023-04-14, prepared with IRCAM and the digital transition ministry, following the House of Representatives.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://snrtnews.com/fr/article/chambre-des-conseillers-lancement-de-la-traduction-simultanee-vers-lamazigh-72407"&gt;SNRTnews article (MAP)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: Scraper barlaman for House sittings released</title>
+<link>https://research.openparliament.tv/updates/#2022-06-13-scraper-barlaman-for-house-sittings-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-06-13-scraper-barlaman-for-house-sittings-released</guid>
+<pubDate>Mon, 13 Jun 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-06-13 · New · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The Python package barlaman (nowabindata) was published on PyPI. It extracts the agenda and questions of oral question sittings, the text of the sitting minutes (after re-saving the PDFs to work around their font) and member data from the House of Representatives' website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://pypi.org/project/barlaman/#history"&gt;PyPI release history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: Amazigh interpretation of House question sittings</title>
+<link>https://research.openparliament.tv/updates/#2022-04-11-amazigh-interpretation-of-house-question-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-04-11-amazigh-interpretation-of-house-question-sittings</guid>
+<pubDate>Mon, 11 Apr 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-04-11 · New · Parliament of Morocco&lt;/p&gt;&lt;p&gt;From 2022-04-11, the House of Representatives interprets its oral question sittings simultaneously between Arabic and Amazigh.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://snrtnews.com/fr/article/questions-orales-a-la-chambre-des-representants-la-traduction-en-langue-arabe-et-amazighe-a"&gt;SNRTnews article (MAP)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House stops live streams of committee meetings</title>
+<link>https://research.openparliament.tv/updates/#2021-12-14-house-stops-live-streams-of-committee-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-12-14-house-stops-live-streams-of-committee-meetings</guid>
+<pubDate>Tue, 14 Dec 2021 00:00:00 +0000</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2021-12-14 · Discontinued · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The House of Representatives decided to stop streaming its standing committee meetings live on its website, as it had done during the pandemic, and barred the press from committee meetings without prior notice. In 2022-01 its president kept committee meetings closed despite requests from group leaders to resume the streams.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.hespress.com/916257-916257.html"&gt;Hespress article of 2021-12-14&lt;/a&gt;, &lt;a href="https://www.hespress.com/934991-934991.html"&gt;Hespress article of 2022-01-25&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House streams committee meetings on YouTube</title>
+<link>https://research.openparliament.tv/updates/#2020-07-03-house-streams-committee-meetings-on-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-07-03-house-streams-committee-meetings-on-youtube</guid>
+<pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-07-03 · New · Parliament of Morocco&lt;/p&gt;&lt;p&gt;During the pandemic, the House of Representatives began broadcasting its committee meetings on its website and YouTube channel, a step the Westminster Foundation for Democracy (WFD) had recommended in its assessments of the House's communication.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.wfd.org/news/new-communication-portal-moroccan-parliament"&gt;WFD news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House of Representatives relaunches its web portal</title>
+<link>https://research.openparliament.tv/updates/#2020-01-07-house-of-representatives-relaunches-its-web-portal</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-01-07-house-of-representatives-relaunches-its-web-portal</guid>
+<pubDate>Tue, 07 Jan 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-01-07 · Changed · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The House of Representatives launched a reworked version of its web portal, in five languages, as part of its communication strategy. Its president named a parliamentary channel as in preparation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.chambredesrepresentants.ma/ar/%D8%AE%D8%B7%D8%A8-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3/%D9%83%D9%84%D9%85%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A5%D8%B9%D8%B7%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82%D8%A9-%D9%84%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9"&gt;House president's speech&lt;/a&gt;, &lt;a href="https://www.wfd.org/news/new-communication-portal-moroccan-parliament"&gt;WFD news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Morocco: House adopts bill for a parliamentary TV channel</title>
+<link>https://research.openparliament.tv/updates/#2019-07-26-house-adopts-bill-for-a-parliamentary-tv-channel</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2019-07-26-house-adopts-bill-for-a-parliamentary-tv-channel</guid>
+<pubDate>Fri, 26 Jul 2019 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2019-07-26 · Planned · Parliament of Morocco&lt;/p&gt;&lt;p&gt;The House of Representatives adopted a members' bill creating a parliamentary channel, run by two companies with one television service for each House, to broadcast and cover the work of Parliament. The bill went to the House of Councillors the same day and was referred to its education committee on 2019-07-29.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://al3omk.com/441982.html"&gt;Al3omk article&lt;/a&gt;, &lt;a href="https://www.chambredesconseillers.ma/ar/%D9%85%D9%82%D8%AA%D8%B1%D8%AD-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9"&gt;House of Councillors bill page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

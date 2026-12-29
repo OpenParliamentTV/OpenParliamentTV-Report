@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Parliament of the Canary Islands, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-CN/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-CN.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of the Canary Islands, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Assembly of Extremadura, Parliament of the Balearic Islands: Parvel transcribes Parliament of the Canary Islands sessions</title>
+<link>https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</guid>
+<pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-01-07 · New · Parliament of the Canary Islands, Assembly of Extremadura, Parliament of the Balearic Islands&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Parliament of the Canary Islands, the Parliament of the Balearic Islands and the Assembly of Extremadura to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: ParlaMint-ES-CN corpus of Canary Islands debates, 1991–2021</title>
+<link>https://research.openparliament.tv/updates/#2025-11-20-parlamint-es-cn-corpus-of-canary-islands-debates-1991-2021</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-20-parlamint-es-cn-corpus-of-canary-islands-debates-1991-2021</guid>
+<pubDate>Thu, 20 Nov 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-11-20 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;ParlaMint-ES-CN 1.0 was published at CLARIN.SI (CC BY 4.0): the debates of the Parliament of the Canary Islands from 1991 to 2021 in the ParlaMint encoding, with speaker, role and group metadata, in a plain and a linguistically annotated variant.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://hdl.handle.net/11356/2063"&gt;CLARIN.SI repository record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: CoPaCaYo corpus of timed YouTube subtitles</title>
+<link>https://research.openparliament.tv/updates/#2025-10-22-copacayo-corpus-of-timed-youtube-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-22-copacayo-corpus-of-timed-youtube-subtitles</guid>
+<pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-22 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;Humboldt-Universität zu Berlin (CRC 1412 REGISTER, project A09) published CoPaCaYo 1.0 on Zenodo: the timestamped subtitles of 5,744 YouTube videos of Canarian institutions from 2009-12 to 2024-05, mostly of the island councils (cabildos); 103 of them come from the Parliament's channel. The dataset is closed access.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/17414418"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: Plenary sittings streamed live on YouTube</title>
+<link>https://research.openparliament.tv/updates/#2024-07-23-plenary-sittings-streamed-live-on-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-07-23-plenary-sittings-streamed-live-on-youtube</guid>
+<pubDate>Tue, 23 Jul 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-07-23 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;From 2024-07-23, the plenary sittings are streamed live on the Parliament's YouTube channel, besides its website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/noticias/3093/"&gt;Parlamento de Canarias news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: AI live subtitles for all broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2024-02-22-ai-live-subtitles-for-all-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-22-ai-live-subtitles-for-all-broadcasts</guid>
+<pubDate>Thu, 22 Feb 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024-02-22 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;All broadcasts of the Parliament (plenary and committee sittings, events) carry live subtitles made by speech recognition: an external server returns the signal with subtitles added about 20 seconds later, and viewers choose the stream with or without them. A third live channel allows three simultaneous broadcasts; Spica holds the subtitling contract from 2024-04-15.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parcan.es/noticias/2991/"&gt;Parlamento de Canarias news item&lt;/a&gt;, &lt;a href="https://www.parcan.es/transparencia/contratos/menores/2024/"&gt;Parlamento de Canarias minor contracts 2024&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: Contract to digitise the 1995–2007 audiovisual archive</title>
+<link>https://research.openparliament.tv/updates/#2021-07-15-contract-to-digitise-the-1995-2007-audiovisual-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-07-15-contract-to-digitise-the-1995-2007-audiovisual-archive</guid>
+<pubDate>Thu, 15 Jul 2021 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2021-07-15 · Planned · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded Grupo Caip Doc-it a contract to digitise its audiovisual archive of the fourth to sixth legislatures (1995–2007).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/transparencia/contratos/abiertos/"&gt;Parlamento de Canarias contract register&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: Séneca update moves the video archive</title>
+<link>https://research.openparliament.tv/updates/#2020-05-25-seneca-update-moves-the-video-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-05-25-seneca-update-moves-the-video-archive</guid>
+<pubDate>Mon, 25 May 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-05-25 · Planned · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded Spica a contract to update Séneca, the software that streams the sittings and manages the audiovisual content, to migrate all existing audiovisual holdings to the new web platform, and to update Séneca yearly for five years.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/transparencia/contratos/sin_publicidad/"&gt;Parlamento de Canarias contract register&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: Sign language in Standing Committee broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2020-04-21-sign-language-in-standing-committee-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-04-21-sign-language-in-standing-committee-broadcasts</guid>
+<pubDate>Tue, 21 Apr 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-04-21 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;From 2020-04-21, the sessions of the Standing Committee (Diputación Permanente), which met remotely during the COVID-19 lockdown, are interpreted in sign language.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/noticias/2387/"&gt;Parlamento de Canarias news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of the Canary Islands, Spain: Agreements plan a sign language live stream</title>
+<link>https://research.openparliament.tv/updates/#2017-02-23-agreements-plan-a-sign-language-live-stream</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-02-23-agreements-plan-a-sign-language-live-stream</guid>
+<pubDate>Thu, 23 Feb 2017 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2017-02-23 · Planned · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament signed agreements with Funcasor and Fasican, two organisations of deaf people, to promote sign language in parliamentary activity and to add a window to its website that streams all interpreted events live in sign language.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/noticias/1932/"&gt;Parlamento de Canarias news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

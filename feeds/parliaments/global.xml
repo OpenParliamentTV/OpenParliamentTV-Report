@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Global updates · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/global/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/global.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, where they concern no single one, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 21:54:03 +0100</lastBuildDate>
+<item>
+<title>Parliament Streams catalogues official parliamentary video worldwide</title>
+<link>https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-15 · New&lt;/p&gt;&lt;p&gt;Darcy Quesnel presented Parliament Streams, an open-source catalogue of the official video and audio sources of national and some regional legislatures, with a coverage map, collected sitting schedules, IPTV playlists that link to the original streams and a partial XMLTV programme guide. Its data files (JSON, M3U, XMLTV) are public and are collected every twelve hours.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://cosocial.ca/@dlq/117101538560454523"&gt;Darcy Quesnel post on Mastodon&lt;/a&gt;, &lt;a href="https://cosocial.ca/@dlq/117650410992405297"&gt;Darcy Quesnel announcement on Mastodon&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Summit of Latin American legislative and judicial broadcasters</title>
+<link>https://research.openparliament.tv/updates/#2026-11-19-summit-of-latin-american-legislative-and-judicial-broadcasters</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-summit-of-latin-american-legislative-and-judicial-broadcasters</guid>
+<pubDate>Thu, 24 Dec 2026 17:31:10 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-19 · Event&lt;/p&gt;&lt;p&gt;ALCAP, the Latin American association of parliamentary and judicial audiovisual communication, and the judiciary of the State of Jalisco held the first Latin American summit of judicial and legislative television channels in Guadalajara on 19 and 20 November. Its panels dealt with the move of the channels from television to multimedia platforms and with accessible communication; the programme named representatives from eleven countries of the Americas and five others, the European Parliament and the Parlatino.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://alcap.tv/contenidos/entrada/guadalajara-sera-sede-de-la-primera-cumbre-latinoamericana-de-televisoras-judiciales-y-legislativas-2026"&gt;ALCAP announcement&lt;/a&gt;, &lt;a href="https://diariouno.pe/2026/11/21/poder-judicial-del-peru-comparte-experiencia-de-justicia-tv-en-cumbre-latinoamericana-sobre-televisoras-judiciales/"&gt;Diario UNO report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine stenographers' conference on AI in the record</title>
+<link>https://research.openparliament.tv/updates/#2026-09-11-argentine-stenographers-conference-on-ai-in-the-record</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-11-argentine-stenographers-conference-on-ai-in-the-record</guid>
+<pubDate>Mon, 21 Dec 2026 12:34:14 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-11 · Event&lt;/p&gt;&lt;p&gt;UTEPA, the union of professional stenographers and stenotypists of Argentina, held its XXXVII Jornadas Taquigráficas Argentinas in Corrientes from 11 to 13 September, hosted by the stenographers of the provincial Chamber of Deputies, with stenographers of the legislatures of eight provinces. Talks covered artificial intelligence applied to the stenographic record, among them the Neuquén Legislature's stenographers on how they trained an AI system for their work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.utepa.org/jornadas.php"&gt;UTEPA conference page&lt;/a&gt;, &lt;a href="https://www.radiodos.com.ar/213775-taquigrafos-de-todo-el-pais-participan-de-las-xxxvi-jornadas-argentinas-de-taquigrafia-parlamentaria"&gt;Radio Dos report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>World e-Parliament Conference 2026 in Brussels</title>
+<link>https://research.openparliament.tv/updates/#2026-11-17-world-e-parliament-conference-2026-in-brussels</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-17-world-e-parliament-conference-2026-in-brussels</guid>
+<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-17 · Event&lt;/p&gt;&lt;p&gt;The IPU and the European Parliament held the conference in Brussels on 17 and 18 November and launched the World e-Parliament Report 2026 there, on the digital transformation of 118 parliaments and chambers in 89 countries. A pre-conference for staff on 16 November had a session on real-time access to proceedings (Chambers of Deputies of Italy and Brazil, House of Commons of Canada, Verkhovna Rada), and a session on AI in legislative work covered transcription and translation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ipu.org/event/world-e-parliament-conference-2026"&gt;IPU event page&lt;/a&gt;, &lt;a href="https://www.ipu.org/news/press-releases/2026-11/new-ipu-report-encourages-parliaments-put-governance-before-technology"&gt;IPU press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>ParlAmericas workshop on AI in Latin American parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-16-parlamericas-workshop-on-ai-in-latin-american-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-16-parlamericas-workshop-on-ai-in-latin-american-parliaments</guid>
+<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-16 · Event&lt;/p&gt;&lt;p&gt;ParlAmericas and the House Democracy Partnership, with the National Assembly of Panama, held two days of sessions and workshops in Panama City for parliamentary staff from 14 countries on the institutional use of AI. Staff from Argentina, Brazil, Chile and Uruguay presented their use of AI, among others for transcriptions and verbatim records, and participants designed proposals for digital tools with real parliamentary data in a workshop run by POPVOX.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamericas.org/highlight/latin-american-parliaments-explore-artificial-intelligence-tools-and-share-implementation-experiences/"&gt;ParlAmericas news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Francophone parliamentary archives network meets in Rabat</title>
+<link>https://research.openparliament.tv/updates/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-03-francophone-parliamentary-archives-network-meets-in-rabat</guid>
+<pubDate>Fri, 13 Nov 2026 11:34:49 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-06-03 · Event&lt;/p&gt;&lt;p&gt;The Moroccan House of Representatives hosted the second session of RADAR, the network of documentation, archive and research services of francophone African parliaments, on 2026-06-03 and 2026-06-04. Workshops covered the digitisation of archive holdings and AI for documentation, and the session adopted a Rabat Call and a three-year action plan for the network.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.chambredesrepresentants.ma/ar/Radar3626"&gt;House news item of 2026-06-02&lt;/a&gt;, &lt;a href="https://www.chambredesrepresentants.ma/ar/RADAR04062026"&gt;House news item of 2026-06-04&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Caribbean workshop on digitising parliamentary records</title>
+<link>https://research.openparliament.tv/updates/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-12-caribbean-workshop-on-digitising-parliamentary-records</guid>
+<pubDate>Thu, 12 Nov 2026 13:47:57 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-12 · Event&lt;/p&gt;&lt;p&gt;The House Democracy Partnership, POPVOX Foundation and ParlAmericas held a two-day workshop in Miami for Caribbean parliaments on AI and digital tools in parliamentary practice. Sessions covered the digitisation and OCR of legislative records, including Hansards and minutes, with the ParlLink platform of POPVOX Foundation's Digital Parliaments Project, data standards for legislative documents and a regional digital library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamericas.org/uploads/documents/Agenda-CaribbeanRegionalWorkshop-Miami-2026-09-11-13-en.pdf"&gt;ParlAmericas workshop agenda&lt;/a&gt;, &lt;a href="https://abstvradio.com/ab-participates-in-talks-on-tech-driven-improvements-to-parliamentary-practice/"&gt;ABS News report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CLARIN funds further corpora for ParlaMint and PressMint</title>
+<link>https://research.openparliament.tv/updates/#2026-09-21-clarin-funds-further-corpora-for-parlamint-and-pressmint</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-21-clarin-funds-further-corpora-for-parlamint-and-pressmint</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-09-21 · Planned&lt;/p&gt;&lt;p&gt;The CLARIN Board of Directors allocated further funding to the ParlaMint and PressMint projects for corpora of languages and countries that the projects do not cover. Up to seven contributions are to be accepted, with delivery by 2027-12-31.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/news/call-contribution-extending-parlamint-and-pressmint-new-corpora"&gt;CLARIN news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>ParlaCLARIN V workshop at LREC 2026</title>
+<link>https://research.openparliament.tv/updates/#2026-05-16-parlaclarin-v-workshop-at-lrec-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-16-parlaclarin-v-workshop-at-lrec-2026</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-05-16 · Event&lt;/p&gt;&lt;p&gt;The fifth ParlaCLARIN workshop, on interoperability, multilinguality and multimodality in parliamentary corpora, took place at LREC 2026 in Palma de Mallorca.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/ParlaCLARIN-V"&gt;CLARIN event page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>African Network of Open Parliaments founded in Rabat</title>
+<link>https://research.openparliament.tv/updates/#2026-05-06-african-network-of-open-parliaments-founded-in-rabat</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-06-african-network-of-open-parliaments-founded-in-rabat</guid>
+<pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-06 · New&lt;/p&gt;&lt;p&gt;The parliaments of Morocco, Côte d'Ivoire, Ghana, Benin and Senegal founded the African Network of Open Parliaments at a parliamentary day of the African Open Government Partnership meetings in Rabat, with its secretariat at the Moroccan House of Representatives. The network is to share practices on openness, the publication of parliamentary data, documentation and digitisation among African parliaments that are members of or candidates to the OGP.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.chambredesrepresentants.ma/ar/AnnonceRAPO6526"&gt;House of Representatives news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

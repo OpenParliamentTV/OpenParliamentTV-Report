@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of Seychelles · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/SC/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/SC.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Seychelles, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Sat, 14 Nov 2026 20:25:03 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Seychelles: SBC Act requires coverage of parliamentary proceedings</title>
+<link>https://research.openparliament.tv/updates/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-09-sbc-act-requires-coverage-of-parliamentary-proceedings</guid>
+<pubDate>Sat, 14 Nov 2026 20:25:03 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-09 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The President assented to the Seychelles Broadcasting Corporation Act 2026, which repeals the Act of 2011. It requires the Seychelles Broadcasting Corporation (SBC) to provide adequate coverage of parliamentary proceedings at no cost to the State.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://statehouse.gov.sc/news/7111/president-herminie-assents-to-the-seychelles-broadcasting-corporation-act-2026"&gt;State House news&lt;/a&gt;, &lt;a href="https://www.sbc.sc/wp-content/uploads/2026/07/Seychelles-Broadcasting-Corporation-SBC-Act-2026.pdf"&gt;SBC Act 2026 on the SBC website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: Sign language interpretation of national addresses</title>
+<link>https://research.openparliament.tv/updates/#2025-03-04-sign-language-interpretation-of-national-addresses</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-03-04-sign-language-interpretation-of-national-addresses</guid>
+<pubDate>Tue, 04 Mar 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-03-04 · New · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;Interpreters of the Association for People with Hearing Impairment signed the budget address for the Appropriation Bill 2025 and the State of the Nation address of 2025-02-27 in Seychellois Sign Language, shown in an inset of the sitting video. The Assembly's report on its CPA-funded project states that sittings of national importance will remain signed and that other sittings may follow as the number of interpreters grows.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cpahq.org/media/vwap2s3f/final-report-on-deaf-culture-inclusive-parliament-project-2024-1.pdf"&gt;National Assembly project report on the CPA website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: CPA grant to fund signed sittings</title>
+<link>https://research.openparliament.tv/updates/#2024-06-24-cpa-grant-to-fund-signed-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-06-24-cpa-grant-to-fund-signed-sittings</guid>
+<pubDate>Mon, 24 Jun 2024 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2024-06-24 · Planned · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The Assembly obtained a grant from the Commonwealth Parliamentarians with Disabilities Capital Investment Fund of the Commonwealth Parliamentary Association for its Deaf Cultured and Inclusive Parliament Project. The project is to deliver signed sittings of the Assembly in phases, with sign language training for staff and Members.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20251009024201/https://www.nationalassembly.sc/media/news/2024-06/national-assembly-hosts-focus-group-seychelles-deaf-community"&gt;National Assembly news (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: First signed sitting during Deaf Week</title>
+<link>https://research.openparliament.tv/updates/#2023-11-28-first-signed-sitting-during-deaf-week</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-11-28-first-signed-sitting-during-deaf-week</guid>
+<pubDate>Tue, 28 Nov 2023 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2023-11-28 · Event · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The Assembly held the first signed sitting in its history: the chairperson of the Seychelles Association for the Deaf interpreted the first 15 minutes, in which both parties made statements on Deaf Week.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nation.sc/articles/20260/national-assembly-commemorates-deaf-week-2023-with-first-signed-sitting"&gt;National Assembly press release in Seychelles Nation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: National Archives to digitise 1993 sitting tapes</title>
+<link>https://research.openparliament.tv/updates/#2023-06-26-national-archives-to-digitise-1993-sitting-tapes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-06-26-national-archives-to-digitise-1993-sitting-tapes</guid>
+<pubDate>Mon, 26 Jun 2023 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2023-06-26 · Planned · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;Under a partnership with the National Archives, two archives staff were seconded to the Assembly to convert about 1,900 audio tapes with verbatim recordings from 1993 into digital form. The statement names no publication of the digitised recordings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20251009024001/https://www.nationalassembly.sc/media/news/2023-06/national-assembly-secretariat-and-national-archives-form-partnership"&gt;National Assembly news (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: SBC agreement sets rights to sitting recordings</title>
+<link>https://research.openparliament.tv/updates/#2021-08-06-sbc-agreement-sets-rights-to-sitting-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-08-06-sbc-agreement-sets-rights-to-sitting-recordings</guid>
+<pubDate>Fri, 06 Aug 2021 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2021-08-06 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The Assembly and the Seychelles Broadcasting Corporation (SBC) signed a two-year memorandum of understanding on the broadcasting of the sittings, editorial control, recording and live broadcasting, and the ownership of and rights to the recordings. The Assembly's Media Operations Unit has full control of the filming of the live sittings and records, broadcasts and archives them.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20251009023220/https://www.nationalassembly.sc/media/news/2021-08/national-assembly-signs-memorandum-understanding-seychelles-broadcasting"&gt;National Assembly news (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: Assembly relaunches its website</title>
+<link>https://research.openparliament.tv/updates/#2020-12-01-assembly-relaunches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-12-01-assembly-relaunches-its-website</guid>
+<pubDate>Tue, 01 Dec 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-12-01 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The Assembly launched a redesigned website that links to the YouTube channel during live sittings and offers its publications as PDF downloads, with order papers and other parliamentary documents to be added over the following weeks.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nation.sc/articles/7034/national-assembly-launches-its-new-website"&gt;National Assembly press release in Seychelles Nation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: Assembly broadcasting unit to take over from SBC</title>
+<link>https://research.openparliament.tv/updates/#2020-08-05-assembly-broadcasting-unit-to-take-over-from-sbc</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-08-05-assembly-broadcasting-unit-to-take-over-from-sbc</guid>
+<pubDate>Wed, 05 Aug 2020 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2020-08-05 · Planned · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The Speaker opened the Assembly's Media Operations and Broadcasting Unit, which is to take over the broadcasting of the live debates and the production of programmes from the Seychelles Broadcasting Corporation (SBC) in the following months.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20201101095232/https://www.nationalassembly.sc/index.php/2020/08/06/the-national-assembly-takes-more-control-of-its-parliamentary-broadcasting/"&gt;National Assembly news (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Seychelles: Copyright statement sets reuse terms for website</title>
+<link>https://research.openparliament.tv/updates/#2018-03-copyright-statement-sets-reuse-terms-for-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-03-copyright-statement-sets-reuse-terms-for-website</guid>
+<pubDate>Sat, 31 Mar 2018 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2018-03 · Changed · National Assembly of Seychelles&lt;/p&gt;&lt;p&gt;The copyright statement of the Assembly's website, in its version dated 2018-03, allows its material to be copied, published and distributed for fair and accurate reports of the proceedings, with acknowledgement of the source and the Assembly's logo, but not for satire, entertainment or political advertising. Live and archived video and audio broadcasts are excluded and fall under a Speaker's Determination on media coverage of the proceedings.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://web.archive.org/web/20191210110446/http://nationalassembly.sc/index.php/2013/05/27/copyright-statement/"&gt;National Assembly copyright statement (Wayback capture)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Open Data &amp; Corpora · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/?topic=data</link>
+<atom:link href="https://research.openparliament.tv/feeds/topics/data.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments (topic: Open Data &amp; Corpora), as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 18:02:56 +0100</lastBuildDate>
+<item>
+<title>Knesset, Israel: KnessetLM data and MCP server for Knesset protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-28 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;Omri Yeshaya released the data package of KnessetLM (MIT) on GitHub: the committee and plenary protocols of the 24th and 25th Knessets up to 2026-08 as JSON and in an SQLite database, with their speeches and with topics and positions written by AI (Gemini). The project's site meorav.com (Meorav Yerushalmi) shows the protocols and offers a free read-only REST API and an MCP server without registration.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/omriysh/knesset-lm/releases/tag/data-2026-12-28"&gt;GitHub release&lt;/a&gt;, &lt;a href="https://github.com/omriysh/knesset-lm"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Hellenic Parliament: Eleni corpus of parliamentary debates, 1862–1967</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;The National Centre for Social Research (EKKE) put Eleni online, the debates of the Greek Parliament from 1862 to 1967 as corrected full text: 7,347 sittings split into 1,191,669 interventions of members. Words and speakers can be searched, and sittings and interventions downloaded as text files under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ekke.gr/en/announcement-front/i-eleni-inai-ston-aera"&gt;EKKE announcement&lt;/a&gt;, &lt;a href="https://eleni.ekke.gr/"&gt;Eleni website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Folketing documents released as language model training data</title>
+<link>https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-03 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;Rigsarkivet published Folketingets dokumenter - træningsdata (CC BY 4.0), made with the Folketing for training Danish language models: the documents of the Folketing and the Landsting from 1849 on, in Parquet. The printed documents of 1849–2008 are OCR text without correction, the digital documents from 2004 on include bills and the Folketing's minutes, and personal names and other identifying values are replaced by consistent fictitious ones.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.datacite.org/dois/10.5279/dk-ra-14004"&gt;DataCite record&lt;/a&gt;, &lt;a href="https://www.sprogteknologi.dk/dataset/folketingets-dokumenter-traeningsdata"&gt;sprogteknologi.dk dataset page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rhineland-Palatinate State Parliament, Germany: Interface to the parliamentary data planned</title>
+<link>https://research.openparliament.tv/updates/#2026-11-25-interface-to-the-parliamentary-data-planned</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-interface-to-the-parliamentary-data-planned</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-11-25 · Planned · Rhineland-Palatinate State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Open Data Ranking 2026 of the Open Knowledge Foundation Germany reports that the Landtag's parliamentary documentation plans an interface (API) to its parliamentary data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://opendataranking.de/laender/rheinland-pfalz/"&gt;Open Data Ranking 2026, Rhineland-Palatinate&lt;/a&gt;, &lt;a href="https://okfn.de/blog/2026/11/open-data-ranking-2026/"&gt;Open Knowledge Foundation Deutschland blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of India: OpenIndica Sansad corpus of debates since 1952</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-09 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The OpenIndica Sansad dataset was published on Hugging Face under CC0: the debates of the Lok Sabha and the Rajya Sabha from 1952 to 2026, those of earlier legislatures from 1854, bills, committee reports and Lok Sabha questions from 2014. The page images of the official PDFs were transcribed with a vision model, because their text layers do not decode reliably. Each document is Markdown and JSON with page marks and the link to its source PDF.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/bebhuvan/sansad-debates"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Aligned speech corpora of the National Assembly, 2013–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-08 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;CAWN published two datasets of the Assembly's plenary sittings on Hugging Face on 8 and 14 December (CC BY-SA 4.0): 910.7 hours from 2023-02-02 to 2026-11-25, and 2,150.7 hours from the sitting days of 2013–2022 that ParlaSpeech-RS lacks. Both cut the sound of the Assembly's video archive and the text of its stenographic records into pieces of one speaker, with the times of every word and letter, in the columns of ParlaSpeech-RS.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2023-2026-aligned"&gt;Hugging Face dataset card, 2023–2026&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned"&gt;Hugging Face dataset card, 2013–2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
+<link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>6 parliaments: Debate datasets of six parliaments on Hugging Face</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face</guid>
+<pubDate>Sun, 27 Dec 2026 20:35:36 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya's are CC0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/kenya-hansard"&gt;Kenya dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Tanzania: ParlaMint-TZ corpus of the Hansards, 2003–2025</title>
+<link>https://research.openparliament.tv/updates/#2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025</guid>
+<pubDate>Thu, 24 Dec 2026 12:37:49 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-20 · New · National Assembly of Tanzania&lt;/p&gt;&lt;p&gt;Researchers of the University of Warsaw and the Polish Academy of Sciences presented ParlaMint-TZ, a corpus of the Tanzanian Hansards from 2003 to 2025, with some records of 1975: 1,642 PDF documents of about 90 million words, mostly Swahili, converted to TEI XML in the ParlaMint format. The XML files are in a GitHub repository, and a website offers full-text search of the transcripts.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.55492/dhasa.v7i02.7678"&gt;DHASA journal article&lt;/a&gt;, &lt;a href="https://github.com/ipipan/parlamint-tz"&gt;ParlaMint-TZ repository&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Argentine National Congress: Speaker-attributed corpus of Senate stenographic records</title>
+<link>https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</guid>
+<pubDate>Mon, 21 Dec 2026 12:34:14 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-08 · New · Argentine National Congress&lt;/p&gt;&lt;p&gt;Juan Pablo Ripamonti published on Zenodo a corpus of the Senate's stenographic records (versiones taquigráficas) of 2000 to 2024, parsed from the Senate's PDFs into passages of speech, each with the printed speaker label, the senator it resolves to and that senator's caucus on the day of the sitting. Version 0.5.8 of 2026-09-25 covers 1998 to 2026-09; the added structure is CC BY 4.0, while the text remains the Senate's.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22661020"&gt;Zenodo record of version 0.4.37&lt;/a&gt;, &lt;a href="https://zenodo.org/records/22959187"&gt;Zenodo record of version 0.5.8&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: Crawler publishes Lebanese University parliament minutes as data</title>
+<link>https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</guid>
+<pubDate>Mon, 21 Dec 2026 12:13:50 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-22 · New · Lebanese Parliament&lt;/p&gt;&lt;p&gt;legiliban-crawler was published on GitHub with a data snapshot, crawled in 2026-03, of the Lebanese University's database of the parliament's minutes. It holds 2,311 session transcripts of 1922 to 2000, each with the sitting date, legislature, heading, agenda entries and full text, as JSONL and as an SQLite database with a full-text index. The crawler (AGPL-3.0) can fetch the database again, one page at a time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/touficbatache/legiliban-crawler/releases/tag/data-2026-03"&gt;legiliban-crawler release notes&lt;/a&gt;, &lt;a href="https://github.com/touficbatache/legiliban-crawler"&gt;legiliban-crawler README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Assembly of Uruguay: Workshop on citizens' data needs for Mirador Ciudadano</title>
+<link>https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</guid>
+<pubDate>Mon, 21 Dec 2026 11:46:12 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-12 · Event · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Parliament held a workshop with academics, NGOs and civil society groups to choose the data and visualisations of the Mirador Ciudadano, the open data platform of commitment 15 of Uruguay's sixth national open government plan. The platform is to show attendance at plenary and committee sittings and the bills, requests for information and interpellations, filtered by period, party, location, age and gender.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/982847"&gt;Parliament announcement&lt;/a&gt;, &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/1796385"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Tunisia: Plenary debates corpus by speaker turn, 2014–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</guid>
+<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-18 · New · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;Tunisian Parliamentary Debates 2014-2026 was published on Hugging Face (CC BY 4.0) with a preprint that analyses it: the verbatim records of 722 plenary sittings of the Assembly of the Representatives of the People from 2014-12 to 2026-11, taken from the PDFs of archive.arp.tn (OCR for the scanned ones) and split into speaker turns, each with the speaker as written in the record and a link to the PDF.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates"&gt;dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://zenodo.org/records/25400736"&gt;preprint on Zenodo&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Dataset links House hearings to committee YouTube videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</guid>
+<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-15 · New · United States Congress&lt;/p&gt;&lt;p&gt;The American Governance Institute released house-hearing-videos, an open-source pipeline and dataset (CC0) that matches the House committee hearings of the 111th to 119th Congresses on Congress.gov with the videos on the committees' YouTube channels. Its crosswalk holds 7,365 hearing-to-video links from matching methods with at least 95% measured precision, 3,527 of which Congress.gov does not link, and keeps the matches of lower precision in a separate review list.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/"&gt;Congressional Data Coalition post&lt;/a&gt;, &lt;a href="https://github.com/tandemgov/house-hearing-videos"&gt;house-hearing-videos repository&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Austrian Parliament: Finer protocol metadata planned for open data</title>
+<link>https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</guid>
+<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026 · Planned · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Parliamentary Administration plans to publish finer metadata of the stenographic protocols through its open data offer. Its editorial system for the protocols (Sitzungsnavigator), live since 2024-11, records the speeches apart from the words of the presiding officer, and interjections, applause and editorial remarks apart from the speech text.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/verstehen/historisches/stenographische-protokolle/technische-entwicklungen/index.html"&gt;Parliament page on technical developments&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Federal Assembly of Russia: DumaSpeech corpus of plenary speeches, 2008–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</guid>
+<pubDate>Wed, 16 Dec 2026 22:39:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-13 · New · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;Manuel Asratian (Freie Universität Berlin) published DumaSpeech on Harvard Dataverse (CC0 1.0): about 280,000 plenary speeches of the State Duma from 2008-01 to 2026-06 (5th to 8th convocation), taken from the transcript fragments of the plenary debates on individual bills on duma.gov.ru. Each row is one speech with the original text, the speaker's surname and initials, the faction or role, and the bill under which it was debated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/A3JPMU"&gt;DumaSpeech record on Harvard Dataverse&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: StateParl 3.0 groups paragraphs into speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-07-15-stateparl-3-0-groups-paragraphs-into-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-stateparl-3-0-groups-paragraphs-into-speeches</guid>
+<pubDate>Wed, 16 Dec 2026 22:39:37 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-15 · Changed · 16 parliaments&lt;/p&gt;&lt;p&gt;Version 3.0.0 of StateParl in the GESIS data archive covers the plenary sittings of all 16 Landtage from 2000 to 2025 in 16,078,467 paragraphs and adds two tables, among them a speeches table that groups consecutive paragraphs into speeches; the earlier versions had one row per paragraph. Download still requires a GESIS registration.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://search.gesis.org/research_data/SDN-10.7802-3062"&gt;GESIS record of version 3.0.0&lt;/a&gt;, &lt;a href="https://api.datacite.org/dois/10.7802/3062"&gt;DataCite record of the DOI&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Council of Slovakia: TrePal speech recognition corpus of plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</guid>
+<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-17 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;Streams s.r.o. published TrePal (CC BY 4.0) on Hugging Face: 471.5 hours of speech from the plenary sittings of 2024-11-26 to 2026-09-17, in clips of 1.5 to 25 seconds aligned with the proofread stenographic record. Each clip gives its start and end second in the sitting recording, the speaker, the member ID and the parliamentary club; speeches that have only the AI-generated text are left out.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/streams-sro/trepal"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: Speaker-attributed corpus of all Bundesrat plenary protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</guid>
+<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-24 · New · German Bundestag&lt;/p&gt;&lt;p&gt;Adama Njie, Leandro Laperne, Laksh Agarwal, Ali Torkayesh and Sandra Venghaus published the Bundesrat corpus on Zenodo (CC BY 4.0): the 53,362 contributions of all 1,067 Bundesrat plenary sessions from 1949-09 to 2026-07, written statements included, each linked to the speaker's role, federal state and gender, as Parquet and CSV. The text is extracted from the official plenary protocols, those up to 1999 by OCR of the scans.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22086439"&gt;Zenodo record&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2611.33173"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>European Parliament: iMEdD dataset of plenary speeches, 2024–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</guid>
+<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-10 · New · European Parliament&lt;/p&gt;&lt;p&gt;iMEdD Lab published a dataset of the European Parliament's plenary speeches from 2024-07 to 2026-11 on GitHub, collected through the Open Data API: one row per speech with the original-language text, the English text, start and end time and speaker data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://lab.imedd.org/en/api-and-the-european-parliament-collecting-and-analyzing-meps-speeches/"&gt;iMEdD Lab article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>People's Majlis, Maldives: Majlis Dhivehi speech recognition corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-06-majlis-dhivehi-speech-recognition-corpus</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-06 · New · People's Majlis, Maldives&lt;/p&gt;&lt;p&gt;Majlis Dhivehi ASR (CC BY 4.0) was published on Hugging Face: about 32 hours from 31 plenary sittings of the 20th People's Majlis, cut into short clips, each with the spoken words in Thaana script. Dhivehi Majlis Speech followed on 2026-12-25, behind an access request: about 676 hours from 621 sittings of the 19th and 20th Majlis, force-aligned from the published sitting records, each clip with its speaker label, YouTube video and start and end time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/mohamedhussain87/majlis-dhivehi-asr"&gt;Majlis Dhivehi ASR dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/mohamedhussain87/dhivehi-majlis-speech"&gt;Dhivehi Majlis Speech dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Portugal: Democrac_IA corpus of plenary debates by speech</title>
+<link>https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-23 · New · Assembly of the Republic of Portugal&lt;/p&gt;&lt;p&gt;Democrac_IA was published on Hugging Face: the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bulgarian National Assembly: Speech recognition test set from plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-23-speech-recognition-test-set-from-plenary-sittings</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-23 · New · Bulgarian National Assembly&lt;/p&gt;&lt;p&gt;The Bulgarian Parliament Speech Benchmark (CC BY 4.0) was published on Hugging Face, a test set for comparing speech recognition systems: 2,968 windows (9.3 hours) of speech from 36 plenary sittings of 2012 to 2026, with the stenogram text as reference.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/sakelariev/bg-parliament-asr-bench"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Morfagen corpus of plenary journals since 1937</title>
+<link>https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-morfagen-corpus-of-plenary-journals-since-1937</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-18 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Morfagen published on Hugging Face the plenary journals (tutanak dergisi) of the Grand National Assembly from 1937 to 2024, and of the Senate of the Republic and the other legislative bodies of 1960 to 1983, converted from the PDFs of tbmm.gov.tr to Markdown (CC BY-NC 4.0) for language model training: 34,427 records from 9,628 PDFs, one per document. The PDFs are a separate dataset.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/morfagen/Morfagen_TBMM_Tutanak"&gt;Morfagen dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: Congress.gov Public Forum 2026</title>
+<link>https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-24-congress-gov-public-forum-2026</guid>
+<pubDate>Wed, 09 Dec 2026 13:30:16 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-24 · Event · United States Congress&lt;/p&gt;&lt;p&gt;The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate's Capitol Bells floor signals to a Library API or database.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/"&gt;Library of Congress blog announcement&lt;/a&gt;, &lt;a href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/"&gt;Congressional Data Coalition report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: GerParlDia-MM corpus of long-serving members' speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-gerparldia-mm-corpus-of-long-serving-members-speeches</guid>
+<pubDate>Mon, 16 Nov 2026 16:13:33 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at LREC 2026 presents GerParlDia-MM: 2,136 Bundestag speeches from 1949 to 2025 by 75 long-serving members, with the transcripts aligned to their audio or video recordings from the Mediathek and the Parliamentary Archives. The project website publishes each speech's transcript with its Mediathek video ID or archive signature and the link to the plenary protocol; the recordings are not redistributed.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.lrec-1.498/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://mobile-dialog-systeme.github.io/GerParlDia-MM/"&gt;project website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Australia: Speech-level Hansard corpus of both chambers released</title>
+<link>https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-13-speech-level-hansard-corpus-of-both-chambers-released</guid>
+<pubDate>Mon, 16 Nov 2026 15:25:48 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-13 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The Australian Parliamentary Speech project (Patrick Leslie, Marija Taflaga, Kenneth Benoit, Rohan Alexander, Keith Dowding) published the Hansard of both chambers from 1901 to 2026 on Zenodo as one CSV file per sitting day (CC BY-NC-ND 4.0). Each row is a speech, question, answer, interjection or non-speech item with the speaker, the Parliamentary Handbook identifier where matched, and the debate. The input XML files built from ParlInfo are a separate record (2026-11-09).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/24082347"&gt;Zenodo record of the speech-level CSV&lt;/a&gt;, &lt;a href="https://zenodo.org/records/24077637"&gt;Zenodo record of the input XML&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Parliament of Papua New Guinea: New website with JSON document lists</title>
+<link>https://research.openparliament.tv/updates/#2026-07-22-new-website-with-json-document-lists</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-22-new-website-with-json-document-lists</guid>
+<pubDate>Sat, 14 Nov 2026 08:53:37 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07-22 · Changed · National Parliament of Papua New Guinea&lt;/p&gt;&lt;p&gt;The National Parliament launched a new parliament.gov.pg, built in a UNDP project funded by the Australian Government. The Hansards (2012-08 to 2025-03), notice papers and minutes are listed by JSON from the parliament's document system and downloaded from it as PDF; the old site's Hansard file links no longer work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parliament.gov.pg/press-releases/#pr=national-parliament-launches-new-official-website-1785377350"&gt;Parliament press release&lt;/a&gt;, &lt;a href="https://www.undp.org/papua-new-guinea/news/australia-and-undp-support-png-parliament-launching-its-new-website"&gt;UNDP news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: Corpus of the Chamber's debates, 1917–2024</title>
+<link>https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-02-corpus-of-the-chambers-debates-1917-2024</guid>
+<pubDate>Sat, 07 Nov 2026 14:44:39 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-02 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;Ana Medeles and Israel García Solares published on Zenodo (CC BY 4.0) the text of the Chamber of Deputies' Diario de los Debates from 1917 to 2024-04 (legislatures XXVII to LXV), scraped in 2026 from the HTML and PDF records on cronica.diputados.gob.mx and given as two CSV files with one row per line of the record. The scraping code is the GitHub repository solaresig/Diario-de-los-debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22261846"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>5 parliaments: ParlaSpeech 4.0 adds the Slovenian parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament</guid>
+<pubDate>Sat, 07 Nov 2026 14:17:10 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1885"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://clarinsi.github.io/parlaspeech/"&gt;ParlaSpeech documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Plenary transcripts dataset by speech, 1996–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-11-05-plenary-transcripts-dataset-by-speech-1996-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-05-plenary-transcripts-dataset-by-speech-1996-2026</guid>
+<pubDate>Sat, 07 Nov 2026 01:55:55 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-05 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Ege (birtohum) published on Hugging Face the plenary transcripts of the Grand National Assembly from the 20th term (1996) to 2026, split into 992,319 speeches of 3,731 sittings. Each row gives term, legislative year, sitting number, date, the speaker as written in the transcript, the text and a link to the transcript page on tbmm.gov.tr; the data also feeds the site Meclis'in Dili, which charts word frequencies by year.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/egenksban10/tbmm-tutanaklari"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Union of Mexico: OCR corpus of the Senate's debates, 1875–1997</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-ocr-corpus-of-the-senates-debates-1875-1997</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-ocr-corpus-of-the-senates-debates-1875-1997</guid>
+<pubDate>Fri, 06 Nov 2026 11:55:11 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · Congress of the Union of Mexico&lt;/p&gt;&lt;p&gt;Ana Medeles and three co-authors published on Zenodo (CC BY 4.0) the plain text of the Senate's Diario de los Debates from 1875 to 1997, read with Tesseract OCR from the PDF page images of the Senate's 2004 CD edition. About 75 % of the more than ten thousand PDFs were processed, and the text contains OCR errors.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/22288762"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>State Great Hural, Mongolia: Parliament presents its first API for developers</title>
+<link>https://research.openparliament.tv/updates/#2026-09-29-parliament-presents-its-first-api-for-developers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-29-parliament-presents-its-first-api-for-developers</guid>
+<pubDate>Fri, 06 Nov 2026 11:28:19 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-29 · New · State Great Hural, Mongolia&lt;/p&gt;&lt;p&gt;The State Great Hural presented the completed relaunch of parliament.mn, which adds the sitting minutes, hearings and committee work to attendance and votes, and announced an open API for developers and researchers, its first. The API documentation linked in the site footer describes an internal REST API for sittings, agenda items, votes and microphone use; its data requests need a token obtained with a username and password.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mnb.mn/article/uikh-yn-tsakhim-platform-shinechlegdlee-8017"&gt;State Great Hural statement on mnb.mn&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>State Great Hural, Mongolia: Open Parliament hackathon on parliamentary information</title>
+<link>https://research.openparliament.tv/updates/#2026-09-25-open-parliament-hackathon-on-parliamentary-information</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-25-open-parliament-hackathon-on-parliamentary-information</guid>
+<pubDate>Fri, 06 Nov 2026 11:28:19 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-25 · Event · State Great Hural, Mongolia&lt;/p&gt;&lt;p&gt;The Secretariat of the State Great Hural, the Asia Foundation and Unread Media held a 24-hour hackathon from 2026-09-25 to 2026-09-26, in which 10 of 32 teams built prototypes on the parliament's data: clearer parliamentary information for citizens, processing of citizens' comments, and information on how laws are implemented.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mnb.mn/article/s-byambatsogt-parlamentyn-uil-ajillagaag-olon-niited-iluu-il-tod-khurteemjtei-bolgokhod-zaluusyn-oroltsoo-shiidel-chukhal-ach-kholbogdoltoi-8371"&gt;MNB report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of North Macedonia: Vezilka speech collection holds 1,806 hours of sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings</guid>
+<pubDate>Thu, 05 Nov 2026 19:46:53 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;vezilka-ai published the Vezilka Macedonian Speech Collection on Hugging Face (CC BY 4.0) for speech recognition. Its parliament part holds 1,806 hours of clips of up to 30 seconds from plenary sittings of the Assembly with automatic transcripts that were not reviewed, split by sitting number.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/vezilka-ai/macedonian-speech"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Thailand: House Secretariat revises its website policy</title>
+<link>https://research.openparliament.tv/updates/#2026-07-house-secretariat-revises-its-website-policy</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-house-secretariat-revises-its-website-policy</guid>
+<pubDate>Thu, 05 Nov 2026 14:25:35 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-07 · Changed · National Assembly of Thailand&lt;/p&gt;&lt;p&gt;The House Secretariat revised the website policy of parliament.go.th in 2026-07. The policy reserves the Secretariat's rights in the content of its services and forbids derivative works without permission and access by scripts other than through the channels the Secretariat provides.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parliament.go.th/view/7/website_policy/TH-TH"&gt;House Secretariat website policy&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: Hugging Face archive of Assembly minutes 1948–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-08-26-hugging-face-archive-of-assembly-minutes-1948-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-26-hugging-face-archive-of-assembly-minutes-1948-2026</guid>
+<pubDate>Thu, 05 Nov 2026 03:59:47 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-26 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;The Hugging Face dataset korean-assembly-minutes holds the text of 31,533 plenary and committee minutes of 1948 to 2026, extracted from the PDF files of the minutes system, one record per meeting with date, term, session, sitting and committee. The text was extracted again on 2026-09-30 because the first version mixed the two columns of the printed minutes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/seoulraphaellee/korean-assembly-minutes"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Riigivaade speech search and open dataset</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-riigivaade-speech-search-and-open-dataset</guid>
+<pubDate>Thu, 05 Nov 2026 01:22:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-22 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;Riigivaade, a third-party site, searches the stenograms since 2015 by phrase, faction, speaker and date, and shows attendance and votes. Its first data release on GitHub holds the speeches, votes, attendance checks and member data of the 14th and 15th Riigikogu (since 2019) as JSON Lines, taken from the open data API and the stenogram site, under CC BY-SA 3.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/spaceminx/riigikogu-stenogram-search/releases/tag/data-2026-10-22"&gt;Riigivaade release notes on GitHub&lt;/a&gt;, &lt;a href="https://www.riigivaade.me"&gt;Riigivaade site&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Italian Parliament: ParliamentRAG sites and open database for both chambers</title>
+<link>https://research.openparliament.tv/updates/#2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers</guid>
+<pubDate>Mon, 02 Nov 2026 11:36:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-28 · New · Italian Parliament&lt;/p&gt;&lt;p&gt;The University of Milano-Bicocca presented ParliamentRAG, with three free sites (Stenografo, Fascicoli, Scranno) built on an open-source database that links the official data of the Chamber and the Senate for the XIX legislature: about 1,200 sittings, 66,000 Assembly speeches, 52,000 acts and 26,000 votes, updated after each sitting. A quotation appears in an answer only if it matches the official record word for word, with a link to the speech on the chamber's website.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.unimib.it/comunicati/e-online-parliamentrag-atti-parlamentari-e-partiti-al-microscopio-grazie-allia-affidabile"&gt;University of Milano-Bicocca press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Legislative Yuan, Taiwan: LY-IVOD-ASR-zhtw speech recognition dataset</title>
+<link>https://research.openparliament.tv/updates/#2026-10-04-ly-ivod-asr-zhtw-speech-recognition-dataset</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-04-ly-ivod-asr-zhtw-speech-recognition-dataset</guid>
+<pubDate>Mon, 02 Nov 2026 09:44:09 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-04 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Liang Hsun Huang published LY-IVOD-ASR-zhtw on Hugging Face, gated with manual review for non-commercial research: audio segments of up to 28 seconds from the IVOD speech clips of term 11 listed in open data dataset 421, with uncorrected Breeze-ASR-25 transcripts. Each segment gives its start and end second in the clip, a diarization speaker label and the IVOD ID, legislator and meeting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/lianghsun/ly-ivod-asr-zhtw"&gt;LY-IVOD-ASR-zhtw dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Finland: Pre-2015 parliamentary documents to enter open data</title>
+<link>https://research.openparliament.tv/updates/#2026-pre-2015-parliamentary-documents-to-enter-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-pre-2015-parliamentary-documents-to-enter-open-data</guid>
+<pubDate>Mon, 02 Nov 2026 07:31:39 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026 · Planned · Parliament of Finland&lt;/p&gt;&lt;p&gt;The Parliamentary Office reported that it started a project in 2025 to bring the parliamentary documents from before 2015 into its open data, which held the documents from 2015 on.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2025.pdf"&gt;Parliamentary Office activity report 2025&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: Open Data Webservice ws.parl.ch released</title>
+<link>https://research.openparliament.tv/updates/#2026-10-28-open-data-webservice-ws-parl-ch-released</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-28-open-data-webservice-ws-parl-ch-released</guid>
+<pubDate>Mon, 02 Nov 2026 06:37:32 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-28 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The Parliamentary Services released the Open Data Webservice (OWS) at ws.parl.ch, a REST API with an OpenAPI specification that requires a registered API key. Besides business, votes and members it serves the council minutes and their statements with text, speaker and start and end time. It replaces ws-old.parlament.ch, to be shut down by the end of 2027 at the latest, and ws.parlament.ch, by the end of 2028.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ws.parl.ch/doc/changelog.html"&gt;OWS changelog&lt;/a&gt;, &lt;a href="https://www.parlament.ch/de/%C3%BCber-das-parlament/fakten-und-zahlen/open-data-web-services"&gt;Parliamentary Services open data page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>CLARIN funds further corpora for ParlaMint and PressMint</title>
+<link>https://research.openparliament.tv/updates/#2026-09-21-clarin-funds-further-corpora-for-parlamint-and-pressmint</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-21-clarin-funds-further-corpora-for-parlamint-and-pressmint</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-09-21 · Planned&lt;/p&gt;&lt;p&gt;The CLARIN Board of Directors allocated further funding to the ParlaMint and PressMint projects for corpora of languages and countries that the projects do not cover. Up to seven contributions are to be accepted, with delivery by 2027-12-31.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/news/call-contribution-extending-parlamint-and-pressmint-new-corpora"&gt;CLARIN news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Grand National Assembly of Türkiye: Plan and Budget Committee corpus, 2009–2025</title>
+<link>https://research.openparliament.tv/updates/#2026-05-30-plan-and-budget-committee-corpus-2009-2025</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-30-plan-and-budget-committee-corpus-2009-2025</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-30 · New · Grand National Assembly of Türkiye&lt;/p&gt;&lt;p&gt;Emre Özyerden published on Zenodo (CC BY 4.0) a corpus of the budget debates of the Grand National Assembly's Plan and Budget Committee for the budget years 2009 to 2025: 223,408 speaker turns from 294 PDF records, with the speaker's role (MP, minister, chair, official) and party.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://zenodo.org/records/20457566"&gt;Zenodo record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>ParlaCLARIN V workshop at LREC 2026</title>
+<link>https://research.openparliament.tv/updates/#2026-05-16-parlaclarin-v-workshop-at-lrec-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-16-parlaclarin-v-workshop-at-lrec-2026</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-05-16 · Event&lt;/p&gt;&lt;p&gt;The fifth ParlaCLARIN workshop, on interoperability, multilinguality and multimodality in parliamentary corpora, took place at LREC 2026 in Palma de Mallorca.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/ParlaCLARIN-V"&gt;CLARIN event page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>German Bundestag: ParlaMint-DE beta of Bundestag plenary protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-05-parlamint-de-beta-of-bundestag-plenary-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-parlamint-de-beta-of-bundestag-plenary-protocols</guid>
+<pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05 · New · German Bundestag&lt;/p&gt;&lt;p&gt;A paper at ParlaCLARIN V presents a beta of ParlaMint-DE on GitHub: GermaParl converted to the ParlaMint encoding, with all plenary protocols of the Bundestag from 1949-09 to 2025-03 as plain text and metadata on speakers and organisations. Validation against the ParlaMint guidelines and linguistic annotation are planned.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://aclanthology.org/2026.parlaclarin-1.5/"&gt;paper in the ACL Anthology&lt;/a&gt;, &lt;a href="https://github.com/PolMine/ParlaMint-DE_beta"&gt;PolMine repository on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>8 parliaments: ParlLawSpeech collection of speeches, bills and laws</title>
+<link>https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-19 · New · 8 parliaments&lt;/p&gt;&lt;p&gt;The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.nature.com/articles/s41597-026-08335-4"&gt;paper in Scientific Data&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>16 parliaments: ParlaIbero corpora of plenary speeches in 16 countries</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-04 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/VRPUFU"&gt;ParlaIbero-PT Dataverse record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Spanish Parliament: Congress of Deputies speeches and votes since 1979</title>
+<link>https://research.openparliament.tv/updates/#2026-08-22-congress-of-deputies-speeches-and-votes-since-1979</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-22-congress-of-deputies-speeches-and-votes-since-1979</guid>
+<pubDate>Sun, 01 Nov 2026 16:36:18 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-22 · New · Spanish Parliament&lt;/p&gt;&lt;p&gt;A dataset on Hugging Face (CC BY 4.0) holds the verbatim speeches of the Congress of Deputies from the first legislature (1979) to the 15th, with the votes of each deputy and the legislative initiatives.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/hsilvosa/congreso-debates"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

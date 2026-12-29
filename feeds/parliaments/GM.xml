@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of The Gambia · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/GM/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/GM.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of The Gambia, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Thu, 24 Dec 2026 17:31:10 +0100</lastBuildDate>
+<item>
+<title>5 parliaments: African parliaments join the Digital Parliaments Project</title>
+<link>https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</guid>
+<pubDate>Thu, 24 Dec 2026 17:31:10 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-27 · Planned · 5 parliaments&lt;/p&gt;&lt;p&gt;POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.popvox.org/blog/dpp-launches-in-africa"&gt;POPVOX Foundation blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: Website relaunched with new document archive</title>
+<link>https://research.openparliament.tv/updates/#2026-03-website-relaunched-with-new-document-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-website-relaunched-with-new-document-archive</guid>
+<pubDate>Tue, 31 Mar 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-03 · Changed · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The National Assembly moved assembly.gm from WordPress to a new platform with a document archive, in which the Hansards, Votes and Proceedings and Order Papers are PDF documents filed by type. The old WordPress page and PDF URLs no longer resolve. The platform has a REST API, but its reference is behind the admin login and requests need an API key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://assembly.gm/docs/changelog"&gt;National Assembly platform changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: AI-assisted transcription speeds up the Hansard</title>
+<link>https://research.openparliament.tv/updates/#2025-ai-assisted-transcription-speeds-up-the-hansard</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-ai-assisted-transcription-speeds-up-the-hansard</guid>
+<pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025 · New · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The National Assembly introduced an AI-assisted transcription system for the Hansard, with which uncorrected transcripts are produced within 24 to 48 hours of a sitting; before, the transcripts took several months. The Clerk said that journalists, researchers and the public have quick access to the proceedings, without naming where the uncorrected transcripts are published.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://asgp.co/wp-content/uploads/2026/04/19-Apr-AM-Gambia-Kalipha-Mbye-Comm-ENG.pdf"&gt;Clerk of the National Assembly communication to the ASGP&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: Assembly Online TV studio inaugurated</title>
+<link>https://research.openparliament.tv/updates/#2024-assembly-online-tv-studio-inaugurated</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-assembly-online-tv-studio-inaugurated</guid>
+<pubDate>Tue, 31 Dec 2024 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2024 · New · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The National Assembly inaugurated the studio of its Assembly Online TV with GK Partners, funded by the Migration and Sustainable Development in The Gambia (MSDG) project. The online TV streams the sittings live and broadcasts the Assembly's other programmes; the Assembly's newsletter gives neither the date nor the platforms.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://assembly.gm/documents/221"&gt;National Assembly newsletter Penchum Reewmi, 2024 edition&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: WFD trains the Hansard staff on verbatim reports</title>
+<link>https://research.openparliament.tv/updates/#2023-01-15-wfd-trains-the-hansard-staff-on-verbatim-reports</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-01-15-wfd-trains-the-hansard-staff-on-verbatim-reports</guid>
+<pubDate>Sun, 15 Jan 2023 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2023-01-15 · Event · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The Westminster Foundation for Democracy held a one-day training for the staff of the National Assembly's Hansard Department on producing and editing the verbatim reports. WFD had also given the department transcription software and recorders; its director said the department lacks transcribers and modern equipment.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://standard.gm/westminster-foundation-moves-to-tackle-capacity-gaps-at-assembly-hansard-unit/"&gt;The Standard article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: CRPD starts the National Assembly Watch monitoring site</title>
+<link>https://research.openparliament.tv/updates/#2022-crpd-starts-the-national-assembly-watch-monitoring-site</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-crpd-starts-the-national-assembly-watch-monitoring-site</guid>
+<pubDate>Sat, 31 Dec 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022 · New · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The Center for Research and Policy Development (CRPD) started National Assembly Watch, a site that tracks the sittings, committees and members of the National Assembly and publishes score cards of the members. Its Hansard section holds copies of six sitting records from 2020.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://nawatch.org/hansard/"&gt;National Assembly Watch site notice&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: Sittings streamed live on Facebook and YouTube</title>
+<link>https://research.openparliament.tv/updates/#2020-09-14-sittings-streamed-live-on-facebook-and-youtube</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-09-14-sittings-streamed-live-on-facebook-and-youtube</guid>
+<pubDate>Mon, 14 Sep 2020 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2020-09-14 · New · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;For the session from 2020-09-14, held during the Covid-19 pandemic, the Office of the Clerk let few journalists into the chamber and asked the media to take the sittings' live feeds from the Assembly's Facebook page and YouTube channel, free to use and brand. In her farewell statement of 2022-02-28, the Speaker named the live streams, with a replay service for watching, linking to and downloading recordings, among the Fifth Legislature's achievements.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://standard.gm/assembly-clarifies-decision-to-deny-journalists-entry/"&gt;The Standard article quoting the Office of the Clerk&lt;/a&gt;, &lt;a href="http://web.archive.org/web/20240711210712/https://assembly.gm/?p=2618"&gt;Speaker's farewell statement (archived)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: Tynwald Hansard training for the National Assembly</title>
+<link>https://research.openparliament.tv/updates/#2017-07-tynwald-hansard-training-for-the-national-assembly</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-07-tynwald-hansard-training-for-the-national-assembly</guid>
+<pubDate>Mon, 31 Jul 2017 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2017-07 · Event · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;In a week-long programme funded by the Westminster Foundation for Democracy with CPA UK, Tynwald's Head of Hansard set up digital transcribing equipment in the Hansard department of the National Assembly and trained its seven staff, who transcribed that week's sittings from digital audio and worked on the backlog of reports. A second phase on editing, led by Hansard staff of the Parliament of Sierra Leone, was to follow in September.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://tynwald.org.im/news/tynwald-hansard-support-to-national-assembly-of-the-gambia-helping-to-bring-parliament-to-the-people"&gt;Tynwald news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of The Gambia: National Assembly launches its website</title>
+<link>https://research.openparliament.tv/updates/#2012-01-12-national-assembly-launches-its-website</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2012-01-12-national-assembly-launches-its-website</guid>
+<pubDate>Thu, 12 Jan 2012 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2012-01-12 · New · National Assembly of The Gambia&lt;/p&gt;&lt;p&gt;The National Assembly launched a website, together with an internet-connected computer room, in a research-capacity project funded by the Alliance for Health Policy and Systems Research and the Wellcome Trust through the CIAM-Public Health Research and Development Centre. The report does not say which parliamentary documents the website holds.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://thepoint.gm/africa/gambia/article/na-launches-website-to-address-increasing-need"&gt;The Point article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

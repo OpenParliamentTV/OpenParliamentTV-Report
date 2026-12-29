@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: Verkhovna Rada of Ukraine · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/UA/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/UA.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Verkhovna Rada of Ukraine, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 16:48:04 +0100</lastBuildDate>
+<item>
+<title>Verkhovna Rada of Ukraine: Strategy plans automated stenography and electronic archive</title>
+<link>https://research.openparliament.tv/updates/#2026-12-02-strategy-plans-automated-stenography-and-electronic-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-02-strategy-plans-automated-stenography-and-electronic-archive</guid>
+<pubDate>Mon, 28 Dec 2026 16:48:04 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-02 · Planned · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;The Secretariat of the Verkhovna Rada presented its Strategic Executive Framework for 2027–2031, developed with the EU programme Ukraine2EU. Its goal Digital Parliament names a digital ecosystem for plenary and committee sittings, an electronic archive of the parliament, automated stenography and AI tools; detailed implementation plans for each goal are the next step.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.rada.gov.ua/news/Top-novyna/277213.html"&gt;Verkhovna Rada press release&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: Committees must stream meetings or post recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-01-20-committees-must-stream-meetings-or-post-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-20-committees-must-stream-meetings-or-post-recordings</guid>
+<pubDate>Tue, 20 Jan 2026 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-01-20 · Changed · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;Law No. 4212-IX entered into force: each committee of the Verkhovna Rada broadcasts its open meetings or posts their video recordings on its page of the Rada website within 24 hours, together with the agenda, minutes and transcripts. Recordings of closed meetings are not published.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://antac.org.ua/en/?p=25752"&gt;AntAC news item&lt;/a&gt;, &lt;a href="https://mind.ua/news/20300013-zasidannya-z-translyaciyami-ta-rozshireni-prava-media-zapracyuvav-novij-zakon"&gt;Mind article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>22 parliaments: EuroSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-10-01-eurospeech-aligned-speech-corpus</guid>
+<pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-10-01 · New · 22 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2510.00514"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: Live broadcasts of plenary sittings resume</title>
+<link>https://research.openparliament.tv/updates/#2025-09-16-live-broadcasts-of-plenary-sittings-resume</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-16-live-broadcasts-of-plenary-sittings-resume</guid>
+<pubDate>Tue, 16 Sep 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-09-16 · Changed · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;Rada TV broadcast a plenary sitting live for the first time since the full-scale invasion, on television and on its YouTube channel, after the parliament adopted a resolution on 2025-09-04. YouTube records the start time of each live recording, so the clock times in the stenograms can be placed in the video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://nv.ua/ukraine/events/rada-50545370.html"&gt;NV article&lt;/a&gt;, &lt;a href="https://www.kyivpost.com/uk/post/59437"&gt;Kyiv Post article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: Rada_Trees corpus of plenary transcripts, 1990–2024</title>
+<link>https://research.openparliament.tv/updates/#2025-06-01-rada-trees-corpus-of-plenary-transcripts-1990-2024</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-06-01-rada-trees-corpus-of-plenary-transcripts-1990-2024</guid>
+<pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-06-01 · New · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;Andrii Lukashevskyi, Kyrylo Zakharov and Mariia Shvedova (GRAC project) published Rada_Trees on Hugging Face under CC BY 4.0: the plenary transcripts of the Verkhovna Rada from 1990 to 2024, about 88 million tokens taken from the Rada's open data portal, as plain text and with UD and nlp_uk annotation. Paragraphs in Russian were removed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/uacorpus/Rada_Trees"&gt;Rada_Trees dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>11 parliaments: ParlaMint 3.0 adds eleven parliaments</title>
+<link>https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-07-04-parlamint-3-0-adds-eleven-parliaments</guid>
+<pubDate>Tue, 04 Jul 2023 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2023-07-04 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="http://hdl.handle.net/11356/1486"&gt;CLARIN.SI repository record&lt;/a&gt;, &lt;a href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/"&gt;CLARIN.SI news post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: Plenary sittings no longer broadcast live</title>
+<link>https://research.openparliament.tv/updates/#2022-09-06-plenary-sittings-no-longer-broadcast-live</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-09-06-plenary-sittings-no-longer-broadcast-live</guid>
+<pubDate>Tue, 06 Sep 2022 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2022-09-06 · Changed · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;After the full-scale invasion, the parliament decided by resolution No. 7739 that the Rada TV channel does not broadcast its plenary sittings live during martial law; the recording of a sitting is published online one hour after it ends.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.pravda.com.ua/news/2022/09/06/7366346/"&gt;Ukrainska Pravda report&lt;/a&gt;, &lt;a href="https://www.pravda.com.ua/rus/news/2025/07/30/7524111/"&gt;Ukrainska Pravda article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: State archive puts Rada files of 1990–1996 online</title>
+<link>https://research.openparliament.tv/updates/#2022-06-10-state-archive-puts-rada-files-of-1990-1996-online</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2022-06-10-state-archive-puts-rada-files-of-1990-1996-online</guid>
+<pubDate>Fri, 10 Jun 2022 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2022-06-10 · New · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;The Central State Archive of Supreme Bodies of Power (TsDAVO) put 206,620 scanned pages of the Verkhovna Rada's archive for 1990–1996 online, among them minutes and transcripts of sittings. Further files of the Rada are to follow.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://imi.org.ua/en/news/verkhovna-rada-s-archive-documents-become-available-online-i46135"&gt;IMI news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: Chesno.Parlameter tracks speeches in the Verkhovna Rada</title>
+<link>https://research.openparliament.tv/updates/#2021-chesno-parlameter-tracks-speeches-in-the-verkhovna-rada</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-chesno-parlameter-tracks-speeches-in-the-verkhovna-rada</guid>
+<pubDate>Fri, 31 Dec 2021 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2021 · New · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;The civic movement CHESNO launched Chesno.Parlameter as a module of its PolitHub database, with Danes je nov dan. It shows the speeches of the members at the sittings of the 9th Verkhovna Rada together with their votes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.chesno.org/t/208/richnyy-zvit-2021.html"&gt;CHESNO annual report 2021&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Verkhovna Rada of Ukraine: OpenDataTalk on the Verkhovna Rada's open data</title>
+<link>https://research.openparliament.tv/updates/#2020-10-30-opendatatalk-on-the-verkhovna-radas-open-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-10-30-opendatatalk-on-the-verkhovna-radas-open-data</guid>
+<pubDate>Fri, 30 Oct 2020 00:00:00 +0000</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2020-10-30 · Event · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;During the Global Legislative Openness Week, the OpenUp community and UNDP Ukraine held an online discussion with representatives of the parliament, civil society and think tanks on the uses of the Verkhovna Rada's open data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://openparliamentnetwork.org/2020/10/23/oct-30-1400-eest-openup-ukraine-will-hold-a-webinar-on-open-parliament-data-in-ukraine-how-to-understand-parliament-with-data/"&gt;OPeN event announcement&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

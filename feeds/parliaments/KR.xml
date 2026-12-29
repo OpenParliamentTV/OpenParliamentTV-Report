@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: National Assembly of South Korea · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/KR/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/KR.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of South Korea, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Mon, 28 Dec 2026 21:54:03 +0100</lastBuildDate>
+<item>
+<title>National Assembly of South Korea: MCP server for the Assembly Library search API</title>
+<link>https://research.openparliament.tv/updates/#2026-09-07-mcp-server-for-the-assembly-library-search-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-07-mcp-server-for-the-assembly-library-search-api</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-09-07 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;na-openapi-mcp (MIT) was published on GitHub, an MCP server and command-line tool for the search API of the National Assembly Library (국회도서관 자료검색) on data.go.kr. It searches 21 databases, among them the National Assembly minutes (국회회의록), most of whose records carry the text of the remarks but not the speaker, and exports the results to xlsx, csv, json or SQLite.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/rubatoyd/na-openapi-mcp/releases/tag/v0.1.0"&gt;GitHub release v0.1.0&lt;/a&gt;, &lt;a href="https://github.com/rubatoyd/na-openapi-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: soju.day archives live subtitles of committee broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-16 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;soju.day, an open-source site (MIT) presented on the forum Clien, records the AI subtitles of the National Assembly's live committee broadcasts from the webcast's caption feed and keeps them by date and committee, with search and TXT download. It plays the broadcasts from the Assembly's own HLS streams.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.clien.net/service/board/useful/19278406"&gt;Clien post&lt;/a&gt;, &lt;a href="https://github.com/namukcom/assembly-live-captions"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: AI roadmap plans speech-recognition tool for minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-ai-roadmap-plans-speech-recognition-tool-for-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-ai-roadmap-plans-speech-recognition-tool-for-minutes</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-10 · Planned · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;At the Arusha session of the Association of Secretaries General of Parliaments, Deputy Secretary General Kim Sangsoo said the National Assembly will draw up an AI transformation roadmap that includes wider data distribution in open formats. The Secretariat plans a minutes application built on the speech recognition of the webcast's live captions, and AI services for the public from 2027.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://asgp.co/wp-content/uploads/2026/09/7-OCT-AM-South-Korea-Kim-Sangsoo-Comm-ENG.pdf"&gt;ASGP communication by Kim Sangsoo&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: MCP server korean-bill-debate-mcp links bills and minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-07-13-mcp-server-korean-bill-debate-mcp-links-bills-and-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-13-mcp-server-korean-bill-debate-mcp-links-bills-and-minutes</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-13 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;Seung-hyun Lee published Korean Bill &amp;amp; Debate MCP (Apache 2.0) on GitHub, an MCP server and web workspace that links each bill of the 1st to 22nd Assembly with its status, committee and subcommittee minutes, review reports and the statements of members and government officials, each with the address of the official minutes. It draws on the Open API of 열린국회정보; the workspace needs the user's own keys for the Open API and an OpenAI or Anthropic model.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zdnet.co.kr/view/?no=20260713165419"&gt;ZDNet Korea article&lt;/a&gt;, &lt;a href="https://github.com/epoko77-ai/korean-bill-debate-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
+<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
+<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: Hugging Face archive of Assembly minutes 1948–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-08-26-hugging-face-archive-of-assembly-minutes-1948-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-26-hugging-face-archive-of-assembly-minutes-1948-2026</guid>
+<pubDate>Thu, 05 Nov 2026 03:59:47 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-26 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;The Hugging Face dataset korean-assembly-minutes holds the text of 31,533 plenary and committee minutes of 1948 to 2026, extracted from the PDF files of the minutes system, one record per meeting with date, term, session, sitting and committee. The text was extracted again on 2026-09-30 because the first version mixed the two columns of the printed minutes.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/seoulraphaellee/korean-assembly-minutes"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>61 parliaments: WorldSpeech aligned speech corpus</title>
+<link>https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-09-worldspeech-aligned-speech-corpus</guid>
+<pubDate>Tue, 27 Oct 2026 22:59:46 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: Free tools save the webcast's live AI subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-06-18-free-tools-save-the-webcasts-live-ai-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-18-free-tools-save-the-webcasts-live-ai-subtitles</guid>
+<pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-18 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;The Chrome extension korea-assembly-cc-chrome and the Python program korea-assembly-cc were presented on the forum Clien. Both capture the AI subtitles of the National Assembly's live webcast (assembly.webcast.go.kr), which the player shows only as they scroll by. The extension collects them in a sidebar; the program stores them in a database with search and export to TXT, DOCX and HWP.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clien.net/service/board/useful/19211605"&gt;Clien post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: MCP server assembly-api-mcp for the Open API</title>
+<link>https://research.openparliament.tv/updates/#2026-04-06-mcp-server-assembly-api-mcp-for-the-open-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-04-06-mcp-server-assembly-api-mcp-for-the-open-api</guid>
+<pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-04-06 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;assembly-api-mcp (MIT) was published on npm, an MCP server and command-line tool through which AI assistants query the 276 Open API datasets of 열린국회정보, among them members, bills, schedules, minutes, committees and votes, with a hosted server at assembly-api-mcp.fly.dev.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://registry.npmjs.org/assembly-api-mcp"&gt;npm registry record&lt;/a&gt;, &lt;a href="https://github.com/hollobit/assembly-api-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: kr-hearings-data speeches of Assembly meetings 2000–2025</title>
+<link>https://research.openparliament.tv/updates/#2026-03-28-kr-hearings-data-speeches-of-assembly-meetings-2000-2025</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-28-kr-hearings-data-speeches-of-assembly-meetings-2000-2025</guid>
+<pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-03-28 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;Kyusik Yang (New York University) published kr-hearings-data (CC BY 4.0) on PyPI and GitHub: 9.9 million speeches from 16,830 committee, audit, hearing and plenary meetings of the 16th to 22nd Assembly, with speaker roles, member IDs and parties, and 7.4 million legislator-witness question-and-answer pairs. Version 10 of 2026-09-28 rebuilt it from the minutes viewer and the HWP files, with 15.1 million speaker turns from 26,264 meetings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://pypi.org/project/kr-hearings-data/0.1.0/"&gt;PyPI release record&lt;/a&gt;, &lt;a href="https://github.com/kyusik-yang/kr-hearings-data"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>

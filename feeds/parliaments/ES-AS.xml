@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Updates: General Junta of the Principality of Asturias, Spain · Research — Open Parliament TV</title>
+<link>https://research.openparliament.tv/updates/ES-AS/</link>
+<atom:link href="https://research.openparliament.tv/feeds/parliaments/ES-AS.xml" rel="self" type="application/rss+xml"/>
+<description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the General Junta of the Principality of Asturias, Spain, as they are added to Open Parliament TV Research.</description>
+<language>en</language>
+<copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<item>
+<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
+<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
+<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Parliament of Galicia, Assembly of Madrid: Parvel transcribes sessions of the Parliament of Galicia</title>
+<link>https://research.openparliament.tv/updates/#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia</guid>
+<pubDate>Tue, 23 Dec 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-12-23 · New · General Junta of the Principality of Asturias, Parliament of Galicia, Assembly of Madrid&lt;/p&gt;&lt;p&gt;Parvel (formerly Parlamento AI) added the sessions of the Parliament of Galicia, the Assembly of Madrid and the General Junta of Asturias to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Spain: Transparency portal rules set open data section</title>
+<link>https://research.openparliament.tv/updates/#2020-03-09-transparency-portal-rules-set-open-data-section</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2020-03-09-transparency-portal-rules-set-open-data-section</guid>
+<pubDate>Mon, 09 Mar 2020 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2020-03-09 · Changed · General Junta of the Principality of Asturias, Spain&lt;/p&gt;&lt;p&gt;The Mesa approved the rules of the transparency portal, whose open data section has to offer, for automated reuse, the plenary vote results, the latest official bulletins and Diarios de Sesiones, and the members and bodies of the Junta General, each in XML. The open data page documents the RSS feed of bulletins and Diarios, the XML file of members, groups and bodies, and the vote results in XML.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://agoranet.jgpa.es/documentos/Boletines/PDF/11C-021.pdf"&gt;BOJG XI Legislature, Serie C, no. 21&lt;/a&gt;, &lt;a href="https://www.jgpa.es/datos-abiertos"&gt;Open data page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Spain: Séneca FX update and migration awarded</title>
+<link>https://research.openparliament.tv/updates/#2016-07-05-seneca-fx-update-and-migration-awarded</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2016-07-05-seneca-fx-update-and-migration-awarded</guid>
+<pubDate>Tue, 05 Jul 2016 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2016-07-05 · Planned · General Junta of the Principality of Asturias, Spain&lt;/p&gt;&lt;p&gt;The Mesa awarded the update, migration and deployment of the Séneca FX platform, the software of the live stream and the Videoteca, after maintenance contracts for Séneca version 7.6 in 2015 (contract B5003/2016/2). Two recording units for the start of the platform followed in 2016-09.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=351&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail"&gt;Contractor profile, contract B5003/2016/2&lt;/a&gt;, &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingAuthorityId=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingProcedureId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingTypeId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingStateId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractYear=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_searchText=SENECA&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=searchContractAction&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_delta=50"&gt;Contractor profile, Séneca contracts&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Spain: Digitisation of the archive's sound recordings</title>
+<link>https://research.openparliament.tv/updates/#2014-12-18-digitisation-of-the-archives-sound-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-12-18-digitisation-of-the-archives-sound-recordings</guid>
+<pubDate>Thu, 18 Dec 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-12-18 · Planned · General Junta of the Principality of Asturias, Spain&lt;/p&gt;&lt;p&gt;The Mesa awarded the digitisation and description of the sound recordings of the archive of the Junta General (contract B5004/2014/18). The Videoteca holds audio recordings of sittings from 1988 beside the video from 2009.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=152&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail"&gt;Contractor profile, contract B5004/2014/18&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Spain: Sign language interpretation for plenary broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2014-07-31-sign-language-interpretation-for-plenary-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-07-31-sign-language-interpretation-for-plenary-broadcasts</guid>
+<pubDate>Thu, 31 Jul 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-07-31 · Planned · General Junta of the Principality of Asturias, Spain&lt;/p&gt;&lt;p&gt;The Mesa awarded the interpretation of the broadcasts of the plenary sittings into Spanish sign language for the session period of 2014-09 to 2014-12 (contract B5004/2014/11). The service has been contracted for every session period since, with the contract for 2024 to 2027 in force.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=147&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail"&gt;Contractor profile, contract B5004/2014/11&lt;/a&gt;, &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingAuthorityId=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingProcedureId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingTypeId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingStateId=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractYear=0&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_searchText=signos&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=searchContractAction&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_delta=50"&gt;Contractor profile, contracts for sign language interpretation&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>General Junta of the Principality of Asturias, Spain: Website modernisation contract awarded</title>
+<link>https://research.openparliament.tv/updates/#2014-01-21-website-modernisation-contract-awarded</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2014-01-21-website-modernisation-contract-awarded</guid>
+<pubDate>Tue, 21 Jan 2014 00:00:00 +0000</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2014-01-21 · Planned · General Junta of the Principality of Asturias, Spain&lt;/p&gt;&lt;p&gt;The Mesa awarded the modernisation of the parliament's web portal (negotiated procedure B/5004/2013/4, web portal and web page development services). jgpa.es leads to the live stream, the Videoteca and the official publications.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;amp;p_p_lifecycle=1&amp;amp;p_p_state=normal&amp;amp;p_p_mode=view&amp;amp;p_p_col_id=column-1&amp;amp;p_p_col_count=1&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=117&amp;amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail"&gt;Contractor profile, contract B/5004/2013/4&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+</channel>
+</rss>
