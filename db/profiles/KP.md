@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Korean |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 5/23 (Data:1/11, Engineering:1/9, Operations:3/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:0/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -38,11 +38,11 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates; KCNA news articles in HTML only |
-| **Proceedings Format** | None | KCNA news articles: sitting reports, summaries, full text of the leader's speech |
+| **Proceedings Format** | None | News agency reports only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | Full text only of the leader's speech; the other speeches are summarised in the third person |
 | **Per-Speech Identifier** | No | KCNA article IDs only |
-| **Speaker Name** | Extractable | The sitting reports name each speaker, officials with their function; the summary of the debate names each deputy. Against: names in news summaries, not in a record of the sitting |
+| **Speaker Name** | No | No record names the speakers. Against: the reports of the state news agency KCNA (third-party) name each speaker |
 | **Speaker Party / Faction** | No | Names and functions only |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
@@ -114,7 +114,7 @@ There is no record of the debates to join. A KCTV report and the KCNA reports of
 
 - `textContents`: no record of the debates is online; only the leader's speech has a full text, and the other speeches are summarised in two or three sentences.
 - `media.videoFileURI` and `dateStart`: no recording of a sitting is online. The KCTV reports are narrated summaries without speech times, and the complete KCTV broadcasts in the Internet Archive need an account.
-- `people[].label` comes only from the KCNA reports, and `people[].context` from the function given for officials.
+- `people[].label` has no official source; the KCNA reports (third-party) give the names, and `people[].context` from the function given for officials.
 - `people[].faction`: no party in any source.
 - `people[].wid`: Wikidata has the position "member of the Supreme People's Assembly" for about 220 people, none with a term.
 - `electoralPeriod.number` and `session.number` are only in the article and video titles; `agendaItem.officialTitle` and `agendaItem.title` only in the running text of the sitting reports.
@@ -136,7 +136,7 @@ There is no record of the debates to join. A KCTV report and the KCNA reports of
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 0 | No record of the debates; news articles in HTML |
 | B2 | Per-speech text | 0 | Full text only of the leader's speech |
-| B3 | Speaker metadata quality | 1 | Name Extractable from the KCNA reports; no party |
+| B3 | Speaker metadata quality | 0 | No official source names the speakers. Against: the KCNA reports do |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No speech text or speech times to match |
 | C2 | API completeness | 0 | No API for video or proceedings |
@@ -145,8 +145,8 @@ There is no record of the debates to join. A KCTV report and the KCNA reports of
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | dpk-news-aggregator scrapes the article lists and pages of the present kcna.kp site, the SPA reports among them. Against: a general reader of DPRK state media, not built for the SPA |
 | D2 | Language simplicity | 2 | Korean only |
-| D3 | Incremental update feasibility | 1 | KCNA's article lists by date and keyword search show each session's reports; polling and scraping |
-| | **Total** | **5/23** | |
+| D3 | Incremental update feasibility | 0 | The Assembly publishes nothing online that would show a new session. Against: the article lists of KCNA (third-party) do |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

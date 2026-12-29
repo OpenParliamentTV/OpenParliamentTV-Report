@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Hungarian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 20/23 (Data:11/11, Engineering:6/9, Operations:3/3) |
+| **Integration Feasibility** | 15/23 (Data:10/11, Engineering:2/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -29,24 +29,24 @@
 | **Per-Session Video** | Yes | Day recordings on sgis.parlament.hu |
 | **Per-Agenda-Item Video** | Yes | Follows from per-speech video |
 | **Per-Speech Video** | Yes | The portal links a video page for each speech; the video server cuts the day recording to the range in the player URL (see Video Sources) |
-| **Per-Agenda-Item Timestamps Available** | Yes | Third-party: Parlamonitor JSON lists agenda items with the times of their speeches |
-| **Per-Speech Timestamps Available** | Yes | Third-party: Parlamonitor JSON, start and end of each speech in the day recording |
+| **Per-Agenda-Item Timestamps Available** | Yes | Follows from the speech ranges and the agenda item of each speech in the portal JSON, behind a CAPTCHA |
+| **Per-Speech Timestamps Available** | Yes | Portal JSON: range of each speech in the day recording, behind a CAPTCHA |
 | **Video Format** | HLS (M3U8) | |
 | **Video Hosting** | Own | |
 | **Programmatic Video Download** | Yes | HLS playlist and MPEG-TS segments by plain HTTP |
 | **Video Download Format** | MP4 (converted from HLS) | No MP4 download |
-| **Machine-Readable Video Access** | Yes | Player page returns the HLS URL; Parlamonitor JSON gives the player and HLS URL per speech |
+| **Machine-Readable Video Access** | No | The speech ranges are only in the portal JSON, behind a CAPTCHA; the video server lists no recordings. Against: Parlamonitor (third-party) gives the player and HLS URL per speech. |
 | **Official Video API** | No | Portal JSON and player parameters are undocumented; the Web API has no video URLs |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: Parlamonitor JSON. The official Web API needs registration for a personal access code and was not counted. |
-| **Proceedings Format** | JSON | Parlamonitor API and the portal's own queries |
+| **Machine-Readable Proceedings Access** | No | The portal JSON is behind a CAPTCHA, and the Web API needs registration for a personal access code. Against: Parlamonitor (third-party) has an open JSON API. |
+| **Proceedings Format** | JSON | The portal's own queries, with the text of each speech as HTML |
 | **Proceedings Standard** | Parliament-specific | |
-| **Per-Speech Proceedings Text** | Yes | Third-party: one Parlamonitor record per speech with its sentences |
-| **Per-Speech Identifier** | Yes | Speech number within the sitting day; UUID in the portal |
+| **Per-Speech Proceedings Text** | Yes | One portal record per speech with its text |
+| **Per-Speech Identifier** | Yes | Speech UUID in the portal; speech number within the sitting day |
 | **Speaker Name** | Yes | |
-| **Speaker Party / Faction** | Yes | Faction per speech; empty for government members who are not MPs |
+| **Speaker Party / Faction** | Yes | In parentheses in the speaker field of the portal JSON; empty for government members who are not MPs |
 | **Speaker Identifier** | Yes | parlament.hu representative code |
-| **Speaker Wikidata ID** | Yes | Third-party: Parlamonitor person records, linked by representative code. Against: not in the speech record itself, and missing for some non-MP officials. |
-| **Text-Video Cross-References** | Yes | One Parlamonitor record holds a speech's text and video range; the portal keys both by speech UUID |
+| **Speaker Wikidata ID** | No | Only in the person records of Parlamonitor (third-party) |
+| **Text-Video Cross-References** | Yes | The portal keys text and video range of a speech by the same UUID |
 | **Existing Aligned Corpus** | Yes | Parlamonitor sentence timings by Whisper forced alignment for term 43. Against: published only through a live service, without versioned releases. |
 
 ## Video Sources
@@ -58,7 +58,7 @@
 - **Granularity:** Per-speech
 - **Format:** HLS
 - **Access:** Direct HTTP, no CAPTCHA
-- **Notes:** The player page `playseq.php` takes the date and start time of a day recording and a start and end offset, and its HTML contains the HLS URL `https://sgis.parlament.hu:446/vod/smil:{date}.{time}.{start ms}.{end ms}.smil/playlist.m3u8`, which the server cuts to that range. The HLS URL returns 404 until `playseq.php` has been requested for the range. Start time plus offset gives the clock time in Budapest local time. The portal's sitting-day pages link a video page for the day and for each speech; the speech ranges are also in the Parlamonitor API (see Proceedings Sources).
+- **Notes:** The player page `playseq.php` takes the date and start time of a day recording and a start and end offset, and its HTML contains the HLS URL `https://sgis.parlament.hu:446/vod/smil:{date}.{time}.{start ms}.{end ms}.smil/playlist.m3u8`, which the server cuts to that range. The HLS URL returns 404 until `playseq.php` has been requested for the range. Start time plus offset gives the clock time in Budapest local time. The portal's sitting-day pages link a video page for the day and for each speech; the speech ranges are in the portal JSON (see Proceedings Sources).
 
 ## Proceedings Sources
 
@@ -81,7 +81,7 @@
 - **Standard:** Parliament-specific
 - **Access:** Undocumented POST queries without authentication, behind a CAPTCHA
 - **Per-speech segmentation:** Yes
-- **Speaker metadata:** Name, representative code
+- **Speaker metadata:** Name with the faction in parentheses, representative code
 - **Notes:** The portal lists the sitting days of each electoral period; a speech's page shows its text and links a video page for the speech. The pages load their data from queries under `https://www.parlament.hu/felicitas/api/query/select/`: sitting days, a roster of the day's speeches, each speech's HTML text and each speech's video range. These query names come from the Parlamonitor source code; API structure not verified, because every request from this research returned the CAPTCHA page. www.parlament.hu answers clients it considers too eager with that page instead of data.
 
 ### Web API (parlament.hu)
@@ -129,24 +129,25 @@ ParlaMint-HU has no Wikidata IDs for its speakers.
 
 ### Video Path
 
-Per-speech video file (STAGE2-FORMAT.md, "Video reference modes"), Pattern 1. For each speech the adapter requests the player URL with the speech's range (`video_playseq` in the Parlamonitor speech record), reads the HLS URL from the returned page and uses it as `media.videoFileURI`. The player request has to come first, because it creates the range on the server. `media.sourcePage` is the speech's page on parlament.hu (`parlament_url`).
+Per-speech video file (STAGE2-FORMAT.md, "Video reference modes"), Pattern 1. For each speech the adapter needs its range in the day recording, which the portal JSON gives by speech UUID. It requests the player URL with that range, reads the HLS URL from the returned page and uses it as `media.videoFileURI`. The player request has to come first, because it creates the range on the server. `media.sourcePage` is the speech's page on parlament.hu.
 
 ### Text-Video Joining Strategy
 
-No joining is needed: one Parlamonitor record per speech holds the text, the speaker and the video range. For term 43, these ranges come from Parlamonitor's own Whisper alignment; an adapter that needs the parliament's ranges reads them from the portal JSON by speech UUID.
+No matching is needed: the portal keys the text and the video range of a speech by the same UUID. Parlamonitor (third-party) publishes both in one record per speech, with sentence times from its own Whisper alignment for term 43, and is the alternative while the portal refuses automated clients.
 
 ### Blockers and Gaps
 
-- www.parlament.hu returns a CAPTCHA page to automated clients that it considers too eager; in this research every request got it. The portal JSON and the Web API need a client that the site accepts. The video server has no CAPTCHA.
-- The text path depends on the third-party Parlamonitor service or on the undocumented portal JSON. The official Web API needs registration for a personal access code and has no video URLs.
-- `dateStart`: Parlamonitor gives the sitting date without time; the speech's clock time is the recording start time in the player URL plus the speech's offset, in Budapest local time.
-- `people[].faction` and `people[].wid` are missing for some government members who are not MPs.
+- www.parlament.hu returns a CAPTCHA page to automated clients that it considers too eager; in this research every request got it. The speech list, the texts and the video ranges are behind it, so an adapter needs a client that the site accepts, or an agreement with the parliament. The video server has no CAPTCHA, but it lists no recordings.
+- The official Web API needs registration for a personal access code and, according to K-Monitor, has no video URLs.
+- Parlamonitor (third-party) publishes the same data through an open API; an adapter built on it depends on an NGO's service.
+- `dateStart`: the speech's clock time is the recording start time in the player URL plus the speech's offset, in Budapest local time.
+- `people[].faction` is missing for some government members who are not MPs; `people[].wid` is left to the NEL stage.
 - `textContents[].language`: passages in nationality languages are not marked in the text (see Notes).
 - No MP4: video has to be converted from HLS.
 
 ### Effort Estimate
 
-**Low-Medium**: The Parlamonitor API gives every required Stage 2 field per speech, and the video server cuts each speech from a URL, so the adapter is mainly mapping. The effort lies in the dependence on a third-party service, or, for the official data, in the undocumented portal JSON behind a CAPTCHA, and in converting HLS.
+**High**: The parliament's data is complete, with text, speaker and video range per speech, but it sits in an undocumented portal JSON behind a CAPTCHA. With access to it, the adapter would be mainly mapping, because the video server cuts each speech from a URL. The third-party Parlamonitor API gives the same fields without the CAPTCHA.
 
 ### Feasibility Score Breakdown
 
@@ -155,22 +156,22 @@ No joining is needed: one Parlamonitor record per speech holds the text, the spe
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | Day recordings from 1990-05 |
 | A2 | Per-speech video granularity | 2 | Server cuts the recording to each speech's range |
-| A3 | Programmatic video access | 1 | HLS URL from the player page or Parlamonitor JSON; segments download by plain HTTP |
+| A3 | Programmatic video access | 0 | The speech ranges needed for the player URL are behind a CAPTCHA. Against: the video server itself has none |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Parlamonitor JSON documented only by endpoints and parameters; portal JSON undocumented; Web API needs registration for a personal access code |
-| B2 | Per-speech text | 2 | One JSON record per speech with its sentences (third-party) |
-| B3 | Speaker metadata quality | 2 | Name and faction per speech in JSON |
+| B1 | Proceedings format | 2 | Portal JSON that an adapter cannot fetch (CAPTCHA); Web API only with a personal access code |
+| B2 | Per-speech text | 2 | One portal record per speech |
+| B3 | Speaker metadata quality | 2 | Name and faction in the speaker field of the portal JSON |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 2 | Text and video range in the same speech record |
-| C2 | API completeness | 1 | Parlamonitor covers text and video ranges, but no official documented API covers video |
-| C3 | Structured session metadata | 1 | Electoral period, sitting number and agenda items with official titles in JSON |
-| C4 | Infrastructure documentation | 0 | Player range parameters undocumented; Parlamonitor response fields undocumented |
+| C1 | Text-video integration | 2 | Text and video range keyed by the same speech UUID |
+| C2 | API completeness | 0 | No API without registration; the Web API needs a personal access code |
+| C3 | Structured session metadata | 1 | Electoral period, sitting day and agenda items in the portal JSON |
+| C4 | Infrastructure documentation | 0 | Portal JSON and player range parameters undocumented |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | Parlamonitor scraper (k-monitor/parlament) reads the current portal JSON |
 | D2 | Language simplicity | 2 | Hungarian only. Against: nationality advocates open or close some speeches with passages in eight nationality languages (see Notes) |
-| D3 | Incremental update feasibility | 2 | Parlamonitor lists sittings per electoral period with IDs and dates |
-| | **Total** | **20/23** | |
+| D3 | Incremental update feasibility | 0 | The list of sittings is behind the CAPTCHA |
+| | **Total** | **15/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Malay |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 7/23 (Data:2/11, Engineering:3/9, Operations:2/3) |
+| **Integration Feasibility** | 6/23 (Data:2/11, Engineering:2/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,8 +37,8 @@
 | **Video Download Format** | MP4 (converted from HLS) | |
 | **Machine-Readable Video Access** | Yes | Undocumented RTBGo content API lists the reports and returns their HLS manifests |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | No | Official Hansard as PDF; community transcripts as HTML |
-| **Proceedings Format** | PDF, HTML | HTML: third-party, hansard.queeniecy.com |
+| **Machine-Readable Proceedings Access** | No | Official Hansard as PDF |
+| **Proceedings Format** | PDF | Against: hansard.queeniecy.com (third-party) has HTML transcripts. |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | Extractable | Each contribution starts with the speaker and a colon |
 | **Per-Speech Identifier** | No | |
@@ -82,7 +82,7 @@
 - **Access:** Web scraping; the sitemap lists all pages
 - **Per-speech segmentation:** Extractable: one heading per speaker turn in the page of a sitting part.
 - **Speaker metadata:** As in the official Hansard
-- **Notes:** A community edition credited to Council member Queenie Chong. Its introduction says the texts are prepared from the official PDFs with OpenAI and may deviate from them. Each sitting part has a Malay page and an English version, and the answers to oral and written questions have their own pages. The heading anchors count a speaker's turns within the page (e.g. `#yang-berhormat-yang-di-pertua-14`) and are not stable IDs.
+- **Notes:** Third-party: a community edition credited to Council member Queenie Chong. Its introduction says the texts are prepared from the official PDFs with OpenAI and may deviate from them. Each sitting part has a Malay page and an English version, and the answers to oral and written questions have their own pages. The heading anchors count a speaker's turns within the page (e.g. `#yang-berhormat-yang-di-pertua-14`) and are not stable IDs.
 
 ## Resource URLs
 
@@ -116,7 +116,7 @@ A report and a Hansard PDF match by date and sitting part (morning or afternoon)
 ### Blockers and Gaps
 
 - `media.videoFileURI`: no complete sitting recording is online, the reports shorten every speech, and no source gives speech positions.
-- `textContents`: the text has to be parsed from two-column PDFs or scraped from the community transcripts, which are machine-processed and may deviate from the PDFs.
+- `textContents`: the text has to be parsed from two-column PDFs. The community transcripts (third-party HTML) are machine-processed and may deviate from them.
 - `dateStart`: the Hansard gives clock times only at the opening and resumption of a sitting.
 - `people[].label`: ministers and the presiding officer appear by office; their names come from the attendance list of each PDF.
 - `people[].faction` stays empty, because the members are appointed and the Hansard names no party.
@@ -126,7 +126,7 @@ A report and a Hansard PDF match by date and sitting part (morning or afternoon)
 
 ### Effort Estimate
 
-**High**: No complete sitting recording is online. The RTB reports shorten every speech and have no speech positions, so even a stand-in video path needs speech segmentation and gives incomplete speeches. The text has to be parsed from PDFs or scraped from machine-processed HTML.
+**High**: No complete sitting recording is online. The RTB reports shorten every speech and have no speech positions, so even a stand-in video path needs speech segmentation and gives incomplete speeches. The text has to be parsed from PDFs.
 
 ### Feasibility Score Breakdown
 
@@ -138,19 +138,19 @@ A report and a Hansard PDF match by date and sitting part (morning or afternoon)
 | A3 | Programmatic video access | 0 | A1 = 0. The RTBGo content API lists the reports and returns HLS manifests |
 | A4 | Video format directness | 0 | HLS only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 2 | Third-party HTML per sitting part; official text PDF only |
-| B2 | Per-speech text | 1 | Speaker markers in PDF and HTML |
+| B1 | Proceedings format | 1 | Hansard as PDF |
+| B2 | Per-speech text | 1 | Speaker markers in the PDF |
 | B3 | Speaker metadata quality | 1 | Name extractable; no party |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No speech times or cross-references |
 | C2 | API completeness | 0 | No documented API for video or proceedings |
 | C3 | Structured session metadata | 0 | Session, meeting and sitting day only in the PDF text and file names |
-| C4 | Infrastructure documentation | 0 | Undocumented RTBGo API; PDF parsing or HTML scraping |
+| C4 | Infrastructure documentation | 0 | Undocumented RTBGo API; PDF parsing |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or video |
 | D2 | Language simplicity | 2 | Malay; English only as single terms in Malay speeches |
 | D3 | Incremental update feasibility | 1 | New Hansard PDFs with upload dates in the WordPress media API; new reports in the RTBGo API |
-| | **Total** | **7/23** | |
+| | **Total** | **6/23** | |
 
 ## Copyright / Terms of Use
 

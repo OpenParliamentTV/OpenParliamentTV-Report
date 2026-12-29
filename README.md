@@ -27,7 +27,7 @@ The scripts of the site read its data from the folder [`db/`](db/). The files ar
 |------|---------|
 | `db/parliaments.json` | One record per parliament: code (`shortcode`), English name (`parliament`), name in its own languages (`native_name`), type, country, region, languages, the values of its Data Availability table, its feasibility score by tier and criterion, the date its profile was verified, the number of its updates, the hosts of its video (`hosting`: each with its `name` and its `kind`, which is `own` for the parliament's own site, `service` for a video service behind the parliament's pages, `platform` for a public video platform and `institution` for the site of a broadcaster or another body; the main host first), and the corpora its profile lists (`corpora`: each with its `name`, the `family` of corpora it belongs to, if any, and its `alignment`, which is `text` for a corpus without time alignment and otherwise the level at which text and audio are aligned) |
 | `db/profiles/{CODE}.md` | The profile of a parliament as Markdown: video and proceedings sources, example speech, resource URLs, existing corpora, integration assessment, terms of use |
-| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text and sources; for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
+| `db/news.json` | Every update, newest first: ID, date (to the day, month or year), type (`New`, `Changed`, `Planned`, `Discontinued`, `Event`), the codes of the parliaments it concerns (none for a global entry), title, text, sources and, where it has one, its `image` (`src`, the file in `media/`; `width` and `height`; `url` and `label`, the source it shows); for every parliament by code its English name (`parliament`), the name in its own languages (`native_name`), its country and its `label`, which is the name followed by the country where the name does not say it (`Knesset, Israel`); and what is monitored for the updates: the number of parliaments, countries, feeds, web pages, search queries and languages |
 | `db/news-latest.json` | The newest updates, as the Intro page shows them |
 | `db/stats-history.json` | One dated snapshot of the overall counts for each update that changed them |
 
@@ -38,6 +38,8 @@ A parliament's code is its ISO 3166-1 code (`FI`), or its ISO 3166-2 code for a 
 ## Licence
 
 The data and the texts of the site (everything in `db/`, and the texts of the pages) are licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). The code of the site (`*.html`, `*.js`, `*.css`) is licensed under the [MIT License](LICENSE-CODE).
+
+The images of updates (`media/`) are screenshots and pictures of the sources they link to. They belong to their publishers and are not covered by these licences.
 
 Third-party files keep their own licences: the Open Sans fonts in `fonts/OpenSans/` (SIL Open Font License 1.1). The hexagon maps in the data are drawn from the country shapes of world-atlas (ISC licence), which are made from Natural Earth data, in the public domain.
 

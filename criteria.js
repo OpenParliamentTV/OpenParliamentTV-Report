@@ -118,7 +118,7 @@ const CRITERIA_INFO = {
     max: 1, tier: 'operations', cat: 'Ecosystem & Operations',
     levels: {
       0: 'No current tool that reads the sittings, proceedings or video',
-      1: 'OPTV adapter or a current third-party scraper or library for sittings, proceedings or video',
+      1: 'OPTV adapter, or a current third-party scraper, library or data service for sittings, proceedings or video',
     },
   },
   D2: {

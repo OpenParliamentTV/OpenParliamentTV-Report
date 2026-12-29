@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 6/23 (Data:3/11, Engineering:1/9, Operations:2/3) |
+| **Integration Feasibility** | 5/23 (Data:2/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -40,11 +40,11 @@
 | **Machine-Readable Proceedings Access** | No | No proceedings online (see Proceedings Sources). |
 | **Proceedings Format** | None | |
 | **Proceedings Standard** | None | |
-| **Per-Speech Proceedings Text** | No | Talatala's speaking turns carry no text. |
+| **Per-Speech Proceedings Text** | No | No record of the debates online. |
 | **Per-Speech Identifier** | No | |
-| **Speaker Name** | Extractable | Third-party: talatala.cd lists each speaking turn of a debate with the deputy's name, in HTML. Against: the list has no text and no times, and ministers appear without a name. |
-| **Speaker Party / Faction** | Extractable | Third-party: party and parliamentary group on the Talatala deputy page, joined by the deputy ID. |
-| **Speaker Identifier** | Yes | Third-party: Talatala deputy ID in each speaking turn. |
+| **Speaker Name** | No | The parliament names no speakers. Against: Talatala (third-party) lists each speaking turn of a debate with the deputy's name. |
+| **Speaker Party / Faction** | No | No record to join the deputy directory to. |
+| **Speaker Identifier** | No | Only Talatala (third-party) has deputy IDs. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | No text. |
 | **Existing Aligned Corpus** | No | |
@@ -110,15 +110,15 @@ Session-level video with timecodes (STAGE2-FORMAT.md), Pattern 5: no source give
 
 ### Text-Video Joining Strategy
 
-There is no text to join. Talatala's speaking turns for a sitting date name the deputies who spoke, which could label the segments found in the recording, e.g. by record matching (Needleman-Wunsch) of the turn sequence against the detected speaker changes. The matching has to tolerate turns out of order, and turns of ministers have no name.
+There is no text to join. The speaking turns of Talatala (third-party) for a sitting date name the deputies who spoke, which could label the segments found in the recording, e.g. by record matching (Needleman-Wunsch) of the turn sequence against the detected speaker changes. The matching has to tolerate turns out of order, and turns of ministers have no name.
 
 ### Blockers and Gaps
 
 - No proceedings text, so `textContents` has no source; only an automatic transcription of the recordings would give text.
 - No speech boundaries in the video: the fragments of `media.videoFileURI` and `dateStart` need a speech segmentation pipeline.
 - Video exists only for selected sittings and comes from a broadcaster's YouTube channels, not from the parliament.
-- `session.number`: no source numbers the sittings. `agendaItem.officialTitle` only from Talatala's debate titles (HTML). `electoralPeriod.number` follows from the date.
-- `people[].label` and `people[].faction` only from Talatala (HTML). `people[].context` has no source; Talatala gives no roles, so the president is recognised only by name.
+- `session.number`: no source numbers the sittings. `agendaItem.officialTitle` has no official source; Talatala (third-party) gives debate titles. `electoralPeriod.number` follows from the date.
+- `people[].label`, `people[].faction` and `people[].context` have no official source. Talatala (third-party) names the deputies who spoke with their party, but gives no roles.
 
 ### Effort Estimate
 
@@ -136,17 +136,17 @@ There is no text to join. Talatala's speaking turns for a sitting date name the 
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 0 | No proceedings online |
 | B2 | Per-speech text | 0 | No text |
-| B3 | Speaker metadata quality | 1 | Name and party both only Extractable, from Talatala (third-party HTML) |
+| B3 | Speaker metadata quality | 0 | No official source names the speakers. Against: Talatala (third-party) does |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No text to link |
 | C2 | API completeness | 0 | No API for video or proceedings |
 | C3 | Structured session metadata | 0 | No source numbers the sittings |
-| C4 | Infrastructure documentation | 0 | Video via yt-dlp from YouTube; speaker data by scraping Talatala |
+| C4 | Infrastructure documentation | 0 | Video via yt-dlp from YouTube; no proceedings |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 0 | No scraper or parser for the current sources |
+| D1 | Existing tooling | 0 | No scraper or parser for the current sources; Talatala offers web pages only |
 | D2 | Language simplicity | 2 | French only |
 | D3 | Incremental update feasibility | 1 | New recordings in the YouTube channel feeds; no structured sitting metadata |
-| | **Total** | **6/23** | |
+| | **Total** | **5/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Macedonian, Albanian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 15/23 (Data:6/11, Engineering:7/9, Operations:2/3) |
+| **Integration Feasibility** | 11/23 (Data:5/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,12 +37,12 @@
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | Recording list with stream URLs in the archive's undocumented JSON service |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: sobranie-stenografi JSONL per sitting, parsed from the official PDFs each week (finished sittings only) |
-| **Proceedings Format** | JSONL, PDF | JSONL from sobranie-stenografi (third-party); official stenogram stored as DOC and served as PDF |
-| **Proceedings Standard** | Parliament-specific | The repository's own JSONL schema (speaker, text, PDF page) |
-| **Per-Speech Proceedings Text** | Yes | Third-party: one JSONL record per contribution; in the PDF each contribution starts with the speaker's name and a colon |
-| **Per-Speech Identifier** | No | No ID in the PDF or the JSONL records |
-| **Speaker Name** | Yes | Third-party: `speaker` field of each JSONL record |
+| **Machine-Readable Proceedings Access** | No | The official stenograms are PDF. Against: sobranie-stenografi (third-party) has JSONL per finished sitting. |
+| **Proceedings Format** | PDF | Stenogram, stored as DOC and served as PDF |
+| **Proceedings Standard** | None | |
+| **Per-Speech Proceedings Text** | Extractable | In the PDF each contribution starts with the speaker's name and a colon. Against: sobranie-stenografi (third-party) has one record per contribution. |
+| **Per-Speech Identifier** | No | No ID in the PDF |
+| **Speaker Name** | Extractable | Name marker in the stenogram PDF |
 | **Speaker Party / Faction** | Extractable | Not in the name marker; from the MP directory or the open data member list, joined by name |
 | **Speaker Identifier** | No | Member IDs only in the MP directory |
 | **Speaker Wikidata ID** | No | |
@@ -143,12 +143,12 @@ Session-level video with timecodes (STAGE2-FORMAT.md), Pattern 5: no source give
 
 ### Text-Video Joining Strategy
 
-Sittings are joined by sitting number and date: the recording titles give the number, the sitting data gives number, date and the stenogram. Within a sitting day, the speeches (the sobranie-stenografi records, or contributions parsed from the stenogram) have to be assigned to the recording parts and located in them by aligning the speech texts, in stenogram order, with the audio, a segmentation step that the OPTV toolchain does not have yet.
+Sittings are joined by sitting number and date: the recording titles give the number, the sitting data gives number, date and the stenogram. Within a sitting day, the contributions parsed from the stenogram have to be assigned to the recording parts and located in them by aligning the speech texts, in stenogram order, with the audio, a segmentation step that the OPTV toolchain does not have yet.
 
 ### Blockers and Gaps
 
 - No source gives speech start times, so `dateStart` and the `#t=` range of `media.videoFileURI` depend on a segmentation step.
-- The per-speech text comes from a third-party repository that covers only finished sittings from 2024-06; the stenograms of other sittings have to be parsed from the two-column PDFs with the same parser. Its records carry no ID for `textContents[].originTextID`.
+- The speeches have to be parsed from two-column PDFs, which carry no ID for `textContents[].originTextID`. The sobranie-stenografi repository (third-party) has a parser and publishes the parsed records of finished sittings from 2024-06.
 - `agendaItem.officialTitle` is in the sitting's agenda tree, but which speech belongs to which item is only in the chair's announcements in the stenogram.
 - `people[].faction` is not in the speaker marker and has to be joined by name from the MP directory or the open data member list.
 - The video and sitting data come from undocumented endpoints of the site's web apps, which refuse all requests (see Notes).
@@ -157,7 +157,7 @@ Sittings are joined by sitting number and date: the recording titles give the nu
 
 ### Effort Estimate
 
-**Medium-High**: Video is a direct MP4 per recording part and the sitting data is JSON, both from undocumented endpoints without keys. Per-speech text comes as third-party JSONL for finished sittings and otherwise needs that repository's PDF parser. Speech times are missing, party needs a join by name, and placing speeches in the recordings needs a segmentation step that the OPTV toolchain does not have yet.
+**Medium-High**: Video is a direct MP4 per recording part and the sitting data is JSON, both from undocumented endpoints without keys. The speeches have to be parsed from the stenogram PDFs, for which a third-party parser exists. Speech times are missing, party needs a join by name, and placing speeches in the recordings needs a segmentation step that the OPTV toolchain does not have yet.
 
 ### Feasibility Score Breakdown
 
@@ -169,19 +169,19 @@ Sittings are joined by sitting number and date: the recording titles give the nu
 | A3 | Programmatic video access | 1 | Recording list in JSON and direct MP4 download |
 | A4 | Video format directness | 1 | MP4 per recording from the download server |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Third-party JSONL in the repository's own schema; no API or standard |
-| B2 | Per-speech text | 2 | One JSONL record per contribution (third-party) |
-| B3 | Speaker metadata quality | 1 | Name in the JSONL, party only from the member lists |
+| B1 | Proceedings format | 1 | Stenograms as PDF |
+| B2 | Per-speech text | 1 | Speaker markers in the stenogram PDF |
+| B3 | Speaker metadata quality | 1 | Name from the stenogram, party from the member lists, both only Extractable |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | Join by sitting number and date only; no speech times on either side |
-| C2 | API completeness | 1 | Text from the third-party JSONL, whose record format the README documents; video only through undocumented endpoints. Against: a file repository, not an API |
+| C2 | API completeness | 0 | Text and video only through undocumented endpoints. Against: the documented CKAN API lists sittings, without text or video |
 | C3 | Structured session metadata | 1 | Sitting number and agenda tree in the sitting JSON, term number in the archive's recording data |
 | C4 | Infrastructure documentation | 0 | The video path is undocumented |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | sobranie-stenografi crawls and parses the stenograms of the current site |
 | D2 | Language simplicity | 1 | Macedonian and Albanian, both with speech recognition models. Against: Albanian has no spaCy pipeline, as Galician and Basque in the ES profile |
 | D3 | Incremental update feasibility | 2 | Sitting list JSON with IDs, numbers, dates and a date filter; recording list newest first |
-| | **Total** | **15/23** | |
+| | **Total** | **11/23** | |
 
 ## Copyright / Terms of Use
 

@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: Chamber of Deputies, Senate |
 | **Languages** | Spanish |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 17/23 (Data:8/11, Engineering:6/9, Operations:3/3) |
+| **Integration Feasibility** | 13/23 (Data:7/11, Engineering:3/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -37,14 +37,14 @@
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The static HTML of each sitting page gives every clip's stream URL and download ID. |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: Data CP API, one CSV or JSON row per intervention. The official text is PDF only. |
-| **Proceedings Format** | PDF, CSV, JSON | PDF from the Chamber; CSV and JSON from Data CP. |
-| **Proceedings Standard** | Parliament-specific | Data CP's own columns. |
-| **Per-Speech Proceedings Text** | Yes | Third-party: Data CP gives each intervention's text with date and Diario page. Against: only members' interventions of 20 words or more, requested per member. |
-| **Per-Speech Identifier** | Yes | Clip ID in the clip's share link; the Diario and Data CP have none. |
-| **Speaker Name** | Extractable | Surname in the Diario, full name in the clip label; Data CP rows carry only the member ID. |
-| **Speaker Party / Faction** | Extractable | Not per speech: bloc per member and year in Data CP's datasets. |
-| **Speaker Identifier** | Yes | Data CP member ID per intervention (third-party); the deputy's tax number (CUIT) in each clip's file name. |
+| **Machine-Readable Proceedings Access** | No | The official text is PDF only. Against: the API of Data CP (third-party) gives one row per intervention. |
+| **Proceedings Format** | PDF | Diario de Sesiones |
+| **Proceedings Standard** | None | |
+| **Per-Speech Proceedings Text** | Extractable | Speaker markers in the Diario. Against: Data CP (third-party) gives each member's interventions as records. |
+| **Per-Speech Identifier** | Yes | Clip ID in the clip's share link; the Diario has none. |
+| **Speaker Name** | Extractable | Surname in the Diario, full name in the clip label. |
+| **Speaker Party / Faction** | Extractable | Not per speech: bloc periods per deputy in the chamber's open data, joined by name. |
+| **Speaker Identifier** | Yes | The deputy's tax number (CUIT) in each clip's file name. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The sitting page on hcdn.gob.ar links the sitting's Diario and its Videos Abiertos page; nothing links a clip to its text. |
 | **Existing Aligned Corpus** | No | Against: WorldSpeech holds only selected segments of the recordings (see Existing Corpora). |
@@ -140,21 +140,21 @@ Per-speech video file (STAGE2-FORMAT.md), Pattern 1. `media.videoFileURI` is the
 
 ### Text-Video Joining Strategy
 
-Sittings are joined by date and meeting number, which the Videos Abiertos title, the Diario file name (also in each Data CP row) and the hcdn.gob.ar sitting page all carry. Within a sitting, the clips (in order, with the deputy's name and agenda item) and the Data CP interventions (member ID, sorted by Diario page) are paired by record matching (Needleman-Wunsch) on the member and the order. The chair has no clips, so the turns that Data CP leaves out matter only for clips of member interventions under 20 words, whose text is only in the Diario. Forced alignment then runs on each matched pair.
+Sittings are joined by date and meeting number, which the Videos Abiertos title, the Diario file name and the hcdn.gob.ar sitting page all carry. Within a sitting, the clips (in order, with the deputy's name and agenda item) and the speaker turns parsed from the Diario (surname, in order) are paired by record matching (Needleman-Wunsch) on the name and the order. The chair has no clips, so its turns are left out. Forced alignment then runs on each matched pair.
 
 ### Blockers and Gaps
 
-- `textContents` depends on a third-party source with gaps (see Proceedings Sources); without it, the speaker turns have to be parsed from the Diario PDF, of which the newest sittings have only the provisional version.
-- No ID connects a clip to its text; the join relies on record matching by member and order.
+- `textContents`: the speaker turns have to be parsed from the Diario PDF, of which the newest sittings have only the provisional version. Data CP (third-party) publishes parsed interventions, with gaps (see Proceedings Sources), and is an alternative.
+- No ID connects a clip to its text; the join relies on record matching by name and order.
 - `agendaItem.officialTitle` and `agendaItem.title` are only in HTML (the Videos Abiertos tree, the sitting's list of matters treated) and in the PDF.
 - `dateStart` comes from the clip's clock time, given to the minute.
-- `people[].faction` needs a join of the member ID with Data CP's bloc per member and year.
+- `people[].faction` needs a join by name with the deputies dataset of the open data portal.
 - Sittings without clips (informative sittings, a few special sittings) have only the full recording, with no speech positions.
 - `people[].wid` is not in the source; the NEL stage resolves it.
 
 ### Effort Estimate
 
-**Medium**: The video side gives one MP4 per intervention, listed in static HTML with speaker and agenda item. The text comes per intervention from a third-party API, requested per member, and has to be paired with the clips by record matching.
+**Medium-High**: The video side gives one MP4 per intervention, listed in static HTML with speaker and agenda item. The text has to be parsed from the Diario PDFs, and its speaker turns have to be paired with the clips by record matching.
 
 ### Feasibility Score Breakdown
 
@@ -166,19 +166,19 @@ Sittings are joined by date and meeting number, which the Videos Abiertos title,
 | A3 | Programmatic video access | 1 | Clip URLs in static HTML; MP4 download |
 | A4 | Video format directness | 1 | Direct MP4 download per clip |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Documented third-party API (Data CP) with JSON and CSV per intervention. Against: requested per member, not per sitting; official text PDF only |
-| B2 | Per-speech text | 2 | One Data CP row per intervention with its text |
-| B3 | Speaker metadata quality | 1 | Name and party only Extractable; bloc per member and year |
+| B1 | Proceedings format | 1 | Diario de Sesiones as PDF |
+| B2 | Per-speech text | 1 | Speaker markers in the Diario |
+| B3 | Speaker metadata quality | 1 | Name and party only Extractable; bloc from the open data deputies dataset |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 1 | Per-speech clips and Data CP interventions can be matched by member and order; links only per sitting |
-| C2 | API completeness | 1 | Documented third-party API covers the text; no video API |
+| C1 | Text-video integration | 1 | Per-speech clips and the turns of the Diario can be matched by name and order; links only per sitting |
+| C2 | API completeness | 0 | No official API for video or text. Against: the open data API lists sittings and deputies |
 | C3 | Structured session metadata | 0 | Period and meeting number in the open data; agenda items only in HTML and PDF |
 | C4 | Infrastructure documentation | 0 | Video from page scraping |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | argentine-deputies-discursive-distance discovers the Diario PDFs and splits the speaker turns |
 | D2 | Language simplicity | 2 | Spanish |
 | D3 | Incremental update feasibility | 1 | New sittings appear in the Videos Abiertos and Diario lists (HTML) and the YouTube feed. Against: the open data API lists sittings, but monthly and with dates two days early |
-| | **Total** | **17/23** | |
+| | **Total** | **13/23** | |
 
 ## Copyright / Terms of Use
 

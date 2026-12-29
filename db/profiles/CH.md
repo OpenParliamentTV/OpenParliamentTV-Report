@@ -45,7 +45,7 @@
 | **Speaker Name** | Yes | |
 | **Speaker Party / Faction** | Yes | Parliamentary group name and abbreviation per record. |
 | **Speaker Identifier** | Yes | `PersonNumber`. |
-| **Speaker Wikidata ID** | Yes | Third-party: OpenParlData person records, linked from each speech; not in the OData service. |
+| **Speaker Wikidata ID** | No | Not in the OData service. Against: the person records of OpenParlData (third-party) have it. |
 | **Text-Video Cross-References** | Yes | The transcript ID identifies the speech's video. |
 | **Existing Aligned Corpus** | No | |
 
@@ -140,7 +140,7 @@ The transcript ID identifies both the text record and the video, so text and vid
 - `dateStart`: the offset comes from `StartTimeWithTimezone` in the XML output; times from the JSON output have to be read as Europe/Zurich local time, not as UTC.
 - `session.number`: sittings are numbered within each three-week session, not within the legislative period, so the adapter needs a mapping from session and sitting number.
 - `textContents[].language`: about a quarter of the speeches of the 2026 autumn session have no `LanguageOfText`, among them the president's remarks and speeches that switch languages; Romansh passages are not marked.
-- `people[].wid`: not in the OData service. OpenParlData gives it per person, and the speaker's person number is the value of Wikidata property P1307, so speakers can be resolved by ID.
+- `people[].wid`: not in the OData service. OpenParlData (third-party) gives it per person, and the speaker's person number is the value of Wikidata property P1307, so speakers can be resolved by ID.
 
 ### Effort Estimate
 
@@ -156,7 +156,7 @@ The transcript ID identifies both the text record and the video, so text and vid
 | A3 | Programmatic video access | 1 | MP4 URL built from the transcript ID; direct download |
 | A4 | Video format directness | 1 | Direct MP4, no conversion |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | OData JSON with an auto-generated schema, used by the parliament's own site, but not documented by the parliament and no recognised standard. Against: the documented OWS has the statements, but needs a registered API key and is not counted; the documented third-party API OpenParlData does not replace OData (draft and missing texts, see Proceedings Sources) |
+| B1 | Proceedings format | 3 | OData JSON with an auto-generated schema, used by the parliament's own site, but not documented by the parliament and no recognised standard. Against: the documented OWS has the statements, but needs a registered API key and is not counted |
 | B2 | Per-speech text | 2 | One `Transcript` record per contribution |
 | B3 | Speaker metadata quality | 2 | Name and parliamentary group in each record |
 | | **C: Integration Complexity** | | |

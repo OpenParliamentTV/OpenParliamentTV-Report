@@ -7,406 +7,406 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Thu, 24 Dec 2026 17:31:10 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:37:16 +0100</lastBuildDate>
 <item>
-<title>Summit of Latin American legislative and judicial broadcasters</title>
-<link>https://research.openparliament.tv/updates/#2026-11-19-summit-of-latin-american-legislative-and-judicial-broadcasters</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-summit-of-latin-american-legislative-and-judicial-broadcasters</guid>
-<pubDate>Thu, 24 Dec 2026 17:31:10 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-11-19 · Event&lt;/p&gt;&lt;p&gt;ALCAP, the Latin American association of parliamentary and judicial audiovisual communication, and the judiciary of the State of Jalisco held the first Latin American summit of judicial and legislative television channels in Guadalajara on 19 and 20 November. Its panels dealt with the move of the channels from television to multimedia platforms and with accessible communication; the programme named representatives from eleven countries of the Americas and five others, the European Parliament and the Parlatino.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://alcap.tv/contenidos/entrada/guadalajara-sera-sede-de-la-primera-cumbre-latinoamericana-de-televisoras-judiciales-y-legislativas-2026"&gt;ALCAP announcement&lt;/a&gt;, &lt;a href="https://diariouno.pe/2026/11/21/poder-judicial-del-peru-comparte-experiencia-de-justicia-tv-en-cumbre-latinoamericana-sobre-televisoras-judiciales/"&gt;Diario UNO report&lt;/a&gt;&lt;/p&gt;</description>
+<title>National Assembly of Serbia: Za ili Protiv places Assembly speeches in recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</guid>
+<pubDate>Tue, 29 Dec 2026 07:37:16 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-18 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Za ili Protiv (zailiprotiv.rs), started on 12 November, reads the National Assembly's roll calls, laws and stenographic notes since 2012 and gives every speech its own address. From 18 November it places each speech in the recordings of the Assembly's video archive by aligning the notes with the sound. Its code (MIT) and data (CC BY 4.0, CSV and JSON) are published on GitHub.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/javni-uvid/zailiprotiv/blob/main/docs/decisions/log.md"&gt;Za ili Protiv decisions log on GitHub&lt;/a&gt;, &lt;a href="https://zailiprotiv.rs/o-projektu"&gt;Za ili Protiv project page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>5 parliaments: African parliaments join the Digital Parliaments Project</title>
-<link>https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-27-african-parliaments-join-the-digital-parliaments-project</guid>
-<pubDate>Thu, 24 Dec 2026 17:31:10 +0100</pubDate>
+<title>Parliament of Ghana: KNUST prototype searches the Hansard in Ghanaian languages</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages</guid>
+<pubDate>Mon, 28 Dec 2026 22:06:16 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-08-27 · Planned · 5 parliaments&lt;/p&gt;&lt;p&gt;POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.popvox.org/blog/dpp-launches-in-africa"&gt;POPVOX Foundation blog post&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-22 · Planned · Parliament of Ghana&lt;/p&gt;&lt;p&gt;At the African Statistics Day celebration in Parliament, a team of the Kwame Nkrumah University of Science and Technology (KNUST) showed Amaneɛbɔ, a prototype that answers typed or spoken questions on the Hansard in English, Twi, Ga and Ewe, with citations to the records. A rebuild and a pilot with the Hansard Department are to follow. At the same event, the Government Statistician said the Ghana Statistical Service supports Parliament in digitising its Hansards to make the proceedings searchable.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://omanghana.com/news/knust-team-builds-ai-tool-that-lets-ghanaians-search-parliament-debates-in-twi-ga-and-ewe/"&gt;Oman Ghana report&lt;/a&gt;, &lt;a href="https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/"&gt;Ghanaian Times report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>9 parliaments: Asian Parliamentary Openness Index launched in Bangkok</title>
-<link>https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok</guid>
-<pubDate>Thu, 24 Dec 2026 16:58:57 +0100</pubDate>
+<title>Parliament of France: monparlement.fr transcribes committee hearings from Assembly video</title>
+<link>https://research.openparliament.tv/updates/#2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-10-26 · New · 9 parliaments&lt;/p&gt;&lt;p&gt;The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan's Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index's website.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://wevis.info/aaporegionalcon2026/"&gt;WeVis article&lt;/a&gt;, &lt;a href="https://aapo-apoi.com/about"&gt;Asian Parliamentary Openness Index website&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-27 · New · Parliament of France&lt;/p&gt;&lt;p&gt;monparlement.fr began to publish provisional transcripts of National Assembly committee hearings whose official record has not appeared, made by automatic transcription of the Assembly's video, split by speaker and reviewed; the official record replaces a transcript when it appears. On 2026-12-02 it added 21 hearings from 2021 to 2026 for which the Assembly has published no readable record.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.monparlement.fr/changelog"&gt;monparlement.fr changelog&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>17 parliaments: PolitikCheck Deutschland shows excerpts from Landtag protocols</title>
-<link>https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-politikcheck-deutschland-shows-excerpts-from-landtag-protocols</guid>
-<pubDate>Thu, 24 Dec 2026 16:30:17 +0100</pubDate>
+<title>National Assembly of South Korea: MCP server for the Assembly Library search API</title>
+<link>https://research.openparliament.tv/updates/#2026-09-07-mcp-server-for-the-assembly-library-search-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-07-mcp-server-for-the-assembly-library-search-api</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-07-15 · New · 17 parliaments&lt;/p&gt;&lt;p&gt;PolitikCheck Deutschland went online with verbatim excerpts from the plenary protocols of the Bundestag and the Landtage, each assigned to its member and linked to the protocol PDF; those of the Landtage can be filtered by Landtag. The site takes the longest contribution of each person per sitting, reads the protocols from the document pages of each Landtag and names no interface and no download.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.politikcheck-deutschland.de/entwicklungstagebuch"&gt;PolitikCheck Deutschland development diary&lt;/a&gt;, &lt;a href="https://www.politikcheck-deutschland.de/landtage"&gt;PolitikCheck Deutschland page on the Landtage&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-07 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;na-openapi-mcp (MIT) was published on GitHub, an MCP server and command-line tool for the search API of the National Assembly Library (국회도서관 자료검색) on data.go.kr. It searches 21 databases, among them the National Assembly minutes (국회회의록), most of whose records carry the text of the remarks but not the speaker, and exports the results to xlsx, csv, json or SQLite.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/rubatoyd/na-openapi-mcp/releases/tag/v0.1.0"&gt;GitHub release v0.1.0&lt;/a&gt;, &lt;a href="https://github.com/rubatoyd/na-openapi-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Assembly of Tanzania: ParlaMint-TZ corpus of the Hansards, 2003–2025</title>
-<link>https://research.openparliament.tv/updates/#2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025</guid>
-<pubDate>Thu, 24 Dec 2026 12:37:49 +0100</pubDate>
+<title>Parliament Streams catalogues official parliamentary video worldwide</title>
+<link>https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</guid>
+<pubDate>Mon, 28 Dec 2026 21:54:03 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-11-20 · New · National Assembly of Tanzania&lt;/p&gt;&lt;p&gt;Researchers of the University of Warsaw and the Polish Academy of Sciences presented ParlaMint-TZ, a corpus of the Tanzanian Hansards from 2003 to 2025, with some records of 1975: 1,642 PDF documents of about 90 million words, mostly Swahili, converted to TEI XML in the ParlaMint format. The XML files are in a GitHub repository, and a website offers full-text search of the transcripts.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.55492/dhasa.v7i02.7678"&gt;DHASA journal article&lt;/a&gt;, &lt;a href="https://github.com/ipipan/parlamint-tz"&gt;ParlaMint-TZ repository&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-08-15 · New&lt;/p&gt;&lt;p&gt;Darcy Quesnel presented Parliament Streams, an open-source catalogue of the official video and audio sources of national and some regional legislatures, with a coverage map, collected sitting schedules, IPTV playlists that link to the original streams and a partial XMLTV programme guide. Its data files (JSON, M3U, XMLTV) are public and are collected every twelve hours.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://cosocial.ca/@dlq/117101538560454523"&gt;Darcy Quesnel post on Mastodon&lt;/a&gt;, &lt;a href="https://cosocial.ca/@dlq/117650410992405297"&gt;Darcy Quesnel announcement on Mastodon&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Valencian Corts, Spain: Parvel transcribes Corts Valencianes sessions</title>
-<link>https://research.openparliament.tv/updates/#2026-07-07-parvel-transcribes-corts-valencianes-sessions</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-07-parvel-transcribes-corts-valencianes-sessions</guid>
-<pubDate>Thu, 24 Dec 2026 11:43:46 +0100</pubDate>
+<title>6 parliaments: MCP servers for records of six parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-mcp-servers-for-records-of-six-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-07-07 · New · Valencian Corts, Spain&lt;/p&gt;&lt;p&gt;Parvel added the sessions of the Corts Valencianes to its subscription transcription service.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-30 · New · 6 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;Austria server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1"&gt;Australia server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1"&gt;Brazil server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1"&gt;Germany server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1"&gt;Italy server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1"&gt;Japan server release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Cortes of Castilla-La Mancha, Spain: Live AI subtitles for plenary sittings</title>
-<link>https://research.openparliament.tv/updates/#2026-09-03-live-ai-subtitles-for-plenary-sittings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-03-live-ai-subtitles-for-plenary-sittings</guid>
-<pubDate>Wed, 23 Dec 2026 23:51:32 +0100</pubDate>
+<title>5 parliaments: MCP servers for records of five parliaments</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</guid>
+<pubDate>Mon, 28 Dec 2026 19:47:40 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-09-03 · New · Cortes of Castilla-La Mancha, Spain&lt;/p&gt;&lt;p&gt;The first ordinary plenary sitting of the session period was the first with live subtitles that artificial intelligence generates from the words spoken in the chamber, almost in real time. The Cortes produce them with their own means under the technical direction of their staff.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.cortesclm.es/index.php/8-noticias-general/1412-las-cortes-regionales-aprueban-tres-resoluciones-sobre-defensa-del-agua-del-sorbe-acogida-de-inmigrantes-y-extincion-de-incendios-forestales"&gt;Cortes de Castilla-La Mancha press release&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-10-21 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1"&gt;Canada server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1"&gt;Switzerland server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1"&gt;EU server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md"&gt;EU server changelog&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1"&gt;UK server release&lt;/a&gt;, &lt;a href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1"&gt;Sweden server release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of Cantabria, Spain: Website relaunched with integrated video library</title>
-<link>https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-02-website-relaunched-with-integrated-video-library</guid>
-<pubDate>Wed, 23 Dec 2026 10:49:05 +0100</pubDate>
+<title>Supreme Council of Tajikistan: House event on media coverage of parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-house-event-on-media-coverage-of-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-house-event-on-media-coverage-of-parliament</guid>
+<pubDate>Mon, 28 Dec 2026 18:58:33 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-11-30 · Event · Supreme Council of Tajikistan&lt;/p&gt;&lt;p&gt;The House of Representatives' Committee on International Affairs, Public Associations and Information held an event on the media coverage of parliament with the Union of Journalists and the Media Academy of Tajikistan. Participants named an updated House website, a single digital information platform, live broadcasts of open sittings and an electronic archive of audio and video recordings as needed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://khovar.tj/rus/2026/11/v-dushanbe-sostoyalos-meropriyatie-na-temu-osveshhenie-deyatelnosti-parlamenta-v-sredstvah-massovoj-informatsii/"&gt;Khovar report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Lebanese Parliament: UNDP tenders AI transcription platform for parliament</title>
+<link>https://research.openparliament.tv/updates/#2026-10-22-undp-tenders-ai-transcription-platform-for-parliament</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-22-undp-tenders-ai-transcription-platform-for-parliament</guid>
+<pubDate>Mon, 28 Dec 2026 18:47:59 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-10-22 · Planned · Lebanese Parliament&lt;/p&gt;&lt;p&gt;UNDP Lebanon issued a request for proposals (LBN-CO-RFP-223-26) for an AI-powered parliamentary language intelligence and transcription platform for the Lebanese Parliament, to be delivered within 40 weeks. Bids were due on 2026-11-18.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=50968"&gt;UNDP procurement notice&lt;/a&gt;, &lt;a href="https://darpe.me/darpe-entries/provision-of-ai-powered-parliamentary-language-intelligence-and-transcription-platform-lebanese-parliament/"&gt;DARPE tender listing&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Philippines: Working Draft publishes timed transcripts of impeachment trial</title>
+<link>https://research.openparliament.tv/updates/#2026-08-21-working-draft-publishes-timed-transcripts-of-impeachment-trial</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-21-working-draft-publishes-timed-transcripts-of-impeachment-trial</guid>
+<pubDate>Mon, 28 Dec 2026 18:47:59 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-21 · New · Congress of the Philippines&lt;/p&gt;&lt;p&gt;Journalist Jaemark Tordecilla opened Working Draft, a site with an AI-made transcript of each session of the Senate impeachment trial of Vice President Sara Duterte, timed to the official Senate video, with digests and audio overviews. The package of each session on GitHub holds the transcript as JSON, Markdown, WebVTT and SRT.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.manilatimes.net/2026/08/27/campus-press/website-tracks-down-vp-impeachment-trial/2412422"&gt;Manila Times article&lt;/a&gt;, &lt;a href="https://github.com/tordecilla/duterte-impeachment-working-draft/releases/tag/hearing-2026-12-16"&gt;Working Draft release on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: soju.day archives live subtitles of committee broadcasts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-16-soju-day-archives-live-subtitles-of-committee-broadcasts</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-16 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;soju.day, an open-source site (MIT) presented on the forum Clien, records the AI subtitles of the National Assembly's live committee broadcasts from the webcast's caption feed and keeps them by date and committee, with search and TXT download. It plays the broadcasts from the Assembly's own HLS streams.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.clien.net/service/board/useful/19278406"&gt;Clien post&lt;/a&gt;, &lt;a href="https://github.com/namukcom/assembly-live-captions"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: AI roadmap plans speech-recognition tool for minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-ai-roadmap-plans-speech-recognition-tool-for-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-ai-roadmap-plans-speech-recognition-tool-for-minutes</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-10 · Planned · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;At the Arusha session of the Association of Secretaries General of Parliaments, Deputy Secretary General Kim Sangsoo said the National Assembly will draw up an AI transformation roadmap that includes wider data distribution in open formats. The Secretariat plans a minutes application built on the speech recognition of the webcast's live captions, and AI services for the public from 2027.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://asgp.co/wp-content/uploads/2026/09/7-OCT-AM-South-Korea-Kim-Sangsoo-Comm-ENG.pdf"&gt;ASGP communication by Kim Sangsoo&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of South Korea: MCP server korean-bill-debate-mcp links bills and minutes</title>
+<link>https://research.openparliament.tv/updates/#2026-07-13-mcp-server-korean-bill-debate-mcp-links-bills-and-minutes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-13-mcp-server-korean-bill-debate-mcp-links-bills-and-minutes</guid>
+<pubDate>Mon, 28 Dec 2026 18:17:45 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-13 · New · National Assembly of South Korea&lt;/p&gt;&lt;p&gt;Seung-hyun Lee published Korean Bill &amp;amp; Debate MCP (Apache 2.0) on GitHub, an MCP server and web workspace that links each bill of the 1st to 22nd Assembly with its status, committee and subcommittee minutes, review reports and the statements of members and government officials, each with the address of the official minutes. It draws on the Open API of 열린국회정보; the workspace needs the user's own keys for the Open API and an OpenAI or Anthropic model.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zdnet.co.kr/view/?no=20260713165419"&gt;ZDNet Korea article&lt;/a&gt;, &lt;a href="https://github.com/epoko77-ai/korean-bill-debate-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Knesset, Israel: KnessetLM data and MCP server for Knesset protocols</title>
+<link>https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-28 · New · Knesset, Israel&lt;/p&gt;&lt;p&gt;Omri Yeshaya released the data package of KnessetLM (MIT) on GitHub: the committee and plenary protocols of the 24th and 25th Knessets up to 2026-08 as JSON and in an SQLite database, with their speeches and with topics and positions written by AI (Gemini). The project's site meorav.com (Meorav Yerushalmi) shows the protocols and offers a free read-only REST API and an MCP server without registration.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/omriysh/knesset-lm/releases/tag/data-2026-12-28"&gt;GitHub release&lt;/a&gt;, &lt;a href="https://github.com/omriysh/knesset-lm"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Bangladesh Parliament: e-Bangladesh Parliament to launch with AI transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-20 · Planned · Bangladesh Parliament&lt;/p&gt;&lt;p&gt;The parliament's e-Parliament project implementation committee reviewed the final development project proposal of the e-Bangladesh Parliament, prepared with UNDP support, and set its launch for 2027-03-26, with full implementation by 2030. Members' speeches are to be transcribed and stored automatically with AI, questions, answers and votes handled digitally, and the books and records of the parliament library digitised and opened to the public.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://viewsbangladesh.com/eparliament-project-to-launch-on-march-26-full-implementation-targeted-for-2030/"&gt;Views Bangladesh report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Armenia: COPA's Parlour shows Armenian sittings speech by speech</title>
+<link>https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech</guid>
+<pubDate>Mon, 28 Dec 2026 18:02:56 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-04 · New · National Assembly of Armenia&lt;/p&gt;&lt;p&gt;The Armenian company COPA presented Parlour (parlour.copa.team), an AI-based monitoring platform for the National Assembly. It shows the sittings of the eighth convocation speech by speech, with speaker, faction and topics and a link to parliament.am, together with bills, votes and members' trips; the full archive needs an account, and an AI assistant answers questions on the members' positions.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://how2b.am/parlour-copa/"&gt;How2B article&lt;/a&gt;, &lt;a href="https://parlour.copa.team/transcripts"&gt;Parlour sittings page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Paraguay: Congreso Abierto adds Deputies' debates and session videos</title>
+<link>https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-26 · New · Congress of Paraguay&lt;/p&gt;&lt;p&gt;The independent site Congreso Abierto (congresoabiertopy.com) added a Debate section that splits the Diarios de Sesiones of the Chamber of Deputies from 2023-07 into contributions by speaker, searchable and each linked to its page in the PDF; the split text is in the project's GitHub repository. The section also links the official audio of the Deputies' sittings since 2025-01 and the YouTube videos of the sittings of both chambers since 2023-07, matched to the sittings by clock time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/235"&gt;Congreso Abierto pull request on the debates&lt;/a&gt;, &lt;a href="https://github.com/alexisdickpy/congresoabiertopy/pull/238"&gt;Congreso Abierto pull request on audio and video&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Saint Lucia: SLPA publishes searchable transcripts of selected sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-10-23-slpa-publishes-searchable-transcripts-of-selected-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-23-slpa-publishes-searchable-transcripts-of-selected-sittings</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-23 · New · Parliament of Saint Lucia&lt;/p&gt;&lt;p&gt;The independent research site Saint Lucia Policy Analysis (SLPA) published an uncorrected machine transcript of the Senate sitting of 2026-10-22 with its review of the sitting, searchable, timed to the recording and downloadable as Markdown and JSON. For the House sitting of 2026-12-15 it published the YouTube captions of the broadcast with the speakers identified, also as CSV.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://saintluciapolicy.org/editorial/senate-october-22-2026/transcript"&gt;SLPA Senate transcript page&lt;/a&gt;, &lt;a href="https://saintluciapolicy.org/research/parliament-december-15-2026/transcript"&gt;SLPA House transcript page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of the Republic of Peru: Congress TV goes live with AI-indexed media archive</title>
+<link>https://research.openparliament.tv/updates/#2026-09-04-congress-tv-goes-live-with-ai-indexed-media-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-04-congress-tv-goes-live-with-ai-indexed-media-archive</guid>
+<pubDate>Mon, 28 Dec 2026 17:28:24 +0100</pubDate>
 <category>Changed</category>
-<description>&lt;p&gt;2026-07-02 · Changed · Parliament of Cantabria, Spain&lt;/p&gt;&lt;p&gt;The parliament launched a new website that brings its legislative activity and its institutional video library together in one portal. Some content and functions were still being extended at the launch.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.ifomo.es/articulo/cantabria/cantabria-parlamento-cantabria-estrena-web-mejoras-diseno-uso-capacidad-tecnologica/20260702145907353687.html"&gt;ifomo article&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-04 · Changed · Congress of the Republic of Peru&lt;/p&gt;&lt;p&gt;Video Broadcast S.A. put a media asset management system into operation for the Congress's television channel: TMD's Mediaflex handles ingest, production and the digital archive, which holds about 160 TB of historical recordings, and Amplify's Seiri adds automated transcription, text recognition and face recognition as search metadata. The system serves the channel's production staff; the press release names no public access.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.amplifysoft.io/en/perus-congress-goes-live-with-integrated-mediaflex-mam-and-amplify-ai-solution/"&gt;Amplify Software press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of the Czech Republic: Hlídač zákonů serves Chamber debates through MCP</title>
-<link>https://research.openparliament.tv/updates/#2026-11-19-hlidac-zakonu-serves-chamber-debates-through-mcp</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-hlidac-zakonu-serves-chamber-debates-through-mcp</guid>
-<pubDate>Mon, 21 Dec 2026 16:10:38 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-11-19 · New · Parliament of the Czech Republic&lt;/p&gt;&lt;p&gt;The civic site Hlídač zákonů (cosepece.cz), which follows the Chamber of Deputies' bills since 2025, opened an MCP server through which AI assistants read the full debate on a bill, single speeches with their versions and authorisation status, and the votes, and check whether a quote was said. Tokens are created on the site without registration; bills, votes and alerts are also a JSON API without a key.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://cosepece.cz/zmeny"&gt;Hlídač zákonů changelog&lt;/a&gt;, &lt;a href="https://www.reflex.cz/clanek/komentare/139609/co-se-pece-ve-snemovne-novy-web-s-ai-odhaluje-skryte-zmeny-v-zakonech-i-zkracene-lhuty-na-vraceni-dotaci.html"&gt;Reflex article&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Chamber of Deputies of Luxembourg: Sitting recordings of 2001–2008 to be digitised</title>
-<link>https://research.openparliament.tv/updates/#2026-12-03-sitting-recordings-of-2001-2008-to-be-digitised</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-03-sitting-recordings-of-2001-2008-to-be-digitised</guid>
-<pubDate>Mon, 21 Dec 2026 15:56:28 +0100</pubDate>
+<title>Verkhovna Rada of Ukraine: Strategy plans automated stenography and electronic archive</title>
+<link>https://research.openparliament.tv/updates/#2026-12-02-strategy-plans-automated-stenography-and-electronic-archive</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-02-strategy-plans-automated-stenography-and-electronic-archive</guid>
+<pubDate>Mon, 28 Dec 2026 16:48:04 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-12-03 · Planned · Chamber of Deputies of Luxembourg&lt;/p&gt;&lt;p&gt;On the 25th anniversary of the first live television broadcast of a public sitting (2001-12-04), the Chamber of Deputies stated that a digitisation project is under way to add the recordings of the public sittings from 2001 to 2008 to chd.lu step by step. The sitting recordings on chd.lu start on 2008-01-29.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.chd.lu/fr/25-ans-retransmission-en-direct-television"&gt;Chamber of Deputies news item&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-02 · Planned · Verkhovna Rada of Ukraine&lt;/p&gt;&lt;p&gt;The Secretariat of the Verkhovna Rada presented its Strategic Executive Framework for 2027–2031, developed with the EU programme Ukraine2EU. Its goal Digital Parliament names a digital ecosystem for plenary and committee sittings, an electronic archive of the parliament, automated stenography and AI tools; detailed implementation plans for each goal are the next step.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.rada.gov.ua/news/Top-novyna/277213.html"&gt;Verkhovna Rada press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>17 parliaments: Parliamentary stenographers' conference held in Potsdam</title>
-<link>https://research.openparliament.tv/updates/#2026-11-20-parliamentary-stenographers-conference-held-in-potsdam</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-20-parliamentary-stenographers-conference-held-in-potsdam</guid>
-<pubDate>Mon, 21 Dec 2026 14:42:52 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-11-20 · Event · 17 parliaments&lt;/p&gt;&lt;p&gt;The Verband der Parlaments- und Verhandlungsstenografen held its annual conference from 20 to 22 November in the Landtag Brandenburg in Potsdam, on the recording of plenary and committee sittings at federal, state and municipal level. One topic was how much human work protocols contain and should contain when artificial intelligence is available.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.parlamentsstenografen.de/"&gt;Verband der Parlaments- und Verhandlungsstenografen notice&lt;/a&gt;, &lt;a href="https://www.landtag.brandenburg.de/de/aktuelles/neuigkeiten/aktuelle_meldungen/parlamentsstenografen_aus_ganz_deutschland_tagen_im_landtag/50830"&gt;Landtag Brandenburg news item&lt;/a&gt;&lt;/p&gt;</description>
+<title>National Assembly of Slovenia: TV SLO 3 adds automatic live subtitles</title>
+<link>https://research.openparliament.tv/updates/#2026-12-01-tv-slo-3-adds-automatic-live-subtitles</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-01-tv-slo-3-adds-automatic-live-subtitles</guid>
+<pubDate>Mon, 28 Dec 2026 16:48:04 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-01 · New · National Assembly of Slovenia&lt;/p&gt;&lt;p&gt;RTV Slovenija extended live automatic subtitling, produced by its own Slovenian speech recognizer, from TV SLO 1 and TV SLO 2 to TV SLO 3, its parliamentary channel, which broadcasts the sessions of the National Assembly live. National Assembly sessions shown on TV SLO 2 already had such subtitles, for example the extraordinary session of 2026-06-04.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/program-tv-slo-3-od-1-decembra-tudi-s-samodejnimi-podnapisi/801862"&gt;RTV Slovenija press release&lt;/a&gt;, &lt;a href="https://www.rtvslo.si/dostopno/napovedi/izredna-seja-dz-v-cetrtek-4-6-prenos-od-8-55-dalje-na-tv-slo-2/784181"&gt;RTV Slovenija programme note&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Assembly of Nigeria: Assembly tenders e-Parliament system and TV studio upgrade</title>
-<link>https://research.openparliament.tv/updates/#2026-08-17-assembly-tenders-e-parliament-system-and-tv-studio-upgrade</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-17-assembly-tenders-e-parliament-system-and-tv-studio-upgrade</guid>
-<pubDate>Mon, 21 Dec 2026 14:19:17 +0100</pubDate>
+<title>Assembly of the Republic of North Macedonia: AI memorandum with FINKI covers stenograms and recordings</title>
+<link>https://research.openparliament.tv/updates/#2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-08-17 · Planned · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The National Assembly Management invited pre-qualified companies to tender for the design and installation of an e-Parliament system for the 11th Assembly and for an upgrade of the National Assembly television studio, among 28 projects for which it had sought pre-qualification on 2026-01-09. The notice does not say what the e-Parliament system will publish.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://publicprocurement.org/national-assembly-re-invitation-to-tender-for-the-execution-of-projects/"&gt;National Assembly tender notice (Public Procurement NG copy)&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-22 · Planned · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;The Assembly and the Faculty of Computer Science and Engineering (FINKI) of Ss. Cyril and Methodius University signed a memorandum on the use of artificial intelligence in the Assembly. Within the Vezilka project (2026-04 to 2029-03), they will prepare, standardise and analyse the Assembly's documents, stenograms and audiovisual recordings for processing with AI tools, and develop machine translation and tools for analysing bills.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://makfax.com.mk/makedonija/sobranieto-i-finki-potpishaa-memorandum-za-sorabotka-za-primena-na-veshtachkata-inteligencija/"&gt;Makfax article&lt;/a&gt;, &lt;a href="https://24-ore.com/kuvendi-dhe-finki-nenshkruajne-memorandum-per-aplikimin-e-inteligjences-artificiale-ne-proceset-parlamentare/"&gt;24 Orë article&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Austrian Parliament: austria-parliament-mcp-server reads plenary protocols and club votes</title>
-<link>https://research.openparliament.tv/updates/#2026-12-02-austria-parliament-mcp-server-reads-plenary-protocols-and-club-votes</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-02-austria-parliament-mcp-server-reads-plenary-protocols-and-club-votes</guid>
-<pubDate>Mon, 21 Dec 2026 13:01:46 +0100</pubDate>
+<title>Assembly of the Republic of North Macedonia: Real-time speech recognition for the Assembly's transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-12-02 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;austria-parliament-mcp-server (Apache-2.0) was published on npm and GitHub, with a public hosted endpoint: an unofficial MCP server that finds the plenary sittings of the Nationalrat and the Bundesrat, lists the speaker turns of each debate with their protocol and video links, and reads the published HTML protocols section by section. It also follows bills through their stages and club votes and looks up members back to 1918, from the Parliament's open data and website without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1"&gt;GitHub release v0.1.1&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-07-24 · New · Assembly of the Republic of North Macedonia&lt;/p&gt;&lt;p&gt;A team of the Faculty of Electrical Engineering and Information Technologies (FEEIT) of Ss. Cyril and Methodius University presented a speech recognition system that transcribes the Assembly's sittings in real time for the preparation of the transcripts. FEEIT deployed and operates it with the Assembly's ICT department; the project turns the manual preparation of the transcripts into an AI-supported workflow.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://feit.ukim.edu.mk/en/news/feeit-team-develops-an-ai-solution-for-real-time-automatic-transcription-for-the-assembly-of-the-republic-of-north-macedonia/"&gt;FEEIT news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Swiss Federal Assembly: Hack Apertus challenges on OpenParlData parliamentary data</title>
-<link>https://research.openparliament.tv/updates/#2026-10-01-hack-apertus-challenges-on-openparldata-parliamentary-data</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-01-hack-apertus-challenges-on-openparldata-parliamentary-data</guid>
-<pubDate>Mon, 21 Dec 2026 13:01:46 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-10-01 · Event · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;Glue AG and Opendata.ch set two challenges on the data of OpenParlData.ch, which gathers the data of 90 Swiss parliaments, at the Hack Apertus hackathon around the open Swiss language model Apertus. Teams were to extract the information of parliamentary business from its documents and PDFs into one format (online, 2026-10-01 to 2026-10-16), and to build an open service that assigns topics to parliamentary business (Liebefeld, 2026-10-18 to 2026-10-19).&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.glue.ch/de/2026/09/30/openparldata-hack-apertus/"&gt;Glue AG announcement&lt;/a&gt;&lt;/p&gt;</description>
+<title>Belgian Federal Parliament: Chamber ends its analytical record</title>
+<link>https://research.openparliament.tv/updates/#2026-07-16-chamber-ends-its-analytical-record</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-16-chamber-ends-its-analytical-record</guid>
+<pubDate>Mon, 28 Dec 2026 14:07:24 +0100</pubDate>
+<category>Discontinued</category>
+<description>&lt;p&gt;2026-07-16 · Discontinued · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;The Chamber adopted a reform of its records: once the rule change is in force, the analytical record (Compte rendu analytique / Beknopt Verslag), its translated summary of the debates, is no longer distributed, and translations of speeches exist only as simultaneous interpretation in the digital record. A provisional record in the speakers' languages follows each sitting; the final full record will be bilingual, translated with AI, once a new application for it is operational.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;amp;language=fr&amp;amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?legislist=legisnr&amp;amp;dossierID=1634"&gt;Chamber file 56K1634&lt;/a&gt;, &lt;a href="https://www.dekamer.be/flwb/pdf/56/1634/56K1634001.pdf"&gt;Proposal DOC 56 1634/001&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Argentine stenographers' conference on AI in the record</title>
-<link>https://research.openparliament.tv/updates/#2026-09-11-argentine-stenographers-conference-on-ai-in-the-record</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-11-argentine-stenographers-conference-on-ai-in-the-record</guid>
-<pubDate>Mon, 21 Dec 2026 12:34:14 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-09-11 · Event&lt;/p&gt;&lt;p&gt;UTEPA, the union of professional stenographers and stenotypists of Argentina, held its XXXVII Jornadas Taquigráficas Argentinas in Corrientes from 11 to 13 September, hosted by the stenographers of the provincial Chamber of Deputies, with stenographers of the legislatures of eight provinces. Talks covered artificial intelligence applied to the stenographic record, among them the Neuquén Legislature's stenographers on how they trained an AI system for their work.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.utepa.org/jornadas.php"&gt;UTEPA conference page&lt;/a&gt;, &lt;a href="https://www.radiodos.com.ar/213775-taquigrafos-de-todo-el-pais-participan-de-las-xxxvi-jornadas-argentinas-de-taquigrafia-parlamentaria"&gt;Radio Dos report&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Argentine National Congress: Speaker-attributed corpus of Senate stenographic records</title>
-<link>https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-08-speaker-attributed-corpus-of-senate-stenographic-records</guid>
-<pubDate>Mon, 21 Dec 2026 12:34:14 +0100</pubDate>
+<title>Hellenic Parliament: Eleni corpus of parliamentary debates, 1862–1967</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-eleni-corpus-of-parliamentary-debates-1862-1967</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-09-08 · New · Argentine National Congress&lt;/p&gt;&lt;p&gt;Juan Pablo Ripamonti published on Zenodo a corpus of the Senate's stenographic records (versiones taquigráficas) of 2000 to 2024, parsed from the Senate's PDFs into passages of speech, each with the printed speaker label, the senator it resolves to and that senator's caucus on the day of the sitting. Version 0.5.8 of 2026-09-25 covers 1998 to 2026-09; the added structure is CC BY 4.0, while the text remains the Senate's.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22661020"&gt;Zenodo record of version 0.4.37&lt;/a&gt;, &lt;a href="https://zenodo.org/records/22959187"&gt;Zenodo record of version 0.5.8&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-11 · New · Hellenic Parliament&lt;/p&gt;&lt;p&gt;The National Centre for Social Research (EKKE) put Eleni online, the debates of the Greek Parliament from 1862 to 1967 as corrected full text: 7,347 sittings split into 1,191,669 interventions of members. Words and speakers can be searched, and sittings and interventions downloaded as text files under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ekke.gr/en/announcement-front/i-eleni-inai-ston-aera"&gt;EKKE announcement&lt;/a&gt;, &lt;a href="https://eleni.ekke.gr/"&gt;Eleni website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Lebanese Parliament: Crawler publishes Lebanese University parliament minutes as data</title>
-<link>https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data</guid>
-<pubDate>Mon, 21 Dec 2026 12:13:50 +0100</pubDate>
+<title>UK Parliament: Parliament Connect clips every speech with transcripts</title>
+<link>https://research.openparliament.tv/updates/#2026-10-21-parliament-connect-clips-every-speech-with-transcripts</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-parliament-connect-clips-every-speech-with-transcripts</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-11-22 · New · Lebanese Parliament&lt;/p&gt;&lt;p&gt;legiliban-crawler was published on GitHub with a data snapshot, crawled in 2026-03, of the Lebanese University's database of the parliament's minutes. It holds 2,311 session transcripts of 1922 to 2000, each with the sitting date, legislature, heading, agenda entries and full text, as JSONL and as an SQLite database with a full-text index. The crawler (AGPL-3.0) can fetch the database again, one page at a time.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/touficbatache/legiliban-crawler/releases/tag/data-2026-03"&gt;legiliban-crawler release notes&lt;/a&gt;, &lt;a href="https://github.com/touficbatache/legiliban-crawler"&gt;legiliban-crawler README&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-10-21 · New · UK Parliament&lt;/p&gt;&lt;p&gt;Veedoo released the app of Parliament Connect, a subscription service that cuts the sittings of both Houses, Westminster Hall and the committees into one clip per speech, usually within an hour, with an automatic transcript, the speaker and a summary, and searches the transcripts by text or by meaning. An MCP connector gives AI assistants access to an account's library.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://apps.apple.com/gb/app/parliament-connect/id6815813737"&gt;Parliament Connect App Store listing&lt;/a&gt;, &lt;a href="https://www.parliamentconnect.com/"&gt;Parliament Connect website&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>General Assembly of Uruguay: AI search answers questions from parliamentary records</title>
-<link>https://research.openparliament.tv/updates/#2026-12-09-ai-search-answers-questions-from-parliamentary-records</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-ai-search-answers-questions-from-parliamentary-records</guid>
-<pubDate>Mon, 21 Dec 2026 11:46:12 +0100</pubDate>
+<title>Hellenic Parliament: AI@Parliament to link minutes and sitting video</title>
+<link>https://research.openparliament.tv/updates/#2026-08-02-ai-parliament-to-link-minutes-and-sitting-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-02-ai-parliament-to-link-minutes-and-sitting-video</guid>
+<pubDate>Mon, 28 Dec 2026 13:55:50 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-02 · Planned · Hellenic Parliament&lt;/p&gt;&lt;p&gt;Carrying out the AI memorandum of 2025, the Ministry of Digital Governance and Artificial Intelligence is building AI@Parliament for the parliament: the platform is to recognise the speakers in the sitting recordings, turn the speech into text, link each phrase to its point in the video and allow searches of speeches by member or subject. A gradual launch was scheduled for 2026-10 and 2026-11.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.mononews.gr/politics/i-vouli-stin-epochi-tis-technitis-noimosynis-aftomatopoiountai-dioikitikes-diadikasies-kai-dimiourgeitai-to-aiparliament"&gt;Mononews article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Estonian Parliament: Eesti Data MCP server reads Riigikogu stenograms</title>
+<link>https://research.openparliament.tv/updates/#2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms</guid>
+<pubDate>Mon, 28 Dec 2026 13:18:11 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-12-09 · New · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Parliament added an AI mode to the search of parlamento.gub.uy that answers questions in plain language from its official records since 1985, such as what a law says, how it was voted or where a bill stands. Each statement in an answer links to the law, Diario de Sesiones or bill file it comes from. The service is free, needs no account and runs on Antel's infrastructure.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/1798493"&gt;Parliament news item&lt;/a&gt;, &lt;a href="https://ladiaria.com.uy/politica/articulo/2026/12/parlamento-incorporo-plataforma-de-inteligencia-artificial-que-tipo-de-consultas-pueden-hacerse/"&gt;la diaria article&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-09-22 · New · Estonian Parliament&lt;/p&gt;&lt;p&gt;Ando Kivilaid presented Eesti Data MCP, a hosted MCP server without authentication whose 77 tools query Estonian public data. Its Riigikogu tools read the plenary stenograms for a date range and the speeches of single members through the Riigikogu's open data API, besides votes, bills and the sitting calendar.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://kivilaid.ee/projects/mcp-servers"&gt;Ando Kivilaid project page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>General Assembly of Uruguay: Workshop on citizens' data needs for Mirador Ciudadano</title>
-<link>https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-12-workshop-on-citizens-data-needs-for-mirador-ciudadano</guid>
-<pubDate>Mon, 21 Dec 2026 11:46:12 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-11-12 · Event · General Assembly of Uruguay&lt;/p&gt;&lt;p&gt;The Parliament held a workshop with academics, NGOs and civil society groups to choose the data and visualisations of the Mirador Ciudadano, the open data platform of commitment 15 of Uruguay's sixth national open government plan. The platform is to show attendance at plenary and committee sittings and the bills, requests for information and interpellations, filtered by period, party, location, age and gender.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/982847"&gt;Parliament announcement&lt;/a&gt;, &lt;a href="https://parlamento.gub.uy/comunicacion/noticias/1796385"&gt;Parliament news item&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Schleswig-Holstein State Parliament, Germany: Stenographers draft protocols with Whisper speech recognition</title>
-<link>https://research.openparliament.tv/updates/#2026-12-stenographers-draft-protocols-with-whisper-speech-recognition</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-stenographers-draft-protocols-with-whisper-speech-recognition</guid>
-<pubDate>Mon, 21 Dec 2026 11:29:31 +0100</pubDate>
+<title>Belgian Federal Parliament: The Chamber Better transcribes Chamber meetings automatically</title>
+<link>https://research.openparliament.tv/updates/#2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically</guid>
+<pubDate>Mon, 28 Dec 2026 13:02:51 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-12 · New · Schleswig-Holstein State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Landtag's magazine reports that the stenographic service transcribes the audio of each stenographer's turn in the plenary with the speech recognition program Whisper. The stenographers correct the draft against the recording and add interjections and applause from their shorthand notes; the final plenary protocol, an edited record and not a verbatim one, is available about a week after the sitting. The magazine does not say since when Whisper is used.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://landtag.ltsh.de/download/DerLandtag_0426_V1.pdf"&gt;Der Landtag magazine 04/2026&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-11-15 · New · Belgian Federal Parliament&lt;/p&gt;&lt;p&gt;The Chamber Better, an independent commercial platform, released its first version with the recordings of the Chamber's plenary and committee meetings since 2025-02-03, the live streams, the agenda and the documents. Automatic transcripts are linked to the video with speaker and time; without an account only the first five minutes of a transcript are shown, and full transcripts, downloads and subtitle files need a subscription.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.dekamer-better.be/en/release-notes"&gt;The Chamber Better release notes&lt;/a&gt;, &lt;a href="https://www.dekamer-better.be/en/faq"&gt;The Chamber Better FAQ&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Schleswig-Holstein State Parliament, Germany: Live subtitles added to ParlaRadio audio streams</title>
-<link>https://research.openparliament.tv/updates/#2026-09-03-live-subtitles-added-to-parlaradio-audio-streams</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-03-live-subtitles-added-to-parlaradio-audio-streams</guid>
-<pubDate>Mon, 21 Dec 2026 11:29:31 +0100</pubDate>
+<title>Parliamentary Assembly of Bosnia and Herzegovina: AI roadmap plans AI transcription of sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings</guid>
+<pubDate>Mon, 28 Dec 2026 13:02:51 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-08-05 · Planned · Parliamentary Assembly of Bosnia and Herzegovina&lt;/p&gt;&lt;p&gt;The Parliamentary Assembly adopted a roadmap for the use of artificial intelligence, prepared with the support of UNDP. Its first pilot projects are to cover AI-supported transcription of the sittings, media analysis, language and editorial support, and assistants for the Secretariat.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.undp.org/bosnia-herzegovina/news/parliamentary-assembly-bosnia-and-herzegovina-lays-foundation-responsible-use-artificial-intelligence"&gt;UNDP news item&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Diet of Japan: Team Mirai publishes AI transcripts of Diet meetings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings</guid>
+<pubDate>Mon, 28 Dec 2026 12:32:39 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-09-03 · New · Schleswig-Holstein State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Landtag offers live subtitles for the plenary and committee sittings that ParlaRadio streams as audio, on pages of their own next to the audio streams. The Landtag's commissioner for people with disabilities linked the subtitled stream of a committee sitting on 2026-09-03 and presented the service on 2026-09-17, without giving its start date.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://social.schleswig-holstein.de/@lbsh/117206084359143322"&gt;commissioner's Mastodon post of 2026-09-03&lt;/a&gt;, &lt;a href="https://social.schleswig-holstein.de/@lbsh/117285323708740066"&gt;commissioner's Mastodon post of 2026-09-17&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-04 · New · National Diet of Japan&lt;/p&gt;&lt;p&gt;The party Team Mirai opened Kokkai Chōsokuhō (chosokuho.team-mir.ai) to the public, an unofficial beta site that transcribes the Internet broadcasts of meetings of both Houses with AI and publishes the text about two hours after adjournment. Each meeting has a summary, its questions and answers by topic and the full text by speaker, and each statement links to its point in the broadcast video.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://note.com/team_mirai_jp/n/n0a7b6538857e"&gt;Team Mirai press conference transcript&lt;/a&gt;, &lt;a href="https://chosokuho.team-mir.ai/about/"&gt;Kokkai Chōsokuhō about page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>5 parliaments: Debate datasets of five parliaments on Hugging Face</title>
-<link>https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-five-parliaments-on-hugging-face</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-debate-datasets-of-five-parliaments-on-hugging-face</guid>
-<pubDate>Mon, 21 Dec 2026 10:33:13 +0100</pubDate>
+<title>Legislative Yuan, Taiwan: mcp-taiwan-legal-db adds Legislative Yuan Gazette search</title>
+<link>https://research.openparliament.tv/updates/#2026-10-03-mcp-taiwan-legal-db-adds-legislative-yuan-gazette-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-03-mcp-taiwan-legal-db-adds-legislative-yuan-gazette-search</guid>
+<pubDate>Mon, 28 Dec 2026 12:32:39 +0100</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2026-12-19 · New · 5 parliaments&lt;/p&gt;&lt;p&gt;Datasets of the debate records of five parliaments were published on Hugging Face (CC0), with the text of the official PDFs (OCR for scanned volumes) split into speeches at the printed speaker labels: Grenada (2018–2026), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026), each also with one row per report. The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/ascorbic/grenada-hansard"&gt;Grenada dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/nigeria-hansard"&gt;Nigeria dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard"&gt;New Zealand dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record"&gt;Philippines dataset card&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard"&gt;Trinidad and Tobago dataset card&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-10-03 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;Version 1.5.0 of mcp-taiwan-legal-db (MIT), an MCP server on PyPI for Taiwanese court judgments and laws, added tools that search the Legislative Yuan's bills and the full text of the Legislative Yuan Gazette, whose records of plenary, committee and public hearing meetings hold the remarks of legislators and officials, and return a record in full, for use by AI assistants.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/lawchat-oss/mcp-taiwan-legal-db/releases/tag/v1.5.0"&gt;GitHub release v1.5.0&lt;/a&gt;, &lt;a href="https://github.com/lawchat-oss/mcp-taiwan-legal-db/blob/v1.5.0/README.md"&gt;README of v1.5.0&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>National Diet of Japan: House of Representatives Internet TV relaunched with subtitles</title>
-<link>https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles</guid>
-<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
+<title>National Congress of Brazil: congresso-mcp server for Chamber and Senate speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-19 · New · National Congress of Brazil&lt;/p&gt;&lt;p&gt;Oleg Antonov published congresso-mcp (MIT) on PyPI and GitHub, an MCP server through which AI assistants query the open data of the Chamber of Deputies and the Federal Senate: bills, roll-call votes, agendas, committees, expense quotas, the speeches of a deputy with shortened transcripts and the full text of Senate speeches.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://pypi.org/project/congresso-mcp/0.1.0/"&gt;PyPI release 0.1.0&lt;/a&gt;, &lt;a href="https://github.com/olegantonov/congresso-mcp"&gt;GitHub README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: dutch-data MCP server reads House stenograms and video</title>
+<link>https://research.openparliament.tv/updates/#2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-17 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;dutch-data (MIT) was published on npm and GitHub, an MCP server, a command-line tool and a plugin for an AI coding assistant, for Dutch public data. Its Tweede Kamer tools return the stenogram of a debate speech by speech from the House's open data and, from version 0.2.0 of the same day, a Debat Direct link and an HLS clip for each speech through the undocumented Debat Direct API.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/j3lte/dutch-data/releases/tag/v0.1.0"&gt;GitHub release v0.1.0&lt;/a&gt;, &lt;a href="https://github.com/j3lte/dutch-data/releases/tag/v0.2.0"&gt;GitHub release v0.2.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Assembly of the Republic of Mozambique: Strategic plan foresees TV Parlamento and AI transcription</title>
+<link>https://research.openparliament.tv/updates/#2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-04 · Planned · Assembly of the Republic of Mozambique&lt;/p&gt;&lt;p&gt;The Assembly of the Republic approved its Strategic Plan 2026–2035 on 2026-12-03. Within a Digital Parliament programme, it provides for setting up TV Parlamento and for AI tools for legislative research, recording, transcription and translation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.diarioeconomico.co.mz/2026/12/04/desenvolvimento-2/parlamento-vai-criar-tv-e-adoptar-ia-na-actividade-legislativa/"&gt;Diário Económico article&lt;/a&gt;, &lt;a href="https://www.correiodamanhacanada.com/assembleia-da-republica-de-mocambique-vai-ter-tv-parlamento-e-apoio-de-ia/"&gt;Lusa report (Correio da Manhã Canadá)&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>States General of the Netherlands: Govbot answers questions from House and Senate records</title>
+<link>https://research.openparliament.tv/updates/#2026-12-govbot-answers-questions-from-house-and-senate-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-govbot-answers-questions-from-house-and-senate-records</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12 · New · States General of the Netherlands&lt;/p&gt;&lt;p&gt;Govbot (EUPL-1.2), a chatbot by Felix Faassen hosted by Rebrave, answers questions on Dutch and EU politics and law from open sources, among them the transcripts and votes of the House and the Senate, with a source link for every answer. The sources it uses are also offered as open MCP servers.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://gov-bot.org/en/"&gt;Govbot home page&lt;/a&gt;, &lt;a href="https://gov-bot.org/en/new"&gt;Govbot list of changes&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Norwegian Parliament: AI assistant skills read Storting debates and proceedings</title>
+<link>https://research.openparliament.tv/updates/#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-30 · New · Norwegian Parliament&lt;/p&gt;&lt;p&gt;Stian Øby Johansen added the skill stortinget to his GPL-3.0 collection of legal skills for an AI assistant on GitHub: it reads the Storting's documents, cases, decisions, written questions and debates (Stortingstidende, referater) from 1993–94 on, live from stortinget.no and data.stortinget.no, with printed-page references. The skill stortinget-historisk, released the same day, reads the scanned Stortingsforhandlinger of 1814–2005.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-284"&gt;GitHub release with stortinget 0.1.0&lt;/a&gt;, &lt;a href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-293"&gt;GitHub release with stortinget-historisk 0.1.0&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of Poland: parliament-poland-mcp-server reads Sejm transcripts and videos</title>
+<link>https://research.openparliament.tv/updates/#2026-11-13-parliament-poland-mcp-server-reads-sejm-transcripts-and-videos</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-13-parliament-poland-mcp-server-reads-sejm-transcripts-and-videos</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-13 · New · Parliament of Poland&lt;/p&gt;&lt;p&gt;Version 1.4.0 of parliament-poland-mcp-server (MIT), an MCP server on npm since 2025-09, made its transcript tools work: AI assistants list the statements of a sitting day and read the text of each statement from the Sejm API. Other tools list the video transmissions of a day or a term and the committee sittings with their videos.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://github.com/pkolawa/parliament-poland-mcp-server/releases/tag/v1.4.0"&gt;GitHub release v1.4.0&lt;/a&gt;, &lt;a href="https://registry.npmjs.org/parliament-poland-mcp-server"&gt;npm registry record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Danish Parliament: Folketing documents released as language model training data</title>
+<link>https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-03-folketing-documents-released-as-language-model-training-data</guid>
+<pubDate>Mon, 28 Dec 2026 12:21:58 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-03 · New · Danish Parliament&lt;/p&gt;&lt;p&gt;Rigsarkivet published Folketingets dokumenter - træningsdata (CC BY 4.0), made with the Folketing for training Danish language models: the documents of the Folketing and the Landsting from 1849 on, in Parquet. The printed documents of 1849–2008 are OCR text without correction, the digital documents from 2004 on include bills and the Folketing's minutes, and personal names and other identifying values are replaced by consistent fictitious ones.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.datacite.org/dois/10.5279/dk-ra-14004"&gt;DataCite record&lt;/a&gt;, &lt;a href="https://www.sprogteknologi.dk/dataset/folketingets-dokumenter-traeningsdata"&gt;sprogteknologi.dk dataset page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>House of Representatives of Cyprus: Tender for live streaming systems in committee rooms</title>
+<link>https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms</guid>
+<pubDate>Mon, 28 Dec 2026 11:47:49 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-12-11 · Planned · House of Representatives of Cyprus&lt;/p&gt;&lt;p&gt;The House of Representatives opened a tender for four systems that record committee meetings and stream them live online, one for each room in which its committees meet; the plenary hall already has such a system. Which committee meetings are streamed is to be decided case by case under the rules amended in 2026-04.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.reporter.com.cy/article/1495408"&gt;Reporter article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Rhineland-Palatinate State Parliament, Germany: Interface to the parliamentary data planned</title>
+<link>https://research.openparliament.tv/updates/#2026-11-25-interface-to-the-parliamentary-data-planned</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-interface-to-the-parliamentary-data-planned</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-11-25 · Planned · Rhineland-Palatinate State Parliament, Germany&lt;/p&gt;&lt;p&gt;The Open Data Ranking 2026 of the Open Knowledge Foundation Germany reports that the Landtag's parliamentary documentation plans an interface (API) to its parliamentary data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://opendataranking.de/laender/rheinland-pfalz/"&gt;Open Data Ranking 2026, Rhineland-Palatinate&lt;/a&gt;, &lt;a href="https://okfn.de/blog/2026/11/open-data-ranking-2026/"&gt;Open Knowledge Foundation Deutschland blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>19 parliaments: ParliamentOS searches German, Austrian and EU parliamentary speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-parliamentos-searches-german-austrian-and-eu-parliamentary-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 11:01:40 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · 19 parliaments&lt;/p&gt;&lt;p&gt;ConsiliumOS published ParliamentOS in the MCP Registry, a commercial MCP server with a free tier that searches the speeches of the Bundestag since 1949, the 16 Landtage, the Nationalrat and the European Parliament, and Bundestag printed papers and roll-call votes. Each hit carries a citation ID linked to the official record; older Landtag periods come from the SpeakGer corpus.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://consiliumos.io/mcp"&gt;ConsiliumOS MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/io.consiliumos%2Fparliamentos/versions/1.0.0"&gt;MCP Registry entry&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Skupština live splits Assembly sittings into speeches</title>
+<link>https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches</guid>
+<pubDate>Mon, 28 Dec 2026 10:14:17 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-25 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Skupština live (skupstina.live) splits the recordings of the National Assembly's sittings into single speeches, each with the speaker, start time and length, the text from the stenographic notes and the votes of the sitting; a click on the text starts the video at that point. Until the stenographic notes of a sitting are published, it shows an automatic transcript.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sd.rs/vesti/info/skupstina-srbije-uzivo-snimci-sednica-govori-poslanika-opomene-i-rezultati-glasanja-2026-11-25"&gt;Srbija Danas article&lt;/a&gt;, &lt;a href="https://skupstina.live/"&gt;Skupština live website&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swiss Federal Assembly: OpenParlData MCP server for Swiss parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;OpenParlData.ch registered a read-only MCP server at api.openparldata.ch/mcp in the official MCP Registry. Without a login or key, it lets AI assistants search and read the affairs, votes, speeches, meetings and documents of the federal, cantonal and municipal parliaments that OpenParlData harmonises, under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.openparldata.ch/mcp"&gt;OpenParlData.ch MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/ch.openparldata%2Fparliament-data/versions/1.0.0"&gt;MCP Registry record&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of India: OpenIndica Sansad corpus of debates since 1952</title>
+<link>https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-09 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The OpenIndica Sansad dataset was published on Hugging Face under CC0: the debates of the Lok Sabha and the Rajya Sabha from 1952 to 2026, those of earlier legislatures from 1854, bills, committee reports and Lok Sabha questions from 2014. The page images of the official PDFs were transcribed with a vision model, because their text layers do not decode reliably. Each document is Markdown and JSON with page marks and the link to its source PDF.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/bebhuvan/sansad-debates"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Serbia: Aligned speech corpora of the National Assembly, 2013–2026</title>
+<link>https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-08 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;CAWN published two datasets of the Assembly's plenary sittings on Hugging Face on 8 and 14 December (CC BY-SA 4.0): 910.7 hours from 2023-02-02 to 2026-11-25, and 2,150.7 hours from the sitting days of 2013–2022 that ParlaSpeech-RS lacks. Both cut the sound of the Assembly's video archive and the text of its stenographic records into pieces of one speaker, with the times of every word and letter, in the columns of ParlaSpeech-RS.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2023-2026-aligned"&gt;Hugging Face dataset card, 2023–2026&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned"&gt;Hugging Face dataset card, 2013–2022&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
+<link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</guid>
+<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>United States Congress: FirstBranch.ai makes congressional hearing videos searchable</title>
+<link>https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</guid>
+<pubDate>Mon, 28 Dec 2026 09:16:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-08-08 · New · United States Congress&lt;/p&gt;&lt;p&gt;Felix Haba presented FirstBranch.ai, a free web app with the video of about 2,000 committee hearings of the 119th Congress, their transcripts from the captions of the YouTube and Senate players, AI-written summaries that link each statement to a moment in the video, search and a topic map. Each hearing has a page with its full transcript and summary.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.felixhaba.com/writing/firstbranch-conversational-intelligence-for-congress/"&gt;Felix Haba blog post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Assembly of Hungary: Only the Office may film plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</guid>
+<pubDate>Sun, 27 Dec 2026 21:37:17 +0100</pubDate>
 <category>Changed</category>
-<description>&lt;p&gt;2026-12-20 · Changed · National Diet of Japan&lt;/p&gt;&lt;p&gt;The House of Representatives relaunched its Internet TV site with subtitles from automatic speech recognition for the deliberations from 2026-12-20, playback of live streams from their start, keyword search and a layout for smartphones. The Japanese pages moved from shugiintv.go.jp/jp/index.php to shugiintv.go.jp/index.php, and the address of every Japanese page changed; the old addresses are forwarded for the time being.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.shugiintv.go.jp/index.php"&gt;House of Representatives Internet TV notice&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>Parliament of Tunisia: Plenary debates corpus by speaker turn, 2014–2026</title>
-<link>https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026</guid>
-<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-18 · New · Parliament of Tunisia&lt;/p&gt;&lt;p&gt;Tunisian Parliamentary Debates 2014-2026 was published on Hugging Face (CC BY 4.0) with a preprint that analyses it: the verbatim records of 722 plenary sittings of the Assembly of the Representatives of the People from 2014-12 to 2026-11, taken from the PDFs of archive.arp.tn (OCR for the scanned ones) and split into speaker turns, each with the speaker as written in the record and a link to the PDF.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates"&gt;dataset card on Hugging Face&lt;/a&gt;, &lt;a href="https://zenodo.org/records/25400736"&gt;preprint on Zenodo&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Australia: Historic Hansard test version extends to 2025</title>
-<link>https://research.openparliament.tv/updates/#2026-12-17-historic-hansard-test-version-extends-to-2025</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-17-historic-hansard-test-version-extends-to-2025</guid>
-<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-17 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;Tim Sherratt put a test version of a rebuilt Historic Hansard online at Wragge Labs, made from his harvest of Commonwealth Hansard to 2025, with processing scripts for the format used after 1980. The test version lacks search and indexes; once complete, it is to replace historichansard.net, which presents the debates of both Houses from 1901 to 1980.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://updates.timsherratt.org/2026/12/17/working-on-a-new-version.html"&gt;Tim Sherratt blog post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Singapore: Open Hansard connects to AI assistants through MCP</title>
-<link>https://research.openparliament.tv/updates/#2026-12-open-hansard-connects-to-ai-assistants-through-mcp</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-open-hansard-connects-to-ai-assistants-through-mcp</guid>
-<pubDate>Mon, 21 Dec 2026 08:36:46 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12 · New · Parliament of Singapore&lt;/p&gt;&lt;p&gt;Open Hansard opened a read-only Model Context Protocol (MCP) endpoint at openhansard.sg/api/mcp, which AI assistants and coding tools can connect to without an account. Its tools search the Official Report by topic, wording, date, speaker, Act or ministry, return the text of a report with its speaker labels and a link to the Official Report, and list a member's terms and reports.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://openhansard.sg/about/ai-assistants"&gt;Open Hansard AI assistants page&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Berlin House of Representatives, Germany: Sign language and subtitles of stream tendered anew</title>
-<link>https://research.openparliament.tv/updates/#2026-12-10-sign-language-and-subtitles-of-stream-tendered-anew</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-10-sign-language-and-subtitles-of-stream-tendered-anew</guid>
-<pubDate>Sun, 20 Dec 2026 22:21:59 +0100</pubDate>
+<title>Spanish Parliament: Tender for the Senate image production centre</title>
+<link>https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</guid>
+<pubDate>Sun, 27 Dec 2026 21:28:51 +0100</pubDate>
 <category>Planned</category>
-<description>&lt;p&gt;2026-12-10 · Planned · Berlin House of Representatives, Germany&lt;/p&gt;&lt;p&gt;The Abgeordnetenhaus put the German Sign Language interpretation and the subtitling of the video live stream of its plenary sittings out to tender again. The contract awarded in 2024-01 is with a bidding consortium of TV1 and VerbaVoice.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://ted.europa.eu/en/notice/-/detail/859998-2026"&gt;TED contract notice 859998-2026&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Landtag of North Rhine-Westphalia, Germany: Contract for the Parlamentsdatenbank awarded</title>
-<link>https://research.openparliament.tv/updates/#2026-09-10-contract-for-the-parlamentsdatenbank-awarded</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-10-contract-for-the-parlamentsdatenbank-awarded</guid>
-<pubDate>Sun, 20 Dec 2026 22:21:59 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026-09-10 · Planned · Landtag of North Rhine-Westphalia, Germany&lt;/p&gt;&lt;p&gt;The Landtag published an award notice for its Parlamentsdatenbank with the members' database. The notice names neither the contractor nor the scope of the contract.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25811530"&gt;Landtag Nordrhein-Westfalen award notice in the national tender service&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>German Bundestag: plenarprotokolle.digital archives Bundestag plenary protocols since 1949</title>
-<link>https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-plenarprotokolle-digital-archives-bundestag-plenary-protocols-since-1949</guid>
-<pubDate>Thu, 17 Dec 2026 02:17:28 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-17 · New · German Bundestag&lt;/p&gt;&lt;p&gt;plenarprotokolle.digital, a private project, publishes the Bundestag's plenary protocols since 1949 and those of the Bundesrat as single speeches with speaker, group, agenda item, interjections and applause, with full-text search, roll-call votes and statistics. In the older protocols, which the Bundestag publishes without markup, it detects the speeches automatically; a read-only MCP interface lets AI assistants read the archive without login.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://plenarprotokolle.digital/methodik.php"&gt;plenarprotokolle.digital methodology page&lt;/a&gt;, &lt;a href="https://bsky.app/profile/plenarprotokolle.bsky.social/post/3my34u4jkqa26"&gt;plenarprotokolle.digital post on Bluesky&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Bavarian State Parliament, Germany: ParlamentAI covers Bavarian Landtag documents</title>
-<link>https://research.openparliament.tv/updates/#2026-11-25-parlamentai-covers-bavarian-landtag-documents</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-25-parlamentai-covers-bavarian-landtag-documents</guid>
-<pubDate>Thu, 17 Dec 2026 02:07:59 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-11-25 · New · Bavarian State Parliament, Germany&lt;/p&gt;&lt;p&gt;Botbakery added the Bavarian Landtag to ParlamentAI, its chat service that answers questions about parliamentary documents with a language model: all documents since the start of the electoral term in 2023-10, among them the plenary speeches, written questions, bills, motions and hearings, updated hourly. Each answer cites the passage in the original document.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.linkedin.com/posts/der-bayerische-landtag-jetzt-in-parlamentai-ugcPost-7531403979184893952-Qkrm/"&gt;Botbakery post on LinkedIn&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>United States Congress: Dataset links House hearings to committee YouTube videos</title>
-<link>https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos</guid>
-<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-15 · New · United States Congress&lt;/p&gt;&lt;p&gt;The American Governance Institute released house-hearing-videos, an open-source pipeline and dataset (CC0) that matches the House committee hearings of the 111th to 119th Congresses on Congress.gov with the videos on the committees' YouTube channels. Its crosswalk holds 7,365 hearing-to-video links from matching methods with at least 95% measured precision, 3,527 of which Congress.gov does not link, and keeps the matches of lower precision in a separate review list.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/"&gt;Congressional Data Coalition post&lt;/a&gt;, &lt;a href="https://github.com/tandemgov/house-hearing-videos"&gt;house-hearing-videos repository&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Kenya: Mzalendo presents its Bunge AI-Watch platform</title>
-<link>https://research.openparliament.tv/updates/#2026-11-19-mzalendo-presents-its-bunge-ai-watch-platform</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-mzalendo-presents-its-bunge-ai-watch-platform</guid>
-<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-11-19 · New · Parliament of Kenya&lt;/p&gt;&lt;p&gt;The programme of the Global Legislative Openness Week listed an online session of Mzalendo Trust on 19 November with a live demonstration of Bunge AI-Watch, a section of mzalendo.com on both Houses of the 13th Parliament. It sorts the Hansard by policy topic, counts each member's contributions with the words spoken and a link to the official record, gives members fixed IDs and permanent links, and answers questions through a multilingual chatbot grounded in the Hansard.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://openparliamentnetwork.org/2026/10/16/glow2026-whats-coming-during-the-global-legislative-openness-week/"&gt;OPeN GLOW 2026 programme&lt;/a&gt;, &lt;a href="https://mzalendo.com/about-data-analysis/"&gt;Mzalendo data analysis page&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>World e-Parliament Conference 2026 in Brussels</title>
-<link>https://research.openparliament.tv/updates/#2026-11-17-world-e-parliament-conference-2026-in-brussels</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-17-world-e-parliament-conference-2026-in-brussels</guid>
-<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-11-17 · Event&lt;/p&gt;&lt;p&gt;The IPU and the European Parliament held the conference in Brussels on 17 and 18 November and launched the World e-Parliament Report 2026 there, on the digital transformation of 118 parliaments and chambers in 89 countries. A pre-conference for staff on 16 November had a session on real-time access to proceedings (Chambers of Deputies of Italy and Brazil, House of Commons of Canada, Verkhovna Rada), and a session on AI in legislative work covered transcription and translation.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.ipu.org/event/world-e-parliament-conference-2026"&gt;IPU event page&lt;/a&gt;, &lt;a href="https://www.ipu.org/news/press-releases/2026-11/new-ipu-report-encourages-parliaments-put-governance-before-technology"&gt;IPU press release&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>ParlAmericas workshop on AI in Latin American parliaments</title>
-<link>https://research.openparliament.tv/updates/#2026-11-16-parlamericas-workshop-on-ai-in-latin-american-parliaments</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-16-parlamericas-workshop-on-ai-in-latin-american-parliaments</guid>
-<pubDate>Wed, 16 Dec 2026 23:50:51 +0100</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2026-11-16 · Event&lt;/p&gt;&lt;p&gt;ParlAmericas and the House Democracy Partnership, with the National Assembly of Panama, held two days of sessions and workshops in Panama City for parliamentary staff from 14 countries on the institutional use of AI. Staff from Argentina, Brazil, Chile and Uruguay presented their use of AI, among others for transcriptions and verbatim records, and participants designed proposals for digital tools with real parliamentary data in a workshop run by POPVOX.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parlamericas.org/highlight/latin-american-parliaments-explore-artificial-intelligence-tools-and-share-implementation-experiences/"&gt;ParlAmericas news item&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Australia: Medianet Hansard Monitoring searches all Australian parliaments</title>
-<link>https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments</guid>
-<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-08 · New · Parliament of Australia&lt;/p&gt;&lt;p&gt;The media monitoring and distribution company Medianet added Hansard Monitoring to its client platform, at no extra cost on every plan. It searches the debates, speeches and committee proceedings of the Federal Parliament and all state and territory parliaments by exact term or subject, filtered by parliament and date, shows each mention in the context of the debate and exports selected transcripts.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://newshub.medianet.com.au/2026/12/medianet-launches-hansard-monitoring-as-part-of-medianet-labs/185712/"&gt;Medianet press release&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Hungary: Parlamonitor adds committee sittings with minutes and video</title>
-<link>https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-21-parlamonitor-adds-committee-sittings-with-minutes-and-video</guid>
-<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-10-21 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;K-Monitor's Parlamonitor added the committees of the National Assembly: each committee sitting has its agenda, its participants and, where the parliament publishes them, its minutes, split into speeches and searchable, and its video recording. Speeches and bill sections are also tagged with the 21 policy categories of the Comparative Agendas Project.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://k.blog.hu/2026/10/21/parlamonitor-v2"&gt;K-Monitor blog post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
-<link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</guid>
-<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>European Parliament, Parliament of France: POLITICO Pro follows sittings with Polyfact live transcripts</title>
-<link>https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-politico-pro-follows-sittings-with-polyfact-live-transcripts</guid>
-<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;POLITICO Pro subscribers follow the sittings of the European Parliament, the National Assembly and the Senate live, with transcripts and speaker identification by Polyfact. Polyfact, a Paris company founded in 2024, transcribes the plenary and committee streams of these and other parliaments while they are broadcast and gives each passage its speaker, party and timecode. Its videos can be watched without an account; the full transcripts need a subscription.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.polyfact.com/produits/videos"&gt;Polyfact video product page&lt;/a&gt;, &lt;a href="https://www.polyfact.com/equipe"&gt;Polyfact team page&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>European Parliament, Parliament of France: Dixipolis search of debates and political videos</title>
-<link>https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-dixipolis-search-of-debates-and-political-videos</guid>
-<pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-06 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis, a Paris start-up created on 2026-06-01, transcribes the statements of French politicians in media and parliamentary channel videos word for word, with each sentence attributed to its speaker and linked to its second in the video. Its search and AI answers also cover the floor debates of the National Assembly and the Senate since 2017-06 and the French text of the European Parliament's plenary debates since 2021-07, taken from the official records and open data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/about"&gt;Dixipolis about page&lt;/a&gt;, &lt;a href="https://www.jaimelesstartups.fr/dixipolis-paroles-politiques-transcription-sourcee/"&gt;J'aime les startups profile&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Austrian Parliament: Austrian Parliament Open Data MCP server released</title>
-<link>https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</guid>
-<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-11-05 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Austrian Parliament Open Data MCP Server (MIT) was published on GitHub in a first stable release. The unofficial server gives AI assistants read-only access to the Parliament's open data without a key: plenary speeches, calls to order, stenographic protocols, agendas, votes, legislation and people.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/austrolink/austrian-parliament-open-data-mcp/releases/tag/v1.0.0"&gt;GitHub release v1.0.0&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Austrian Parliament: parlament-at-mcp server searches Nationalrat and Bundesrat speeches</title>
-<link>https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</guid>
-<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-29 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;parlament-at-mcp (MIT) was published on npm and in the MCP Registry as a beta: an unofficial MCP server with twelve tools that search the full text of the plenary speeches of the Nationalrat and the Bundesrat, return single speeches as numbered paragraphs, and list sittings, votes, bills, inquiries, committees and members. It reads the JSON of the Parliament's website without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/bernhardbrugger/parlament-at-mcp/releases/tag/v0.5.1"&gt;GitHub release v0.5.1&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Austrian Parliament: Finer protocol metadata planned for open data</title>
-<link>https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-finer-protocol-metadata-planned-for-open-data</guid>
-<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026 · Planned · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Parliamentary Administration plans to publish finer metadata of the stenographic protocols through its open data offer. Its editorial system for the protocols (Sitzungsnavigator), live since 2024-11, records the speeches apart from the words of the presiding officer, and interjections, applause and editorial remarks apart from the speech text.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/verstehen/historisches/stenographische-protokolle/technische-entwicklungen/index.html"&gt;Parliament page on technical developments&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Federal Assembly of Russia: DumaSpeech corpus of plenary speeches, 2008–2026</title>
-<link>https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-13-dumaspeech-corpus-of-plenary-speeches-2008-2026</guid>
-<pubDate>Wed, 16 Dec 2026 22:39:37 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-13 · New · Federal Assembly of Russia&lt;/p&gt;&lt;p&gt;Manuel Asratian (Freie Universität Berlin) published DumaSpeech on Harvard Dataverse (CC0 1.0): about 280,000 plenary speeches of the State Duma from 2008-01 to 2026-06 (5th to 8th convocation), taken from the transcript fragments of the plenary debates on individual bills on duma.gov.ru. Each row is one speech with the original text, the speaker's surname and initials, the faction or role, and the bill under which it was debated.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.7910/DVN/A3JPMU"&gt;DumaSpeech record on Harvard Dataverse&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>16 parliaments: StateParl 3.0 groups paragraphs into speeches</title>
-<link>https://research.openparliament.tv/updates/#2026-07-15-stateparl-3-0-groups-paragraphs-into-speeches</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-15-stateparl-3-0-groups-paragraphs-into-speeches</guid>
-<pubDate>Wed, 16 Dec 2026 22:39:37 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-07-15 · Changed · 16 parliaments&lt;/p&gt;&lt;p&gt;Version 3.0.0 of StateParl in the GESIS data archive covers the plenary sittings of all 16 Landtage from 2000 to 2025 in 16,078,467 paragraphs and adds two tables, among them a speeches table that groups consecutive paragraphs into speeches; the earlier versions had one row per paragraph. Download still requires a GESIS registration.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://search.gesis.org/research_data/SDN-10.7802-3062"&gt;GESIS record of version 3.0.0&lt;/a&gt;, &lt;a href="https://api.datacite.org/dois/10.7802/3062"&gt;DataCite record of the DOI&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Council of Slovakia: TrePal speech recognition corpus of plenary sittings</title>
-<link>https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings</guid>
-<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-17 · New · National Council of Slovakia&lt;/p&gt;&lt;p&gt;Streams s.r.o. published TrePal (CC BY 4.0) on Hugging Face: 471.5 hours of speech from the plenary sittings of 2024-11-26 to 2026-09-17, in clips of 1.5 to 25 seconds aligned with the proofread stenographic record. Each clip gives its start and end second in the sitting recording, the speaker, the member ID and the parliamentary club; speeches that have only the AI-generated text are left out.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/streams-sro/trepal"&gt;dataset card on Hugging Face&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>German Bundestag: Speaker-attributed corpus of all Bundesrat plenary protocols</title>
-<link>https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-24-speaker-attributed-corpus-of-all-bundesrat-plenary-protocols</guid>
-<pubDate>Wed, 16 Dec 2026 22:22:35 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-08-24 · New · German Bundestag&lt;/p&gt;&lt;p&gt;Adama Njie, Leandro Laperne, Laksh Agarwal, Ali Torkayesh and Sandra Venghaus published the Bundesrat corpus on Zenodo (CC BY 4.0): the 53,362 contributions of all 1,067 Bundesrat plenary sessions from 1949-09 to 2026-07, written statements included, each linked to the speaker's role, federal state and gender, as Parquet and CSV. The text is extracted from the official plenary protocols, those up to 1999 by OCR of the scans.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/22086439"&gt;Zenodo record&lt;/a&gt;, &lt;a href="https://arxiv.org/abs/2611.33173"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Nigeria: Speaker orders digital archive of records since 1999</title>
-<link>https://research.openparliament.tv/updates/#2026-12-14-speaker-orders-digital-archive-of-records-since-1999</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-14-speaker-orders-digital-archive-of-records-since-1999</guid>
-<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026-12-14 · Planned · National Assembly of Nigeria&lt;/p&gt;&lt;p&gt;The Speaker of the House of Representatives directed the Clerks of the National Assembly and of the House to compile, verify and digitise the House's Votes and Proceedings and Hansard since 1999, with the National Assembly Library, in an archive searchable by date, session and subject. The records are to be published in stages, and the Committee on Rules and Business is to propose deadlines for uploading the records after each sitting.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://thejournalnigeria.com/abbas-orders-digitisation-of-national-assembly-records-from-1999/"&gt;The Journal Nigeria report&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>European Parliament: iMEdD dataset of plenary speeches, 2024–2026</title>
-<link>https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026</guid>
-<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-10 · New · European Parliament&lt;/p&gt;&lt;p&gt;iMEdD Lab published a dataset of the European Parliament's plenary speeches from 2024-07 to 2026-11 on GitHub, collected through the Open Data API: one row per speech with the original-language text, the English text, start and end time and speaker data.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://lab.imedd.org/en/api-and-the-european-parliament-collecting-and-analyzing-meps-speeches/"&gt;iMEdD Lab article&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Pakistan: Senate launches a redesigned website</title>
-<link>https://research.openparliament.tv/updates/#2026-12-09-senate-launches-a-redesigned-website</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-senate-launches-a-redesigned-website</guid>
-<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-12-09 · Changed · Parliament of Pakistan&lt;/p&gt;&lt;p&gt;The Chairman of the Senate launched a redesigned Senate website, meant to remove barriers to parliamentary information for persons with disabilities.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.app.com.pk/national/gilani-launches-accessible-senate-website-pledges-digital-inclusion-for-all/"&gt;APP report&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>United States Congress: C-SPAN to modernise its Video Library</title>
-<link>https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-c-span-to-modernise-its-video-library</guid>
-<pubDate>Tue, 15 Dec 2026 07:37:51 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026-12-09 · Planned · United States Congress&lt;/p&gt;&lt;p&gt;A grant of the Lilly Endowment funds a modernisation of the C-SPAN Video Library, which holds C-SPAN's floor coverage of both chambers: a redesigned website, AI-assisted search with questions in everyday language, more transcripts, and content authentication tools. The work is to be carried out in phases from 2027.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.newscaststudio.com/2026/12/10/c-span-lilly-grant/"&gt;NewscastStudio report&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2026-12-23 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate opened a tender for the services of its image production centre (Centro de Producción de Imagen): coverage, production and recording of the institutional signal of its parliamentary activity, distribution of the recordings and first-level maintenance of the audiovisual equipment, for one year with up to four annual extensions. The contract follows the television management service that Mediatem Canales Temáticos runs under a contract of 2022, which ends on 2026-12-31, and widens the audiovisual coverage of the chamber.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/897346-2026"&gt;Senate contract notice on TED&lt;/a&gt;, &lt;a href="https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;amp;DocumentIdParam=OYmJcrSaOFDHzTciIabsFxL8DCYB/s0kMWcrPw2%2Be27ZH4uHo4Q5c3eCGfR7pKqVCef3V1pV6daKPZcRT0ukLsnlvm1%2BwIEgAdN3Yhkmh/GB0nvVKRzfe4rpHcnlPhSZ"&gt;Senate justification report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

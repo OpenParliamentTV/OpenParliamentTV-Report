@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: House of Representatives, House of Peoples |
 | **Languages** | Bosnian, Croatian, Serbian |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 13/23 (Data:6/11, Engineering:5/9, Operations:2/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:3/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,16 +37,16 @@
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: Parlametar JSON API. The official stenograms are PDF only. |
-| **Proceedings Format** | JSON, PDF | JSON (Parlametar), PDF (stenograms) |
-| **Proceedings Standard** | Parliament-specific | Parlameter's own schema |
-| **Per-Speech Proceedings Text** | Yes | Third-party: one Parlametar record per speech. Official: speaker headings in the stenogram PDF. |
-| **Per-Speech Identifier** | Yes | Third-party: Parlametar speech ID; the stenogram has none |
-| **Speaker Name** | Yes | Third-party: Parlametar; the stenogram names each speaker |
-| **Speaker Party / Faction** | Yes | Third-party: caucus in Parlametar's speech card; the stenogram gives no party |
-| **Speaker Identifier** | Yes | Third-party: Parlametar person ID |
+| **Machine-Readable Proceedings Access** | No | The official stenograms are PDF only. Against: Parlametar (third-party) has a JSON API. |
+| **Proceedings Format** | PDF | Stenograms |
+| **Proceedings Standard** | None | |
+| **Per-Speech Proceedings Text** | Extractable | Speaker headings in the stenogram PDF. Against: Parlametar (third-party) has one record per speech. |
+| **Per-Speech Identifier** | No | The stenogram has none |
+| **Speaker Name** | Extractable | The stenogram names each speaker in capitals |
+| **Speaker Party / Faction** | Extractable | The member list on parlament.ba gives the caucus, joined by name; the stenogram gives none |
+| **Speaker Identifier** | No | The stenogram has none |
 | **Speaker Wikidata ID** | No | |
-| **Text-Video Cross-References** | No | Neither parlament.ba nor Parlametar links the recordings, and the recordings link no text |
+| **Text-Video Cross-References** | No | parlament.ba does not link the recordings, and the recordings link no text |
 | **Existing Aligned Corpus** | No | Against: EuroSpeech holds only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
@@ -133,21 +133,21 @@ Session-level video with timecodes (STAGE2-FORMAT.md), Pattern 5: no source give
 
 ### Text-Video Joining Strategy
 
-Sittings are joined by house and sitting number: the YouTube titles name the sitting in the same form as Parlametar and parlament.ba, and Parlametar's `gov_id` is the parlament.ba sitting ID. Within a sitting, the speeches have to be located by aligning their texts, in Parlametar's order, with the recording's audio, a speech segmentation step that the OPTV toolchain does not have yet. EuroSpeech shows that this alignment works on the parlament.ba sitting audio.
+Sittings are joined by house and sitting number: the YouTube titles name the sitting in the same form as parlament.ba. Within a sitting, the speeches have to be located by aligning their texts, in the order of the stenogram, with the recording's audio, a speech segmentation step that the OPTV toolchain does not have yet. EuroSpeech shows that this alignment works on the parlament.ba sitting audio.
 
 ### Blockers and Gaps
 
 - No source gives speech start times, so `dateStart` and the `#t=` range of `media.videoFileURI` depend on a segmentation step.
-- `agendaItem.officialTitle` and `agendaItem.title`: Parlametar and the agenda JSON list each sitting's agenda items, but no speech is linked to one; the assignment needs the "Ad. N." headings in the stenogram PDF.
-- `electoralPeriod.number` and `session.number` are in Parlametar only as parts of text fields ("IX. saziv", "40. sjednica").
+- `agendaItem.officialTitle` and `agendaItem.title`: the agenda JSON lists each sitting's agenda items, but no speech is linked to one; the assignment needs the "Ad. N." headings in the stenogram PDF.
+- `session.number` is only part of the sitting title ("40. sjednica"), and `electoralPeriod.number` has to be derived from the date.
 - The video comes from YouTube channels that parlament.ba does not link, and some sittings are only on BHRT's channel (see Video Sources).
-- The text comes from Parlametar, a third-party service that depends on NGOs and is built from the stenogram PDFs, the official alternative; both appear weeks after the sitting (see Proceedings Sources).
+- The text has to be parsed from the stenogram PDFs, which appear two to five weeks after the sitting. Parlametar (third-party) publishes the parsed speeches as JSON a day later and is an alternative.
 - `media.sourcePage` can only point to the YouTube recording or the parlament.ba sitting page, not to the speech.
 - `people[].wid` is not in any source and has to come from the NEL stage.
 
 ### Effort Estimate
 
-**Medium-High**: Per-speech text with speaker IDs, caucuses and sitting IDs comes from the Parlametar API, and each sitting's recording from YouTube. Speech times and the links from speeches to agenda items are missing, the video path depends on yt-dlp, and placing speeches in the recordings needs a segmentation step that the OPTV toolchain does not have yet.
+**Medium-High**: The speeches have to be parsed from the stenogram PDFs, the caucus joined from the member list, and each sitting's recording comes from YouTube. Speech times are missing, the video path depends on yt-dlp, and placing speeches in the recordings needs a segmentation step that the OPTV toolchain does not have yet.
 
 ### Feasibility Score Breakdown
 
@@ -159,19 +159,19 @@ Sittings are joined by house and sitting number: the YouTube titles name the sit
 | A3 | Programmatic video access | 1 | Channel RSS feed and yt-dlp download |
 | A4 | Video format directness | 0 | YouTube only |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Parlametar JSON (third-party, own schema); official text is PDF |
-| B2 | Per-speech text | 2 | One Parlametar record per speech |
-| B3 | Speaker metadata quality | 2 | Name and caucus per speech in Parlametar |
+| B1 | Proceedings format | 1 | Stenograms as PDF |
+| B2 | Per-speech text | 1 | Speaker headings in the stenogram PDF |
+| B3 | Speaker metadata quality | 1 | Name from the stenogram, caucus from the member list, both only Extractable |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No per-speech bridge; the stenogram has clock times only at the opening and close |
-| C2 | API completeness | 0 | No official API; Parlametar is third-party, and the parlament.ba JSON is undocumented and has no text |
-| C3 | Structured session metadata | 0 | No structured source links a speech to its agenda item. Against: Parlametar has mandate, sitting name and each sitting's agenda items |
-| C4 | Infrastructure documentation | 0 | Video via yt-dlp; text from a third-party API or PDF |
+| C2 | API completeness | 0 | No official API; the parlament.ba JSON is undocumented and has no text |
+| C3 | Structured session metadata | 0 | Sitting title and agenda only as text in the sitting JSON; speeches are linked to agenda items only by headings in the PDF |
+| C4 | Infrastructure documentation | 0 | Video via yt-dlp; text from PDF |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | Parlametar's bihparser parses the parlament.ba stenograms; last commit 2025-05, data to 2026-07 |
 | D2 | Language simplicity | 1 | Bosnian, Croatian and Serbian; EuroSpeech's speech recognition covers the sittings. Against: the three are mutually intelligible standards |
-| D3 | Incremental update feasibility | 2 | Parlametar's sessions endpoint lists new sittings with name, mandate and parlament.ba ID; the parlament.ba sitting JSON filters by date |
-| | **Total** | **13/23** | |
+| D3 | Incremental update feasibility | 2 | The parlament.ba sitting JSON lists sittings by month with ID, house, start time and title |
+| | **Total** | **9/23** | |
 
 ## Copyright / Terms of Use
 
@@ -186,8 +186,8 @@ Same as parliament-level assessment: the values above describe this house.
 
 ### House of Peoples
 
-Same website, stenogram format and Parlametar coverage. Its sittings are on its own YouTube channel "Dom Naroda PSBiH" (2018-04 to 2026-07-27), and parlament.ba has no audio for its sittings of 2026. Its caucuses are the clubs of the constituent peoples (e.g. "Klub hrvatskog naroda"), so Parlametar gives a delegate's club, not a party.
+Same website and stenogram format. Its sittings are on its own YouTube channel "Dom Naroda PSBiH" (2018-04 to 2026-07-27), and parlament.ba has no audio for its sittings of 2026. Its caucuses are the clubs of the constituent peoples (e.g. "Klub hrvatskog naroda"), not parties.
 
 ## Notes
 
-- Parlametar BiH is run by Danes je nov dan with the NGO Zašto ne; a data partnership with them could add the links from speeches to agenda items, which the stenograms mark with "Ad. N.".
+- Parlametar BiH is run by Danes je nov dan with the NGO Zašto ne; a data partnership with them could replace the parsing of the stenograms.

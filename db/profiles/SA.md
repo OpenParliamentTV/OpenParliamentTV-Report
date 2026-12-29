@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Arabic |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:1/11, Engineering:1/9, Operations:2/3) |
+| **Integration Feasibility** | 3/23 (Data:0/11, Engineering:1/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -38,11 +38,11 @@
 | **Machine-Readable Video Access** | No | |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No minutes online; the Council's Open Data page requires registration (see Proceedings Sources). |
-| **Proceedings Format** | None | Third-party: SPA news reports on each sitting |
+| **Proceedings Format** | None | News agency reports only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The reports summarise each sitting in the third person and paraphrase a few interventions in one sentence each. |
 | **Per-Speech Identifier** | No | |
-| **Speaker Name** | Extractable | Third-party: the SPA reports name the presiding officer, the committee chairs who present reports and some of the members who intervene. Against: most contributions are reported collectively, without names. |
+| **Speaker Name** | No | No record names the speakers. Against: the reports of the state news agency SPA (third-party) name the presiding officer, the committee chairs and some members |
 | **Speaker Party / Faction** | No | No political groups; the members are appointed (IPU ParLine). |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
@@ -121,7 +121,7 @@ There is no video to join. The sitting number and date in each SPA report and ch
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 0 | No minutes online; news reports in HTML |
 | B2 | Per-speech text | 0 | News summaries only |
-| B3 | Speaker metadata quality | 1 | Names of the presiding officer, committee chairs and some members Extractable from the SPA reports; no groups |
+| B3 | Speaker metadata quality | 0 | No record of the Council names the speakers. Against: the SPA reports name some |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No video |
 | C2 | API completeness | 0 | No API for video or proceedings |
@@ -130,8 +130,8 @@ There is no video to join. The sitting number and date in each SPA report and ch
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings |
 | D2 | Language simplicity | 2 | Arabic only |
-| D3 | Incremental update feasibility | 1 | New sittings appear in the channel feed and in SPA reports with sitting number and date. Against: no recording or minutes to fetch for them |
-| | **Total** | **4/23** | |
+| D3 | Incremental update feasibility | 1 | New sittings appear in the channel feed with sitting number and date. Against: no recording or minutes to fetch for them |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

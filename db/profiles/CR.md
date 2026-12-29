@@ -38,12 +38,12 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | Acta text only as DOCX; the SIL+ JSON sitting list has no text |
-| **Proceedings Format** | DOCX, JSON, PDF | JSON for the sitting list only; PDF copy on delfino.cr |
+| **Proceedings Format** | DOCX | Acta per sitting; the SIL+ JSON holds the sitting list only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | Extractable | Each contribution starts with a bold speaker line |
 | **Per-Speech Identifier** | No | |
 | **Speaker Name** | Extractable | Office and full name in the speaker line |
-| **Speaker Party / Faction** | Extractable | Not in the acta; third-party: delfino.cr attendance list per sitting, joined by name |
+| **Speaker Party / Faction** | No | Not in the acta. Against: the attendance list per sitting on delfino.cr (third-party) gives it. |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | |
@@ -130,7 +130,7 @@ A sitting's row in the SIL+ list is matched to its recording by sitting type, nu
 - The video path depends on yt-dlp extraction from YouTube.
 - The SIL+ sitting list and acta download use an undocumented session protocol of the web app.
 - `textContents`: the acta DOCX has to be split by speaker lines.
-- `people[].faction`: only from delfino.cr's attendance list, joined by name.
+- `people[].faction`: not in the acta; the attendance list on delfino.cr (third-party) could be joined by name.
 - `session.number`: sittings are numbered within each annual legislatura, separately for ordinary and extraordinary sittings, so a unique key needs the legislatura and the sitting type.
 - `electoralPeriod.number`: the SIL+ gives the annual legislatura as years; the four-year constitutional period follows from the date.
 - `agendaItem.officialTitle`: only in the acta text (table of contents).
@@ -138,7 +138,7 @@ A sitting's row in the SIL+ list is matched to its recording by sitting type, nu
 
 ### Effort Estimate
 
-**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet, and the video path depends on yt-dlp. The actas come as DOCX through an undocumented session protocol of the SIL+; text, sitting keys and agenda items have to be parsed from them, and party has to be joined from a third-party attendance list.
+**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet, and the video path depends on yt-dlp. The actas come as DOCX through an undocumented session protocol of the SIL+; text, sitting keys and agenda items have to be parsed from them, and the party is missing.
 
 ### Feasibility Score Breakdown
 
@@ -152,7 +152,7 @@ A sitting's row in the SIL+ list is matched to its recording by sitting type, nu
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 2 | Acta DOCX per sitting, no standard; sitting list as JSON in the SIL+. Against: the text itself is not in XML or JSON |
 | B2 | Per-speech text | 1 | Contributions split by speaker lines in the acta DOCX |
-| B3 | Speaker metadata quality | 1 | Full names in the acta; party only from delfino.cr's attendance list |
+| B3 | Speaker metadata quality | 1 | Full names in the acta; no party |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No speech positions on either side; join by sitting only |
 | C2 | API completeness | 0 | No documented API for text or video |

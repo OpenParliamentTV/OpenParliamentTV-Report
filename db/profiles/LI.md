@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | German |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 12/23 (Data:4/11, Engineering:5/9, Operations:3/3) |
+| **Integration Feasibility** | 11/23 (Data:4/11, Engineering:4/9, Operations:3/3) |
 
 ## Example Speech
 
@@ -43,7 +43,7 @@
 | **Per-Speech Proceedings Text** | Extractable | Speaker line before each contribution, in the HTML page per agenda item and in the PDF per sitting day |
 | **Per-Speech Identifier** | No | |
 | **Speaker Name** | Extractable | Name with role prefix (e.g. "Abg.", "Regierungsrat") in the speaker line |
-| **Speaker Party / Faction** | Extractable | Only from the member directory or OpenParlData's person records, joined by name; not in the protocol |
+| **Speaker Party / Faction** | Extractable | Only from the member directory, joined by name; not in the protocol |
 | **Speaker Identifier** | Yes | Speaker ID (spid) in the protocol app's speaker filter, the same across years. Against: the contributions carry only the name |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | No | Neither side links the other; the video titles give the date and the protocol's agenda item numbers |
@@ -125,19 +125,19 @@ Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), 
 
 ### Text-Video Joining Strategy
 
-Video and protocol share the date and the agenda item number, which the video title gives for each recording block. OpenParlData lists each sitting day's agenda items with the URL of their protocol page, so an adapter can map a block's agenda items to their texts without parsing the year pages. Within a block, the speeches have to be found by segmentation and matched to the protocol's speaker sequence for that block's agenda items.
+Video and protocol share the date and the agenda item number, which the video title gives for each recording block. The protocol app's year page lists each sitting day's agenda items with their pages, so an adapter can map a block's agenda items to their texts; OpenParlData (third-party) has the same list as JSON. Within a block, the speeches have to be found by segmentation and matched to the protocol's speaker sequence for that block's agenda items.
 
 ### Blockers and Gaps
 
 - No source gives speech or agenda item positions (Pattern 5), so `dateStart` per speech and the `#t=` ranges need a speech segmentation pipeline.
 - The MP4 links expire after minutes and cannot be used as `media.videoFileURI` as they are.
-- `electoralPeriod.number` is in no source and has to be derived from the date; `session.number` comes from the sitting number per year on the agenda page or in OpenParlData's sitting names.
+- `electoralPeriod.number` is in no source and has to be derived from the date; `session.number` comes from the sitting number per year on the agenda page.
 - The text is HTML and PDF only and appears about three months after the sitting.
-- `people[].faction` comes only from the member directory or OpenParlData's person records, joined by name; `people[].wid` is left to the NEL stage.
+- `people[].faction` comes only from the member directory, joined by name; `people[].wid` is left to the NEL stage.
 
 ### Effort Estimate
 
-**Medium-High**: Video and text are static pages and direct MP4 downloads that an adapter can fetch without a browser, the protocol marks each speaker, and OpenParlData gives the sittings and agenda items as JSON. No source gives speech positions, so each speech has to be located in the recording blocks by segmentation, and the electoral period has to be derived.
+**Medium-High**: Video and text are static pages and direct MP4 downloads that an adapter can fetch without a browser, and the protocol marks each speaker. No source gives speech positions, so each speech has to be located in the recording blocks by segmentation, and the electoral period has to be derived.
 
 ### Feasibility Score Breakdown
 
@@ -154,14 +154,14 @@ Video and protocol share the date and the agenda item number, which the video ti
 | B3 | Speaker metadata quality | 1 | Name in the speaker line, party only from the member directory |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No speech positions on either side. Against: video titles give the protocol's agenda item numbers |
-| C2 | API completeness | 0 | No API for video or protocol text. Against: the documented OpenParlData API lists sittings and agenda items |
-| C3 | Structured session metadata | 0 | No electoral period in any source. Against: OpenParlData gives agenda items as JSON and the sitting number per year in the sitting name |
+| C2 | API completeness | 0 | No official API for video or protocol text |
+| C3 | Structured session metadata | 0 | No electoral period in any source; sittings and agenda items only in HTML |
 | C4 | Infrastructure documentation | 0 | Video from undocumented Vimeo Pro pages, text from web pages |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 1 | OpenParlData's public import pipelines read the sittings and agenda items from landtag.li |
+| D1 | Existing tooling | 1 | OpenParlData's public import pipelines read the sittings and agenda items from landtag.li, and its API publishes them |
 | D2 | Language simplicity | 2 | German only |
-| D3 | Incremental update feasibility | 2 | OpenParlData API lists the newest sittings with dates and agenda items. Against: day records follow the protocol approval; new videos only on the archive page (HTML) |
-| | **Total** | **12/23** | |
+| D3 | Incremental update feasibility | 1 | New sittings appear on the agenda page, new protocols on the year page and new videos on the archive page, all HTML |
+| | **Total** | **11/23** | |
 
 ## Copyright / Terms of Use
 

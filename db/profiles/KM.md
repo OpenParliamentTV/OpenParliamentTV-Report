@@ -13,7 +13,7 @@
 | **Chambers** | Unicameral |
 | **Languages** | Comorian (Shikomori), French |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 4/23 (Data:3/11, Engineering:1/9, Operations:0/3) |
+| **Integration Feasibility** | 3/23 (Data:2/11, Engineering:1/9, Operations:0/3) |
 
 ## Example Speech
 
@@ -38,11 +38,11 @@
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; yt-dlp lists the videos |
 | **Official Video API** | No | |
 | **Machine-Readable Proceedings Access** | No | No record of the debates online (see Proceedings Sources) |
-| **Proceedings Format** | None | Third-party: Al-Watwan news reports on the sittings |
+| **Proceedings Format** | None | Newspaper reports only |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | No | The reports summarise each sitting in the third person, with a few quotes |
 | **Per-Speech Identifier** | No | |
-| **Speaker Name** | Extractable | Third-party: Al-Watwan's reports name the President of the Assembly, the rapporteurs, the ministers and the deputies who ask oral questions. Against: only these speakers, and only for the sittings reported |
+| **Speaker Name** | No | No record names the speakers. Against: the reports of the newspaper Al-Watwan (third-party) name some of them |
 | **Speaker Party / Faction** | No | Names and functions only |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
@@ -134,7 +134,7 @@ There is no record of the debates to join. An Al-Watwan report and an ACMC recor
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 0 | No record of the debates online; news reports in HTML |
 | B2 | Per-speech text | 0 | News summaries only |
-| B3 | Speaker metadata quality | 1 | Names of some speakers Extractable from Al-Watwan's reports; no party |
+| B3 | Speaker metadata quality | 0 | No official source names the speakers. Against: Al-Watwan's reports name some |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 0 | No speech text or speech times to match |
 | C2 | API completeness | 0 | No API for video or text |
@@ -144,7 +144,7 @@ There is no record of the debates to join. An Al-Watwan report and an ACMC recor
 | D1 | Existing tooling | 0 | No scraper or parser for the sittings or recordings |
 | D2 | Language simplicity | 0 | Comorian and French in the sittings; Comorian has limited NLP support. Arabic, the third official language (Constitution Art. 9), is heard only in greetings |
 | D3 | Incremental update feasibility | 1 | ACMC channel RSS feed, titles and dates only |
-| | **Total** | **4/23** | |
+| | **Total** | **3/23** | |
 
 ## Copyright / Terms of Use
 

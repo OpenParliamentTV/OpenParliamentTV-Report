@@ -2,8 +2,8 @@
    Updates page, Timeline view — timeline.js
    The updates that the filters of the page leave, as stacks of cards along a time axis: time runs from left to right, the updates of a month fill one column after the other, and the name of the month stands on the axis above its first column. The band is scrolled sideways (swipe, trackpad, a drag with the mouse, the arrow keys, Home and End) and comes to rest with a column in the middle. It runs across the whole window: at full strength in the column of the page that holds the cards, fading towards the edges of that column and faint outside it, where the sidebar lies above it. The column in the middle has its full size; the columns beside it are drawn smaller and closer together the further away they are (fx), like a fisheye. At the two ends of the timeline the middle of this effect moves to the edge of the column, so that the band is filled there too.
    The part of the timeline in view shows as a window on the bars of the Time period filter, which is the mini map of the timeline: dragging the window moves the band. The period chosen there, like every other filter, shortens the timeline.
-   The cards are those of the News view with the whole text of their update. A card away from the middle comes to the middle when it is chosen, and a click on the title of an update makes it the one the address points to (#ID): it is marked and comes to the middle.
-   The band is a scroll container whose content (.timeline-view) is sticky: it stays in place while the container scrolls, and this script places every column in it from the scroll position, so nothing moves against anything else between two frames. Only the columns in view are in the page. Readers who asked for reduced motion get the band without the effect.
+   The cards are those of the News view with the whole text of their update. A card away from the middle comes to the middle when it is chosen, and the update the address points to (#ID) is marked and comes to the middle.
+   The band is a scroll container whose content (.timeline-frame) is sticky: it stays in place while the container scrolls, and this script places every column in it from the scroll position, so nothing moves against anything else between two frames. Only the columns in view are in the page. Readers who asked for reduced motion get the band without the effect.
    updates.js draws the view with OPTVTimeline.show(), hides it with .hide() and brings an update to the middle with .goTo(id).
    ================================================================ */
 
@@ -366,19 +366,12 @@ window.OPTVTimeline = (() => {
     window.addEventListener('pointerup', drop);
     window.addEventListener('pointercancel', drop);
 
-    // A card that is chosen comes to the middle. The code badges, "+N more" and the links of the sources do what they do on a card of the News view (updates.js, site.js). The title is the link of the update: with a modifier key it opens as one, and a plain click makes the update the one the address of the timeline points to (#ID)
+    // A card that is chosen comes to the middle. The code badges, "+N more", the link icon and the links of the sources do what they do on a card of the News view (updates.js, site.js)
     scroller.addEventListener('click', e => {
       const card = e.target.closest('.update');
-      if (!card || e.target.closest('a.update-code, .update-more, .update-sources a')) return;
-      const title = e.target.closest('.update-title a');
-      if (title && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
+      if (!card || e.target.closest('a.update-code, .update-more, .update-copy-link, .update-sources a')) return;
       e.preventDefault();
-      if (title) {
-        history.replaceState(null, '', `${location.pathname}${location.search}#${encodeURIComponent(card.id)}`);
-        goTo(card.id);
-      } else {
-        toCol(L.cols[Number(card.closest('.timeline-col').dataset.col)]);
-      }
+      toCol(L.cols[Number(card.closest('.timeline-col').dataset.col)]);
     });
 
     // The arrow keys go from column to column, Home and End to the two ends; the Tab key brings the column of the link it reaches to the middle
@@ -447,14 +440,14 @@ window.OPTVTimeline = (() => {
       <div class="timeline-stage">
         <div class="timeline-scroll" tabindex="0" role="region" aria-label="Timeline of the updates, from the oldest on the left to the newest on the right">
           <div class="timeline-world">
-            <div class="timeline-view"><div class="timeline-axis" aria-hidden="true"></div><div class="timeline-cols"></div></div>
+            <div class="timeline-frame"><div class="timeline-axis" aria-hidden="true"></div><div class="timeline-cols"></div></div>
             <div class="timeline-snaps" aria-hidden="true"></div>
           </div>
         </div>
       </div>
       <div class="timeline-measure" aria-hidden="true"></div>`;
     [stage, scroller, world, view, axisEl, colsEl, snapsEl, measureEl] =
-      ['stage', 'scroll', 'world', 'view', 'axis', 'cols', 'snaps', 'measure'].map(name => rootEl.querySelector(`.timeline-${name}`));
+      ['stage', 'scroll', 'world', 'frame', 'axis', 'cols', 'snaps', 'measure'].map(name => rootEl.querySelector(`.timeline-${name}`));
     bind();
   }
 

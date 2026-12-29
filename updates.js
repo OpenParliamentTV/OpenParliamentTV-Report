@@ -1,12 +1,12 @@
 /* ================================================================
    Updates page — updates.js
    Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what the type means.
-   Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest. On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
+   Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest, and the months of the row at the top stay in view (initMonths). On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
    The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list, ?view=timeline for the timeline), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCell, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
+  const { loadJSON, escapeHtml, updateCell, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -203,7 +203,7 @@
   }
 
   // Mark the search words in the updates of box (cards, rows of the list), where they show: in the title, the text, the names of the sources and the name of the parliament. Each update remembers the words it was marked for (data-hits), so that an update is marked once and marked anew when the words change
-  const HIT_PARTS = '.update-title, .update-text, .update-parliament, .update-source a, .col-title';
+  const HIT_PARTS = '.update-title, .update-text, .update-parliament, .update-source-label, .col-title';
 
   function markHits(box) {
     const terms = searchTerms();
@@ -272,12 +272,9 @@
       + (rest.length ? `<span class="update-codes-count" title="${escapeHtml(rest.join(', '))}">+${rest.length}</span>` : '');
   }
 
-  // An update as a row of the list and, below it, the row that holds its text and sources in the column of the title, which a click on the row shows
+  // An update as a row of the list and, below it, the row that holds its image, text and foot (the sources and the link icon) in the column of the title, which a click on the row shows
   function updateRows(entry) {
     const body = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
-    const sources = entry.sources
-      .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
-      .join('');
     return `<tr class="update-row" id="${escapeHtml(entry.id)}" tabindex="0" aria-expanded="false">
         <td class="col-date"><time datetime="${entry.date}">${entry.date}</time></td>
         <td class="col-type"><span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span></td>
@@ -286,7 +283,7 @@
       </tr>
       <tr class="update-row-detail" hidden>
         <td colspan="3"></td>
-        <td><p class="update-text">${body}</p><p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p></td>
+        <td>${imageLink(entry)}<p class="update-text">${body}</p>${updateFoot(entry)}</td>
       </tr>`;
   }
 
@@ -333,6 +330,47 @@
       settleCells();
     }
     el('listSentinel').hidden = state.rendered >= state.filtered.length;
+  }
+
+  // The months stay in view while the grid is scrolled: a line under the header of the page repeats the headings of the row it lies over, each month above the column it starts in, and the month that runs on above the first. It takes over where the headings of a row reach its place, so nothing jumps. A copy for the eye only, drawn anew when the page is scrolled or the list changes its size
+  function initMonths() {
+    const list = el('updatesList');
+    const bar = document.createElement('div');
+    bar.className = 'updates-months-bar';
+    bar.setAttribute('aria-hidden', 'true');
+    bar.innerHTML = '<div></div>';
+    list.before(bar);
+    const line = bar.firstElementChild;
+    const card = cell => cell.querySelector(':scope > .update').getBoundingClientRect();
+    let drawn = '', frame = 0;
+
+    function draw() {
+      frame = 0;
+      const cells = list.children;
+      const box = list.getBoundingClientRect();
+      const edge = parseFloat(getComputedStyle(bar).top) + line.offsetHeight;
+      // The last cell whose heading row (12px above its card, style.css) has reached the line, found by halving: the cells follow each other from top to bottom
+      let low = 0, high = box.height && box.bottom > edge ? cells.length : 0;
+      while (low < high) {
+        const middle = (low + high) >> 1;
+        if (card(cells[middle]).top - 12 <= edge + 1) low = middle + 1; else high = middle;
+      }
+      line.classList.toggle('shown', low > 0);
+      if (!low) return;
+      const row = [];
+      const { top } = card(cells[low - 1]);
+      for (let i = low - 1; i >= 0 && Math.abs(card(cells[i]).top - top) < 1; i--) row.unshift(cells[i]);
+      const end = card(row[row.length - 1]).right - box.left;
+      const labels = row
+        .filter((cell, i) => i === 0 || cell.querySelector(':scope > .updates-group'))
+        .map(cell => ({ text: monthHeading(cell.querySelector('time').dateTime.slice(0, 7)), left: card(cell).left - box.left }));
+      const html = labels.map(({ text, left }, i) => `<span style="left:${left}px;width:${(i + 1 < labels.length ? labels[i + 1].left - 12 : end) - left}px">${text}</span>`).join('');
+      if (html !== drawn) line.innerHTML = drawn = html;
+    }
+
+    const request = () => { frame = frame || requestAnimationFrame(draw); };
+    window.addEventListener('scroll', request, { passive: true });
+    new ResizeObserver(request).observe(list);
   }
 
   function renderList() {
@@ -391,13 +429,14 @@
     const on = { q: f.q, code: f.code, years: f.from || f.to };
     el('filterContent').querySelectorAll('[data-filter-box]').forEach(box => box.classList.toggle('filter-on', Boolean(on[box.dataset.filterBox])));
 
-    // With a parliament selected, the page says so and links to its profile
+    // With a parliament selected, the page says so, links to its profile and has a × that removes the filter (bindControls), a link to the page of all updates. The build writes the same (updates_page in scripts/site_pages.py)
     const context = el('updatesContext');
     const p = state.parliaments[f.code];
     context.hidden = !p;
     if (p) {
       context.innerHTML = `<span>Updates concerning <strong>${escapeHtml(p.label)}</strong>.</span>`
-        + `<a class="btn-link" href="${root}report/${encodeURIComponent(f.code)}/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the profile</a>`;
+        + `<a class="btn-link" href="${root}report/${encodeURIComponent(f.code)}/"><span class="icon-right-open-big" aria-hidden="true"></span>Open the Research Profile</a>`
+        + `<a class="filter-clear" href="${root}updates/" title="Remove this filter" aria-label="Show the updates of all parliaments">&times;</a>`;
     }
   }
 
@@ -606,6 +645,14 @@
       update();
       btn.closest('[data-filter-box]').querySelector('input')?.focus();
     });
+    // The × of the line that names the chosen parliament removes that filter and keeps the others; with a modifier key it opens as a link. The line is gone then: the keyboard focus goes to the view toggle, since the field of the parliaments would open its list
+    el('updatesContext').addEventListener('click', e => {
+      if (!e.target.closest('.filter-clear') || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      f.code = '';
+      update();
+      el('viewToggle').querySelector(`[data-view="${state.view}"]`)?.focus({ preventScroll: true });
+    });
     el('resetFilters').addEventListener('click', () => {
       Object.assign(f, { q: '', types: new Set(), code: '', from: '', to: '' });
       update();
@@ -716,8 +763,8 @@
     // The entry was asked for: all of its text shows
     const expand = node.querySelector('.update-expand');
     if (expand && !node.classList.contains('open')) expand.click();
-    // The cell, so that the heading of a month that starts with this entry is in view too
-    node.closest('.updates-cell').scrollIntoView({ block: 'start' });
+    // Its month is in view above it (initMonths)
+    node.scrollIntoView({ block: 'start' });
   }
 
   async function init() {
@@ -744,6 +791,7 @@
       return;
     }
     buildControls();
+    initMonths();
     renderAbout(state.monitoring);
     bindControls();
     readAddress();

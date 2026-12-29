@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, National Council of Provinces |
 | **Languages** | English, isiZulu, Afrikaans, isiXhosa, Setswana, Sesotho, Sepedi, Xitsonga |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:6/9, Operations:0/3) |
+| **Integration Feasibility** | 9/23 (Data:4/11, Engineering:4/9, Operations:1/3) |
 
 ## Example Speech
 
@@ -35,18 +35,18 @@
 | **Video Hosting** | YouTube | |
 | **Programmatic Video Download** | Yes | yt-dlp lists the formats. |
 | **Video Download Format** | MP4 (via yt-dlp) | |
-| **Machine-Readable Video Access** | Yes | Channel RSS feed; PMG Hansard records link the sitting's recording. |
+| **Machine-Readable Video Access** | Yes | Channel RSS feed. |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: the PMG API returns each sitting's Hansard text. The official Hansard is PDF only. |
-| **Proceedings Format** | PDF, JSON | JSON with the text as HTML from the PMG API (third-party). |
+| **Machine-Readable Proceedings Access** | No | The official Hansard is PDF only. Against: the PMG API (third-party) returns each sitting's Hansard text. |
+| **Proceedings Format** | PDF | Hansard |
 | **Proceedings Standard** | None | |
 | **Per-Speech Proceedings Text** | Extractable | One text per sitting; each contribution starts with the speaker marker, e.g. "Mr A D BEESLEY:". |
 | **Per-Speech Identifier** | No | |
 | **Speaker Name** | Extractable | Title, initials and surname in capitals, or the office (e.g. "The MINISTER OF FINANCE"). |
-| **Speaker Party / Faction** | Extractable | In the marker only for members' statements; otherwise from the PMG member list by name, whose name form differs ("Hadebe, Mr N" for "Mr N M HADEBE"). |
+| **Speaker Party / Faction** | Extractable | In the marker for members' statements only. |
 | **Speaker Identifier** | No | |
 | **Speaker Wikidata ID** | No | |
-| **Text-Video Cross-References** | Partial | Third-party: each PMG Hansard record links the sitting's YouTube recording (most from 2020, all from 2025). |
+| **Text-Video Cross-References** | No | The Hansard list and the recordings do not link each other. Against: PMG's records (third-party) link the sitting's YouTube recording. |
 | **Existing Aligned Corpus** | No | Against: WorldSpeech, NCHLT Speech II and AfriSpeech-Parliament hold only selected segments of the recordings (see Existing Corpora). |
 
 ## Video Sources
@@ -139,11 +139,11 @@ One CSV row per utterance with speaker, role, party, gender, house and a project
 
 ### Video Path
 
-Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), Pattern 5: session video only, no speech boundary data. The recording of a sitting is found through the PMG record's link or by house and date in the video title. No source gives per-speech positions, so `media.videoFileURI` (the recording with a `#t=` range) needs a speech segmentation pipeline, which does not exist in the OPTV toolchain.
+Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), Pattern 5: session video only, no speech boundary data. The recording of a sitting is found by house and date in the video title. No source gives per-speech positions, so `media.videoFileURI` (the recording with a `#t=` range) needs a speech segmentation pipeline, which does not exist in the OPTV toolchain.
 
 ### Text-Video Joining Strategy
 
-Text and video are joined per sitting through the YouTube link in the PMG record, or by house and date. Within a sitting, the Hansard gives only the order of the contributions and the opening time. A segmentation step has to find each contribution's start in the recording; forced alignment per speech can follow. WorldSpeech shows that the Hansard text can be aligned with these recordings.
+Text and video are joined per sitting by house and date; the records of PMG (third-party) also link the YouTube recording. Within a sitting, the Hansard gives only the order of the contributions and the opening time. A segmentation step has to find each contribution's start in the recording; forced alignment per speech can follow. WorldSpeech shows that the Hansard text can be aligned with these recordings.
 
 ### Blockers and Gaps
 
@@ -152,13 +152,13 @@ Text and video are joined per sitting through the YouTube link in the PMG record
 - `electoralPeriod.number` and `session.number`: in no source; the term follows from the date, and a sitting number has to be counted.
 - `agendaItem.officialTitle` and `agendaItem.title`: headings in the Hansard text; the video description gives the order paper.
 - `dateStart`: only the sitting's opening and adjournment times.
-- `people[].faction`: from the PMG member list by name, except for members' statements.
+- `people[].faction`: the Hansard names the party only for members' statements; otherwise it has to come from a member list, by name.
 - `textContents`: contributions in seven languages besides English, usually without translation; the language of each passage comes from its label.
 - The Hansard text appears about one week after the sitting.
 
 ### Effort Estimate
 
-**Medium-High**: Text and video are easy to fetch (documented PMG API, yt-dlp), but session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. The text needs parsing of the HTML and name matching for the party.
+**Medium-High**: Text and video are easy to fetch (PDF list as JSON, yt-dlp), but session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. The text needs parsing of the PDFs and name matching for the party. The documented PMG API (third-party) has the same text as HTML and is an alternative.
 
 ### Feasibility Score Breakdown
 
@@ -167,22 +167,22 @@ Text and video are joined per sitting through the YouTube link in the PMG record
 | | **A: Video Access** | | |
 | A1 | Video available | 1 | YouTube live recording per sitting |
 | A2 | Per-speech video granularity | 0 | Session video only; no per-speech times in any source |
-| A3 | Programmatic video access | 1 | Channel RSS feed and PMG links; yt-dlp download |
+| A3 | Programmatic video access | 1 | Channel RSS feed; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | PMG JSON API with the sitting's text as HTML; no standard |
+| B1 | Proceedings format | 1 | Hansard as PDF |
 | B2 | Per-speech text | 1 | Extractable from the speaker markers in the sitting's text |
-| B3 | Speaker metadata quality | 1 | Name and party only Extractable; party mostly from the member list |
+| B3 | Speaker metadata quality | 1 | Name only Extractable; party only for members' statements |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 0 | Only a link per sitting; the Hansard gives only the opening and adjournment times |
-| C2 | API completeness | 1 | Documented PMG API (third-party) covers the text; no video API |
+| C1 | Text-video integration | 0 | Text and video joined only by house and date; the Hansard gives only the opening and adjournment times |
+| C2 | API completeness | 1 | The DSpace REST API of the parliament's archive covers the Hansards; no video API. Against: it receives them months after the sitting |
 | C3 | Structured session metadata | 0 | No term or sitting number; agenda items only as headings in the text |
 | C4 | Infrastructure documentation | 0 | Video only via yt-dlp from YouTube |
 | | **D: Ecosystem & Operations** | | |
-| D1 | Existing tooling | 0 | No maintained tool reads the sittings; za-hansard last changed in 2019 |
+| D1 | Existing tooling | 1 | The PMG API publishes each sitting's Hansard text as JSON, with documentation. Against: no maintained tool splits the text into speeches |
 | D2 | Language simplicity | 0 | Seven languages besides English in regular use, several with limited NLP support (e.g. Xitsonga, Sepedi). Against: Tshivenda, isiNdebele and siSwati occur only in rare passages |
-| D3 | Incremental update feasibility | 2 | PMG API lists sittings newest first with date and house, with documented filters |
-| | **Total** | **10/23** | |
+| D3 | Incremental update feasibility | 2 | The parliament's Hansard list (undocumented JSON) gives house, language and date of each sitting |
+| | **Total** | **9/23** | |
 
 ## Copyright / Terms of Use
 

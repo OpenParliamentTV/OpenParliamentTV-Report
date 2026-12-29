@@ -28,7 +28,7 @@
 |-------|-------|-------|
 | **Per-Session Video** | Yes | MDDI YouTube recording per sitting. |
 | **Per-Agenda-Item Video** | Yes | Follows from the per-speech clips. |
-| **Per-Speech Video** | Yes | Third-party: one CNA clip per speech, and one per Question Time question. |
+| **Per-Speech Video** | Yes | One clip per speech of the broadcaster CNA, and one per Question Time question. |
 | **Per-Agenda-Item Timestamps Available** | Extractable | Clock time at the start of each debate in the Official Report, to the minute; none per question. |
 | **Per-Speech Timestamps Available** | Extractable | Clock time before each debate speech in the Official Report, to the minute, placed by the YouTube live start time; none in Question Time. |
 | **Video Format** | MP4, HLS (M3U8) | CNA clips as MP4 and HLS; MDDI recordings on YouTube. |
@@ -42,9 +42,9 @@
 | **Proceedings Standard** | Parliament-specific | |
 | **Per-Speech Proceedings Text** | Extractable | Each speech starts with the speaker's name in bold inside the agenda item's HTML. Against: Open Hansard (third-party) has one JSON record per paragraph with its speaker. |
 | **Per-Speech Identifier** | Yes | CNA clip ID in the clip URL. Against: the Official Report has no speech ID. |
-| **Speaker Name** | Yes | Third-party: speaker label per paragraph record in Open Hansard; bold name in the Official Report. |
-| **Speaker Party / Faction** | Extractable | Third-party: party per parliament in the Open Hansard person record, by person ID; not in the Official Report. |
-| **Speaker Identifier** | Yes | Third-party: Open Hansard person ID; the Official Report gives names only. |
+| **Speaker Name** | Extractable | Bold name before each speech in the Official Report's HTML. |
+| **Speaker Party / Faction** | Extractable | The parliament's list of current members gives the party, joined by name; not in the Official Report. |
+| **Speaker Identifier** | No | The Official Report gives names only. Against: Open Hansard (third-party) has person IDs. |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | No links; the Official Report's clock times match the CNA clips' publication times and the YouTube recording. |
 | **Existing Aligned Corpus** | No | |
@@ -129,7 +129,7 @@ Sittings are joined by date: the Official Report is requested by date, the CNA c
 
 - No ID or link connects a clip to its text; the join relies on name, title and time.
 - The Official Report gives each agenda item's text as one HTML block, so `textContents` and the speaker turns need an HTML parser.
-- `people[].faction` is not in the Official Report; it comes from the Open Hansard person records (third-party) or from Wikidata after NEL. `people[].wid` is not in the source.
+- `people[].faction` is not in the Official Report; it comes from the parliament's list of current members, joined by name, or from Wikidata after NEL. `people[].wid` is not in the source.
 - The original text of vernacular speeches is only in PDF (see Proceedings Sources).
 - CNA lists only its newest clips in a feed or static page (see Video Sources), so a historical import needs another way to find the clip pages.
 - SPRS, the CNA sitemap and the Brightcove player data are undocumented.
@@ -150,7 +150,7 @@ Sittings are joined by date: the Official Report is requested by date, the CNA c
 | | **B: Text/Proceedings Access** | | |
 | B1 | Proceedings format | 3 | Undocumented JSON, parliament-specific, text as HTML |
 | B2 | Per-speech text | 1 | Speeches extractable from each agenda item's HTML |
-| B3 | Speaker metadata quality | 1 | Name per record in Open Hansard; party only from its person records |
+| B3 | Speaker metadata quality | 1 | Name in the Official Report's HTML, party from the member list, both only Extractable |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 1 | Clips and parsed speeches matched by name, title and time; clock times in debates |
 | C2 | API completeness | 0 | No documented API for text or video |

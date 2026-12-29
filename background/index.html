@@ -236,7 +236,7 @@
       <section class="findings-section" id="wikidata" data-part="Open Parliament TV Architecture" data-toc="Wikidata">
         <h2><span class="findings-num">3</span> <span class="findings-icon fx-hue-link"><span class="icon-exchange" aria-hidden="true"></span></span> <span>Wikidata as the link between parliaments</span></h2>
         <p class="findings-lead">Every parliament has its own identifiers for its members, parties and parliamentary groups, and they differ from one parliament to the next. For people, organisations and terms we therefore use the ID of <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>, the free knowledge base that anyone can read and edit, as our own identifier. With it we can tell that a speaker in one parliament is the same person who speaks or is mentioned in another. In return, we take care that the entries we rely on exist in Wikidata and are correct.</p>
-        <p>A parliament's identifiers mean nothing outside that parliament. Often they differ even inside it, because the departments that publish the proceedings, the video and the documents each keep their own ID for the same member. Of the <span class="fig" data-fig="n">195</span> national parliaments in our report, <span class="fig" data-fig="speaker.id">49</span> provide a persistent ID for each speaker in their data, and <span class="fig" data-fig="speaker.wikidata">2</span> a Wikidata ID.</p>
+        <p>A parliament's identifiers mean nothing outside that parliament. Often they differ even inside it, because the departments that publish the proceedings, the video and the documents each keep their own ID for the same member. Of the <span class="fig" data-fig="n">195</span> national parliaments in our report, <span class="fig" data-fig="speaker.id">42</span> provide a persistent ID for each speaker in their data, and none a Wikidata ID.</p>
         <p>Take Ursula von der Leyen. She was a member of the Landtag of Lower Saxony and then of the German Bundestag, and since 2019 she has spoken in the European Parliament as President of the European Commission. The Landtag publishes no ID for her, the Bundestag has two, and the European Parliament has one of its own. For us she is Q60772 wherever she speaks or is mentioned, which is her ID in Wikidata.</p>
         <figure class="findings-figure">
           <figcaption>One person, several identifiers: Ursula von der Leyen</figcaption>
@@ -327,9 +327,9 @@
 
       <section class="findings-section" id="corpora" data-part="Related Work" data-toc="Research corpora">
         <h2><span class="findings-num">5</span> <span class="findings-icon fx-hue-record"><span class="icon-graduation-cap" aria-hidden="true"></span></span> <span>Research corpora</span></h2>
-        <p class="findings-lead">There is at least one research corpus based on the proceedings for <span class="fig" data-fig="corpus.any">95</span> national parliaments. For <span class="fig" data-fig="corpus.aligned">14</span> there is a corpus that aligns the proceedings with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more there are only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each session. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
+        <p class="findings-lead">There is at least one research corpus based on the proceedings for <span class="fig" data-fig="corpus.any">96</span> national parliaments. For <span class="fig" data-fig="corpus.aligned">14</span> there is a corpus that aligns the proceedings with the recordings, and for <span class="fig" data-fig="corpus.sample">72</span> more there are only datasets for speech recognition, which hold selected segments of the recordings. The corpora cover past years and are not updated with each session. They are useful for importing historical data and as a reference for methods, but an import of current debates still needs a source at the parliament.</p>
         <div class="findings-stats">
-          <div class="fx-stat fx-hue-record" data-stat="corpus.any"><p class="fx-stat-value"><b data-fig="corpus.any">95</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have at least one research corpus based on their proceedings</p></div>
+          <div class="fx-stat fx-hue-record" data-stat="corpus.any"><p class="fx-stat-value"><b data-fig="corpus.any">96</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have at least one research corpus based on their proceedings</p></div>
           <div class="fx-stat fx-hue-link" data-stat="corpus.aligned"><p class="fx-stat-value"><b data-fig="corpus.aligned">14</b> <span class="fx-stat-of">of <span data-fig="n">195</span></span></p><p class="fx-stat-label">have a corpus that aligns the proceedings with the recordings</p></div>
         </div>
         <figure class="findings-figure" data-figure="corpora">
@@ -513,6 +513,13 @@
               <p>Provides sessions, agenda items and votes in one schema and, where the source has them, the speeches. The API opened for testing in 2025 and has been stable since 2026.</p>
             </div>
           </li>
+          <li class="fx-project">
+            <p class="fx-project-when"><span class="fx-period">since 2026</span><span class="fx-status"><span class="fx-key fx-hue-slate fx-tone-strong" aria-hidden="true"></span>Active</span></p>
+            <div class="fx-project-what">
+              <p class="fx-project-name"><a href="https://dlq.ca/parliament-streams/" target="_blank" rel="noopener">Parliament Streams</a> <span class="fx-project-scope">National and regional parliaments worldwide</span></p>
+              <p>Catalogues the official video and audio sources of parliaments, with sitting schedules and playlists that link to the original streams. Darcy Quesnel publishes the catalogue as open data files and its code as open source.</p>
+            </div>
+          </li>
         </ul>
         <h3>Built on the proceedings of one parliament</h3>
         <p>These services republish the proceedings of one parliament, often with a link to each contribution or with an API.</p>
@@ -674,7 +681,7 @@
   </main>
 
   <footer class="app-footer">
-    <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span></p>
+    <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates belong to their publishers</p>
     <!-- The RSS feed of the updates is built by scripts/build_report.py. Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
     <nav class="app-footer-links" aria-label="Feed and legal">
       <a href="../feeds/updates.xml">RSS feed</a>

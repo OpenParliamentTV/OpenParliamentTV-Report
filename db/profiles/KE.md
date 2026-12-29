@@ -13,7 +13,7 @@
 | **Chambers** | Bicameral: National Assembly, Senate |
 | **Languages** | English, Swahili |
 | **OPTV Status** | Not started |
-| **Integration Feasibility** | 14/23 (Data:6/11, Engineering:6/9, Operations:2/3) |
+| **Integration Feasibility** | 10/23 (Data:4/11, Engineering:4/9, Operations:2/3) |
 
 ## Example Speech
 
@@ -37,14 +37,14 @@
 | **Video Download Format** | MP4 (via yt-dlp) | |
 | **Machine-Readable Video Access** | Yes | Channel RSS feed; the Hansard listings link each sitting's video (see Proceedings Sources). |
 | **Official Video API** | No | |
-| **Machine-Readable Proceedings Access** | Yes | Third-party: Bunge Hub JSON per sitting, from an undocumented endpoint. Against: a Cloudflare challenge refuses plain HTTP clients, so an adapter needs a browser that passes it. |
-| **Proceedings Format** | PDF, HTML, JSON | HTML from mzalendo.com, JSON from Bunge Hub (both third-party). |
-| **Proceedings Standard** | Parliament-specific | Bunge Hub's own JSON schema. |
-| **Per-Speech Proceedings Text** | Yes | Third-party: one Bunge Hub JSON object per contribution. |
-| **Per-Speech Identifier** | Yes | Third-party: mzalendo.com contribution IDs. The official PDFs and Bunge Hub have none. |
-| **Speaker Name** | Yes | Third-party: speaker field of each Bunge Hub contribution. |
-| **Speaker Party / Faction** | Yes | Third-party: Bunge Hub gives the party in the National Assembly speaker field and in its member records for both chambers. |
-| **Speaker Identifier** | Yes | Third-party: Bunge Hub member IDs; mzalendo.com links each member's contribution to the member's page. |
+| **Machine-Readable Proceedings Access** | No | The official text is PDF only. Against: Bunge Hub (third-party) has JSON per sitting. |
+| **Proceedings Format** | PDF | Against: mzalendo.com (HTML) and Bunge Hub (JSON) are third-party renderings. |
+| **Proceedings Standard** | None | |
+| **Per-Speech Proceedings Text** | Extractable | Speaker markers in the Hansard PDFs. Against: Bunge Hub (third-party) has one JSON object per contribution. |
+| **Per-Speech Identifier** | No | The PDFs have none |
+| **Speaker Name** | Extractable | Speaker markers in the PDFs |
+| **Speaker Party / Faction** | Extractable | In the speaker markers of the National Assembly only; the Senate gives the name alone |
+| **Speaker Identifier** | No | The PDFs name speakers only |
 | **Speaker Wikidata ID** | No | |
 | **Text-Video Cross-References** | Partial | The Hansard listings (from 2022) and DSpace (from 2024) link each sitting's PDF to its YouTube video; no per-speech links. |
 | **Existing Aligned Corpus** | No | Against: AfriSpeech-Parliament and WorldSpeech hold only selected segments of the recordings (see Existing Corpora). |
@@ -161,22 +161,22 @@ Session-level video with timecodes (STAGE2-FORMAT.md, "Video reference modes"), 
 
 ### Text-Video Joining Strategy
 
-Text and video are joined per sitting through the Hansard listing (from 2022) or the DSpace item (from 2024). Within a sitting, the Hansard and Bunge Hub give the order of contributions but no times. A segmentation step could align this sequence with the YouTube auto-captions (see Notes), as Bunge Hub does for some agenda sections, to find where each contribution starts; forced alignment per speech can follow.
+Text and video are joined per sitting through the Hansard listing (from 2022) or the DSpace item (from 2024). Within a sitting, the Hansard gives the order of contributions but no times. A segmentation step could align this sequence with the YouTube auto-captions (see Notes), as Bunge Hub (third-party) does for some agenda sections, to find where each contribution starts; forced alignment per speech can follow.
 
 ### Blockers and Gaps
 
-- No per-speech timestamps in any source, and agenda section times only for some sittings in Bunge Hub; `media.videoFileURI` needs a speech segmentation pipeline.
+- No per-speech timestamps in any source; `media.videoFileURI` needs a speech segmentation pipeline.
 - The video path depends on yt-dlp extraction from YouTube.
-- `textContents`: per-contribution records come only from Bunge Hub, a third-party site, through an undocumented endpoint behind a Cloudflare challenge. Without it, the text needs PDF parsing or scraping of mzalendo.com.
+- `textContents`: the contributions have to be parsed from the Hansard PDFs. Bunge Hub (JSON) and mzalendo.com (HTML), both third-party, publish them already split and are alternatives.
 - `session.number`: no source gives a sitting number. The National Assembly PDFs give the session and a running Hansard number, the Senate PDFs the session only.
 - `dateStart`: only the sitting's start time is available.
-- `people[].faction`: for the Senate only from third-party member records (Bunge Hub, Mzalendo).
+- `people[].faction`: missing for the Senate, whose speaker markers give the name only.
 - Current sittings have to come from parliament.go.ke, because DSpace adds them weeks to months later.
 - Some contributions are in Swahili, so the language has to be detected per contribution.
 
 ### Effort Estimate
 
-**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. Structured text comes only from a third-party site behind a Cloudflare challenge; without it, the text needs a PDF parser.
+**High**: Session video without speech boundary data needs a speech segmentation pipeline that does not exist yet. The text needs a PDF parser; third-party sites publish the parsed contributions as an alternative.
 
 ### Feasibility Score Breakdown
 
@@ -188,19 +188,19 @@ Text and video are joined per sitting through the Hansard listing (from 2022) or
 | A3 | Programmatic video access | 1 | Channel RSS feed and the Hansard listings give video URLs; yt-dlp download |
 | A4 | Video format directness | 0 | YouTube-hosted; download via yt-dlp |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Third-party Bunge Hub JSON in its own schema, undocumented, behind a Cloudflare challenge that a browser passes; official text is PDF |
-| B2 | Per-speech text | 2 | One Bunge Hub JSON object per contribution (third-party) |
-| B3 | Speaker metadata quality | 2 | Name and party per contribution in Bunge Hub JSON (third-party) |
+| B1 | Proceedings format | 1 | Hansard as PDF |
+| B2 | Per-speech text | 1 | Speaker markers in the Hansard PDFs |
+| B3 | Speaker metadata quality | 1 | Name and, for the National Assembly, party in the speaker markers, both only Extractable |
 | | **C: Integration Complexity** | | |
-| C1 | Text-video integration | 0 | Hansard listings and DSpace link text and video per sitting only; Bunge Hub section times for some sittings only |
+| C1 | Text-video integration | 0 | Hansard listings and DSpace link text and video per sitting only |
 | C2 | API completeness | 1 | Official DSpace REST API covers proceedings; no official video API |
 | C3 | Structured session metadata | 0 | No sitting number in any machine-readable source |
 | C4 | Infrastructure documentation | 0 | Video path depends on yt-dlp extraction from YouTube |
 | | **D: Ecosystem & Operations** | | |
 | D1 | Existing tooling | 1 | msingi parses the official PDFs and the Mzalendo Hansard |
 | D2 | Language simplicity | 1 | English and Swahili; Swahili rated as supported, as in the TZ profile |
-| D3 | Incremental update feasibility | 2 | Bunge Hub's sitting list (JSON) gives each new sitting with ID, date, House and session; DSpace REST API returns sittings sorted by date; mzalendo.com RSS lists new sittings |
-| | **Total** | **14/23** | |
+| D3 | Incremental update feasibility | 2 | The DSpace REST API returns sittings sorted by date with date, title, Parliament and session. Against: it adds them weeks to months late; the Hansard listings and the channel feed are faster |
+| | **Total** | **10/23** | |
 
 ## Copyright / Terms of Use
 

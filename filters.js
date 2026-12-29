@@ -173,7 +173,7 @@ const TAB_FILTERS = [
     basis: 'Criterion D1 (Existing tooling)',
     values: {
       no: 'No current tool that reads the sittings, proceedings or video',
-      yes: 'OPTV adapter, or current third-party scraper or library',
+      yes: 'OPTV adapter, or current third-party scraper, library or data service',
     },
     of: byPoints('D1', 'no', 'yes'),
   },

@@ -3030,7 +3030,6 @@ html:not(.js) .profile-action-btn {
 .combo-option,
 .combo-empty {
   padding: 5px 8px;
-  border-radius: var(--radius);
   font-size: 15px;
   line-height: 1.35;
 }
@@ -3124,6 +3123,12 @@ html:not(.js) .profile-action-btn {
   margin-left: auto;
 }
 
+/* The × that removes the parliament filter, at the end of the line; it is a link, which works without scripts */
+.updates-context .filter-clear {
+  display: inline-flex;
+  text-decoration: none;
+}
+
 .updates-count {
   display: none;
   margin: 0 0 8px;
@@ -3141,7 +3146,7 @@ html:not(.js) .profile-action-btn {
   gap: 12px;
 }
 
-/* Updates page: the cards run on through the grid without a break between months. Each card stands in a cell of two rows of the list's grid, one for a month's heading and one for the card, so the cards of a row share their top edge and height, and a row in which no month starts has a heading row of no height. The space between rows comes from margins for that reason. The list cuts off at its right edge what the rules reach past it */
+/* Updates page: the cards run on through the grid without a break between months. Each card stands in a cell of two rows of the list's grid, one for a month's heading and one for the card, so the cards of a row share their top edge and height, and a row in which no month starts has a heading row of no height. The space between rows comes from margins for that reason. The list cuts off at its left edge what the rules reach past it */
 .updates-months {
   row-gap: 0;
   overflow-x: clip;
@@ -3152,26 +3157,26 @@ html:not(.js) .profile-action-btn {
   grid-row: span 2;
   grid-template-rows: subgrid;
   min-width: 0;
-  scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
+/* A linked entry stops below the line with the months (.updates-months-bar), where the heading row of its card is */
 .updates-cell > .update {
   grid-row: 2;
   margin-top: 12px;
+  scroll-margin-top: calc(var(--header-height) + 42px);
 }
 
-/* In a row in which a month starts, a rule runs above every card, also above those of the month before, and breaks where the month changes. Each cell draws its piece as a line at the bottom of its heading row, in the background, which in a row without a heading has no height and shows nothing. A piece reaches across the gap to the next card, unless a new month starts there or no card follows */
+/* In a row in which a month starts, a rule runs above every card, also above those of the month before, and breaks where the month changes. Each cell draws its piece as a line at the bottom of its heading row, in the background, which in a row without a heading has no height and shows nothing. A piece reaches back across the gap to the card before it, unless its cell starts a month. The condition looks only into the cell itself: one that looks at the next cell (:has(+ …)) makes Safari check all cells again at every cell that packUpdates in site.js moves, which blocked the page for seconds after a link to an older update */
 .updates-cell::before {
   content: "";
   grid-row: 1;
   grid-column: 1;
-  width: calc(100% + 12px);
+  margin-left: -12px;
   background: linear-gradient(var(--border-color), var(--border-color)) left bottom / 100% 1px no-repeat;
 }
 
-.updates-cell:last-child::before,
-.updates-cell:has(+ .updates-cell > .updates-group)::before {
-  width: 100%;
+.updates-cell:has(> .updates-group)::before {
+  margin-left: 0;
 }
 
 /* A month's heading stands above its first card */
@@ -3181,9 +3186,45 @@ html:not(.js) .profile-action-btn {
   align-self: end;
   margin: 28px 0 0;
   padding-bottom: 6px;
+}
+
+.updates-group,
+.updates-months-bar span {
   font-size: 15px;
   font-weight: 500;
   line-height: 1.3;
+}
+
+/* The months of the row at the top of the window, in a line below the header of the page while the cards are scrolled (initMonths in updates.js). The line takes no room and lies over the cards. A month looks as it does above its first card, with its piece of the rule; the padding above it is the room above the first heading of the list (28px less the 24px below), so that both stand at the same place */
+.updates-months-bar {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 3;
+  height: 0;
+}
+
+.updates-months-bar > div {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: calc(10px + 1.3em);
+  background: var(--secondary-bg-color);
+  visibility: hidden;
+}
+
+.updates-months-bar > .shown {
+  visibility: visible;
+}
+
+.updates-months-bar span {
+  position: absolute;
+  bottom: 0;
+  overflow: hidden;
+  padding: 4px 0 6px;
+  background: linear-gradient(var(--border-color), var(--border-color)) left bottom / 100% 1px no-repeat;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 /* The first row needs less space above its headings than the rows below: the list moves up by the difference */
@@ -3255,7 +3296,7 @@ html.js .updates-months .update:not(.open) .update-text {
   transform: rotate(180deg);
 }
 
-/* An update across parliaments whose text is longer than four lines (cell class wide) is two columns wide where the list has two or more: 652px is two cards of the least width and the gap between them. It shows all of its text, in two columns of the same height below the title; the gap between the columns is the gap of the grid and the padding of two cards, so the second column starts where the text of the cards in that column of the grid starts. Its sources stand side by side after their label and wrap where the card ends, so that they take one line where another card needs one per source. A wide card that found no place in its row is a card like the others (class narrow, packUpdates in site.js) */
+/* An update across parliaments whose text is longer than four lines (cell class wide) is two columns wide where the list has two or more: 652px is two cards of the least width and the gap between them. It shows all of its text, in two columns of the same height below the title; the gap between the columns is the gap of the grid and the padding of two cards, so the second column starts where the text of the cards in that column of the grid starts. A wide card that found no place in its row is a card like the others (class narrow, packUpdates in site.js) */
 @container updates (min-width: 652px) {
   .updates-cell.wide:not(.narrow) {
     grid-column: span 2;
@@ -3269,17 +3310,6 @@ html.js .updates-months .update:not(.open) .update-text {
     overflow: visible;
     orphans: 2;
     widows: 2;
-  }
-
-  .updates-cell.wide:not(.narrow) .update-sources {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0 14px;
-  }
-
-  .updates-cell.wide:not(.narrow) .update-sources-label {
-    display: inline;
   }
 }
 
@@ -3352,8 +3382,8 @@ html.js .updates-months .update:not(.open) .update-text {
   max-width: 760px;
 }
 
-.update-row-detail .update-sources {
-  margin: 0;
+.update-row-detail .update-foot {
+  clear: both;
 }
 
 /* The Timeline view (timeline.js): the updates as stacks of cards along a time axis, on a band that is scrolled sideways. The cards are those of the News view with their whole text, the names of the months have the size and weight of its month headings, and the axis is the rule of a row in which a month starts */
@@ -3415,7 +3445,7 @@ html.js .updates-months .update:not(.open) .update-text {
 }
 
 /* What shows of the band: it stays in place while the band scrolls, and timeline.js places every column in it */
-.timeline-view {
+.timeline-frame {
   position: sticky;
   left: 0;
   height: 100%;
@@ -3758,13 +3788,14 @@ a.update-code:active {
   line-height: 1.35;
 }
 
-.update-title a {
+/* On the Intro the title is the link to the update */
+.latest-updates .update-title a {
   color: inherit;
   font-weight: inherit;
   text-decoration: none;
 }
 
-.update-title a:hover {
+.latest-updates .update-title a:hover {
   text-decoration: underline;
 }
 
@@ -3781,30 +3812,132 @@ a.update-code:active {
   border: 1px solid var(--border-color);
 }
 
-/* The sources stand at the foot of the card, whatever the length of its text */
+/* The foot of an update, at the bottom of its card whatever the length of its text: the sources as buttons, side by side where they fit, and at the bottom right the link icon of the sections of the Findings (.findings-copy-link), which copies the address of the update (site.js). A label longer than the card takes more lines */
+.update-foot {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
 .update-sources {
-  margin: auto 0 0;
-  padding-top: 4px;
-  font-size: 12px;
-}
-
-/* A word breaks only where it does not fit, as a long URL */
-.update-sources a {
-  overflow-wrap: anywhere;
-}
-
-/* "Source" on its own line, below it one line per source with the icon of an external page; a long link wraps next to its icon */
-.update-sources-label {
-  display: block;
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
 }
 
 .update-source {
-  display: flex;
-  align-items: baseline;
+  min-width: 0;
+  max-width: 100%;
+  font-size: 12px;
 }
 
-.update-source > [class^="icon-"]::before {
-  margin: 0 4px 0 0;
+.update-source-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* The icon stands at the edge of the text, and its note above it, inside the card */
+.update-foot > .update-copy-link {
+  margin: 0 -8px 0 0;
+}
+
+.update-copy-link > .findings-copy-done {
+  top: auto;
+  bottom: calc(100% + 6px);
+}
+
+/* The image of an update (class has-image on its card): a link to the source it shows. The build stores it in a shape between 4:3 and 2.4:1, and it shows whole, as wide as its place. The card names its shape (--image-width by --image-height), which the styles need before the image is there. In a card it stands small at the right of the date and the title, whose room is at least as high as the image */
+.update-image {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  background: var(--secondary-bg-color);
+}
+
+.update-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media screen {
+  html.darkmode .update-image img {
+    filter: brightness(0.82);
+  }
+}
+
+.update.has-image {
+  position: relative;
+}
+
+.update.has-image > .update-image {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 96px;
+}
+
+.update.has-image > .update-meta,
+.update.has-image > .update-title {
+  margin-right: 108px;
+}
+
+.update.has-image > .update-title {
+  min-height: calc(96px * var(--image-height) / var(--image-width) - 20px);
+}
+
+/* In a card of two columns the image is larger, at the right of the text, and the text runs in one column. The image lies over the rows of date, title and text, so that it does not push them apart; the foot takes the whole width below them */
+@container updates (min-width: 652px) {
+  .updates-cell.wide:not(.narrow) > .update.has-image {
+    display: grid;
+    grid-template: min-content min-content 1fr min-content / minmax(0, 1fr) 240px;
+    column-gap: 24px;
+  }
+
+  .updates-cell.wide:not(.narrow) > .update.has-image > * {
+    grid-column: 1;
+    min-height: 0;
+    margin-right: 0;
+  }
+
+  .updates-cell.wide:not(.narrow) > .update.has-image > .update-foot {
+    grid-row: 4;
+    grid-column: 1 / -1;
+    padding-top: 12px;
+  }
+
+  .updates-cell.wide:not(.narrow) > .update.has-image > .update-image {
+    position: static;
+    grid-row: 1 / 4;
+    grid-column: 2;
+    align-self: start;
+    width: auto;
+  }
+
+  html.js .updates-months .updates-cell.wide:not(.narrow) .has-image > .update-text,
+  .updates-cell.wide:not(.narrow) .has-image > .update-text {
+    columns: auto;
+  }
+}
+
+/* In the list the image stands in the opened row, at the right of the text */
+.update-row-detail .update-image {
+  float: right;
+  width: 240px;
+  margin: 4px 0 8px 24px;
+}
+
+@media (max-width: 767px) {
+  .update-row-detail .update-image {
+    float: none;
+    width: auto;
+    margin: 4px 0 8px;
+  }
 }
 
 /* The profile's link to the updates of its parliament (sidebar and profile page) */
@@ -3929,7 +4062,14 @@ a.profile-btn {
     text-align: left;
   }
 
+  /* The name and the × share the first line, the button stands below them */
+  .updates-context > span {
+    flex: 1 1 0;
+    min-width: calc(100% - 42px);
+  }
+
   .updates-context .btn-link {
+    order: 1;
     margin-left: 0;
   }
 

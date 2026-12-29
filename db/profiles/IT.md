@@ -37,7 +37,7 @@
 | **Video Download Format** | MP4 | |
 | **Machine-Readable Video Access** | Yes | The WebTV archive service lists sittings as XML; the sitting page gives the MP4 URLs. |
 | **Official Video API** | No | WebTV endpoints and the cutter are undocumented; the open data portal has no video data. |
-| **Machine-Readable Proceedings Access** | Yes | XML version of each stenographic record; third-party ParliamentRAG API (JSON); OCD data (SPARQL, RDF dumps) without text. |
+| **Machine-Readable Proceedings Access** | Yes | XML version of each stenographic record; OCD data (SPARQL, RDF dumps) without text. |
 | **Proceedings Format** | XML, HTML, PDF, RDF | |
 | **Proceedings Standard** | Parliament-specific | Own XML schema of the record; OCD ontology for the open data. |
 | **Per-Speech Proceedings Text** | Yes | One element per intervention in the record XML (see Proceedings Sources). |
@@ -146,7 +146,7 @@ The WebTV sitting page gives each intervention the ID of its text in the stenogr
 ### Blockers and Gaps
 
 - All video data comes from undocumented WebTV endpoints, the sitting page HTML and the cutter.
-- The record XML is undocumented; the documented text source is the third-party ParliamentRAG API, which covers only the XIX legislature.
+- The record XML is undocumented. The ParliamentRAG API (third-party) is a documented alternative for the text, only for the XIX legislature.
 - `dateStart`: the clock times in the chronology XML have no time zone (Europe/Rome).
 - Sittings before 2018 have the speaker offsets only in the sitting page HTML.
 - The sitting page and `get_chrono` differ: for sitting 731 the page has three interventions more and one fewer, and 43 of 50 shared start offsets differ by up to 16 seconds. Only the page links the record IDs.
@@ -168,12 +168,12 @@ The WebTV sitting page gives each intervention the ID of its text in the stenogr
 | A3 | Programmatic video access | 1 | Archive service XML and MP4 URLs in the sitting page; MP4 download without login |
 | A4 | Video format directness | 1 | Direct MP4 download per sitting and per intervention |
 | | **B: Text/Proceedings Access** | | |
-| B1 | Proceedings format | 3 | Documented third-party JSON API (ParliamentRAG) with per-speech text; against: the official record XML is undocumented, and ParliamentRAG covers only the XIX legislature |
+| B1 | Proceedings format | 3 | The Chamber's XML of each record, with one element per intervention; undocumented |
 | B2 | Per-speech text | 2 | One element per intervention in the record XML |
 | B3 | Speaker metadata quality | 2 | Name and group per entry in the chronology XML |
 | | **C: Integration Complexity** | | |
 | C1 | Text-video integration | 2 | Sitting page links each intervention's offsets to its text ID |
-| C2 | API completeness | 1 | Documented OCD SPARQL and ParliamentRAG API for proceedings; no documented video API |
+| C2 | API completeness | 1 | Documented OCD SPARQL endpoint for the sittings, without their text; no documented video API |
 | C3 | Structured session metadata | 1 | Legislature, sitting number and agenda items in the archive and chronology XML and in the record XML |
 | C4 | Infrastructure documentation | 0 | Video path relies on undocumented WebTV endpoints and the cutter |
 | | **D: Ecosystem & Operations** | | |

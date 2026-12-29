@@ -6,7 +6,7 @@
 // Scripts run: what a page shows only without them (the plain table of parliaments on the Report page) is hidden from the first paint on
 document.documentElement.classList.add('js');
 
-// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page, and updateCell the card in its cell of the list of the Updates page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago"); cutTexts gives a card whose text is cut the button that shows all of it, and packUpdates orders the cells of the list so that a card of two columns leaves no hole in a row.
+// What every page script shares. root is the address of the site's folder, taken from this script's own address, so a page in a subfolder finds the data without knowing how deep it is. loadJSON reads a file of the data folder db/ (built by scripts/build_report.py) and asks the server each time whether it has changed, so a new build shows at once. updateCard draws an update as a card, the same on every page, imageLink the image of an update, and updateCell the card in its cell of the list of the Updates page. parliamentPicker runs the searchable list of parliaments of the Updates and the Findings page. relativeDates shows the dates of update cards as the time since then ("2d ago"); cutTexts gives a card whose text is cut the button that shows all of it, and packUpdates orders the cells of the list so that a card of two columns leaves no hole in a row.
 window.OPTV = (() => {
   const root = new URL('.', document.currentScript.src).href;
   const ESCAPES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -225,25 +225,40 @@ window.OPTV = (() => {
     return { options(options) { picker.options = options; } };
   }
 
-  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page: the title links to the update there (/updates/#{ID}), a code badge to the updates of its parliament. selected is the parliament filter, heading the level of the title. brief leaves out the text and the sources (Intro)
+  // The image of an update, where it has one, as a link to the source it shows. The same link stands among the sources, so this one is left out of the reading and the tab order. The build writes the same (image_link in scripts/site_pages.py)
+  function imageLink(entry, { page = `${root}updates/` } = {}) {
+    const image = entry.image;
+    return image ? `<a class="update-image" href="${escapeHtml(image.url)}" target="_blank" rel="noopener" title="${escapeHtml(image.label)}" aria-hidden="true" tabindex="-1" draggable="false"><img src="${page}../${image.src}" width="${image.width}" height="${image.height}" alt="" loading="lazy"></a>` : '';
+  }
+
+  // The foot of an update: its sources as buttons and, at the bottom right, the link icon that copies the address of the update, /updates/#{ID} (copyUpdateLink). On the cards and in the opened rows of the list. The build writes the same (update_foot in scripts/site_pages.py)
+  function updateFoot(entry, { page = `${root}updates/` } = {}) {
+    const sources = entry.sources
+      .map(s => `<a class="btn-link update-source" href="${escapeHtml(s.url)}" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">${escapeHtml(s.label)}</span></a>`)
+      .join('');
+    return `<div class="update-foot"><div class="update-sources" role="group" aria-label="Sources">${sources}</div><a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
+  }
+
+  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page, a code badge links to the updates of its parliament there. The title is no link. selected is the parliament filter, heading the level of the title. brief leaves out the text, the sources and the image, and its title is a link to the update on the Updates page (Intro)
   function updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
     let body = '';
     if (!brief) {
       const text = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
-      // One source per line below the label, each with the icon of an external page
-      const sources = entry.sources
-        .map(s => `<span class="update-source"><span class="icon-link-ext" aria-hidden="true"></span><a href="${escapeHtml(s.url)}" target="_blank" rel="noopener">${escapeHtml(s.label)}</a></span>`)
-        .join('');
       body = `<p class="update-text">${text}</p>
-        <p class="update-sources"><span class="update-sources-label">${entry.sources.length > 1 ? 'Sources' : 'Source'}:</span>${sources}</p>`;
+        ${updateFoot(entry, { page })}`;
     }
-    return `<article class="update" id="${escapeHtml(entry.id)}">
+    const name = escapeHtml(entry.title);
+    const title = brief ? `<a href="${page}#${encodeURIComponent(entry.id)}">${name}</a>` : name;
+    // An update with an image: the styles take its shape (width by height) from the card, so that nothing moves when it loads
+    const image = brief ? '' : imageLink(entry, { page });
+    const shape = image && ` style="--image-width:${entry.image.width};--image-height:${entry.image.height}"`;
+    return `<article class="update${image && ' has-image'}" id="${escapeHtml(entry.id)}"${shape}>${image && `\n        ${image}`}
         <div class="update-meta">
           <time datetime="${entry.date}">${entry.date}</time>
           <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
           <span class="update-codes">${codesHtml(entry, parliaments, page, selected)}</span>
         </div>
-        <${heading} class="update-title"><a href="${page}#${encodeURIComponent(entry.id)}">${escapeHtml(entry.title)}</a></${heading}>
+        <${heading} class="update-title">${title}</${heading}>
         ${body}
       </article>`;
   }
@@ -266,6 +281,8 @@ window.OPTV = (() => {
     cutTexts,
     packUpdates,
     updateCard,
+    imageLink,
+    updateFoot,
     updateCell,
     async loadJSON(name) {
       const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
@@ -445,9 +462,41 @@ OPTV.initCitation = (box) => {
     window.OPTV.ready();
   }
 
-  // "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest. "Show more" below a text that is cut (Updates, cutTexts): show all of it, and cut it again
+  // The link icon in the foot of an update copies the published address of the update, then shows a tick and a note for a moment. The address bar stays as it is. With a modifier key, from the menu of the browser and without scripts it is a plain link
+  const copyTimers = new WeakMap();
+
+  async function copyUpdateLink(link) {
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const page = canonical ? canonical.href.replace(/updates\/.*$/, 'updates/') : link.href.split('#')[0];
+    const [icon, done] = link.children;
+    let copied = true;
+    try {
+      await navigator.clipboard.writeText(page + link.hash);
+    } catch {
+      // No clipboard access (file:// or denied)
+      copied = false;
+    }
+    icon.className = copied ? 'icon-ok' : 'icon-link';
+    done.textContent = copied ? 'Link copied' : 'Link could not be copied';
+    link.classList.add('copied');
+    clearTimeout(copyTimers.get(link));
+    copyTimers.set(link, setTimeout(() => {
+      icon.className = 'icon-link';
+      done.textContent = '';
+      link.classList.remove('copied');
+    }, copied ? 1500 : 3000));
+  }
+
+  // The link icon of an update (copyUpdateLink). "+N more" on an update card that concerns more parliaments than it shows (Updates, Intro): show the rest. "Show more" below a text that is cut (Updates, cutTexts): show all of it, and cut it again
   function initUpdateCards() {
     document.addEventListener('click', (e) => {
+      const link = e.target.closest('.update-copy-link');
+      if (link) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        copyUpdateLink(link);
+        return;
+      }
       const more = e.target.closest('.update-more');
       if (more) {
         more.nextElementSibling.hidden = false;
