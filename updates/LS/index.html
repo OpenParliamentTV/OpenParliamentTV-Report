@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Lesotho">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Parliament of Lesotho: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/LS/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LS.jpg?v=60e60ca53a">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LS.jpg?v=f58303d5f2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Lesotho, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Lesotho">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Parliament of Lesotho: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LS.jpg?v=60e60ca53a">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LS.jpg?v=f58303d5f2">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update" id="2026-02-18-sign-language-interpretation-of-the-budget-speech">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-video" id="2026-02-18-sign-language-interpretation-of-the-budget-speech">
         <div class="update-meta">
           <time datetime="2026-02-18">2026-02-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LS/" data-code="LS" title="Show only the updates concerning Parliament of Lesotho">LS</a><span class="update-parliament">Parliament of Lesotho</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of the budget speech</h3>
         <p class="update-text">Sign language interpreters interpreted the budget speech in Parliament; the Deafblind Association of Lesotho said that the Parliament employs two sign language interpreters. On 2026-02-13 the Speaker had listed the introduction of sign language services among the milestones of the National Assembly&#39;s previous meeting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lena.gov.ls/hope-rekindled-with-sign-language-interpreters/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LENA news item</span></a><a class="btn-link update-source" href="https://www.lena.gov.ls/sekhamane-highlights-parliamentary-milestones-as-the-house-resumes-duties/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LENA report on the Speaker&#39;s address</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-18-sign-language-interpretation-of-the-budget-speech" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of the budget speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-26-plan-to-live-stream-and-archive-national-assembly-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-video" id="2025-06-26-plan-to-live-stream-and-archive-national-assembly-sittings">
         <div class="update-meta">
           <time datetime="2025-06-26">2025-06-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LS/" data-code="LS" title="Show only the updates concerning Parliament of Lesotho">LS</a><span class="update-parliament">Parliament of Lesotho</span></span>
         </div>
         <h3 class="update-title">Plan to live-stream and archive National Assembly sittings</h3>
         <p class="update-text">At an Internet Governance Forum session on Lesotho&#39;s digital transformation, MP Lekhotsa Mafethe said the communications ministry had committed to a live stream of the parliament&#39;s proceedings on a dedicated web page, YouTube and Facebook, and to recording and archiving the sittings in a digital library. The plan is part of a digitisation of the National Assembly that also covers paperless bills, remote participation and remote voting of members.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dig.watch/event/internet-governance-forum-2025/open-forum-54-advancing-lesothos-digital-transformation-policies/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Digital Watch session report and transcript</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-26-plan-to-live-stream-and-archive-national-assembly-sittings" title="Copy link to this update" aria-label="Copy link to the update Plan to live-stream and archive National Assembly sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update" id="2024-senate-procures-digital-recording-system-for-hansard">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update topic-record" id="2024-senate-procures-digital-recording-system-for-hansard">
         <div class="update-meta">
           <time datetime="2024">2024</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LS/" data-code="LS" title="Show only the updates concerning Parliament of Lesotho">LS</a><span class="update-parliament">Parliament of Lesotho</span></span>
         </div>
         <h3 class="update-title">Senate procures digital recording system for Hansard</h3>
         <p class="update-text">The CPA report on the Parliament&#39;s self-assessment against the Benchmarks for Democratic Legislatures states that the Senate had procured a digital recording system for its Hansard with an automatic transcription function, but that the Senate staff lacked access to that function and few Hansard staff were trained on the system. The report recommends one Hansard unit for both chambers that uses digital transcription software.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cpahq.org/media/j3gfbumf/2024_les_benchmarks_report.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CPA Benchmarks self-assessment report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-senate-procures-digital-recording-system-for-hansard" title="Copy link to this update" aria-label="Copy link to the update Senate procures digital recording system for Hansard"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-16-cabinet-agrees-on-a-parliament-television-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-video" id="2021-09-16-cabinet-agrees-on-a-parliament-television-channel">
         <div class="update-meta">
           <time datetime="2021-09-16">2021-09-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LS/" data-code="LS" title="Show only the updates concerning Parliament of Lesotho">LS</a><span class="update-parliament">Parliament of Lesotho</span></span>
         </div>
         <h3 class="update-title">Cabinet agrees on a Parliament television channel</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

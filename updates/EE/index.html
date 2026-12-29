@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Estonian Parliament">
   <meta property="og:description" content="14 updates on video technology, transcripts and open data of the Estonian Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/EE/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-EE.jpg?v=08ef047ad3">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-EE.jpg?v=caf13305a2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Estonian Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Estonian Parliament">
   <meta name="twitter:description" content="14 updates on video technology, transcripts and open data of the Estonian Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-EE.jpg?v=08ef047ad3">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-EE.jpg?v=caf13305a2">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,131 +198,145 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-22-riigivaade-speech-search-and-open-dataset" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data has-image" id="2026-10-22-riigivaade-speech-search-and-open-dataset" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.riigivaade.me" target="_blank" rel="noopener" title="Riigivaade site" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/296dbdf5caa4.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-22">2026-10-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Riigivaade speech search and open dataset</h3>
         <p class="update-text">Riigivaade, a third-party site, searches the stenograms since 2015 by phrase, faction, speaker and date, and shows attendance and votes. Its first data release on GitHub holds the speeches, votes, attendance checks and member data of the 14th and 15th Riigikogu (since 2019) as JSON Lines, taken from the open data API and the stenogram site, under CC BY-SA 3.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/spaceminx/riigikogu-stenogram-search/releases/tag/data-2026-10-22" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riigivaade release notes on GitHub</span></a><a class="btn-link update-source" href="https://www.riigivaade.me" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riigivaade site</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-22-riigivaade-speech-search-and-open-dataset" title="Copy link to this update" aria-label="Copy link to the update Riigivaade speech search and open dataset"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-ai" id="2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms">
         <div class="update-meta">
           <time datetime="2026-09-22">2026-09-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Eesti Data MCP server reads Riigikogu stenograms</h3>
         <p class="update-text">Ando Kivilaid presented Eesti Data MCP, a hosted MCP server without authentication whose 77 tools query Estonian public data. Its Riigikogu tools read the plenary stenograms for a date range and the speeches of single members through the Riigikogu&#39;s open data API, besides votes, bills and the sitting calendar.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://kivilaid.ee/projects/mcp-servers" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ando Kivilaid project page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-22-eesti-data-mcp-server-reads-riigikogu-stenograms" title="Copy link to this update" aria-label="Copy link to the update Eesti Data MCP server reads Riigikogu stenograms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-09-10-riigikogu-website-relaunched-with-new-search" style="--image-width:800;--image-height:450">
+      </article></div><div class="updates-cell"><article class="update topic-websites has-image" id="2026-09-10-riigikogu-website-relaunched-with-new-search" style="--image-width:800;--image-height:450">
         <a class="update-image" href="https://www.riigikogu.ee/pressiteated/riigikogu-veebileht-uuenes/" target="_blank" rel="noopener" title="Riigikogu press release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/e129f65773e9.webp" width="800" height="450" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-09-10">2026-09-10</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Riigikogu website relaunched with new search</h3>
         <p class="update-text">After a little over a year of development, the Riigikogu put a relaunched riigikogu.ee into use, with a restructured site, a new search and a reworked technical architecture. The site adds information on the members of all compositions since the restoration of independence.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riigikogu.ee/pressiteated/riigikogu-veebileht-uuenes/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riigikogu press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-10-riigikogu-website-relaunched-with-new-search" title="Copy link to this update" aria-label="Copy link to the update Riigikogu website relaunched with new search"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update" id="2026-03-24-taltech-aligned-riigikogu-speech-corpus">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-data" id="2026-03-24-taltech-aligned-riigikogu-speech-corpus">
         <div class="update-meta">
           <time datetime="2026-03-24">2026-03-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">TalTech aligned Riigikogu speech corpus</h3>
         <p class="update-text">TalTechNLP (Tallinn University of Technology) published on Hugging Face 1,001 audio recordings of plenary sittings from 2017-12 to 2025-05 (about 3,084 hours, taken from the Riigikogu&#39;s YouTube channel) with their stenograms from the open data API. A forced alignment gives each sentence its start and end time in the audio; the transcripts are Transcriber XML files with speaker and agenda item names, under CC BY-SA 3.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/TalTechNLP/riigikogu-audio-stenograms-2018-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TalTechNLP dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-24-taltech-aligned-riigikogu-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update TalTech aligned Riigikogu speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-data" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
         <div class="update-meta">
           <time datetime="2024-02-12">2024-02-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a></span></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V4 adds eight parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/TLKVWY" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V4 adds eight parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-13-speech-recognition-subtitles-on-live-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-video" id="2021-12-13-speech-recognition-subtitles-on-live-sittings">
         <div class="update-meta">
           <time datetime="2021-12-13">2021-12-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Speech recognition subtitles on live sittings</h3>
         <p class="update-text">The live web broadcasts of the sittings carry subtitles written by Kiirkirjutaja, a speech recognition application of TalTech&#39;s language technology laboratory. The Chancellery does not vouch for their accuracy and refers to the stenogram for the content of a sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riigikogu.ee/pressiteated/riigikogu-istungitel-kirjutab-subtiitrid-tehisintellekt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riigikogu press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-13-speech-recognition-subtitles-on-live-sittings" title="Copy link to this update" aria-label="Copy link to the update Speech recognition subtitles on live sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update" id="2020-09-14-hans-speech-recognition-drafts-the-plenary-verbatim-record">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update topic-ai" id="2020-09-14-hans-speech-recognition-drafts-the-plenary-verbatim-record">
         <div class="update-meta">
           <time datetime="2020-09-14">2020-09-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Hans speech recognition drafts the plenary verbatim record</h3>
         <p class="update-text">From the start of the session on 2020-09-14, the Riigikogu transcribes its plenary sittings with Hans, a speech recognition system built by researchers of TalTech; editors correct the draft before the verbatim record (stenogramm) is published. The system took over the work of the stenographers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.err.ee/1134953/eesti-viimaste-stenografistide-too-vottis-ule-robot" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ERR news article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-09-14-hans-speech-recognition-drafts-the-plenary-verbatim-record" title="Copy link to this update" aria-label="Copy link to the update Hans speech recognition drafts the plenary verbatim record"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update" id="2019-02-11-open-data-api-goes-into-production">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update topic-data" id="2019-02-11-open-data-api-goes-into-production">
         <div class="update-meta">
           <time datetime="2019-02-11">2019-02-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Open data API goes into production</h3>
         <p class="update-text">The Chancellery&#39;s open data API went into production at api.riigikogu.ee. It replaced the demo service at aavik.riigikogu.ee, whose database was a copy up to a month old.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/riigikogu-kantselei/api/issues/13#issuecomment-462308508" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chancellery comment on GitHub, 2019-02-11</span></a><a class="btn-link update-source" href="https://github.com/riigikogu-kantselei/api/issues/13#issuecomment-446573489" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chancellery comment on GitHub, 2018-12-12</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-02-11-open-data-api-goes-into-production" title="Copy link to this update" aria-label="Copy link to the update Open data API goes into production"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update" id="2018-08-30-ogp-action-plan-commits-riigikogu-to-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update topic-data" id="2018-08-30-ogp-action-plan-commits-riigikogu-to-open-data">
         <div class="update-meta">
           <time datetime="2018-08-30">2018-08-30</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">OGP action plan commits Riigikogu to open data</h3>
         <p class="update-text">Estonia&#39;s Open Government Partnership action plan 2018–2020, approved by the government, commits the Riigikogu to develop its website so that plenary data can be processed in machine-readable form: open data in testing from 2018-10 and permanently available by 2019-06, and committee minutes published sooner after each sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2018/08/Estonia_Action-Plan_2018-2020_EN.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OGP action plan 2018–2020</span></a><a class="btn-link update-source" href="https://riigikantselei.ee/en/news/government-approved-new-open-government-partnership-action-plan" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Government Office news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-08-30-ogp-action-plan-commits-riigikogu-to-open-data" title="Copy link to this update" aria-label="Copy link to the update OGP action plan commits Riigikogu to open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-21-tender-for-a-stenogram-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-record" id="2018-06-21-tender-for-a-stenogram-system">
         <div class="update-meta">
           <time datetime="2018-06-21">2018-06-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Tender for a stenogram system</h3>
         <p class="update-text">The Chancellery tendered a four-year framework for the development and maintenance of a stenogram system for the Riigikogu, with an assessment of the public user interface for stenograms among the award criteria. It awarded the contract to Finestmedia on 2018-08-29.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/265908-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/401835-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-21-tender-for-a-stenogram-system" title="Copy link to this update" aria-label="Copy link to the update Tender for a stenogram system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-19-open-data-api-test-environment-opens">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-data" id="2017-05-19-open-data-api-test-environment-opens">
         <div class="update-meta">
           <time datetime="2017-05-19">2017-05-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Open data API test environment opens</h3>
         <p class="update-text">The Chancellery&#39;s system administrator opened the test environment of the Riigikogu&#39;s API at aavik.riigikogu.ee to the public, for a limited time and with minimal documentation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/okestonia/opendata-issue-tracker/issues/60#issuecomment-302623643" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chancellery comment on GitHub</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-19-open-data-api-test-environment-opens" title="Copy link to this update" aria-label="Copy link to the update Open data API test environment opens"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update" id="2015-04-22-riigikogu-relaunches-riigikogu-ee">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update topic-websites" id="2015-04-22-riigikogu-relaunches-riigikogu-ee">
         <div class="update-meta">
           <time datetime="2015-04-22">2015-04-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><span class="update-parliament">Estonian Parliament</span></span>
         </div>
         <h3 class="update-title">Riigikogu relaunches riigikogu.ee</h3>
@@ -330,7 +354,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

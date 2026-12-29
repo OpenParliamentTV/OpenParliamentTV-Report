@@ -213,7 +213,7 @@
   let parliaments = [];
   // The parliament the reader follows through the charts (its shortcode, from ?mark= in the address), or ''
   let marked = '';
-  // The hexagon maps as the data brings them (scripts/hexgrid-*.txt): the fine map of the world and the map of each world region, each with its columns and rows, the hexagons of its national parliaments and those of land without one
+  // The hexagon maps as the data brings them (scripts/hexgrid-*.txt): the fine map of the world and the map of each world region, each with its columns and rows, the cells of its national parliaments and those of land without one
   let hexmap = null;
 
   // A number that counts parliaments is a link: it opens the Report page, filtered to the parliaments it counts
@@ -353,11 +353,11 @@
     ['Ecosystem & Operations', 'slate', 'Tools and operation'],
   ];
 
-  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. There are two kinds, both in the data (scripts/hexgrid-*.txt): the fine map of the world, with many small hexagons and no room for codes, and the map of each world region, which a map of the world can be zoomed to: it is drawn in cells a third as wide as a hexagon that has room for a code, so that a country shows its shape, and a small country is one such hexagon. The cells come with the data: rows of hexagons with a corner at the top, every second row half a cell to the right. The cells of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
+  // The hexagon maps: maps of hexagons on which every national parliament has at least one, and a larger country as many as its shape covers. They are drawn in cells a third as wide as a hexagon, so that a country shows its shape, and a small country is one hexagon. There are two kinds, both in the data (scripts/hexgrid-*.txt): the fine map of the world, whose hexagons are small and have no room for codes, and the map of each world region, which a map of the world can be zoomed to and whose hexagons have room for a code. The cells come with the data: rows of hexagons with a corner at the top, every second row half a cell to the right. The cells of a country are drawn as one shape, which is a link to the profile; markOf gives its fill (a class) and what the tooltip says. The country code stands in the middle of each country, where the map is large enough to read it (fitMaps). A map of the world has buttons that zoom it to a world region, which has a map of its own. hue names the colour of striped fills, and tab says which countries the Tab key reaches (all, unless the map repeats another)
   // The geometry of the hexagons, the move between two states of a map and the fitting of the country codes are in hexmap.js, which the Report page shares
   const { HEX, middle: hexMiddle, outline: hexOutline, shape: hexShape, heart: hexHeart, bounds: hexBounds, viewBox, fit: fitMaps } = HEXMAP;
 
-  // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone and in smaller cells, so the region shows the shapes of its countries
+  // The world region each zoomable map shows, by the name of the map (zoom); none is the world. A region has a map of its own (hexmap.regions, scripts/hexgrid-{region}.txt), computed for that part of the world alone and with larger hexagons
   const zoomed = {};
   // On a touch screen and on a phone a hexagon of a region's map keeps a least size (hexmap.js, style.css), so the map is wider than its box and moves sideways in it. Where each map stands, by its name: the place in the middle of its box, in the units of the drawing; none until the map is placed. And the country that a tap on the world went to, which the map of its region shows first
   const panned = {};
@@ -370,7 +370,7 @@
   // zoom names a map of the world that the buttons of that name can zoom to a world region (several maps can share a name and its buttons); bar: false leaves the buttons to the caller (zoomBar)
   function hexMap(markOf, { label = '', hue = 'slate', tab = () => true, zoom = '', bar = true } = {}) {
     if (!hexmap) return '<p class="findings-fallback">The map cannot be drawn from this data.</p>';
-    // The map that is drawn: the fine map of the world (hexmap.world: many small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments
+    // The map that is drawn: the fine map of the world (hexmap.world: small hexagons, no room for codes), or the map of the world region it is zoomed to; each has its own hexagons for its parliaments
     const region = REGION || (zoom ? zoomed[zoom] || '' : '');
     const grid = region ? hexmap.regions?.[region] : hexmap.world;
     const hexesOf = p => grid?.hexes[p.shortcode] || [];
@@ -459,16 +459,17 @@
     // On a phone or another touch screen a hexagon of the world is too small to hit: a tap on the world goes to the world region of the country nearest to it, where the countries can be opened
     const coarse = window.matchMedia('(pointer: coarse)');
     function countryAt(svg, event) {
-      // The place of the tap in the units of the drawing, and the hexagon of the fine map of the world nearest to it
+      // The place of the tap in the units of the drawing, and the cell of the fine map of the world nearest to it
       const box = svg.getBoundingClientRect();
       const view = svg.viewBox.baseVal;
       const x = view.x + (event.clientX - box.left) / box.width * view.width;
       const y = view.y + (event.clientY - box.top) / box.height * view.height;
+      const step = HEXMAP.cell(hexmap.world);
       let best = '';
       let nearest = Infinity;
       for (const [code, cells] of Object.entries(hexmap.world?.hexes || {})) {
         for (const cell of cells) {
-          const [cx, cy] = hexMiddle(cell);
+          const [cx, cy] = hexMiddle(cell, step);
           const distance = Math.hypot(cx - x, cy - y);
           if (distance < nearest) {
             nearest = distance;
@@ -783,7 +784,7 @@
     EuroSpeech: ['Recordings in segments of 3 to 20 seconds, each with its source recording and times; ETH Zurich', 'https://huggingface.co/datasets/disco-eth/EuroSpeech', '2025'],
     ParlaSpeech: ['Audio aligned by word or sentence with the ParlaMint transcripts; CLARIN.SI', 'https://clarinsi.github.io/parlaspeech/', '2022–2026'],
     'AfriSpeech-Parliament': ['Segments of parliamentary recordings with transcripts, for speech recognition; Intron Health', 'https://huggingface.co/datasets/intronhealth/afrispeech-parliament', '2025'],
-    ParlaMint: ['Comparable corpora in one TEI schema, with linguistic annotation; CLARIN', 'https://www.clarin.eu/parlamint', '2025 (version 5.0)'],
+    ParlaMint: ['Comparable corpora in one TEI schema, with linguistic annotation; CLARIN and others', 'https://www.clarin.eu/parlamint', '2025 (version 5.0), some corpora separately'],
     GerParCor: ['Plenary protocols of German-speaking parliaments, by session; Goethe University Frankfurt', 'https://github.com/texttechnologylab/GerParCor', '2022'],
     ParlaIbero: ['Plenary speeches of Ibero-American parliaments, one row per intervention; Universidad de Salamanca', 'https://dataverse.harvard.edu/dataverse/parlaibero', '2026'],
     SpeakGer: ['Speeches of the Bundestag and the German state parliaments, one row per speech, speakers linked to Wikidata; TU Dortmund', 'https://berd-platform.de/records/g3225-rba63', '2023'],
@@ -1107,7 +1108,7 @@
     }
     try {
       const data = await loadJSON('parliaments.json');
-      hexmap = data.hexmap || null;
+      hexmap = HEXMAP.unpack(data.hexmap);
       addStripes();
       setReportRegions(data.regions);
       parliaments = data.parliaments;

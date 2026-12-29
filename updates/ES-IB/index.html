@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of the Balearic Islands, Spain">
   <meta property="og:description" content="6 updates on video technology, transcripts and open data of the Parliament of the Balearic Islands, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-IB/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-IB.jpg?v=51c2777903">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-IB.jpg?v=c30c8964ee">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of the Balearic Islands, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of the Balearic Islands, Spain">
   <meta name="twitter:description" content="6 updates on video technology, transcripts and open data of the Parliament of the Balearic Islands, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-IB.jpg?v=51c2777903">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-IB.jpg?v=c30c8964ee">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,56 +198,62 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai" id="2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions">
         <div class="update-meta">
           <time datetime="2026-01-07">2026-01-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes Parliament of the Canary Islands sessions</h3>
         <p class="update-text">Parvel added the sessions of the Parliament of the Canary Islands, the Parliament of the Balearic Islands and the Assembly of Extremadura to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Parliament of the Canary Islands sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-19-rules-of-procedure-require-web-broadcasts-of-committees">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-video" id="2019-03-19-rules-of-procedure-require-web-broadcasts-of-committees">
         <div class="update-meta">
           <time datetime="2019-03-19">2019-03-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><span class="update-parliament">Parliament of the Balearic Islands, Spain</span></span>
         </div>
         <h3 class="update-title">Rules of Procedure require web broadcasts of committees</h3>
         <p class="update-text">The plenary approved new Rules of Procedure, in force from the end of the ninth legislature in 2019. Committee sittings are to be broadcast through the Parliament&#39;s website as a rule (article 48), and the Parliament guarantees sign language interpreters at plenary sittings (article 2).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.boe.es/ccaa/boib/2019/049/i15456-15506.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BOIB publication of the Rules of Procedure</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-19-rules-of-procedure-require-web-broadcasts-of-committees" title="Copy link to this update" aria-label="Copy link to the update Rules of Procedure require web broadcasts of committees"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-16-agreement-with-ib3-on-robotic-cameras-for-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-video" id="2016-12-16-agreement-with-ib3-on-robotic-cameras-for-sittings">
         <div class="update-meta">
           <time datetime="2016-12-16">2016-12-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><span class="update-parliament">Parliament of the Balearic Islands, Spain</span></span>
         </div>
         <h3 class="update-title">Agreement with IB3 on robotic cameras for sittings</h3>
         <p class="update-text">The Parliament signed an agreement with the public broadcaster IB3, which funds six robotic cameras in the plenary chamber, run from an audiovisual control post, so that IB3 can broadcast the weekly control sessions, other acts and its programme &quot;Parlament&quot;. IB3 also advises on a content management system, and the Parliament cedes the exploitation rights of the recordings to IB3.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ultimahora.es/noticias/local/2016/12/16/237218/parlament-tendra-camaras-robotizadas-para-retransmitir-plenos-por-ib3.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EFE report in Última Hora</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-16-agreement-with-ib3-on-robotic-cameras-for-sittings" title="Copy link to this update" aria-label="Copy link to the update Agreement with IB3 on robotic cameras for sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update" id="2014-10-08-website-relaunched-by-the-parliaments-own-services">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update topic-websites" id="2014-10-08-website-relaunched-by-the-parliaments-own-services">
         <div class="update-meta">
           <time datetime="2014-10-08">2014-10-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><span class="update-parliament">Parliament of the Balearic Islands, Spain</span></span>
         </div>
         <h3 class="update-title">Website relaunched by the Parliament&#39;s own services</h3>
         <p class="update-text">The Parliament launched a new website at www.parlamentib.es, built by its own technical services. Its contents were reorganised from seven columns into four and linked to each other, and it added the budget, staff and pay data of the chamber.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.menorca.info/balears/noticias/2014/10/08/1481758/nueva-pagina-del-parlament-incluye-retribuciones-parlamentarios.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Menorca.info article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-10-08-website-relaunched-by-the-parliaments-own-services" title="Copy link to this update" aria-label="Copy link to the update Website relaunched by the Parliament&#39;s own services"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update" id="2014-04-01-recorded-plenary-sittings-to-go-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update topic-video" id="2014-04-01-recorded-plenary-sittings-to-go-online">
         <div class="update-meta">
           <time datetime="2014-04-01">2014-04-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><span class="update-parliament">Parliament of the Balearic Islands, Spain</span></span>
         </div>
         <h3 class="update-title">Recorded plenary sittings to go online</h3>
@@ -255,7 +271,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

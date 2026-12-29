@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Council of Slovakia">
   <meta property="og:description" content="18 updates on video technology, transcripts and open data of the National Council of Slovakia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SK/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SK.jpg?v=5ee789a212">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SK.jpg?v=934f56e831">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Council of Slovakia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Council of Slovakia">
   <meta name="twitter:description" content="18 updates on video technology, transcripts and open data of the National Council of Slovakia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SK.jpg?v=5ee789a212">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SK.jpg?v=934f56e831">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,165 +198,183 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data" id="2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings">
         <div class="update-meta">
           <time datetime="2026-10-17">2026-10-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">TrePal speech recognition corpus of plenary sittings</h3>
         <p class="update-text">Streams s.r.o. published TrePal (CC BY 4.0) on Hugging Face: 471.5 hours of speech from the plenary sittings of 2024-11-26 to 2026-09-17, in clips of 1.5 to 25 seconds aligned with the proofread stenographic record. Each clip gives its start and end second in the sitting recording, the speaker, the member ID and the parliamentary club; speeches that have only the AI-generated text are left out.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/streams-sro/trepal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-17-trepal-speech-recognition-corpus-of-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update TrePal speech recognition corpus of plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update has-image" id="2025-11-27-speech-recognition-trial-for-plenary-transcripts" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update topic-ai has-image" id="2025-11-27-speech-recognition-trial-for-plenary-transcripts" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.nuaktiv.sk/aktualita/127/automatizacia-prepisov-parlamentnych-rozprav-pre-narodnu-radu-sr" target="_blank" rel="noopener" title="Nuaktiv news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/7469d6d1d81b.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-11-27">2025-11-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">Speech recognition trial for plenary transcripts</h3>
         <p class="update-text">Nuaktiv deployed a speech recognition module for the National Council&#39;s transcript management system (AOTS) in a test operation of about six months, which compares Google&#39;s speech-to-text with Whisper against the manual transcripts. The module transcribes each 15-minute part of a sitting recording within five minutes and takes the speakers from the voting system; the National Council publishes the finished transcripts with the recordings on MediaPortál.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nuaktiv.sk/aktualita/127/automatizacia-prepisov-parlamentnych-rozprav-pre-narodnu-radu-sr" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nuaktiv news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-11-27-speech-recognition-trial-for-plenary-transcripts" title="Copy link to this update" aria-label="Copy link to the update Speech recognition trial for plenary transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-data" id="2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments">
         <div class="update-meta">
           <time datetime="2025-09-23">2025-09-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a></span>
         </div>
         <h3 class="update-title">ParlText speech datasets for three Central European parliaments</h3>
         <p class="update-text">poltextLAB (ELTE Centre for Social Sciences) published the ParlText speech datasets on Harvard Dataverse (CC0 1.0): the Czech Chamber of Deputies from 1993 to 2024-07, the Hungarian National Assembly from 1990-05 to 2024-12 and the Slovak National Council from 1994-11 to 2023-09. Each row is one speech with the speaker, the agenda item and the bills debated with their CAP topic; Czech and Hungarian rows link to the speech on the parliament&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/TOH56E&amp;version=1.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlText speeches record on Harvard Dataverse, version 1.0</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-23-parltext-speech-datasets-for-three-central-european-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlText speech datasets for three Central European parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-16-slopalspeech-aligned-speech-dataset">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-data" id="2025-06-16-slopalspeech-aligned-speech-dataset">
         <div class="update-meta">
           <time datetime="2025-06-16">2025-06-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">SloPalSpeech aligned speech dataset</h3>
         <p class="update-text">NaiveNeuron published SloPalSpeech on Hugging Face (CC BY 4.0): 2,806 hours of plenary recordings of the National Council from MediaPortál NR SR, segmented into clips of up to 30 seconds and aligned with the official transcripts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/NaiveNeuron/SloPalSpeech" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NaiveNeuron dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-16-slopalspeech-aligned-speech-dataset" title="Copy link to this update" aria-label="Copy link to the update SloPalSpeech aligned speech dataset"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-21-slopal-corpus-of-plenary-transcripts-2001-2024">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-data" id="2025-05-21-slopal-corpus-of-plenary-transcripts-2001-2024">
         <div class="update-meta">
           <time datetime="2025-05-21">2025-05-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">SloPal corpus of plenary transcripts, 2001–2024</h3>
         <p class="update-text">NaiveNeuron published SloPal on Hugging Face (CC BY 4.0): the full-text plenary transcripts of the National Council from 2001 to 2024, parsed from the .docx files of the Joint Czech and Slovak Digital Parliamentary Library into speech segments with speaker names and roles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/NaiveNeuron/SloPal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NaiveNeuron dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-21-slopal-corpus-of-plenary-transcripts-2001-2024" title="Copy link to this update" aria-label="Copy link to the update SloPal corpus of plenary transcripts, 2001–2024"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update" id="2024-01-24-market-consultation-on-a-transcription-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update topic-ai" id="2024-01-24-market-consultation-on-a-transcription-system">
         <div class="update-meta">
           <time datetime="2024-01-24">2024-01-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">Market consultation on a transcription system</h3>
         <p class="update-text">The Office of the National Council opened a market consultation on an information system for the transcripts of plenary and committee sittings (IS Prepisy). It is to transcribe and subtitle the plenary sittings automatically while they run, publish the proofread texts faster on the website and exchange data with the legislative process system SSLP through web services.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/47737-2024" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED prior information notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-01-24-market-consultation-on-a-transcription-system" title="Copy link to this update" aria-label="Copy link to the update Market consultation on a transcription system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update" id="2023-04-rtvs-carries-national-council-sittings-on-hbbtv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update topic-video" id="2023-04-rtvs-carries-national-council-sittings-on-hbbtv">
         <div class="update-meta">
           <time datetime="2023-04">2023-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">RTVS carries National Council sittings on HbbTV</h3>
         <p class="update-text">The public broadcaster RTVS added a tile to its HbbTV menu (the red button on DVB-T, Astra satellite and cable) with the live broadcasts of the National Council&#39;s sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mediaguru.cz/clanky/2023/04/rtvs-nabizi-prenosy-narodni-rady-sr-v-hbbtv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">MediaGuru article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-04-rtvs-carries-national-council-sittings-on-hbbtv" title="Copy link to this update" aria-label="Copy link to the update RTVS carries National Council sittings on HbbTV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-data" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-02-14">2023-02-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V2 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VOPK0E" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V2 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2022</h2><article class="update" id="2022-08-24-svkcorp-corpus-of-debates-1994-2020">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2022</h2><article class="update topic-data" id="2022-08-24-svkcorp-corpus-of-debates-1994-2020">
         <div class="update-meta">
           <time datetime="2022-08-24">2022-08-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">SVKCorp corpus of debates, 1994–2020</h3>
         <p class="update-text">Michal Mochtak published SVKCorp on Zenodo (CC BY 4.0): 375,024 speeches of the National Council from 1994 to 2020, seven complete terms, text-mined from the parliament&#39;s Word documents and online database, as R data files per term with a codebook and a CoNLL-U annotated copy.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/7020534" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SVKCorp Zenodo record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-08-24-svkcorp-corpus-of-debates-1994-2020" title="Copy link to this update" aria-label="Copy link to the update SVKCorp corpus of debates, 1994–2020"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update" id="2022-07-01-contract-for-a-new-legislative-process-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update topic-general" id="2022-07-01-contract-for-a-new-legislative-process-system">
         <div class="update-meta">
           <time datetime="2022-07-01">2022-07-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">Contract for a new legislative process system</h3>
         <p class="update-text">The Office of the National Council contracted DATALAN to build a new system for the legislative process (SSLP). Its project plan provides structured data on each member&#39;s speech to the video archive, so that video can be played per speech or per agenda item, an interface to a new transcription system, and open data through web services.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/370090-2022" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract award notice</span></a><a class="btn-link update-source" href="https://www.nrsr.sk/web/Default.aspx?sid=nrsr/kancelaria/VPP/Vybud-ISVS-SSLP" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SSLP project plan, public consultation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-07-01-contract-for-a-new-legislative-process-system" title="Copy link to this update" aria-label="Copy link to the update Contract for a new legislative process system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update" id="2022-06-13-swan-takes-over-the-national-councils-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update topic-video" id="2022-06-13-swan-takes-over-the-national-councils-streams">
         <div class="update-meta">
           <time datetime="2022-06-13">2022-06-13</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">SWAN takes over the National Council&#39;s streams</h3>
         <p class="update-text">SWAN replaced BENESTRA as the content delivery network for the live streams and video recordings of the National Council&#39;s sittings and press conferences, for 48 months. A contract of 2026-06-04 extended its service to 2030.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.crz.gov.sk/zmluva/6470734/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contract 52/2022 in the Central Register of Contracts</span></a><a class="btn-link update-source" href="https://www.crz.gov.sk/zmluva/12432889/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contract 103/2026 in the Central Register of Contracts</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-13-swan-takes-over-the-national-councils-streams" title="Copy link to this update" aria-label="Copy link to the update SWAN takes over the National Council&#39;s streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-01-law-requires-streams-and-archive-of-committee-meetings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-video" id="2021-09-01-law-requires-streams-and-archive-of-committee-meetings">
         <div class="update-meta">
           <time datetime="2021-09-01">2021-09-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">Law requires streams and archive of committee meetings</h3>
         <p class="update-text">An amendment of the Rules of Procedure Act (288/2021) obliges the Office of the National Council to stream every public sitting of the plenary and of the committees and to keep the recordings permanently accessible in a public archive on the parliament&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://static.slov-lex.sk/static/SK/ZZ/2021/288/vyhlasene_znenie.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Act 288/2021 on Slov-lex</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-09-01-law-requires-streams-and-archive-of-committee-meetings" title="Copy link to this update" aria-label="Copy link to the update Law requires streams and archive of committee meetings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-12-benestra-takes-over-the-national-councils-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-video" id="2018-06-12-benestra-takes-over-the-national-councils-streams">
         <div class="update-meta">
           <time datetime="2018-06-12">2018-06-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">BENESTRA takes over the National Council&#39;s streams</h3>
         <p class="update-text">BENESTRA replaced streamhosting.cz as the content delivery network for the live streams and video recordings of the National Council&#39;s sittings and press conferences, for 48 months, with MPEG-DASH and HLS among the formats.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.crz.gov.sk/3470140/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contract 99/2018 in the Central Register of Contracts</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-12-benestra-takes-over-the-national-councils-streams" title="Copy link to this update" aria-label="Copy link to the update BENESTRA takes over the National Council&#39;s streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update" id="2015-09-mediaportal-tv-nrsr-sk-launched-as-a-beta">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update topic-video" id="2015-09-mediaportal-tv-nrsr-sk-launched-as-a-beta">
         <div class="update-meta">
           <time datetime="2015-09">2015-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">MediaPortál tv.nrsr.sk launched as a beta</h3>
         <p class="update-text">In the first half of September the National Council launched the beta version of its MediaPortál at tv.nrsr.sk, with live streams of the plenary sittings and of press conferences. Users can filter the speeches by member of parliament or member of the government, and every speech can be downloaded; streams of committee meetings could follow.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nrsr.sk/web/Dynamic/DocumentPreview.aspx?DocID=460148" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Council annual report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-09-mediaportal-tv-nrsr-sk-launched-as-a-beta" title="Copy link to this update" aria-label="Copy link to the update MediaPortál tv.nrsr.sk launched as a beta"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update" id="2014-06-11-streamhosting-cz-delivers-the-national-councils-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update topic-video" id="2014-06-11-streamhosting-cz-delivers-the-national-councils-streams">
         <div class="update-meta">
           <time datetime="2014-06-11">2014-06-11</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">streamhosting.cz delivers the National Council&#39;s streams</h3>
         <p class="update-text">The Office of the National Council contracted the Prague company streamhosting.cz for four years to distribute the live streams and video recordings of the sittings over a content delivery network, with HLS for mobile devices.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.crz.gov.sk/1397169/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contract 22/2014 in the Central Register of Contracts</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-06-11-streamhosting-cz-delivers-the-national-councils-streams" title="Copy link to this update" aria-label="Copy link to the update streamhosting.cz delivers the National Council&#39;s streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2011</h2><article class="update" id="2011-03-07-dotankoch-sk-searches-national-council-debates-since-1998">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2011</h2><article class="update topic-data" id="2011-03-07-dotankoch-sk-searches-national-council-debates-since-1998">
         <div class="update-meta">
           <time datetime="2011-03-07">2011-03-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">dotankoch.sk searches National Council debates since 1998</h3>
         <p class="update-text">Ján Suchal and Dušan Zeleník, informatics students at the Slovak University of Technology in Bratislava, run dotankoch.sk, which takes the data of the National Council&#39;s website and offers a search in the debates since 1998, with statistics on members&#39; attendance, loyalty and activity in debates. The project started with the search in the debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://index.sme.sk/c/5795494/dotankoch-sk-a-demagog-sk-kontroluju-politikov.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SME article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-03-07-dotankoch-sk-searches-national-council-debates-since-1998" title="Copy link to this update" aria-label="Copy link to the update dotankoch.sk searches National Council debates since 1998"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2010</h2><article class="update" id="2010-05-18-pilot-web-broadcast-of-sittings-on-respublica-sk">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2010</h2><article class="update topic-video" id="2010-05-18-pilot-web-broadcast-of-sittings-on-respublica-sk">
         <div class="update-meta">
           <time datetime="2010-05-18">2010-05-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><span class="update-parliament">National Council of Slovakia</span></span>
         </div>
         <h3 class="update-title">Pilot web broadcast of sittings on respublica.sk</h3>
@@ -364,7 +392,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

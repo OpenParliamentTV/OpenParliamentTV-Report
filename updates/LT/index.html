@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Seimas of Lithuania">
   <meta property="og:description" content="17 updates on video technology, transcripts and open data of the Seimas of Lithuania: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/LT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LT.jpg?v=6b7a9d38e8">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LT.jpg?v=710517f861">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Seimas of Lithuania, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Seimas of Lithuania">
   <meta name="twitter:description" content="17 updates on video technology, transcripts and open data of the Seimas of Lithuania: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LT.jpg?v=6b7a9d38e8">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LT.jpg?v=710517f861">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,155 +198,172 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-16-seimas-tv-programme-on-digital-terrestrial-television">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-video" id="2026-06-16-seimas-tv-programme-on-digital-terrestrial-television">
         <div class="update-meta">
           <time datetime="2026-06-16">2026-06-16</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Seimas TV programme on digital terrestrial television</h3>
         <p class="update-text">The Seimas TV programme Seimas-tiesiogiai, with live broadcasts of sittings, press conferences and events, is retransmitted free-to-air across Lithuania on Telecentras&#39; digital terrestrial network and streamed on a YouTube channel of the same name. Cable networks and the Atviras Seimas YouTube channel continue to carry the broadcasts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=295324" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-16-seimas-tv-programme-on-digital-terrestrial-television" title="Copy link to this update" aria-label="Copy link to the update Seimas TV programme on digital terrestrial television"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-20-tender-to-rebuild-tais-and-tar-as-vytis">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-websites" id="2026-05-20-tender-to-rebuild-tais-and-tar-as-vytis">
         <div class="update-meta">
           <time datetime="2026-05-20">2026-05-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Tender to rebuild TAIS and TAR as VYTIS</h3>
         <p class="update-text">The Office of the Seimas tendered the rebuild of the legal acts information system TAIS, whose public part e-seimas.lrs.lt holds the stenograms, and of the Register of Legal Acts into the State Legislative Information System (VYTIS), with a central data store, a drafting tool and the migration of the data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/343635-2026" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-20-tender-to-rebuild-tais-and-tar-as-vytis" title="Copy link to this update" aria-label="Copy link to the update Tender to rebuild TAIS and TAR as VYTIS"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-30-tender-for-speech-recognition-of-the-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-ai" id="2025-09-30-tender-for-speech-recognition-of-the-sittings">
         <div class="update-meta">
           <time datetime="2025-09-30">2025-09-30</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Tender for speech recognition of the sittings</h3>
         <p class="update-text">The Office of the Seimas tendered stenogram software that transcribes the sittings by automatic speech recognition, with Lithuanian subtitles for live streams and recordings and speaker recognition; Tilde won the contract (award notice of 2026-09-29). The Office plans subtitles on all live streams of plenary sittings, public committee sittings and state events from 2027-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/636868-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/667559-2026" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=296072" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-30-tender-for-speech-recognition-of-the-sittings" title="Copy link to this update" aria-label="Copy link to the update Tender for speech recognition of the sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update" id="2025-07-14-speech-recognition-prepares-the-seimas-stenograms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update topic-ai" id="2025-07-14-speech-recognition-prepares-the-seimas-stenograms">
         <div class="update-meta">
           <time datetime="2025-07-14">2025-07-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Speech recognition prepares the Seimas stenograms</h3>
         <p class="update-text">When it presented its guidelines on the use of artificial intelligence, the Office of the Seimas stated that speech recognition systems already prepare the stenograms of the Seimas sittings automatically. The statement gives no date for the start of this use.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://jp.lt/seimas-atveria-kelia-dirbtiniam-intelektui-atsiras-ir-virtualus-asistentai/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ELTA article in Jūsų Panevėžys</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-07-14-speech-recognition-prepares-the-seimas-stenograms" title="Copy link to this update" aria-label="Copy link to the update Speech recognition prepares the Seimas stenograms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-10-seven-seimas-datasets-on-data-gov-lt">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-data" id="2024-05-10-seven-seimas-datasets-on-data-gov-lt">
         <div class="update-meta">
           <time datetime="2024-05-10">2024-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Seven Seimas datasets on data.gov.lt</h3>
         <p class="update-text">The Office of the Seimas published seven datasets on the national open data portal, among them the YouTube broadcasts of committee sittings, conferences and press conferences with their start and end times, the terms and sessions, an index of the archive&#39;s audio, video and text records, and the Register of Legal Acts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://vda.lrv.lt/en/news/data-of-the-office-of-the-seimas-of-the-republic-of-lithuania-have-been-opened" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">State Data Agency news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-10-seven-seimas-datasets-on-data-gov-lt" title="Copy link to this update" aria-label="Copy link to the update Seven Seimas datasets on data.gov.lt"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-data" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
         <div class="update-meta">
           <time datetime="2024-02-12">2024-02-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a></span></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V4 adds eight parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/TLKVWY" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V4 adds eight parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update" id="2022-02-04-sign-language-interpretation-of-key-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update topic-video" id="2022-02-04-sign-language-interpretation-of-key-sittings">
         <div class="update-meta">
           <time datetime="2022-02-04">2022-02-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of key sittings</h3>
         <p class="update-text">The Office of the Seimas interprets the main broadcasts into Lithuanian Sign Language: in plenary sittings the presentation of the session&#39;s work programme, the budget and the government&#39;s annual report, and, by priority, sittings of committees such as Social Affairs and Labour, Health or Human Rights.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=279812" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-02-04-sign-language-interpretation-of-key-sittings" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of key sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-07-corpus-of-seimas-plenary-debate-transcripts-since-1990">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-data" id="2021-07-07-corpus-of-seimas-plenary-debate-transcripts-since-1990">
         <div class="update-meta">
           <time datetime="2021-07-07">2021-07-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Corpus of Seimas plenary debate transcripts since 1990</h3>
         <p class="update-text">Researchers of Kaunas University of Technology and Vytautas Magnus University published on Zenodo the stenograms of the plenary sittings from 1990-03-10, downloaded from lrs.lt and e-seimas.lrs.lt and converted to TXT, CSV and XLSX, to be updated after each regular session. A copy is in the Lithuanian Data Archive for Social Sciences and Humanities (LiDA) from 2021-09-25.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/5117846" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">KTU and VMU dataset on Zenodo</span></a><a class="btn-link update-source" href="https://lida.dataverse.lt/dataset.xhtml?persistentId=hdl:21.12137/WVXN4V" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LiDA dataset record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-07-corpus-of-seimas-plenary-debate-transcripts-since-1990" title="Copy link to this update" aria-label="Copy link to the update Corpus of Seimas plenary debate transcripts since 1990"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
         <div class="update-meta">
           <time datetime="2021-05-10">2021-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><button type="button" class="type-badge update-more" aria-expanded="false">+7 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 2.0 adds twelve parliaments</h3>
         <p class="update-text">ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers&#39; Wikipedia articles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1388" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-10-parlamint-2-0-adds-twelve-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 2.0 adds twelve parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update" id="2021-03-03-seimas-tests-speech-recognition-for-stenograms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update topic-ai" id="2021-03-03-seimas-tests-speech-recognition-for-stenograms">
         <div class="update-meta">
           <time datetime="2021-03-03">2021-03-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Seimas tests speech recognition for stenograms</h3>
         <p class="update-text">The Office of the Seimas began testing the speech-to-text tool of the Semantika-2 project of Vytautas Magnus University, to speed up the stenograms of plenary and committee sittings and the subtitling of video recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=275159" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-03-seimas-tests-speech-recognition-for-stenograms" title="Copy link to this update" aria-label="Copy link to the update Seimas tests speech recognition for stenograms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-data" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><button type="button" class="type-badge update-more" aria-expanded="false">+8 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint grants for thirteen more parliaments</h3>
         <p class="update-text">ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/content/parlamint-call-new-languages" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN call page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-parlamint-grants-for-thirteen-more-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint grants for thirteen more parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-04-redesigned-lrs-lt-website-adds-a-video-library">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-video" id="2019-03-04-redesigned-lrs-lt-website-adds-a-video-library">
         <div class="update-meta">
           <time datetime="2019-03-04">2019-03-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Redesigned lrs.lt website adds a video library</h3>
         <p class="update-text">The Office of the Seimas replaced its website with a redesign made in-house, with a common page for the committees listing their sittings and broadcasts, and a video library (Mediateka) with recordings of sittings, press conferences and other events. The previous website stayed online for a while.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=264775" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-04-redesigned-lrs-lt-website-adds-a-video-library" title="Copy link to this update" aria-label="Copy link to the update Redesigned lrs.lt website adds a video library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update" id="2018-10-05-committee-sittings-streamed-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update topic-video" id="2018-10-05-committee-sittings-streamed-live-on-youtube">
         <div class="update-meta">
           <time datetime="2018-10-05">2018-10-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Committee sittings streamed live on YouTube</h3>
         <p class="update-text">From the week after 2018-10-05, the Office of the Seimas streams the sittings of committees and commissions live on its YouTube channel, starting with a few committees and covering all of them within about a month.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=261282" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-10-05-committee-sittings-streamed-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update Committee sittings streamed live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-12-seimas-relaunches-lrs-lt-from-the-e-seimas-project">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-websites" id="2015-10-12-seimas-relaunches-lrs-lt-from-the-e-seimas-project">
         <div class="update-meta">
           <time datetime="2015-10-12">2015-10-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">Seimas relaunches lrs.lt from the E.Seimas project</h3>
         <p class="update-text">The Office of the Seimas opened a rebuilt website at lrs.lt, developed in the EU-funded E.Seimas project, with e-petitions, public comments on draft legal acts and saved searches for registered users. The previous website stayed online during the transition.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lrs.lt/sip/portal.show?p_r=35403&amp;p_k=1&amp;p_t=200031" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Seimas press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-12-seimas-relaunches-lrs-lt-from-the-e-seimas-project" title="Copy link to this update" aria-label="Copy link to the update Seimas relaunches lrs.lt from the E.Seimas project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update" id="2015-09-10-manoseimas-lt-adds-mps-speeches-and-transcripts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update topic-data" id="2015-09-10-manoseimas-lt-adds-mps-speeches-and-transcripts">
         <div class="update-meta">
           <time datetime="2015-09-10">2015-09-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">ManoSeimas.lt adds MPs&#39; speeches and transcripts</h3>
         <p class="update-text">Transparency International Lithuania relaunched ManoSeimas.lt, which had shown how the members vote: each member&#39;s profile also shows how often and on which topics the member speaks, with the transcripts of the speeches, besides committee memberships, attendance and the bills the member proposed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://transparency.lt/en/manoseimaslt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Transparency International Lithuania news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-09-10-manoseimas-lt-adds-mps-speeches-and-transcripts" title="Copy link to this update" aria-label="Copy link to the update ManoSeimas.lt adds MPs&#39; speeches and transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update" id="2011-10-19-e-seimas-project-to-rebuild-website-and-seimas-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update topic-websites" id="2011-10-19-e-seimas-project-to-rebuild-website-and-seimas-tv">
         <div class="update-meta">
           <time datetime="2011-10-19">2011-10-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><span class="update-parliament">Seimas of Lithuania</span></span>
         </div>
         <h3 class="update-title">E.Seimas project to rebuild website and Seimas TV</h3>
@@ -354,7 +381,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

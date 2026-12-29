@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Naoero, Nauru">
   <meta property="og:description" content="6 updates on video technology, transcripts and open data of the Parliament of Naoero, Nauru: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NR/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NR.jpg?v=a2162a3346">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NR.jpg?v=2c376ea281">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Naoero, Nauru, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Naoero, Nauru">
   <meta name="twitter:description" content="6 updates on video technology, transcripts and open data of the Parliament of Naoero, Nauru: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NR.jpg?v=a2162a3346">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NR.jpg?v=2c376ea281">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,55 +198,61 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-own-parliament-website-planned-for-2026">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-websites" id="2026-07-own-parliament-website-planned-for-2026">
         <div class="update-meta">
           <time datetime="2026-07">2026-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">Own Parliament website planned for 2026</h3>
         <p class="update-text">The CPA Benchmarks report on the Parliament (self-assessment of 2026-01) states that the Parliament plans to launch its own website in 2026 and to publish bills and Acts there, and recommends searchable digital Hansard on it; the newest Hansard online is of 2007. Plenary sittings are carried live on television (Naoero Media News) and Radio Naoero, with updates on the Parliament&#39;s Facebook page; committee meetings are private and not streamed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cpahq.org/media/eqcddpn4/cpa-benchmarks-outcomes-report-naoero-august-2026_reduced.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CPA Benchmarks report</span></a><a class="btn-link update-source" href="https://www.cpahq.org/news/2026_01-benchmarks-nauru/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CPA news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-own-parliament-website-planned-for-2026" title="Copy link to this update" aria-label="Copy link to the update Own Parliament website planned for 2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-09-ronlaw-legal-database-relaunched-with-undp-funding">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-websites" id="2025-05-09-ronlaw-legal-database-relaunched-with-undp-funding">
         <div class="update-meta">
           <time datetime="2025-05-09">2025-05-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">RONLAW legal database relaunched with UNDP funding</h3>
         <p class="update-text">The Department of Justice and Border Control launched the updated RONLAW website at ronlaw.gov.nr, with new search features and electronic versions of the laws, funded by UNDP; government notices until then linked to ronlaw.gov.nr/nauru_lpms/. RONLAW holds the bills with their explanatory memoranda and second reading speeches, and the Government Gazette.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nauru.gov.nr/media/205165/nauru_bulletin__8_23_may2025__291_.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nauru Bulletin report of the minister&#39;s statement in Parliament</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-09-ronlaw-legal-database-relaunched-with-undp-funding" title="Copy link to this update" aria-label="Copy link to the update RONLAW legal database relaunched with UNDP funding"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-05-undp-project-plans-update-of-the-parliament-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-websites" id="2021-05-05-undp-project-plans-update-of-the-parliament-website">
         <div class="update-meta">
           <time datetime="2021-05-05">2021-05-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">UNDP project plans update of the Parliament website</h3>
         <p class="update-text">UNDP started the Nauru Accountable and Inclusive Governance (NAIG) project, funded by Australia and New Zealand, for the Parliament and the Electoral Commission. Its project document notes that the Parliament&#39;s website has not been updated since 2016 and plans to update it with a simple content management system; the 2022 work plan budgets a revamp of the website including hosting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://undpngddlsprod01.blob.core.windows.net/pdc/00127786-PPMNauru%20NAIG%20Project%20Document%20%28Prodoc%29%20Signed.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP project document</span></a><a class="btn-link update-source" href="https://undpngddlsprod01.blob.core.windows.net/pdc/00127786-PPM2022%20AWP%20%28approved%29.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NAIG work plan 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-05-undp-project-plans-update-of-the-parliament-website" title="Copy link to this update" aria-label="Copy link to the update UNDP project plans update of the Parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update" id="2019-07-12-copyright-act-excludes-hansard-and-bills-from-copyright">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update topic-data" id="2019-07-12-copyright-act-excludes-hansard-and-bills-from-copyright">
         <div class="update-meta">
           <time datetime="2019-07-12">2019-07-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">Copyright Act excludes Hansard and bills from copyright</h3>
         <p class="update-text">The Copyright Act 2019 came into force on its certification. Section 15(4) states that no copyright exists in the Hansard reports, in bills introduced into Parliament, in Acts, regulations and bylaws, or in court judgments, so the Hansard and the bills that RONLAW publishes can be reused without permission.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ronlaw.gov.nr/assets/docs/acts/2019/Copyright%20Act%202019_serv6.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Copyright Act 2019 on RONLAW</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-07-12-copyright-act-excludes-hansard-and-bills-from-copyright" title="Copy link to this update" aria-label="Copy link to the update Copyright Act excludes Hansard and bills from copyright"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update" id="2012-12-03-hansard-staff-attachment-at-the-parliament-of-victoria">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update topic-record" id="2012-12-03-hansard-staff-attachment-at-the-parliament-of-victoria">
         <div class="update-meta">
           <time datetime="2012-12-03">2012-12-03</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">Hansard staff attachment at the Parliament of Victoria</h3>
         <p class="update-text">The Director of Hansard and the Hansard Manager of the Parliament spent two weeks on a training attachment at the Parliament of Victoria, its twin under the CPA twinning programme, to learn about parliament administration and the workflow of Hansard production. The CPA Education Trust Fund paid for the attachment.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nauru.gov.nr/parliament-of-naoero/news-events/archive/staff-training.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-12-03-hansard-staff-attachment-at-the-parliament-of-victoria" title="Copy link to this update" aria-label="Copy link to the update Hansard staff attachment at the Parliament of Victoria"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2010</h2><article class="update" id="2010-12-21-hansard-recorded-digitally-online-publication-planned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2010</h2><article class="update topic-record" id="2010-12-21-hansard-recorded-digitally-online-publication-planned">
         <div class="update-meta">
           <time datetime="2010-12-21">2010-12-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NR/" data-code="NR" title="Show only the updates concerning Parliament of Naoero, Nauru">NR</a><span class="update-parliament">Parliament of Naoero, Nauru</span></span>
         </div>
         <h3 class="update-title">Hansard recorded digitally, online publication planned</h3>
@@ -254,7 +270,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

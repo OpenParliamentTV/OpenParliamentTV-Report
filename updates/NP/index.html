@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Federal Parliament of Nepal">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Federal Parliament of Nepal: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NP/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NP.jpg?v=837e8ab935">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NP.jpg?v=c6f01d9304">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Federal Parliament of Nepal, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Federal Parliament of Nepal">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Federal Parliament of Nepal: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NP.jpg?v=837e8ab935">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NP.jpg?v=c6f01d9304">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-04-digital-parliament-project-concept-paper-submitted-for-approval">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-general" id="2026-11-04-digital-parliament-project-concept-paper-submitted-for-approval">
         <div class="update-meta">
           <time datetime="2026-11-04">2026-11-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Digital Parliament project concept paper submitted for approval</h3>
         <p class="update-text">The Digital Parliament Project Coordination and Facilitation Committee, formed on 2026-08-31, submitted its concept paper for the Digital Parliament project to the Speaker, the Chair of the National Assembly and the Secretary General of the Federal Parliament for approval.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://hr.parliament.gov.np/en/news/1793872836" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Representatives news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-04-digital-parliament-project-concept-paper-submitted-for-approval" title="Copy link to this update" aria-label="Copy link to the update Digital Parliament project concept paper submitted for approval"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-16-digital-parliament-platform-in-trial-operation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-websites" id="2026-09-16-digital-parliament-platform-in-trial-operation">
         <div class="update-meta">
           <time datetime="2026-09-16">2026-09-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Digital Parliament platform in trial operation</h3>
         <p class="update-text">The Federal Parliament Secretariat started the trial operation of its Digital Parliament platform (digital.parliament.gov.np) for both chambers and their committees. Its sitting pages list each contribution with speaker, party, agenda item and an MP4 clip, for about half of the sittings from 2026-04.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ekantipur.com/news/2026/09/16/en/trial-operation-of-digital-parliament-platform-begins-32-25.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ekantipur report</span></a><a class="btn-link update-source" href="https://kathmandupost.com/national/2026/09/28/nepal-parliament-puts-lawmakers-attendance-online" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kathmandu Post report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-16-digital-parliament-platform-in-trial-operation" title="Copy link to this update" aria-label="Copy link to the update Digital Parliament platform in trial operation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-11-verbatim-transcription-of-sittings-contracted-to-diyo-ai">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-ai" id="2026-06-11-verbatim-transcription-of-sittings-contracted-to-diyo-ai">
         <div class="update-meta">
           <time datetime="2026-06-11">2026-06-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Verbatim transcription of sittings contracted to Diyo AI</h3>
         <p class="update-text">After a second call for quotations, the Federal Parliament Secretariat announced its intention to award Diyo AI Technology (Lalitpur) a contract to transcribe the members&#39; speeches and the proceedings of the sittings word for word from the audio and video recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://hr.parliament.gov.np/en/notices/1781178387" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Federal Parliament Secretariat notice of intent to award</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-11-verbatim-transcription-of-sittings-contracted-to-diyo-ai" title="Copy link to this update" aria-label="Copy link to the update Verbatim transcription of sittings contracted to Diyo AI"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-11-live-sign-language-interpretation-of-both-chambers-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-video" id="2026-05-11-live-sign-language-interpretation-of-both-chambers-sittings">
         <div class="update-meta">
           <time datetime="2026-05-11">2026-05-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Live sign-language interpretation of both chambers&#39; sittings</h3>
         <p class="update-text">The Federal Parliament Secretariat added live sign-language interpretation to the broadcast of the sittings of the House of Representatives and the National Assembly, after demands from disability rights groups. The Secretariat plans to make the arrangement permanent.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://kathmandupost.com/national/2026/05/15/nepal-s-parliament-is-now-accessible-in-sign-language-but-interpreters-face-challenges" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kathmandu Post report</span></a><a class="btn-link update-source" href="https://ekantipur.com/news/2026/05/15/those-who-interpret-parliament-meetings-in-sign-language-32-59.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ekantipur report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-11-live-sign-language-interpretation-of-both-chambers-sittings" title="Copy link to this update" aria-label="Copy link to the update Live sign-language interpretation of both chambers&#39; sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-21-contract-to-digitise-proceedings-cassettes-since-1991">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-record" id="2024-02-21-contract-to-digitise-proceedings-cassettes-since-1991">
         <div class="update-meta">
           <time datetime="2024-02-21">2024-02-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Contract to digitise proceedings cassettes since 1991</h3>
         <p class="update-text">The Federal Parliament Secretariat contracted the iGlobe Foundation to convert about 6,500 cassettes with the recorded proceedings of parliament from 1991 to the end of the Constituent Assembly to MP3 for a digital archive. The work was due by the end of Asar 2081 (2024-07).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.technologykhabar.com/2024/02/22/161940/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Technology Khabar report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-21-contract-to-digitise-proceedings-cassettes-since-1991" title="Copy link to this update" aria-label="Copy link to the update Contract to digitise proceedings cassettes since 1991"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-27-parliament-website-and-mobile-app-launched">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-websites" id="2017-07-27-parliament-website-and-mobile-app-launched">
         <div class="update-meta">
           <time datetime="2017-07-27">2017-07-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">Parliament website and mobile app launched</h3>
         <p class="update-text">Speaker Onsari Gharti Magar launched the website of the Legislature-Parliament (parliament.gov.np) and a mobile app, which give access to the business of the House and the status of the bills registered in Parliament.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thehimalayantimes.com/kathmandu/parliament-launches-website-mobile-app/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Himalayan Times report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-27-parliament-website-and-mobile-app-launched" title="Copy link to this update" aria-label="Copy link to the update Parliament website and mobile app launched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update" id="2017-house-sittings-broadcast-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update topic-video" id="2017-house-sittings-broadcast-live-on-youtube">
         <div class="update-meta">
           <time datetime="2017">2017</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><span class="update-parliament">Federal Parliament of Nepal</span></span>
         </div>
         <h3 class="update-title">House sittings broadcast live on YouTube</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

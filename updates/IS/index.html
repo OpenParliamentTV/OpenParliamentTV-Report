@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Icelandic Parliament">
   <meta property="og:description" content="12 updates on video technology, transcripts and open data of the Icelandic Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/IS/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-IS.jpg?v=ee06ff8628">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-IS.jpg?v=42d6005451">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Icelandic Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Icelandic Parliament">
   <meta name="twitter:description" content="12 updates on video technology, transcripts and open data of the Icelandic Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-IS.jpg?v=ee06ff8628">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-IS.jpg?v=42d6005451">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,110 +198,122 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-14-market-survey-for-a-new-parliament-website">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-websites" id="2026-01-14-market-survey-for-a-new-parliament-website">
         <div class="update-meta">
           <time datetime="2026-01-14">2026-01-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Market survey for a new parliament website</h3>
         <p class="update-text">Fjársýslan published, on behalf of the Althingi, a market survey for a new parliament website, asking vendors about their offer and technical options, with replies due on 2026-01-28.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.althingi.is/tilkynningar/markadskonnun-fyrir-nyjan-vef-althingis" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Alþingi notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-14-market-survey-for-a-new-parliament-website" title="Copy link to this update" aria-label="Copy link to the update Market survey for a new parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-23-new-parliament-website-planned-for-2025">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-websites" id="2024-02-23-new-parliament-website-planned-for-2025">
         <div class="update-meta">
           <time datetime="2024-02-23">2024-02-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">New parliament website planned for 2025</h3>
         <p class="update-text">The office of the Althingi is reviewing althingi.is, with a user survey run by the consultancy Sjá, and plans a new website for 2025.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.althingi.is/tilkynningar/netkonnun-framtidarsyn-fyrir-vef-althingis" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Alþingi notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-23-new-parliament-website-planned-for-2025" title="Copy link to this update" aria-label="Copy link to the update New parliament website planned for 2025"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
         <div class="update-meta">
           <time datetime="2021-05-10">2021-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><button type="button" class="type-badge update-more" aria-expanded="false">+7 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 2.0 adds twelve parliaments</h3>
         <p class="update-text">ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers&#39; Wikipedia articles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1388" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-10-parlamint-2-0-adds-twelve-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 2.0 adds twelve parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-data" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><button type="button" class="type-badge update-more" aria-expanded="false">+8 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint grants for thirteen more parliaments</h3>
         <p class="update-text">ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/content/parlamint-call-new-languages" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN call page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-parlamint-grants-for-thirteen-more-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint grants for thirteen more parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update" id="2020-05-igc-parl-corpus-of-althingi-proceedings-1911-2019">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update topic-data" id="2020-05-igc-parl-corpus-of-althingi-proceedings-1911-2019">
         <div class="update-meta">
           <time datetime="2020-05">2020-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">IGC-Parl corpus of Althingi proceedings, 1911–2019</h3>
         <p class="update-text">The first version of IGC-Parl, presented at ParlaCLARIN II, holds the Althingi speeches from 1911 to 2019, tagged and lemmatised, with metadata on speeches, speakers and parties and references to the sound and video recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://aclanthology.org/2020.parlaclarin-1.3/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper in the ACL Anthology</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-05-igc-parl-corpus-of-althingi-proceedings-1911-2019" title="Copy link to this update" aria-label="Copy link to the update IGC-Parl corpus of Althingi proceedings, 1911–2019"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update" id="2019-11-16-speech-recogniser-transcribes-the-members-speeches">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update topic-ai" id="2019-11-16-speech-recogniser-transcribes-the-members-speeches">
         <div class="update-meta">
           <time datetime="2019-11-16">2019-11-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Speech recogniser transcribes the members&#39; speeches</h3>
         <p class="update-text">The Althingi&#39;s speeches are transcribed first by a speech recogniser that Reykjavík University built under contract with the parliament; staff check and correct the output before the speeches are published on the website. The university handed the recogniser over formally on 2019-11-16, after it had transcribed about 640 hours of speeches.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20191117003437/https://www.althingi.is/tilkynningar/gervigreindur-talgreinir-skrair-raedur-althingismanna" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Alþingi notice (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-11-16-speech-recogniser-transcribes-the-members-speeches" title="Copy link to this update" aria-label="Copy link to the update Speech recogniser transcribes the members&#39; speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update" id="2019-01-29-scanned-althingistidindi-1845-2009-on-althingistidindi-is">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-record" id="2019-01-29-scanned-althingistidindi-1845-2009-on-althingistidindi-is">
         <div class="update-meta">
           <time datetime="2019-01-29">2019-01-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Scanned Alþingistíðindi 1845–2009 on althingistidindi.is</h3>
         <p class="update-text">The Speaker announced that the printed Alþingistíðindi, the official record of the parliament&#39;s documents and debates, are online from 1845 to 2009 at althingistidindi.is, scanned page by page.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://kjarninn.heimildin.is/frettir/2019-01-29-althingistidindi-fra-1845-til-2009-komin-netid/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kjarninn article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-29-scanned-althingistidindi-1845-2009-on-althingistidindi-is" title="Copy link to this update" aria-label="Copy link to the update Scanned Alþingistíðindi 1845–2009 on althingistidindi.is"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-01-althingis-parliamentary-speeches-aligned-speech-corpus">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-data" id="2017-07-01-althingis-parliamentary-speeches-aligned-speech-corpus">
         <div class="update-meta">
           <time datetime="2017-07-01">2017-07-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Althingi&#39;s Parliamentary Speeches aligned speech corpus</h3>
         <p class="update-text">CLARIN-IS published Althingi&#39;s Parliamentary Speeches (CC BY 4.0): recordings of speeches in the Althingi aligned with their transcripts and segmented, split into training, development and evaluation sets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://repository.clarin.is/repository/xmlui/handle/20.500.12537/277" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN-IS repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-01-althingis-parliamentary-speeches-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update Althingi&#39;s Parliamentary Speeches aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update" id="2017-02-03-request-for-information-on-new-parliamentary-systems">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update topic-record" id="2017-02-03-request-for-information-on-new-parliamentary-systems">
         <div class="update-meta">
           <time datetime="2017-02-03">2017-02-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Request for information on new parliamentary systems</h3>
         <p class="update-text">Ríkiskaup asked vendors, on behalf of the Althingi, for information on replacing the parliament&#39;s systems for sittings, speeches, votes and documents, which create the XML skeleton of each debate for the transcribers and publish the votes on the website. The recoding of these systems (þingmálakerfi) went to Programm ehf on 2018-06-26.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/43286-2017" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED prior information notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/363626-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-02-03-request-for-information-on-new-parliamentary-systems" title="Copy link to this update" aria-label="Copy link to the update Request for information on new parliamentary systems"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-07-contract-for-a-speech-recogniser-for-transcripts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-ai" id="2016-09-07-contract-for-a-speech-recogniser-for-transcripts">
         <div class="update-meta">
           <time datetime="2016-09-07">2016-09-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Contract for a speech recogniser for transcripts</h3>
         <p class="update-text">The Althingi and the engineering department of Reykjavík University signed a two-year contract to build a speech recogniser from recordings of the members&#39; speeches, as open-source software. In the second phase it is to be integrated into the parliament&#39;s systems as the first step of transcribing the speeches.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mbl.is/vidskipti/frettir/2016/09/07/gervigreind_a_althingi/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">mbl.is article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-09-07-contract-for-a-speech-recogniser-for-transcripts" title="Copy link to this update" aria-label="Copy link to the update Contract for a speech recogniser for transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2013</h2><article class="update" id="2013-09-01-parliament-speech-corpus-althingisumraedur-published">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2013</h2><article class="update topic-data" id="2013-09-01-parliament-speech-corpus-althingisumraedur-published">
         <div class="update-meta">
           <time datetime="2013-09-01">2013-09-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><span class="update-parliament">Icelandic Parliament</span></span>
         </div>
         <h3 class="update-title">Parliament Speech Corpus (Alþingisumræður) published</h3>
@@ -309,7 +331,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Cortes of Castilla-La Mancha, Spain">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Cortes of Castilla-La Mancha, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-CM/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-CM.jpg?v=4834c878b4">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-CM.jpg?v=8bf92afe03">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Cortes of Castilla-La Mancha, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Cortes of Castilla-La Mancha, Spain">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Cortes of Castilla-La Mancha, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-CM.jpg?v=4834c878b4">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-CM.jpg?v=8bf92afe03">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,75 +198,83 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update has-image" id="2026-09-03-live-ai-subtitles-for-plenary-sittings" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-video has-image" id="2026-09-03-live-ai-subtitles-for-plenary-sittings" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.cortesclm.es/index.php/8-noticias-general/1412-las-cortes-regionales-aprueban-tres-resoluciones-sobre-defensa-del-agua-del-sorbe-acogida-de-inmigrantes-y-extincion-de-incendios-forestales" target="_blank" rel="noopener" title="Cortes de Castilla-La Mancha press release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/8e060b10c360.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-09-03">2026-09-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Live AI subtitles for plenary sittings</h3>
         <p class="update-text">The first ordinary plenary sitting of the session period was the first with live subtitles that artificial intelligence generates from the words spoken in the chamber, almost in real time. The Cortes produce them with their own means under the technical direction of their staff.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesclm.es/index.php/8-noticias-general/1412-las-cortes-regionales-aprueban-tres-resoluciones-sobre-defensa-del-agua-del-sorbe-acogida-de-inmigrantes-y-extincion-de-incendios-forestales" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla-La Mancha press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-03-live-ai-subtitles-for-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Live AI subtitles for plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-08-parvel-transcribes-basque-parliament-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai" id="2026-01-08-parvel-transcribes-basque-parliament-sessions">
         <div class="update-meta">
           <time datetime="2026-01-08">2026-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes Basque Parliament sessions</h3>
         <p class="update-text">Parvel added the sessions of the Basque Parliament, the Cortes of Castilla-La Mancha and the Parliament of La Rioja to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-08-parvel-transcribes-basque-parliament-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Basque Parliament sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update" id="2025-12-01-subtitles-for-all-plenary-sittings-announced">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-video" id="2025-12-01-subtitles-for-all-plenary-sittings-announced">
         <div class="update-meta">
           <time datetime="2025-12-01">2025-12-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Subtitles for all plenary sittings announced</h3>
         <p class="update-text">The President of the Cortes announced that all plenary sittings will be subtitled, so that deaf people who do not use sign language can follow them.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesclm.es/index.php/8-noticias-general/1326-pleno-social-discapacidad-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla-La Mancha press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-01-subtitles-for-all-plenary-sittings-announced" title="Copy link to this update" aria-label="Copy link to the update Subtitles for all plenary sittings announced"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update" id="2023-12-04-arangur-to-transcribe-the-debates-of-the-cortes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update topic-record" id="2023-12-04-arangur-to-transcribe-the-debates-of-the-cortes">
         <div class="update-meta">
           <time datetime="2023-12-04">2023-12-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Arangur to transcribe the debates of the Cortes</h3>
         <p class="update-text">The Secretaría General awarded José Luis Pérez Pérez (Arangur Servicios Lingüísticos) the transcription and correction of the debates of the sittings of the bodies of the Cortes (contract 32/2023, tendered on 2023-10-09).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://contrataciondelestado.es/wps/poc?uri=deeplink%3Adetalle_licitacion&amp;idEvl=KJiNpRtkiUnIGlsa0Wad%2Bw%3D%3D" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Public Sector Contracting Platform, contract 32/2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-12-04-arangur-to-transcribe-the-debates-of-the-cortes" title="Copy link to this update" aria-label="Copy link to the update Arangur to transcribe the debates of the Cortes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update" id="2019-11-13-cortes-open-a-youtube-channel-with-live-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update topic-video" id="2019-11-13-cortes-open-a-youtube-channel-with-live-sittings">
         <div class="update-meta">
           <time datetime="2019-11-13">2019-11-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Cortes open a YouTube channel with live sittings</h3>
         <p class="update-text">The Cortes started a YouTube channel that streams the plenary sittings, committee meetings and institutional events live, as Facebook and the website do, and holds the videos of the press office. The same day the front page of the website was redesigned with a video section; its content stayed the same.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesclm.es/index.php/8-noticias-general/544-diseno-web" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla-La Mancha press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-11-13-cortes-open-a-youtube-channel-with-live-sittings" title="Copy link to this update" aria-label="Copy link to the update Cortes open a YouTube channel with live sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-11-plenary-sittings-interpreted-into-sign-language">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-video" id="2019-10-11-plenary-sittings-interpreted-into-sign-language">
         <div class="update-meta">
           <time datetime="2019-10-11">2019-10-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Plenary sittings interpreted into sign language</h3>
         <p class="update-text">The first three plenary sittings of the session period were interpreted into sign language. Later statements of the Cortes say that every plenary sitting and the main institutional events have been interpreted since the start of the legislature in 2019.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesclm.es/index.php/8-noticias-general/532-2019-11oct-convenioaccesibilidad" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla-La Mancha press release</span></a><a class="btn-link update-source" href="https://www.cortesclm.es/index.php/8-noticias-general/912-accesibilidad-cermi" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla-La Mancha press release of 2022-04-13</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-11-plenary-sittings-interpreted-into-sign-language" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings interpreted into sign language"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2019</h2><article class="update" id="2019-04-08-analogue-audiovisual-system-replaced-with-digital-equipment">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2019</h2><article class="update topic-video" id="2019-04-08-analogue-audiovisual-system-replaced-with-digital-equipment">
         <div class="update-meta">
           <time datetime="2019-04-08">2019-04-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><span class="update-parliament">Cortes of Castilla-La Mancha, Spain</span></span>
         </div>
         <h3 class="update-title">Analogue audiovisual system replaced with digital equipment</h3>
@@ -274,7 +292,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

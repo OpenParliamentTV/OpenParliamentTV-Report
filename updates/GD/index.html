@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Grenada">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Parliament of Grenada: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GD/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GD.jpg?v=fcdf539a53">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GD.jpg?v=9a433d5a60">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Grenada, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Grenada">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Parliament of Grenada: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GD.jpg?v=fcdf539a53">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GD.jpg?v=9a433d5a60">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,39 +198,43 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener" title="Philippines dataset card" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/19f7b65bb922.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-19">2026-12-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a></span>
         </div>
         <h3 class="update-title">Debate datasets of six parliaments on Hugging Face</h3>
         <p class="update-text">Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya&#39;s are CC0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/grenada-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Grenada dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/kenya-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kenya dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/nigeria-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nigeria dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Zealand dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Philippines dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Trinidad and Tobago dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" title="Copy link to this update" aria-label="Copy link to the update Debate datasets of six parliaments on Hugging Face"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-record has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/0ed41dcdce35.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-02-05">2026-02-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BZ/" data-code="BZ" title="Show only the updates concerning National Assembly of Belize">BZ</a><a class="type-badge update-code" href="../DM/" data-code="DM" title="Show only the updates concerning House of Assembly of Dominica">DM</a><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a></span>
         </div>
         <h3 class="update-title">Caribbean parliaments digitise records with ParlLink</h3>
         <p class="update-text">POPVOX Foundation&#39;s Digital Parliaments Project gave its partner parliaments (Belize, Dominica, Grenada, Jamaica, Saint Lucia and, through an MOU, Saint Kitts and Nevis) access to ParlLink in 2025-12: staff upload scans of legislative documents, which the open-source platform converts into structured data with OCR, accessible through an API or bulk download. A visit to Saint Lucia and Dominica in 2026-02 was planned to pilot mobile OCR for document digitisation. An AI transcription platform is planned for 2026.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-05-caribbean-parliaments-digitise-records-with-parllink" title="Copy link to this update" aria-label="Copy link to the update Caribbean parliaments digitise records with ParlLink"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-30-houses-of-parliament-relaunch-their-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-websites" id="2021-07-30-houses-of-parliament-relaunch-their-website">
         <div class="update-meta">
           <time datetime="2021-07-30">2021-07-30</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><span class="update-parliament">Parliament of Grenada</span></span>
         </div>
         <h3 class="update-title">Houses of Parliament relaunch their website</h3>
         <p class="update-text">The Grenada Houses of Parliament launched a redesigned website at grenadaparliament.gd, with sections for parliamentary business and public documents. Its document archive publishes the Hansard, order papers and minutes as PDFs.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://grenadaparliament.gd/website-launch/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Grenada Houses of Parliament announcement</span></a><a class="btn-link update-source" href="https://nowgrenada.com/2021/09/launch-of-parliament-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of Parliament notice on NOW Grenada</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-30-houses-of-parliament-relaunch-their-website" title="Copy link to this update" aria-label="Copy link to the update Houses of Parliament relaunch their website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update" id="2018-12-04-senate-sitting-broadcast-with-sign-language-interpretation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update topic-video" id="2018-12-04-senate-sitting-broadcast-with-sign-language-interpretation">
         <div class="update-meta">
           <time datetime="2018-12-04">2018-12-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><span class="update-parliament">Parliament of Grenada</span></span>
         </div>
         <h3 class="update-title">Senate sitting broadcast with sign-language interpretation</h3>
@@ -238,7 +252,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

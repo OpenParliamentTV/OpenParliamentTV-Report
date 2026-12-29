@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of South Africa">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the Parliament of South Africa: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ZA/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ZA.jpg?v=21004e0919">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ZA.jpg?v=fb230e6d7f">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of South Africa, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of South Africa">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the Parliament of South Africa: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ZA.jpg?v=21004e0919">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ZA.jpg?v=fb230e6d7f">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,139 +198,154 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-29-tender-to-edit-backlog-of-unrevised-hansards">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-record" id="2026-10-29-tender-to-edit-backlog-of-unrevised-hansards">
         <div class="update-meta">
           <time datetime="2026-10-29">2026-10-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Tender to edit backlog of unrevised Hansards</h3>
         <p class="update-text">Parliament requested quotations for the final editing of a backlog of unrevised Hansards, about 25,000 audio minutes in all official spoken languages, to publish them as the Revised Hansard on its website. The request closed on 2026-11-04.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.gov.za/storage/app/media/BidDocuments/2026/10-october/29-10-2026/RFQ_1108-2026.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament request for quotation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-29-tender-to-edit-backlog-of-unrevised-hansards" title="Copy link to this update" aria-label="Copy link to the update Tender to edit backlog of unrevised Hansards"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update topic-record has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/4a228bd16fe8.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-08-27">2026-08-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">African parliaments join the Digital Parliaments Project</h3>
         <p class="update-text">POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-08-27-african-parliaments-join-the-digital-parliaments-project" title="Copy link to this update" aria-label="Copy link to the update African parliaments join the Digital Parliaments Project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-06-tender-for-speech-recognition-in-hansard-production">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-ai" id="2025-02-06-tender-for-speech-recognition-in-hansard-production">
         <div class="update-meta">
           <time datetime="2025-02-06">2025-02-06</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Tender for speech recognition in Hansard production</h3>
         <p class="update-text">Parliament requested quotations for 30 licences of an automatic speech recognition system to assist its Reporting Unit in producing the Hansard, which reporters had so far transcribed manually. The request closed on 2025-02-14.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.gov.za/storage/app/media/BidDocuments/2025/2-february/06-02-2025/RFQ_Automatic_Speech_Recognition_Software_Licenses_06_feb_25_M1.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament request for quotation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-06-tender-for-speech-recognition-in-hansard-production" title="Copy link to this update" aria-label="Copy link to the update Tender for speech recognition in Hansard production"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update has-image" id="2025-afrispeech-parliament-speech-test-set" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-data has-image" id="2025-afrispeech-parliament-speech-test-set" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2511.14255v1" target="_blank" rel="noopener" title="Intron Health paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/7dc01654e19d.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">AfriSpeech-Parliament speech test set</h3>
         <p class="update-text">Intron Health published AfriSpeech-Parliament on Hugging Face (gated, CC BY-NC-SA 4.0): 16-second clips from the YouTube channels of the parliaments of Ghana, Kenya, Nigeria and South Africa, with manual transcripts. It is a test set without video IDs or offsets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2511.14255v1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Intron Health paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-afrispeech-parliament-speech-test-set" title="Copy link to this update" aria-label="Copy link to the update AfriSpeech-Parliament speech test set"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-09-home-corpora-of-ghanaian-and-south-african-speeches">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-data" id="2024-10-09-home-corpora-of-ghanaian-and-south-african-speeches">
         <div class="update-meta">
           <time datetime="2024-10-09">2024-10-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">HOME corpora of Ghanaian and South African speeches</h3>
         <p class="update-text">Researchers of the HOME project (Institute of Social Sciences, University of Lisbon) published on Harvard Dataverse (CC0 1.0) the plenary speeches of the Parliament of Ghana from 2005-01 to 2024-07 and of the South African Parliament from 1999-06 to 2024-05, extracted from the Hansards, one CSV row per utterance with speaker, party and gender. A third dataset holds the South African parliamentary questions from 2006 to 2024.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/HISX4G" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">HOME Project dataset record on Harvard Dataverse</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-09-home-corpora-of-ghanaian-and-south-african-speeches" title="Copy link to this update" aria-label="Copy link to the update HOME corpora of Ghanaian and South African speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update" id="2023-11-17-tender-for-free-to-air-tv-and-radio-strategy">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update topic-video" id="2023-11-17-tender-for-free-to-air-tv-and-radio-strategy">
         <div class="update-meta">
           <time datetime="2023-11-17">2023-11-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Tender for free-to-air TV and radio strategy</h3>
         <p class="update-text">Parliament invited quotations for a review of its broadcasting strategy and a five-year implementation plan, as it moves its 24-hour television channel to a free-to-air platform and sets up a dedicated radio channel in phases.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.tenderinfo.org/south-africa/tender/94441455" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TenderInfo copy of the Parliament tender notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-11-17-tender-for-free-to-air-tv-and-radio-strategy" title="Copy link to this update" aria-label="Copy link to the update Tender for free-to-air TV and radio strategy"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-01-sabc-to-turn-parliamentary-channel-into-news-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-video" id="2023-02-01-sabc-to-turn-parliamentary-channel-into-news-channel">
         <div class="update-meta">
           <time datetime="2023-02-01">2023-02-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">SABC to turn parliamentary channel into news channel</h3>
         <p class="update-text">The SABC announced that its DTT channel, which had carried only parliamentary proceedings since 2019, would become a 24-hour news channel in African languages from 2023-04 that still covers parliamentary proceedings, and would be added to its streaming platform.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sabc.co.za/sabc/media-statement-sabc-launches-news-channel-for-african-languages/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SABC media statement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-01-sabc-to-turn-parliamentary-channel-into-news-channel" title="Copy link to this update" aria-label="Copy link to the update SABC to turn parliamentary channel into news channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-22-virtual-meeting-rules-require-live-streaming">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-video" id="2020-04-22-virtual-meeting-rules-require-live-streaming">
         <div class="update-meta">
           <time datetime="2020-04-22">2020-04-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Virtual meeting rules require live streaming</h3>
         <p class="update-text">Both Houses published rules for virtual sittings and committee meetings during the Covid-19 lockdown; the National Assembly&#39;s rules require a virtual meeting to be live-streamed wherever possible. By 2020-05-15 the virtual committee meetings were open to the public and broadcast on the Parliament TV channel, YouTube, social media, community radio and the audio platform iono.fm.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.gov.za/press-releases/rules-virtual-parliament-meetings" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament press release on the rules</span></a><a class="btn-link update-source" href="https://www.parliament.gov.za/press-releases/parliament-holds-its-100th-virtual-committee-meeting" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament press release on the 100th virtual meeting</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-22-virtual-meeting-rules-require-live-streaming" title="Copy link to this update" aria-label="Copy link to the update Virtual meeting rules require live streaming"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update" id="2018-10-31-parliamentary-channel-moves-to-free-to-air-dtt">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update topic-video" id="2018-10-31-parliamentary-channel-moves-to-free-to-air-dtt">
         <div class="update-meta">
           <time datetime="2018-10-31">2018-10-31</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Parliamentary channel moves to free-to-air DTT</h3>
         <p class="update-text">The Minister of Communications told the National Assembly that the parliamentary channel, which the SABC had hosted on MultiChoice&#39;s pay-TV platform, was moving to free-to-air television, and that it could already be received on digital terrestrial television (DTT) set-top boxes in some areas. The SABC later stated that the channel, with parliamentary proceedings only, was publicly available on DTT from 2019.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sabcnews.com/sabcnews/sabc-urged-to-sell-own-contents/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SABC News report on the Minister&#39;s reply</span></a><a class="btn-link update-source" href="https://www.sabc.co.za/sabc/media-statement-sabc-launches-news-channel-for-african-languages/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SABC media statement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-10-31-parliamentary-channel-moves-to-free-to-air-dtt" title="Copy link to this update" aria-label="Copy link to the update Parliamentary channel moves to free-to-air DTT"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update" id="2017-03-29-hansard-reporters-try-a-speech-transcription-platform">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update topic-ai" id="2017-03-29-hansard-reporters-try-a-speech-transcription-platform">
         <div class="update-meta">
           <time datetime="2017-03-29">2017-03-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Hansard reporters try a speech transcription platform</h3>
         <p class="update-text">North-West University&#39;s Multilingual Speech Technologies group, funded by the Department of Arts and Culture, built a prototype open-source web platform that drafts transcripts from audio in English, isiZulu and Setswana. Parliament&#39;s reporting unit took part in its first user trial in 2015, and a Parliament-specific application server was built as a proof of concept.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://news.nwu.ac.za/south-african-web-based-platform-speech-transcription" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">North-West University news item</span></a><a class="btn-link update-source" href="https://repo.sadilar.org/items/5a446038-67ee-43c6-ac29-f4dc8fc39db1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SADiLaR repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-03-29-hansard-reporters-try-a-speech-transcription-platform" title="Copy link to this update" aria-label="Copy link to the update Hansard reporters try a speech transcription platform"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-29-court-voids-rule-hiding-disorder-from-broadcast-feed">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-video" id="2016-09-29-court-voids-rule-hiding-disorder-from-broadcast-feed">
         <div class="update-meta">
           <time datetime="2016-09-29">2016-09-29</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">Court voids rule hiding disorder from broadcast feed</h3>
         <p class="update-text">The Supreme Court of Appeal declared unconstitutional the provisions of Parliament&#39;s broadcasting policy and rules that kept the official television feed on the Speaker or the Chair during disorder in the Chamber. The case arose from the 2015 State of the Nation Address, when the feed did not show security staff removing members from the Chamber.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.supremecourtofappeal.org.za/images/judgments/2016/sca2016-142ms.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Supreme Court of Appeal media summary</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-09-29-court-voids-rule-hiding-disorder-from-broadcast-feed" title="Copy link to this update" aria-label="Copy link to the update Court voids rule hiding disorder from broadcast feed"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-09-nchlt-speech-ii-corpus-from-parliament-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-data" id="2016-05-09-nchlt-speech-ii-corpus-from-parliament-recordings">
         <div class="update-meta">
           <time datetime="2016-05-09">2016-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">NCHLT Speech II corpus from Parliament recordings</h3>
         <p class="update-text">The CSIR Meraka Institute released the NCHLT Speech II Corpus (CC BY 3.0 ZA): English audio segments from Parliament recordings, aligned with the Hansard text, with each segment&#39;s start and end time in XML. SADiLaR distributes it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://repo.sadilar.org/items/5c608f14-7eba-4c83-8f56-36762f403124" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SADiLaR repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-05-09-nchlt-speech-ii-corpus-from-parliament-recordings" title="Copy link to this update" aria-label="Copy link to the update NCHLT Speech II corpus from Parliament recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update" id="2015-03-31-pmg-api-opens-17-years-of-parliamentary-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update topic-data" id="2015-03-31-pmg-api-opens-17-years-of-parliamentary-data">
         <div class="update-meta">
           <time datetime="2015-03-31">2015-03-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">PMG API opens 17 years of parliamentary data</h3>
         <p class="update-text">Code for South Africa, which built the new website of the Parliamentary Monitoring Group, announced the PMG API at api.pmg.org.za under CC BY 3.0 ZA. It serves the minutes and summaries of more than 18,000 committee meetings, the Hansards and minutes of over 600 plenary sittings, the bills and the committee audio recordings; the reports of a few committees need a subscription.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://code4sa.org/2015/03/31/17-years-parliamentary-info.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Code for South Africa blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-03-31-pmg-api-opens-17-years-of-parliamentary-data" title="Copy link to this update" aria-label="Copy link to the update PMG API opens 17 years of parliamentary data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2014</h2><article class="update" id="2014-02-peoples-assembly-website-publishes-hansard-by-member">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2014</h2><article class="update topic-data" id="2014-02-peoples-assembly-website-publishes-hansard-by-member">
         <div class="update-meta">
           <time datetime="2014-02">2014-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><span class="update-parliament">Parliament of South Africa</span></span>
         </div>
         <h3 class="update-title">People&#39;s Assembly website publishes Hansard by member</h3>
@@ -338,7 +363,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

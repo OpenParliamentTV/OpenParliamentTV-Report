@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: video technology and open data in parliaments">
   <meta property="og:description" content="Monitoring launches, changes, shutdowns, plans and events concerning video technology, transcripts and open data in parliaments.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates.jpg?v=4239906435">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates.jpg?v=dc2c1e0a12">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates: the page, with its filters and the newest updates on parliamentary video, transcripts and open data">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: video technology and open data in parliaments">
   <meta name="twitter:description" content="Monitoring launches, changes, shutdowns, plans and events concerning video technology, transcripts and open data in parliaments.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates.jpg?v=4239906435">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates.jpg?v=dc2c1e0a12">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,469 +198,519 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data" id="2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols">
         <div class="update-meta">
           <time datetime="2026-12-28">2026-12-28</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="IL/" data-code="IL" title="Show only the updates concerning Knesset, Israel">IL</a><span class="update-parliament">Knesset, Israel</span></span>
         </div>
         <h3 class="update-title">KnessetLM data and MCP server for Knesset protocols</h3>
         <p class="update-text">Omri Yeshaya released the data package of KnessetLM (MIT) on GitHub: the committee and plenary protocols of the 24th and 25th Knessets up to 2026-08 as JSON and in an SQLite database, with their speeches and with topics and positions written by AI (Gemini). The project&#39;s site meorav.com (Meorav Yerushalmi) shows the protocols and offers a free read-only REST API and an MCP server without registration.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/omriysh/knesset-lm/releases/tag/data-2026-12-28" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release</span></a><a class="btn-link update-source" href="https://github.com/omriysh/knesset-lm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub README</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-28-knessetlm-data-and-mcp-server-for-knesset-protocols" title="Copy link to this update" aria-label="Copy link to the update KnessetLM data and MCP server for Knesset protocols"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://api.openparldata.ch/mcp" target="_blank" rel="noopener" title="OpenParlData.ch MCP page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/5e08ff9a00e8.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-27">2026-12-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="CH/" data-code="CH" title="Show only the updates concerning Swiss Federal Assembly">CH</a><span class="update-parliament">Swiss Federal Assembly</span></span>
         </div>
         <h3 class="update-title">OpenParlData MCP server for Swiss parliamentary data</h3>
         <p class="update-text">OpenParlData.ch registered a read-only MCP server at api.openparldata.ch/mcp in the official MCP Registry. Without a login or key, it lets AI assistants search and read the affairs, votes, speeches, meetings and documents of the federal, cantonal and municipal parliaments that OpenParlData harmonises, under CC BY 4.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://api.openparldata.ch/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OpenParlData.ch MCP page</span></a><a class="btn-link update-source" href="https://registry.modelcontextprotocol.io/v0/servers/ch.openparldata%2Fparliament-data/versions/1.0.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">MCP Registry record</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data" title="Copy link to this update" aria-label="Copy link to the update OpenParlData MCP server for Swiss parliamentary data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos">
         <div class="update-meta">
           <time datetime="2026-12-26">2026-12-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><span class="update-parliament">Congress of Paraguay</span></span>
         </div>
         <h3 class="update-title">Congreso Abierto adds Deputies&#39; debates and session videos</h3>
         <p class="update-text">The independent site Congreso Abierto (congresoabiertopy.com) added a Debate section that splits the Diarios de Sesiones of the Chamber of Deputies from 2023-07 into contributions by speaker, searchable and each linked to its page in the PDF; the split text is in the project&#39;s GitHub repository. The section also links the official audio of the Deputies&#39; sittings since 2025-01 and the YouTube videos of the sittings of both chambers since 2023-07, matched to the sittings by clock time.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/alexisdickpy/congresoabiertopy/pull/235" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congreso Abierto pull request on the debates</span></a><a class="btn-link update-source" href="https://github.com/alexisdickpy/congresoabiertopy/pull/238" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congreso Abierto pull request on audio and video</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-26-congreso-abierto-adds-deputies-debates-and-session-videos" title="Copy link to this update" aria-label="Copy link to the update Congreso Abierto adds Deputies&#39; debates and session videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-23-tender-for-the-senate-image-production-centre">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-23-tender-for-the-senate-image-production-centre">
         <div class="update-meta">
           <time datetime="2026-12-23">2026-12-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><span class="update-parliament">Spanish Parliament</span></span>
         </div>
         <h3 class="update-title">Tender for the Senate image production centre</h3>
         <p class="update-text">The Senate opened a tender for the services of its image production centre (Centro de Producción de Imagen): coverage, production and recording of the institutional signal of its parliamentary activity, distribution of the recordings and first-level maintenance of the audiovisual equipment, for one year with up to four annual extensions. The contract follows the television management service that Mediatem Canales Temáticos runs under a contract of 2022, which ends on 2026-12-31, and widens the audiovisual coverage of the chamber.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/897346-2026" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate contract notice on TED</span></a><a class="btn-link update-source" href="https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;DocumentIdParam=OYmJcrSaOFDHzTciIabsFxL8DCYB/s0kMWcrPw2%2Be27ZH4uHo4Q5c3eCGfR7pKqVCef3V1pV6daKPZcRT0ukLsnlvm1%2BwIEgAdN3Yhkmh/GB0nvVKRzfe4rpHcnlPhSZ" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate justification report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-23-tender-for-the-senate-image-production-centre" title="Copy link to this update" aria-label="Copy link to the update Tender for the Senate image production centre"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages">
         <div class="update-meta">
           <time datetime="2026-12-22">2026-12-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><span class="update-parliament">Parliament of Ghana</span></span>
         </div>
         <h3 class="update-title">KNUST prototype searches the Hansard in Ghanaian languages</h3>
         <p class="update-text">At the African Statistics Day celebration in Parliament, a team of the Kwame Nkrumah University of Science and Technology (KNUST) showed Amaneɛbɔ, a prototype that answers typed or spoken questions on the Hansard in English, Twi, Ga and Ewe, with citations to the records. A rebuild and a pilot with the Hansard Department are to follow. At the same event, the Government Statistician said the Ghana Statistical Service supports Parliament in digitising its Hansards to make the proceedings searchable.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://omanghana.com/news/knust-team-builds-ai-tool-that-lets-ghanaians-search-parliament-debates-in-twi-ga-and-ewe/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Oman Ghana report</span></a><a class="btn-link update-source" href="https://ghanaiantimes.com.gh/expedite-passage-of-new-statistics-bill-in-2027-govt-statistician-urges-parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ghanaian Times report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages" title="Copy link to this update" aria-label="Copy link to the update KNUST prototype searches the Hansard in Ghanaian languages"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-22-only-the-office-may-film-plenary-sittings">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-22-only-the-office-may-film-plenary-sittings">
         <div class="update-meta">
           <time datetime="2026-12-22">2026-12-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><span class="update-parliament">National Assembly of Hungary</span></span>
         </div>
         <h3 class="update-title">Only the Office may film plenary sittings</h3>
         <p class="update-text">The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Telex report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-22-only-the-office-may-film-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Only the Office may film plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell across wide"><article class="update has-image" id="2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos" style="--image-width:800;--image-height:420">
+      </article></div><div class="updates-cell wide"><article class="update topic-ai has-image" id="2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://dixipolis.com/connecteur-ia" target="_blank" rel="noopener" title="Dixipolis connector page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/23b6732c05fa.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-21">2026-12-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a></span>
         </div>
         <h3 class="update-title">Dixipolis MCP connector searches debates and political videos</h3>
         <p class="update-text">Dixipolis presented a connector that lets AI assistants search its database through a public MCP server (dixipolis.com/api/mcp), without an account. Its read-only tools search the plenary interventions of the National Assembly by words, speaker, group and date with a link to the official report, the debates of the National Assembly since 2017, of the Senate and of the European Parliament, and the media statements of French politicians with a link to the second in the video.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dixipolis.com/en/journal/montages/dixipolis-dans-chatgpt-et-claude" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dixipolis journal video</span></a><a class="btn-link update-source" href="https://dixipolis.com/connecteur-ia" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dixipolis connector page</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-21-dixipolis-mcp-connector-searches-debates-and-political-videos" title="Copy link to this update" aria-label="Copy link to the update Dixipolis MCP connector searches debates and political videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts">
         <div class="update-meta">
           <time datetime="2026-12-20">2026-12-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">e-Bangladesh Parliament to launch with AI transcripts</h3>
         <p class="update-text">The parliament&#39;s e-Parliament project implementation committee reviewed the final development project proposal of the e-Bangladesh Parliament, prepared with UNDP support, and set its launch for 2027-03-26, with full implementation by 2030. Members&#39; speeches are to be transcribed and stored automatically with AI, questions, answers and votes handled digitally, and the books and records of the parliament library digitised and opened to the public.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://viewsbangladesh.com/eparliament-project-to-launch-on-march-26-full-implementation-targeted-for-2030/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Views Bangladesh report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts" title="Copy link to this update" aria-label="Copy link to the update e-Bangladesh Parliament to launch with AI transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles">
         <div class="update-meta">
           <time datetime="2026-12-20">2026-12-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a><span class="update-parliament">National Diet of Japan</span></span>
         </div>
         <h3 class="update-title">House of Representatives Internet TV relaunched with subtitles</h3>
         <p class="update-text">The House of Representatives relaunched its Internet TV site with subtitles from automatic speech recognition for the deliberations from 2026-12-20, playback of live streams from their start, keyword search and a layout for smartphones. The Japanese pages moved from shugiintv.go.jp/jp/index.php to shugiintv.go.jp/index.php, and the address of every Japanese page changed; the old addresses are forwarded for the time being.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.shugiintv.go.jp/index.php" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Representatives Internet TV notice</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-20-house-of-representatives-internet-tv-relaunched-with-subtitles" title="Copy link to this update" aria-label="Copy link to the update House of Representatives Internet TV relaunched with subtitles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches">
         <div class="update-meta">
           <time datetime="2026-12-19">2026-12-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><span class="update-parliament">National Congress of Brazil</span></span>
         </div>
         <h3 class="update-title">congresso-mcp server for Chamber and Senate speeches</h3>
         <p class="update-text">Oleg Antonov published congresso-mcp (MIT) on PyPI and GitHub, an MCP server through which AI assistants query the open data of the Chamber of Deputies and the Federal Senate: bills, roll-call votes, agendas, committees, expense quotas, the speeches of a deputy with shortened transcripts and the full text of Senate speeches.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://pypi.org/project/congresso-mcp/0.1.0/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PyPI release 0.1.0</span></a><a class="btn-link update-source" href="https://github.com/olegantonov/congresso-mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub README</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-19-congresso-mcp-server-for-chamber-and-senate-speeches" title="Copy link to this update" aria-label="Copy link to the update congresso-mcp server for Chamber and Senate speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell across wide"><article class="update has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell wide"><article class="update topic-data has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener" title="Philippines dataset card" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/19f7b65bb922.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-19">2026-12-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a></span>
         </div>
         <h3 class="update-title">Debate datasets of six parliaments on Hugging Face</h3>
         <p class="update-text">Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya&#39;s are CC0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/grenada-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Grenada dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/kenya-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kenya dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/nigeria-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nigeria dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Zealand dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Philippines dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Trinidad and Tobago dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" title="Copy link to this update" aria-label="Copy link to the update Debate datasets of six parliaments on Hugging Face"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026">
         <div class="update-meta">
           <time datetime="2026-12-18">2026-12-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Plenary debates corpus by speaker turn, 2014–2026</h3>
         <p class="update-text">Tunisian Parliamentary Debates 2014-2026 was published on Hugging Face (CC BY 4.0) with a preprint that analyses it: the verbatim records of 722 plenary sittings of the Assembly of the Representatives of the People from 2014-12 to 2026-11, taken from the PDFs of archive.arp.tn (OCR for the scanned ones) and split into speaker turns, each with the speaker as written in the record and a link to the PDF.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a><a class="btn-link update-source" href="https://zenodo.org/records/25400736" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">preprint on Zenodo</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026" title="Copy link to this update" aria-label="Copy link to the update Plenary debates corpus by speaker turn, 2014–2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video">
         <div class="update-meta">
           <time datetime="2026-12-17">2026-12-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><span class="update-parliament">States General of the Netherlands</span></span>
         </div>
         <h3 class="update-title">dutch-data MCP server reads House stenograms and video</h3>
         <p class="update-text">dutch-data (MIT) was published on npm and GitHub, an MCP server, a command-line tool and a plugin for an AI coding assistant, for Dutch public data. Its Tweede Kamer tools return the stenogram of a debate speech by speech from the House&#39;s open data and, from version 0.2.0 of the same day, a Debat Direct link and an HLS clip for each speech through the undocumented Debat Direct API.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/j3lte/dutch-data/releases/tag/v0.1.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release v0.1.0</span></a><a class="btn-link update-source" href="https://github.com/j3lte/dutch-data/releases/tag/v0.2.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release v0.2.0</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-17-dutch-data-mcp-server-reads-house-stenograms-and-video" title="Copy link to this update" aria-label="Copy link to the update dutch-data MCP server reads House stenograms and video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-17-historic-hansard-test-version-extends-to-2025" style="--image-width:600;--image-height:315">
+      </article></div><div class="updates-cell"><article class="update topic-record has-image" id="2026-12-17-historic-hansard-test-version-extends-to-2025" style="--image-width:600;--image-height:315">
         <a class="update-image" href="https://updates.timsherratt.org/2026/12/17/working-on-a-new-version.html" target="_blank" rel="noopener" title="Tim Sherratt blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/f71176eace14.webp" width="600" height="315" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-17">2026-12-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><span class="update-parliament">Parliament of Australia</span></span>
         </div>
         <h3 class="update-title">Historic Hansard test version extends to 2025</h3>
         <p class="update-text">Tim Sherratt put a test version of a rebuilt Historic Hansard online at Wragge Labs, made from his harvest of Commonwealth Hansard to 2025, with processing scripts for the format used after 1980. The test version lacks search and indexes; once complete, it is to replace historichansard.net, which presents the debates of both Houses from 1901 to 1980.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://updates.timsherratt.org/2026/12/17/working-on-a-new-version.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tim Sherratt blog post</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-17-historic-hansard-test-version-extends-to-2025" title="Copy link to this update" aria-label="Copy link to the update Historic Hansard test version extends to 2025"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/" target="_blank" rel="noopener" title="Congressional Data Coalition post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/4920f82e48ef.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-15">2026-12-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Dataset links House hearings to committee YouTube videos</h3>
         <p class="update-text">The American Governance Institute released house-hearing-videos, an open-source pipeline and dataset (CC0) that matches the House committee hearings of the 111th to 119th Congresses on Congress.gov with the videos on the committees&#39; YouTube channels. Its crosswalk holds 7,365 hearing-to-video links from matching methods with at least 95% measured precision, 3,527 of which Congress.gov does not link, and keeps the matches of lower precision in a separate review list.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition post</span></a><a class="btn-link update-source" href="https://github.com/tandemgov/house-hearing-videos" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">house-hearing-videos repository</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" title="Copy link to this update" aria-label="Copy link to the update Dataset links House hearings to committee YouTube videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-14-speaker-orders-digital-archive-of-records-since-1999">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2026-12-14-speaker-orders-digital-archive-of-records-since-1999">
         <div class="update-meta">
           <time datetime="2026-12-14">2026-12-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Speaker orders digital archive of records since 1999</h3>
         <p class="update-text">The Speaker of the House of Representatives directed the Clerks of the National Assembly and of the House to compile, verify and digitise the House&#39;s Votes and Proceedings and Hansard since 1999, with the National Assembly Library, in an archive searchable by date, session and subject. The records are to be published in stages, and the Committee on Rules and Business is to propose deadlines for uploading the records after each sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thejournalnigeria.com/abbas-orders-digitisation-of-national-assembly-records-from-1999/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Journal Nigeria report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-14-speaker-orders-digital-archive-of-records-since-1999" title="Copy link to this update" aria-label="Copy link to the update Speaker orders digital archive of records since 1999"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-11-tender-for-live-streaming-systems-in-committee-rooms">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-11-tender-for-live-streaming-systems-in-committee-rooms">
         <div class="update-meta">
           <time datetime="2026-12-11">2026-12-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><span class="update-parliament">House of Representatives of Cyprus</span></span>
         </div>
         <h3 class="update-title">Tender for live streaming systems in committee rooms</h3>
         <p class="update-text">The House of Representatives opened a tender for four systems that record committee meetings and stream them live online, one for each room in which its committees meet; the plenary hall already has such a system. Which committee meetings are streamed is to be decided case by case under the rules amended in 2026-04.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.reporter.com.cy/article/1495408" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Reporter article</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-11-tender-for-live-streaming-systems-in-committee-rooms" title="Copy link to this update" aria-label="Copy link to the update Tender for live streaming systems in committee rooms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-10-sign-language-and-subtitles-of-stream-tendered-anew">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-10-sign-language-and-subtitles-of-stream-tendered-anew">
         <div class="update-meta">
           <time datetime="2026-12-10">2026-12-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="DE-BE/" data-code="DE-BE" title="Show only the updates concerning Berlin House of Representatives, Germany">DE-BE</a><span class="update-parliament">Berlin House of Representatives, Germany</span></span>
         </div>
         <h3 class="update-title">Sign language and subtitles of stream tendered anew</h3>
         <p class="update-text">The Abgeordnetenhaus put the German Sign Language interpretation and the subtitling of the video live stream of its plenary sittings out to tender again. The contract awarded in 2024-01 is with a bidding consortium of TV1 and VerbaVoice.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/859998-2026" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice 859998-2026</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-10-sign-language-and-subtitles-of-stream-tendered-anew" title="Copy link to this update" aria-label="Copy link to the update Sign language and subtitles of stream tendered anew"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026">
         <div class="update-meta">
           <time datetime="2026-12-10">2026-12-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><span class="update-parliament">European Parliament</span></span>
         </div>
         <h3 class="update-title">iMEdD dataset of plenary speeches, 2024–2026</h3>
         <p class="update-text">iMEdD Lab published a dataset of the European Parliament&#39;s plenary speeches from 2024-07 to 2026-11 on GitHub, collected through the Open Data API: one row per speech with the original-language text, the English text, start and end time and speaker data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lab.imedd.org/en/api-and-the-european-parliament-collecting-and-analyzing-meps-speeches/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">iMEdD Lab article</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-10-imedd-dataset-of-plenary-speeches-2024-2026" title="Copy link to this update" aria-label="Copy link to the update iMEdD dataset of plenary speeches, 2024–2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-10-contract-awarded-for-a-new-parliament-website">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2026-12-10-contract-awarded-for-a-new-parliament-website">
         <div class="update-meta">
           <time datetime="2026-12-10">2026-12-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Contract awarded for a new parliament website</h3>
         <p class="update-text">The Secretariat awarded IT Odjel d.o.o. of Mostar the contract for building a new website of the Parliamentary Assembly, after an open tender published on 2026-11-03. The website parlament.ba holds the stenogram PDFs and the audio recordings of the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.ba/data/dokumenti/javne-nabavke/101226%20odluka%20o%20izboru%20-%20web%20stranica%20psbih.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Secretariat award decision</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-10-contract-awarded-for-a-new-parliament-website" title="Copy link to this update" aria-label="Copy link to the update Contract awarded for a new parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-09-openindica-sansad-corpus-of-debates-since-1952" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-12-09-openindica-sansad-corpus-of-debates-since-1952" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/bebhuvan/sansad-debates" target="_blank" rel="noopener" title="Hugging Face dataset card" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/c097701b5942.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><span class="update-parliament">Parliament of India</span></span>
         </div>
         <h3 class="update-title">OpenIndica Sansad corpus of debates since 1952</h3>
         <p class="update-text">The OpenIndica Sansad dataset was published on Hugging Face under CC0: the debates of the Lok Sabha and the Rajya Sabha from 1952 to 2026, those of earlier legislatures from 1854, bills, committee reports and Lok Sabha questions from 2014. The page images of the official PDFs were transcribed with a vision model, because their text layers do not decode reliably. Each document is Markdown and JSON with page marks and the link to its source PDF.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/bebhuvan/sansad-debates" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Hugging Face dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-09-openindica-sansad-corpus-of-debates-since-1952" title="Copy link to this update" aria-label="Copy link to the update OpenIndica Sansad corpus of debates since 1952"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-09-ai-search-answers-questions-from-parliamentary-records" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-12-09-ai-search-answers-questions-from-parliamentary-records" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://parlamento.gub.uy/comunicacion/noticias/1798493" target="_blank" rel="noopener" title="Parliament news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/828a05d2c1cd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><span class="update-parliament">General Assembly of Uruguay</span></span>
         </div>
         <h3 class="update-title">AI search answers questions from parliamentary records</h3>
         <p class="update-text">The Parliament added an AI mode to the search of parlamento.gub.uy that answers questions in plain language from its official records since 1985, such as what a law says, how it was voted or where a bill stands. Each statement in an answer links to the law, Diario de Sesiones or bill file it comes from. The service is free, needs no account and runs on Antel&#39;s infrastructure.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parlamento.gub.uy/comunicacion/noticias/1798493" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a><a class="btn-link update-source" href="https://ladiaria.com.uy/politica/articulo/2026/12/parlamento-incorporo-plataforma-de-inteligencia-artificial-que-tipo-de-consultas-pueden-hacerse/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">la diaria article</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-09-ai-search-answers-questions-from-parliamentary-records" title="Copy link to this update" aria-label="Copy link to the update AI search answers questions from parliamentary records"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-09-senate-launches-a-redesigned-website">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2026-12-09-senate-launches-a-redesigned-website">
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Senate launches a redesigned website</h3>
         <p class="update-text">The Chairman of the Senate launched a redesigned Senate website, meant to remove barriers to parliamentary information for persons with disabilities.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.app.com.pk/national/gilani-launches-accessible-senate-website-pledges-digital-inclusion-for-all/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-09-senate-launches-a-redesigned-website" title="Copy link to this update" aria-label="Copy link to the update Senate launches a redesigned website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-09-c-span-to-modernise-its-video-library">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-09-c-span-to-modernise-its-video-library">
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">C-SPAN to modernise its Video Library</h3>
         <p class="update-text">A grant of the Lilly Endowment funds a modernisation of the C-SPAN Video Library, which holds C-SPAN&#39;s floor coverage of both chambers: a redesigned website, AI-assisted search with questions in everyday language, more transcripts, and content authentication tools. The work is to be carried out in phases from 2027.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.newscaststudio.com/2026/12/10/c-span-lilly-grant/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NewscastStudio report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-09-c-span-to-modernise-its-video-library" title="Copy link to this update" aria-label="Copy link to the update C-SPAN to modernise its Video Library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026">
         <div class="update-meta">
           <time datetime="2026-12-08">2026-12-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><span class="update-parliament">National Assembly of Serbia</span></span>
         </div>
         <h3 class="update-title">Aligned speech corpora of the National Assembly, 2013–2026</h3>
         <p class="update-text">CAWN published two datasets of the Assembly&#39;s plenary sittings on Hugging Face on 8 and 14 December (CC BY-SA 4.0): 910.7 hours from 2023-02-02 to 2026-11-25, and 2,150.7 hours from the sitting days of 2013–2022 that ParlaSpeech-RS lacks. Both cut the sound of the Assembly&#39;s video archive and the text of its stenographic records into pieces of one speaker, with the times of every word and letter, in the columns of ParlaSpeech-RS.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/datatab/serbian-parliament-2023-2026-aligned" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Hugging Face dataset card, 2023–2026</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Hugging Face dataset card, 2013–2022</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026" title="Copy link to this update" aria-label="Copy link to the update Aligned speech corpora of the National Assembly, 2013–2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://newshub.medianet.com.au/2026/12/medianet-launches-hansard-monitoring-as-part-of-medianet-labs/185712/" target="_blank" rel="noopener" title="Medianet press release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/cf648b109513.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-08">2026-12-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><span class="update-parliament">Parliament of Australia</span></span>
         </div>
         <h3 class="update-title">Medianet Hansard Monitoring searches all Australian parliaments</h3>
         <p class="update-text">The media monitoring and distribution company Medianet added Hansard Monitoring to its client platform, at no extra cost on every plan. It searches the debates, speeches and committee proceedings of the Federal Parliament and all state and territory parliaments by exact term or subject, filtered by parliament and date, shows each mention in the context of the debate and exports selected transcripts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://newshub.medianet.com.au/2026/12/medianet-launches-hansard-monitoring-as-part-of-medianet-labs/185712/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Medianet press release</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-08-medianet-hansard-monitoring-searches-all-australian-parliaments" title="Copy link to this update" aria-label="Copy link to the update Medianet Hansard Monitoring searches all Australian parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-06-majlis-dhivehi-speech-recognition-corpus">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-12-06-majlis-dhivehi-speech-recognition-corpus">
         <div class="update-meta">
           <time datetime="2026-12-06">2026-12-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><span class="update-parliament">People&#39;s Majlis, Maldives</span></span>
         </div>
         <h3 class="update-title">Majlis Dhivehi speech recognition corpus</h3>
         <p class="update-text">Majlis Dhivehi ASR (CC BY 4.0) was published on Hugging Face: about 32 hours from 31 plenary sittings of the 20th People&#39;s Majlis, cut into short clips, each with the spoken words in Thaana script. Dhivehi Majlis Speech followed on 2026-12-25, behind an access request: about 676 hours from 621 sittings of the 19th and 20th Majlis, force-aligned from the published sitting records, each clip with its speaker label, YouTube video and start and end time.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/mohamedhussain87/majlis-dhivehi-asr" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Majlis Dhivehi ASR dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/mohamedhussain87/dhivehi-majlis-speech" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dhivehi Majlis Speech dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-06-majlis-dhivehi-speech-recognition-corpus" title="Copy link to this update" aria-label="Copy link to the update Majlis Dhivehi speech recognition corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings">
         <div class="update-meta">
           <time datetime="2026-12-04">2026-12-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a><span class="update-parliament">National Diet of Japan</span></span>
         </div>
         <h3 class="update-title">Team Mirai publishes AI transcripts of Diet meetings</h3>
         <p class="update-text">The party Team Mirai opened Kokkai Chōsokuhō (chosokuho.team-mir.ai) to the public, an unofficial beta site that transcribes the Internet broadcasts of meetings of both Houses with AI and publishes the text about two hours after adjournment. Each meeting has a summary, its questions and answers by topic and the full text by speaker, and each statement links to its point in the broadcast video.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://note.com/team_mirai_jp/n/n0a7b6538857e" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Team Mirai press conference transcript</span></a><a class="btn-link update-source" href="https://chosokuho.team-mir.ai/about/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kokkai Chōsokuhō about page</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-04-team-mirai-publishes-ai-transcripts-of-diet-meetings" title="Copy link to this update" aria-label="Copy link to the update Team Mirai publishes AI transcripts of Diet meetings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription">
         <div class="update-meta">
           <time datetime="2026-12-04">2026-12-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Strategic plan foresees TV Parlamento and AI transcription</h3>
         <p class="update-text">The Assembly of the Republic approved its Strategic Plan 2026–2035 on 2026-12-03. Within a Digital Parliament programme, it provides for setting up TV Parlamento and for AI tools for legislative research, recording, transcription and translation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.diarioeconomico.co.mz/2026/12/04/desenvolvimento-2/parlamento-vai-criar-tv-e-adoptar-ia-na-actividade-legislativa/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diário Económico article</span></a><a class="btn-link update-source" href="https://www.correiodamanhacanada.com/assembleia-da-republica-de-mocambique-vai-ter-tv-parlamento-e-apoio-de-ia/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Lusa report (Correio da Manhã Canadá)</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription" title="Copy link to this update" aria-label="Copy link to the update Strategic plan foresees TV Parlamento and AI transcription"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-03-sitting-recordings-of-2001-2008-to-be-digitised">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2026-12-03-sitting-recordings-of-2001-2008-to-be-digitised">
         <div class="update-meta">
           <time datetime="2026-12-03">2026-12-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><span class="update-parliament">Chamber of Deputies of Luxembourg</span></span>
         </div>
         <h3 class="update-title">Sitting recordings of 2001–2008 to be digitised</h3>
         <p class="update-text">On the 25th anniversary of the first live television broadcast of a public sitting (2001-12-04), the Chamber of Deputies stated that a digitisation project is under way to add the recordings of the public sittings from 2001 to 2008 to chd.lu step by step. The sitting recordings on chd.lu start on 2008-01-29.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.chd.lu/fr/25-ans-retransmission-en-direct-television" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber of Deputies news item</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-03-sitting-recordings-of-2001-2008-to-be-digitised" title="Copy link to this update" aria-label="Copy link to the update Sitting recordings of 2001–2008 to be digitised"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-02-strategy-plans-automated-stenography-and-electronic-archive">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-12-02-strategy-plans-automated-stenography-and-electronic-archive">
         <div class="update-meta">
           <time datetime="2026-12-02">2026-12-02</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a><span class="update-parliament">Verkhovna Rada of Ukraine</span></span>
         </div>
         <h3 class="update-title">Strategy plans automated stenography and electronic archive</h3>
         <p class="update-text">The Secretariat of the Verkhovna Rada presented its Strategic Executive Framework for 2027–2031, developed with the EU programme Ukraine2EU. Its goal Digital Parliament names a digital ecosystem for plenary and committee sittings, an electronic archive of the parliament, automated stenography and AI tools; detailed implementation plans for each goal are the next step.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rada.gov.ua/news/Top-novyna/277213.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Verkhovna Rada press release</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-02-strategy-plans-automated-stenography-and-electronic-archive" title="Copy link to this update" aria-label="Copy link to the update Strategy plans automated stenography and electronic archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-01-tv-slo-3-adds-automatic-live-subtitles">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-01-tv-slo-3-adds-automatic-live-subtitles">
         <div class="update-meta">
           <time datetime="2026-12-01">2026-12-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">TV SLO 3 adds automatic live subtitles</h3>
         <p class="update-text">RTV Slovenija extended live automatic subtitling, produced by its own Slovenian speech recognizer, from TV SLO 1 and TV SLO 2 to TV SLO 3, its parliamentary channel, which broadcasts the sessions of the National Assembly live. National Assembly sessions shown on TV SLO 2 already had such subtitles, for example the extraordinary session of 2026-06-04.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/program-tv-slo-3-od-1-decembra-tudi-s-samodejnimi-podnapisi/801862" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija press release</span></a><a class="btn-link update-source" href="https://www.rtvslo.si/dostopno/napovedi/izredna-seja-dz-v-cetrtek-4-6-prenos-od-8-55-dalje-na-tv-slo-2/784181" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija programme note</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-01-tv-slo-3-adds-automatic-live-subtitles" title="Copy link to this update" aria-label="Copy link to the update TV SLO 3 adds automatic live subtitles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-govbot-answers-questions-from-house-and-senate-records" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-12-govbot-answers-questions-from-house-and-senate-records" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://gov-bot.org/en/" target="_blank" rel="noopener" title="Govbot home page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/411101255ee0.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12">2026-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><span class="update-parliament">States General of the Netherlands</span></span>
         </div>
         <h3 class="update-title">Govbot answers questions from House and Senate records</h3>
         <p class="update-text">Govbot (EUPL-1.2), a chatbot by Felix Faassen hosted by Rebrave, answers questions on Dutch and EU politics and law from open sources, among them the transcripts and votes of the House and the Senate, with a source link for every answer. The sources it uses are also offered as open MCP servers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://gov-bot.org/en/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Govbot home page</span></a><a class="btn-link update-source" href="https://gov-bot.org/en/new" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Govbot list of changes</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-govbot-answers-questions-from-house-and-senate-records" title="Copy link to this update" aria-label="Copy link to the update Govbot answers questions from House and Senate records"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-stenographers-draft-protocols-with-whisper-speech-recognition" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-12-stenographers-draft-protocols-with-whisper-speech-recognition" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://landtag.ltsh.de/download/DerLandtag_0426_V1.pdf" target="_blank" rel="noopener" title="Der Landtag magazine 04/2026" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/ce517b5dec3a.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12">2026-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="DE-SH/" data-code="DE-SH" title="Show only the updates concerning Schleswig-Holstein State Parliament, Germany">DE-SH</a><span class="update-parliament">Schleswig-Holstein State Parliament, Germany</span></span>
         </div>
         <h3 class="update-title">Stenographers draft protocols with Whisper speech recognition</h3>
         <p class="update-text">The Landtag&#39;s magazine reports that the stenographic service transcribes the audio of each stenographer&#39;s turn in the plenary with the speech recognition program Whisper. The stenographers correct the draft against the recording and add interjections and applause from their shorthand notes; the final plenary protocol, an edited record and not a verbatim one, is available about a week after the sitting. The magazine does not say since when Whisper is used.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://landtag.ltsh.de/download/DerLandtag_0426_V1.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Der Landtag magazine 04/2026</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-stenographers-draft-protocols-with-whisper-speech-recognition" title="Copy link to this update" aria-label="Copy link to the update Stenographers draft protocols with Whisper speech recognition"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-12-open-hansard-connects-to-ai-assistants-through-mcp" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-12-open-hansard-connects-to-ai-assistants-through-mcp" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://openhansard.sg/about/ai-assistants" target="_blank" rel="noopener" title="Open Hansard AI assistants page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/94663efdfada.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12">2026-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Open Hansard connects to AI assistants through MCP</h3>
         <p class="update-text">Open Hansard opened a read-only Model Context Protocol (MCP) endpoint at openhansard.sg/api/mcp, which AI assistants and coding tools can connect to without an account. Its tools search the Official Report by topic, wording, date, speaker, Act or ministry, return the text of a report with its speaker labels and a link to the Official Report, and list a member&#39;s terms and reports.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://openhansard.sg/about/ai-assistants" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Hansard AI assistants page</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-12-open-hansard-connects-to-ai-assistants-through-mcp" title="Copy link to this update" aria-label="Copy link to the update Open Hansard connects to AI assistants through MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell across wide"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-30-mcp-servers-for-records-of-six-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell wide"><h2 class="updates-group">November 2026</h2><article class="update topic-ai has-image" id="2026-11-30-mcp-servers-for-records-of-six-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener" title="Austria server release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/01e07f6bc904.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a></span>
         </div>
         <h3 class="update-title">MCP servers for records of six parliaments</h3>
         <p class="update-text">Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Austria server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Australia server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Brazil server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Germany server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Italy server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Japan server release</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-30-mcp-servers-for-records-of-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update MCP servers for records of six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-30-house-event-on-media-coverage-of-parliament">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2026-11-30-house-event-on-media-coverage-of-parliament">
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="TJ/" data-code="TJ" title="Show only the updates concerning Supreme Council of Tajikistan">TJ</a><span class="update-parliament">Supreme Council of Tajikistan</span></span>
         </div>
         <h3 class="update-title">House event on media coverage of parliament</h3>
         <p class="update-text">The House of Representatives&#39; Committee on International Affairs, Public Associations and Information held an event on the media coverage of parliament with the Union of Journalists and the Media Academy of Tajikistan. Participants named an updated House website, a single digital information platform, live broadcasts of open sittings and an electronic archive of audio and video recordings as needed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://khovar.tj/rus/2026/11/v-dushanbe-sostoyalos-meropriyatie-na-temu-osveshhenie-deyatelnosti-parlamenta-v-sredstvah-massovoj-informatsii/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Khovar report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-30-house-event-on-media-coverage-of-parliament" title="Copy link to this update" aria-label="Copy link to the update House event on media coverage of parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings">
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">AI assistant skills read Storting debates and proceedings</h3>
         <p class="update-text">Stian Øby Johansen added the skill stortinget to his GPL-3.0 collection of legal skills for an AI assistant on GitHub: it reads the Storting&#39;s documents, cases, decisions, written questions and debates (Stortingstidende, referater) from 1993–94 on, live from stortinget.no and data.stortinget.no, with printed-page references. The skill stortinget-historisk, released the same day, reads the scanned Stortingsforhandlinger of 1814–2005.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-284" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release with stortinget 0.1.0</span></a><a class="btn-link update-source" href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-293" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release with stortinget-historisk 0.1.0</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings" title="Copy link to this update" aria-label="Copy link to the update AI assistant skills read Storting debates and proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video" style="--image-width:800;--image-height:420">
+      </article></div><div class="updates-cell"><article class="update topic-ai has-image" id="2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://www.monparlement.fr/changelog" target="_blank" rel="noopener" title="monparlement.fr changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/2bdb67193300.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-27">2026-11-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><span class="update-parliament">Parliament of France</span></span>
         </div>
         <h3 class="update-title">monparlement.fr transcribes committee hearings from Assembly video</h3>
         <p class="update-text">monparlement.fr began to publish provisional transcripts of National Assembly committee hearings whose official record has not appeared, made by automatic transcription of the Assembly&#39;s video, split by speaker and reviewed; the official record replaces a transcript when it appears. On 2026-12-02 it added 21 hearings from 2021 to 2026 for which the Assembly has published no readable record.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.monparlement.fr/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">monparlement.fr changelog</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-27-monparlement-fr-transcribes-committee-hearings-from-assembly-video" title="Copy link to this update" aria-label="Copy link to the update monparlement.fr transcribes committee hearings from Assembly video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-11-25-interface-to-the-parliamentary-data-planned" style="--image-width:800;--image-height:492">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-11-25-interface-to-the-parliamentary-data-planned" style="--image-width:800;--image-height:492">
         <a class="update-image" href="https://okfn.de/blog/2026/11/open-data-ranking-2026/" target="_blank" rel="noopener" title="Open Knowledge Foundation Deutschland blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/9c65e1b65ead.webp" width="800" height="492" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-25">2026-11-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="DE-RP/" data-code="DE-RP" title="Show only the updates concerning Rhineland-Palatinate State Parliament, Germany">DE-RP</a><span class="update-parliament">Rhineland-Palatinate State Parliament, Germany</span></span>
         </div>
         <h3 class="update-title">Interface to the parliamentary data planned</h3>
         <p class="update-text">The Open Data Ranking 2026 of the Open Knowledge Foundation Germany reports that the Landtag&#39;s parliamentary documentation plans an interface (API) to its parliamentary data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://opendataranking.de/laender/rheinland-pfalz/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Data Ranking 2026, Rhineland-Palatinate</span></a><a class="btn-link update-source" href="https://okfn.de/blog/2026/11/open-data-ranking-2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Knowledge Foundation Deutschland blog post</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-25-interface-to-the-parliamentary-data-planned" title="Copy link to this update" aria-label="Copy link to the update Interface to the parliamentary data planned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches" style="--image-width:800;--image-height:420">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://skupstina.live/" target="_blank" rel="noopener" title="Skupština live website" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/8c994f73b64f.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-25">2026-11-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><span class="update-parliament">National Assembly of Serbia</span></span>
         </div>
         <h3 class="update-title">Skupština live splits Assembly sittings into speeches</h3>
         <p class="update-text">The independent site Skupština live (skupstina.live) splits the recordings of the National Assembly&#39;s sittings into single speeches, each with the speaker, start time and length, the text from the stenographic notes and the votes of the sitting; a click on the text starts the video at that point. Until the stenographic notes of a sitting are published, it shows an automatic transcript.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sd.rs/vesti/info/skupstina-srbije-uzivo-snimci-sednica-govori-poslanika-opomene-i-rezultati-glasanja-2026-11-25" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Srbija Danas article</span></a><a class="btn-link update-source" href="https://skupstina.live/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Skupština live website</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-25-skupstina-live-splits-assembly-sittings-into-speeches" title="Copy link to this update" aria-label="Copy link to the update Skupština live splits Assembly sittings into speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-25-parlamentai-covers-bavarian-landtag-documents">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-11-25-parlamentai-covers-bavarian-landtag-documents">
         <div class="update-meta">
           <time datetime="2026-11-25">2026-11-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="DE-BY/" data-code="DE-BY" title="Show only the updates concerning Bavarian State Parliament, Germany">DE-BY</a><span class="update-parliament">Bavarian State Parliament, Germany</span></span>
         </div>
         <h3 class="update-title">ParlamentAI covers Bavarian Landtag documents</h3>
         <p class="update-text">Botbakery added the Bavarian Landtag to ParlamentAI, its chat service that answers questions about parliamentary documents with a language model: all documents since the start of the electoral term in 2023-10, among them the plenary speeches, written questions, bills, motions and hearings, updated hourly. Each answer cites the passage in the original document.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.linkedin.com/posts/der-bayerische-landtag-jetzt-in-parlamentai-ugcPost-7531403979184893952-Qkrm/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Botbakery post on LinkedIn</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-25-parlamentai-covers-bavarian-landtag-documents" title="Copy link to this update" aria-label="Copy link to the update ParlamentAI covers Bavarian Landtag documents"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-24-conseil-national-website-relaunched">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2026-11-24-conseil-national-website-relaunched">
         <div class="update-meta">
           <time datetime="2026-11-24">2026-11-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Conseil National website relaunched</h3>
         <p class="update-text">The National Council put a new website online at conseil-national.mc, adapted to smartphones, with access to the debates of the public sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://monaco-hebdo.com/politique/le-conseil-national-lance-un-nouveau-site-internet-et-prepare-sa-premiere-newsletter/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Monaco Hebdo report</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-24-conseil-national-website-relaunched" title="Copy link to this update" aria-label="Copy link to the update Conseil National website relaunched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-24-congreso-4-0-modernisation-project-with-undp">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2026-11-24-congreso-4-0-modernisation-project-with-undp">
         <div class="update-meta">
           <time datetime="2026-11-24">2026-11-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="HN/" data-code="HN" title="Show only the updates concerning National Congress of Honduras">HN</a><span class="update-parliament">National Congress of Honduras</span></span>
         </div>
         <h3 class="update-title">Congreso 4.0 modernisation project with UNDP</h3>
         <p class="update-text">The President of the Congress and UNDP signed the start of the Congreso 4.0 project, funded by the Congress: modernised legislative processes, an electronic voting system, open data and a transparency ecosystem, and digital channels for consultation and participation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.undp.org/es/honduras/noticias/congreso-nacional-impulsa-la-modernizacion-y-digitalizacion-de-sus-procesos-para-mejorar-la-transparencia-y-la-participacion" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP Honduras news</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-24-congreso-4-0-modernisation-project-with-undp" title="Copy link to this update" aria-label="Copy link to the update Congreso 4.0 modernisation project with UNDP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-24-sign-language-interpretation-of-sittings-introduced">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-11-24-sign-language-interpretation-of-sittings-introduced">
         <div class="update-meta">
           <time datetime="2026-11-24">2026-11-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of sittings introduced</h3>
         <p class="update-text">Parliament introduced sign language interpretation of its sittings on 2026-11-24, with two interpreters, so that Deaf citizens can follow the debates. The report does not say whether the interpretation is shown in the live recordings on the Parliament&#39;s YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thepngbulletin.com/news/parliament-makes-proceedings-accessible-to-deaf-community/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PNG Bulletin article</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-24-sign-language-interpretation-of-sittings-introduced" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of sittings introduced"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento" target="_blank" rel="noopener" title="dataset card on Hugging Face" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/5f2f85f23426.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-23">2026-11-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Democrac_IA corpus of plenary debates by speech</h3>
         <p class="update-text">Democrac_IA was published on Hugging Face: the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" title="Copy link to this update" aria-label="Copy link to the update Democrac_IA corpus of plenary debates by speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-23-speech-recognition-test-set-from-plenary-sittings">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-11-23-speech-recognition-test-set-from-plenary-sittings">
         <div class="update-meta">
           <time datetime="2026-11-23">2026-11-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><span class="update-parliament">Bulgarian National Assembly</span></span>
         </div>
         <h3 class="update-title">Speech recognition test set from plenary sittings</h3>
         <p class="update-text">The Bulgarian Parliament Speech Benchmark (CC BY 4.0) was published on Hugging Face, a test set for comparing speech recognition systems: 2,968 windows (9.3 hours) of speech from 36 plenary sittings of 2012 to 2026, with the stenogram text as reference.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/sakelariev/bg-parliament-asr-bench" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-23-speech-recognition-test-set-from-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Speech recognition test set from plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data">
         <div class="update-meta">
           <time datetime="2026-11-22">2026-11-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="LB/" data-code="LB" title="Show only the updates concerning Lebanese Parliament">LB</a><span class="update-parliament">Lebanese Parliament</span></span>
         </div>
         <h3 class="update-title">Crawler publishes Lebanese University parliament minutes as data</h3>
         <p class="update-text">legiliban-crawler was published on GitHub with a data snapshot, crawled in 2026-03, of the Lebanese University&#39;s database of the parliament&#39;s minutes. It holds 2,311 session transcripts of 1922 to 2000, each with the sitting date, legislature, heading, agenda entries and full text, as JSONL and as an SQLite database with a full-text index. The crawler (AGPL-3.0) can fetch the database again, one page at a time.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/touficbatache/legiliban-crawler/releases/tag/data-2026-03" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">legiliban-crawler release notes</span></a><a class="btn-link update-source" href="https://github.com/touficbatache/legiliban-crawler" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">legiliban-crawler README</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-22-crawler-publishes-lebanese-university-parliament-minutes-as-data" title="Copy link to this update" aria-label="Copy link to the update Crawler publishes Lebanese University parliament minutes as data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://doi.org/10.55492/dhasa.v7i02.7678" target="_blank" rel="noopener" title="DHASA journal article" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/6ca0b50ec4b2.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-20">2026-11-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><span class="update-parliament">National Assembly of Tanzania</span></span>
         </div>
         <h3 class="update-title">ParlaMint-TZ corpus of the Hansards, 2003–2025</h3>
         <p class="update-text">Researchers of the University of Warsaw and the Polish Academy of Sciences presented ParlaMint-TZ, a corpus of the Tanzanian Hansards from 2003 to 2025, with some records of 1975: 1,642 PDF documents of about 90 million words, mostly Swahili, converted to TEI XML in the ParlaMint format. The XML files are in a GitHub repository, and a website offers full-text search of the transcripts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.55492/dhasa.v7i02.7678" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">DHASA journal article</span></a><a class="btn-link update-source" href="https://github.com/ipipan/parlamint-tz" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaMint-TZ repository</span></a></div><a class="findings-copy-link update-copy-link" href="#2026-11-20-parlamint-tz-corpus-of-the-hansards-2003-2025" title="Copy link to this update" aria-label="Copy link to the update ParlaMint-TZ corpus of the Hansards, 2003–2025"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell across wide"><article class="update has-image" id="2026-11-20-parliamentary-stenographers-conference-held-in-potsdam" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell wide"><article class="update topic-record has-image" id="2026-11-20-parliamentary-stenographers-conference-held-in-potsdam" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.parlamentsstenografen.de/" target="_blank" rel="noopener" title="Verband der Parlaments- und Verhandlungsstenografen notice" aria-hidden="true" tabindex="-1" draggable="false"><img src="../media/6a92746a352a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-20">2026-11-20</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="DE-BB/" data-code="DE-BB" title="Show only the updates concerning Brandenburg State Parliament, Germany">DE-BB</a><a class="type-badge update-code" href="DE-BE/" data-code="DE-BE" title="Show only the updates concerning Berlin House of Representatives, Germany">DE-BE</a><a class="type-badge update-code" href="DE-BW/" data-code="DE-BW" title="Show only the updates concerning Landtag of Baden-Württemberg, Germany">DE-BW</a><a class="type-badge update-code" href="DE-BY/" data-code="DE-BY" title="Show only the updates concerning Bavarian State Parliament, Germany">DE-BY</a><button type="button" class="type-badge update-more" aria-expanded="false">+12 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="DE-HB/" data-code="DE-HB" title="Show only the updates concerning Bremen Parliament, Germany">DE-HB</a><a class="type-badge update-code" href="DE-HE/" data-code="DE-HE" title="Show only the updates concerning Hesse State Parliament, Germany">DE-HE</a><a class="type-badge update-code" href="DE-HH/" data-code="DE-HH" title="Show only the updates concerning Hamburg Parliament, Germany">DE-HH</a><a class="type-badge update-code" href="DE-MV/" data-code="DE-MV" title="Show only the updates concerning Mecklenburg-Vorpommern State Parliament, Germany">DE-MV</a><a class="type-badge update-code" href="DE-NI/" data-code="DE-NI" title="Show only the updates concerning Lower Saxony State Parliament, Germany">DE-NI</a><a class="type-badge update-code" href="DE-NW/" data-code="DE-NW" title="Show only the updates concerning Landtag of North Rhine-Westphalia, Germany">DE-NW</a><a class="type-badge update-code" href="DE-RP/" data-code="DE-RP" title="Show only the updates concerning Rhineland-Palatinate State Parliament, Germany">DE-RP</a><a class="type-badge update-code" href="DE-SH/" data-code="DE-SH" title="Show only the updates concerning Schleswig-Holstein State Parliament, Germany">DE-SH</a><a class="type-badge update-code" href="DE-SL/" data-code="DE-SL" title="Show only the updates concerning Saarland State Parliament, Germany">DE-SL</a><a class="type-badge update-code" href="DE-SN/" data-code="DE-SN" title="Show only the updates concerning Saxony State Parliament, Germany">DE-SN</a><a class="type-badge update-code" href="DE-ST/" data-code="DE-ST" title="Show only the updates concerning Saxony-Anhalt State Parliament, Germany">DE-ST</a><a class="type-badge update-code" href="DE-TH/" data-code="DE-TH" title="Show only the updates concerning Thuringia State Parliament, Germany">DE-TH</a></span></span>
         </div>
         <h3 class="update-title">Parliamentary stenographers&#39; conference held in Potsdam</h3>
@@ -668,7 +728,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

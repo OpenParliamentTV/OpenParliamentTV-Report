@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Federal Parliament of Somalia">
   <meta property="og:description" content="3 updates on video technology, transcripts and open data of the Federal Parliament of Somalia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SO/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SO.jpg?v=dba1343d01">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SO.jpg?v=1c3623d057">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Federal Parliament of Somalia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Federal Parliament of Somalia">
   <meta name="twitter:description" content="3 updates on video technology, transcripts and open data of the Federal Parliament of Somalia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SO.jpg?v=dba1343d01">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SO.jpg?v=1c3623d057">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,29 +198,32 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update has-image" id="2026-02-10-golekaab-platform-follows-the-house-of-the-people" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-data has-image" id="2026-02-10-golekaab-platform-follows-the-house-of-the-people" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://sonsaplatform.org/somali-civil-society-sonsa-monthly-bulletin-february-2026/" target="_blank" rel="noopener" title="SONSA bulletin February 2026" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/dc198a6e0e55.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-02-10">2026-02-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SO/" data-code="SO" title="Show only the updates concerning Federal Parliament of Somalia">SO</a><span class="update-parliament">Federal Parliament of Somalia</span></span>
         </div>
         <h3 class="update-title">GoleKaab platform follows the House of the People</h3>
         <p class="update-text">The civil society umbrella SONSA launched the GoleKaab website and YouTube channel, which follow the House of the People with pages on members, bills, laws and committee meetings. The website also lists members&#39; contributions in the sittings from 2026-10-24 as recorded by SONSA observers, in Somali and English, with the member, the sitting and its date; the YouTube channel posts short summaries, not recordings of sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sonsaplatform.org/somali-civil-society-sonsa-monthly-bulletin-february-2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SONSA bulletin February 2026</span></a><a class="btn-link update-source" href="https://golekaab.so/en/callForComments" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GoleKaab parliamentary contributions</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-10-golekaab-platform-follows-the-house-of-the-people" title="Copy link to this update" aria-label="Copy link to the update GoleKaab platform follows the House of the People"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2015</h2><article class="update" id="2015-11-22-speaker-opens-state-tv-studio-for-live-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2015</h2><article class="update topic-video" id="2015-11-22-speaker-opens-state-tv-studio-for-live-broadcasts">
         <div class="update-meta">
           <time datetime="2015-11-22">2015-11-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SO/" data-code="SO" title="Show only the updates concerning Federal Parliament of Somalia">SO</a><span class="update-parliament">Federal Parliament of Somalia</span></span>
         </div>
         <h3 class="update-title">Speaker opens state TV studio for live broadcasts</h3>
         <p class="update-text">The Speaker of the Federal Parliament opened a studio of Somali National Television (SNTV), equipped by Finland, for live broadcasts. He said that Parliament needed live transmission and that the studio lets citizens follow the work of Parliament live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://radiomuqdisho.so/guddoomiyaha-baarlamaanka-oo-xariga-ka-jaray-istuudiye-casri-ah-oo-laga-hirgeliyay-telefishinka/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Radio Muqdisho report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-11-22-speaker-opens-state-tv-studio-for-live-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Speaker opens state TV studio for live broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update" id="2013-parliament-website-set-up-with-undp-support">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update topic-websites" id="2013-parliament-website-set-up-with-undp-support">
         <div class="update-meta">
           <time datetime="2013">2013</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SO/" data-code="SO" title="Show only the updates concerning Federal Parliament of Somalia">SO</a><span class="update-parliament">Federal Parliament of Somalia</span></span>
         </div>
         <h3 class="update-title">Parliament website set up with UNDP support</h3>
@@ -228,7 +241,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

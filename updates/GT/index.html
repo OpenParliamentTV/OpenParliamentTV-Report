@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Congress of the Republic of Guatemala">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the Congress of the Republic of Guatemala: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GT.jpg?v=ea3c224b88">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GT.jpg?v=2f9beee053">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Congress of the Republic of Guatemala, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Congress of the Republic of Guatemala">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the Congress of the Republic of Guatemala: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GT.jpg?v=ea3c224b88">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GT.jpg?v=2f9beee053">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,64 +198,71 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><button type="button" class="type-badge update-more" aria-expanded="false">+11 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><a class="type-badge update-code" href="../EC/" data-code="EC" title="Show only the updates concerning National Assembly of Ecuador">EC</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../PA/" data-code="PA" title="Show only the updates concerning National Assembly of Panama">PA</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a></span></span>
         </div>
         <h3 class="update-title">ParlaIbero corpora of plenary speeches in 16 countries</h3>
         <p class="update-text">Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VRPUFU" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaIbero-PT Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries" title="Copy link to this update" aria-label="Copy link to the update ParlaIbero corpora of plenary speeches in 16 countries"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update" id="2018-08-20-board-rule-sets-what-the-website-publishes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update topic-websites" id="2018-08-20-board-rule-sets-what-the-website-publishes">
         <div class="update-meta">
           <time datetime="2018-08-20">2018-08-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">Board rule sets what the website publishes</h3>
         <p class="update-text">Board agreement 12-2018 lists the information the Congress publishes on its website and apps and the unit that produces and publishes each item: among them the Diario de Sesiones, the minutes of plenary and committee sittings, the agenda, attendance and votes, and the live transmissions of the plenary sittings and of the heads of bloc meetings. It took effect at once and replaced agreement 3-2012.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.congreso.gob.gt/assets/uploads/disclaim/12-2018.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress board agreement 12-2018</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-08-20-board-rule-sets-what-the-website-publishes" title="Copy link to this update" aria-label="Copy link to the update Board rule sets what the website publishes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-28-datalegis-hackathon-for-a-congress-mobile-app">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-data" id="2018-06-28-datalegis-hackathon-for-a-congress-mobile-app">
         <div class="update-meta">
           <time datetime="2018-06-28">2018-06-28</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">DataLegis hackathon for a Congress mobile app</h3>
         <p class="update-text">The Congress and the Campus Tecnológico opened the first DataLegis hackathon, a contest of about a month to develop a mobile app that brings the information produced by the Congress to the public. The winning idea was to receive a maintenance contract for the app.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20180629043031/https://www.congreso.gob.gt/noticia/?OFICIALIZAN-CONVOCATORIA-DE-LA-PRIMERA-HACKAT%C3%93N-DATALEGIS-2018-9904" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-28-datalegis-hackathon-for-a-congress-mobile-app" title="Copy link to this update" aria-label="Copy link to the update DataLegis hackathon for a Congress mobile app"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update" id="2017-12-18-congress-television-channel-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update topic-video" id="2017-12-18-congress-television-channel-goes-on-air">
         <div class="update-meta">
           <time datetime="2017-12-18">2017-12-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">Congress television channel goes on air</h3>
         <p class="update-text">The Congress launched its own television channel on the free-to-air channel 9, in HD and with 24 hours of programme about the Congress; the equipment, a transmitter tower and the antenna were paid for by a donation from the government of Taiwan. A first signal had been broadcast on channel 9 on 2017-01-12, during a solemn sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.prensalibre.com/guatemala/politica/canal-del-congreso-sale-al-aire-luego-de-21-aos/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Prensa Libre report</span></a><a class="btn-link update-source" href="https://lahora.gt/nacionales/wpcomvip/2017/01/12/inauguran-canal-television-visita-presidenta-taiwan/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">La Hora report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-12-18-congress-television-channel-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update Congress television channel goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2017</h2><article class="update" id="2017-04-20-ndi-funded-platform-to-replace-the-congress-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2017</h2><article class="update topic-websites" id="2017-04-20-ndi-funded-platform-to-replace-the-congress-website">
         <div class="update-meta">
           <time datetime="2017-04-20">2017-04-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">NDI-funded platform to replace the Congress website</h3>
         <p class="update-text">The Congress board announced a new platform for congreso.gob.gt, paid for by the National Democratic Institute (NDI), because the old site was obsolete, often down and had been hacked several times, which blocked access to bills and votes. The first phase was due the following week and the second within 30 days, at the same address; a new website had first been announced on 2017-01-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lahora.gt/nacionales/wpcomvip/2017/04/20/congreso-cambiara-plataforma-pagina-web-hackeos/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">La Hora report</span></a><a class="btn-link update-source" href="https://lahora.gt/nacionales/wpcomvip/2017/01/09/congreso-estrenara-pagina-web-canal-television/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">La Hora report of 2017-01-09</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-04-20-ndi-funded-platform-to-replace-the-congress-website" title="Copy link to this update" aria-label="Copy link to the update NDI-funded platform to replace the Congress website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update" id="2017-01-10-open-parliament-action-plan-promises-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update topic-data" id="2017-01-10-open-parliament-action-plan-promises-open-data">
         <div class="update-meta">
           <time datetime="2017-01-10">2017-01-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">Open parliament action plan promises open data</h3>
         <p class="update-text">The Congress and the Alliance for an Open Congress (ACAG), a coalition of eight monitoring organisations, presented Guatemala&#39;s first Open Parliament Action Plan. One of its five commitments is to publish legislative information such as the calendar, bulletins and the daily agenda in open data formats.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ndi.org/our-stories/guatemalan-congress-passes-open-parliament-action-plan" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NDI story</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-01-10-open-parliament-action-plan-promises-open-data" title="Copy link to this update" aria-label="Copy link to the update Open parliament action plan promises open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-31-congress-news-agency-starts-an-online-radio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-video" id="2016-05-31-congress-news-agency-starts-an-online-radio">
         <div class="update-meta">
           <time datetime="2016-05-31">2016-05-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><span class="update-parliament">Congress of the Republic of Guatemala</span></span>
         </div>
         <h3 class="update-title">Congress news agency starts an online radio</h3>
@@ -263,7 +280,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

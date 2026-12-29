@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Cortes of Castile and León, Spain">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the Cortes of Castile and León, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-CL/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-CL.jpg?v=996dbdbd39">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-CL.jpg?v=b6cdce3a88">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Cortes of Castile and León, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Cortes of Castile and León, Spain">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the Cortes of Castile and León, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-CL.jpg?v=996dbdbd39">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-CL.jpg?v=b6cdce3a88">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,82 +198,91 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update" id="2025-12-26-parvel-transcribes-cortes-of-castile-and-leon-sessions">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-ai" id="2025-12-26-parvel-transcribes-cortes-of-castile-and-leon-sessions">
         <div class="update-meta">
           <time datetime="2025-12-26">2025-12-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Parvel transcribes Cortes of Castile and León sessions</h3>
         <p class="update-text">Parvel (formerly Parlamento AI) added the sessions of the Cortes of Castile and León to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-26-parvel-transcribes-cortes-of-castile-and-leon-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Cortes of Castile and León sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-29-grupo-caip-doc-it-to-transcribe-session-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-record" id="2024-10-29-grupo-caip-doc-it-to-transcribe-session-recordings">
         <div class="update-meta">
           <time datetime="2024-10-29">2024-10-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Grupo Caip Doc-it to transcribe session recordings</h3>
         <p class="update-text">The Mesa awarded Grupo Caip Doc-it the transcription and correction of the recordings of the sittings of the bodies of the Cortes (contract PA3/2024, tendered on 2024-07-15).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&amp;idEvl=SUw1Bz9a5xLCfVQHDepjGQ%3D%3D" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Public Sector Contracting Platform, contract PA3/2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-29-grupo-caip-doc-it-to-transcribe-session-recordings" title="Copy link to this update" aria-label="Copy link to the update Grupo Caip Doc-it to transcribe session recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update" id="2021-10-25-digitised-sound-and-video-archive-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update topic-record" id="2021-10-25-digitised-sound-and-video-archive-online">
         <div class="update-meta">
           <time datetime="2021-10-25">2021-10-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Digitised sound and video archive online</h3>
         <p class="update-text">The Cortes finished digitising their sound and audiovisual archive and published it in the Mediateca: the recordings of the parliamentary activity since the creation of the Cortes, from open-reel tapes, cassettes and VHS, more than 6,000 hours.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ccyl.es/NoticiasParlamentarias/Details/1516" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-10-25-digitised-sound-and-video-archive-online" title="Copy link to this update" aria-label="Copy link to the update Digitised sound and video archive online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update" id="2019-12-03-mediateca-puts-recorded-sittings-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update topic-video" id="2019-12-03-mediateca-puts-recorded-sittings-online">
         <div class="update-meta">
           <time datetime="2019-12-03">2019-12-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Mediateca puts recorded sittings online</h3>
         <p class="update-text">The President of the Cortes presented the Mediateca, which gives access on the web to the recordings of plenary and committee sittings once they end, with a search, and Videoprensa, which lets the parliamentary groups cut clips from sittings while they are live. The Cortes also extended the live streaming of their institutional activity on the website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ccyl.es/Noticias/Details/273" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-12-03-mediateca-puts-recorded-sittings-online" title="Copy link to this update" aria-label="Copy link to the update Mediateca puts recorded sittings online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update" id="2017-10-19-emco-contracted-for-recording-and-streaming-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update topic-video" id="2017-10-19-emco-contracted-for-recording-and-streaming-system">
         <div class="update-meta">
           <time datetime="2017-10-19">2017-10-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">EMCO contracted for recording and streaming system</h3>
         <p class="update-text">The Cortes awarded EMCO Video Industrial the system for capturing, publishing and managing their audiovisual corpus: ingest servers for four SDI channels, a content manager with a Wowza streaming server, metadata imported from Séneca, and streaming while recording. On 2017-10-03 EMCO had also won the three-year contract to operate the audiovisual infrastructure and record the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ccyl.es/Content/documentos/contratacion/2017/2017PN01_2017Adjudicacion.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León award of contract PN 1/2017</span></a><a class="btn-link update-source" href="https://www.ccyl.es/Content/documentos/contratacion/2017/2017PA04_2017Adjudicacion.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León award of contract PA 4/2017</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-10-19-emco-contracted-for-recording-and-streaming-system" title="Copy link to this update" aria-label="Copy link to the update EMCO contracted for recording and streaming system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2017</h2><article class="update" id="2017-09-22-committee-sittings-streamed-on-the-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2017</h2><article class="update topic-video" id="2017-09-22-committee-sittings-streamed-on-the-website">
         <div class="update-meta">
           <time datetime="2017-09-22">2017-09-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Committee sittings streamed on the website</h3>
         <p class="update-text">The Cortes reported that all committee sittings can be followed on their website, where before they could be watched only on the internal circuit of the building.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20171013033055/http://www.ccyl.es/Noticias/Details/138" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-09-22-committee-sittings-streamed-on-the-website" title="Copy link to this update" aria-label="Copy link to the update Committee sittings streamed on the website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2017-09-22-relaunched-website-with-agenda-linked-to-sittings">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2017-09-22-relaunched-website-with-agenda-linked-to-sittings">
         <div class="update-meta">
           <time datetime="2017-09-22">2017-09-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Relaunched website with agenda linked to sittings</h3>
         <p class="update-text">The Cortes presented a new website at www.ccyl.es, built by their own staff to replace a site ten years old and usable in all browsers and on mobile devices. It adds a parliamentary agenda with direct access to the business of each sitting, a search of all laws passed since the first legislature, and the documentation dossiers of laws.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20171013033055/http://www.ccyl.es/Noticias/Details/138" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-09-22-relaunched-website-with-agenda-linked-to-sittings" title="Copy link to this update" aria-label="Copy link to the update Relaunched website with agenda linked to sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-plenary-broadcasts-made-playable-on-mobile-devices">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-video" id="2015-10-plenary-broadcasts-made-playable-on-mobile-devices">
         <div class="update-meta">
           <time datetime="2015-10">2015-10</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Plenary broadcasts made playable on mobile devices</h3>
         <p class="update-text">The Cortes changed the format of the plenary broadcasts on their website so that they play on all operating systems and on mobile devices; until 2015-10 they could be watched only on desktop and laptop computers with certain operating systems.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20171013033055/http://www.ccyl.es/Noticias/Details/138" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Castilla y León news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-plenary-broadcasts-made-playable-on-mobile-devices" title="Copy link to this update" aria-label="Copy link to the update Plenary broadcasts made playable on mobile devices"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-plenary-video-archive-added-to-the-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-video" id="2015-plenary-video-archive-added-to-the-website">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CL/" data-code="ES-CL" title="Show only the updates concerning Cortes of Castile and León, Spain">ES-CL</a><span class="update-parliament">Cortes of Castile and León, Spain</span></span>
         </div>
         <h3 class="update-title">Plenary video archive added to the website</h3>
@@ -281,7 +300,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

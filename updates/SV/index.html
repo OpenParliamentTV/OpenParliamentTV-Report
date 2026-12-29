@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Legislative Assembly of El Salvador">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Legislative Assembly of El Salvador: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SV/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SV.jpg?v=cd3309d436">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SV.jpg?v=f90deebf4c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Legislative Assembly of El Salvador, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Legislative Assembly of El Salvador">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Legislative Assembly of El Salvador: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SV.jpg?v=cd3309d436">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SV.jpg?v=f90deebf4c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><button type="button" class="type-badge update-more" aria-expanded="false">+11 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><a class="type-badge update-code" href="../EC/" data-code="EC" title="Show only the updates concerning National Assembly of Ecuador">EC</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../PA/" data-code="PA" title="Show only the updates concerning National Assembly of Panama">PA</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a></span></span>
         </div>
         <h3 class="update-title">ParlaIbero corpora of plenary speeches in 16 countries</h3>
         <p class="update-text">Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VRPUFU" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaIbero-PT Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries" title="Copy link to this update" aria-label="Copy link to the update ParlaIbero corpora of plenary speeches in 16 countries"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update" id="2014-09-04-tv-legislativa-goes-free-to-air-on-channel-9">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update topic-video" id="2014-09-04-tv-legislativa-goes-free-to-air-on-channel-9">
         <div class="update-meta">
           <time datetime="2014-09-04">2014-09-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><span class="update-parliament">Legislative Assembly of El Salvador</span></span>
         </div>
         <h3 class="update-title">TV Legislativa goes free-to-air on channel 9</h3>
         <p class="update-text">Televisión Legislativa (TVL), the Assembly&#39;s TV channel, started broadcasting as an open signal on channel 9. In 2015 it broadcast 52 plenary sittings live and all committee sittings live or recorded.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20150920081102/http://www.asamblea.gob.sv/noticias/archivo-de-noticias/television-legislativa-cumple-su-primer-aniversario-en-senal-abierta-1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item (Wayback capture)</span></a><a class="btn-link update-source" href="https://transparencia.asamblea.gob.sv/sites/default/files/2022-03/Memoria_de_Labores_2015.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-09-04-tv-legislativa-goes-free-to-air-on-channel-9" title="Copy link to this update" aria-label="Copy link to the update TV Legislativa goes free-to-air on channel 9"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2013</h2><article class="update" id="2013-07-31-radio-legislativa-goes-on-air-on-88-1-fm">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2013</h2><article class="update topic-video" id="2013-07-31-radio-legislativa-goes-on-air-on-88-1-fm">
         <div class="update-meta">
           <time datetime="2013-07-31">2013-07-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><span class="update-parliament">Legislative Assembly of El Salvador</span></span>
         </div>
         <h3 class="update-title">Radio Legislativa goes on air on 88.1 FM</h3>
         <p class="update-text">The Assembly inaugurated its radio station Radio Legislativa on 88.1 FM. By 2015 it broadcast 24 hours a day, and its weekly schedule gave the Thursday daytime slot to the plenary sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://transparencia.asamblea.gob.sv/sites/default/files/2022-03/Memoria_de_Labores_2015.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-07-31-radio-legislativa-goes-on-air-on-88-1-fm" title="Copy link to this update" aria-label="Copy link to the update Radio Legislativa goes on air on 88.1 FM"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2010</h2><article class="update" id="2010-12-14-idb-loan-funds-streaming-and-committee-recording">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2010</h2><article class="update topic-video" id="2010-12-14-idb-loan-funds-streaming-and-committee-recording">
         <div class="update-meta">
           <time datetime="2010-12-14">2010-12-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><span class="update-parliament">Legislative Assembly of El Salvador</span></span>
         </div>
         <h3 class="update-title">IDB loan funds streaming and committee recording</h3>
         <p class="update-text">The Inter-American Development Bank approved a loan for the modernisation of the Legislative Assembly (ES-L1017). Its procurement plan includes a video streaming server, a study on rebroadcasting the Assembly&#39;s TV channel and radio on its website, and an audio and video system to record committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.iadb.org/en/project/ES-L1017" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IDB project page</span></a><a class="btn-link update-source" href="https://idbdocs.iadb.org/wsdocs/getdocument.aspx?docnum=35529842" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IDB loan proposal</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-12-14-idb-loan-funds-streaming-and-committee-recording" title="Copy link to this update" aria-label="Copy link to the update IDB loan funds streaming and committee recording"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update" id="2010-11-23-website-relaunched-with-live-tv-legislativa-stream">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update topic-video" id="2010-11-23-website-relaunched-with-live-tv-legislativa-stream">
         <div class="update-meta">
           <time datetime="2010-11-23">2010-11-23</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><span class="update-parliament">Legislative Assembly of El Salvador</span></span>
         </div>
         <h3 class="update-title">Website relaunched with live TV Legislativa stream</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

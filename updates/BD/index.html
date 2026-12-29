@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Bangladesh Parliament">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Bangladesh Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BD/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BD.jpg?v=4cd3ea777b">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BD.jpg?v=325069e69c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Bangladesh Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Bangladesh Parliament">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Bangladesh Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BD.jpg?v=4cd3ea777b">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BD.jpg?v=325069e69c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,73 +198,81 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-ai" id="2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts">
         <div class="update-meta">
           <time datetime="2026-12-20">2026-12-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">e-Bangladesh Parliament to launch with AI transcripts</h3>
         <p class="update-text">The parliament&#39;s e-Parliament project implementation committee reviewed the final development project proposal of the e-Bangladesh Parliament, prepared with UNDP support, and set its launch for 2027-03-26, with full implementation by 2030. Members&#39; speeches are to be transcribed and stored automatically with AI, questions, answers and votes handled digitally, and the books and records of the parliament library digitised and opened to the public.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://viewsbangladesh.com/eparliament-project-to-launch-on-march-26-full-implementation-targeted-for-2030/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Views Bangladesh report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-20-e-bangladesh-parliament-to-launch-with-ai-transcripts" title="Copy link to this update" aria-label="Copy link to the update e-Bangladesh Parliament to launch with AI transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-general" id="2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online">
         <div class="update-meta">
           <time datetime="2026-11-03">2026-11-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">e-Bangladesh Parliament to put sittings and votes online</h3>
         <p class="update-text">The parliament&#39;s committee for the e-Parliament project held its first meeting, with UNDP representatives, and renamed the project e-Bangladesh Parliament. Committee member and Whip A B M Ashraf Uddin said that the sittings, the bills passed, the members&#39; attendance and their voting records would be put online, together with a portal or app for comments on draft laws and for e-petitions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://digibanglatech.news/194686" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Digi Bangla Tech report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-03-e-bangladesh-parliament-to-put-sittings-and-votes-online" title="Copy link to this update" aria-label="Copy link to the update e-Bangladesh Parliament to put sittings and votes online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-09-committee-prepares-full-launch-of-sangsad-television">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-video" id="2026-09-09-committee-prepares-full-launch-of-sangsad-television">
         <div class="update-meta">
           <time datetime="2026-09-09">2026-09-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Committee prepares full launch of Sangsad Television</h3>
         <p class="update-text">A programme management committee of members, formed to set the programmes of Sangsad Bangladesh Television and to put the channel into full operation, held its second meeting with the directors general of BTV and of Sangsad Bangladesh Television. It discussed the production and broadcasting of the programmes and the presentation of the parliamentary proceedings to the public, and recommended a seven-member committee for this; the statement names no date.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.gov.bd/api/upload/b43ea62f-fa8d-4631-be5a-dcaabdd6108d.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-09-committee-prepares-full-launch-of-sangsad-television" title="Copy link to this update" aria-label="Copy link to the update Committee prepares full launch of Sangsad Television"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-29-library-committee-plans-digitisation-of-old-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-record" id="2026-04-29-library-committee-plans-digitisation-of-old-debates">
         <div class="update-meta">
           <time datetime="2026-04-29">2026-04-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Library Committee plans digitisation of old debates</h3>
         <p class="update-text">Two sub-committees of the Library Committee discussed digitising the old and rare documents and the debates kept in the parliament library, so that they can be searched with a search engine. On 2026-06-28 a sub-committee recommended scanning the old debates first and bringing the library under the e-Parliament framework with UNDP support within a year.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.gov.bd/api/upload/6561a322-7846-46e9-a732-e2d593af0c5b.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat press release</span></a><a class="btn-link update-source" href="https://www.bssnews.net/js-session/400707" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BSS report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-29-library-committee-plans-digitisation-of-old-debates" title="Copy link to this update" aria-label="Copy link to the update Library Committee plans digitisation of old debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-26-tender-to-digitise-the-debates-of-all-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-record" id="2021-12-26-tender-to-digitise-the-debates-of-all-parliaments">
         <div class="update-meta">
           <time datetime="2021-12-26">2021-12-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Tender to digitise the debates of all parliaments</h3>
         <p class="update-text">The parliament secretariat&#39;s ICT project invited firms to build a Library/Debate Management System that digitises the printed debates of the 1st to 11th Parliaments as e-Debate, with editing and publication of the proceedings, archiving and search; authorised members would read and download the debates over the internet or the parliament intranet. The contract went to NANO Information Technology in 2022-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.bppa.gov.bd/advertisement-services/details-7219.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">expression of interest on the BPPA procurement portal</span></a><a class="btn-link update-source" href="https://www.bppa.gov.bd/noa-award-details/noa-awards-1895.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BPPA notification of award</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-26-tender-to-digitise-the-debates-of-all-parliaments" title="Copy link to this update" aria-label="Copy link to the update Tender to digitise the debates of all parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2012</h2><article class="update" id="2012-11-12-sangsad-tv-live-stream-on-the-internet">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2012</h2><article class="update topic-video" id="2012-11-12-sangsad-tv-live-stream-on-the-internet">
         <div class="update-meta">
           <time datetime="2012-11-12">2012-11-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Sangsad TV live stream on the internet</h3>
         <p class="update-text">The Parliament Secretariat made Sangsad Bangladesh Television available worldwide as a live internet stream at dms-media.parliament.gov.bd, which needed Microsoft Silverlight. The stream was part of the parliament&#39;s Digital Display System and was funded through UNDP&#39;s Improving Democracy through Parliamentary Development (IPD) project.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20170211014851/https://www.banglanews24.com/cat/news/bd/150808.details" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Banglanews24 report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-11-12-sangsad-tv-live-stream-on-the-internet" title="Copy link to this update" aria-label="Copy link to the update Sangsad TV live stream on the internet"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2011</h2><article class="update" id="2011-01-25-sangsad-bangladesh-television-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2011</h2><article class="update topic-video" id="2011-01-25-sangsad-bangladesh-television-goes-on-air">
         <div class="update-meta">
           <time datetime="2011-01-25">2011-01-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Sangsad Bangladesh Television goes on air</h3>
         <p class="update-text">The parliament&#39;s channel Sangsad Bangladesh Television started broadcasting by satellite with the President&#39;s address to the new session. It broadcasts the sittings live and, outside the sessions, two hours of programmes each evening, using the infrastructure, staff and technical support of Bangladesh Television (BTV).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://today.thefinancialexpress.com.bd/print/sangsad-tv-goes-on-air-tomorrow" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Financial Express report</span></a><a class="btn-link update-source" href="https://www.parliament.gov.bd/secretariat/broadcasting-and-information-technology-wing" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat Broadcasting and IT Wing page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-01-25-sangsad-bangladesh-television-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update Sangsad Bangladesh Television goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2010</h2><article class="update" id="2010-02-13-parliament-votes-for-its-own-television-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2010</h2><article class="update topic-video" id="2010-02-13-parliament-votes-for-its-own-television-channel">
         <div class="update-meta">
           <time datetime="2010-02-13">2010-02-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BD/" data-code="BD" title="Show only the updates concerning Bangladesh Parliament">BD</a><span class="update-parliament">Bangladesh Parliament</span></span>
         </div>
         <h3 class="update-title">Parliament votes for its own television channel</h3>
@@ -272,7 +290,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

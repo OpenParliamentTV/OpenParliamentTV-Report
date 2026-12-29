@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of The Gambia">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the National Assembly of The Gambia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GM/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GM.jpg?v=7891ac439d">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GM.jpg?v=61bb659aa5">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of The Gambia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of The Gambia">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the National Assembly of The Gambia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GM.jpg?v=7891ac439d">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GM.jpg?v=61bb659aa5">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,84 +198,93 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update topic-record has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/4a228bd16fe8.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-08-27">2026-08-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">African parliaments join the Digital Parliaments Project</h3>
         <p class="update-text">POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-08-27-african-parliaments-join-the-digital-parliaments-project" title="Copy link to this update" aria-label="Copy link to the update African parliaments join the Digital Parliaments Project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update has-image" id="2026-03-website-relaunched-with-new-document-archive" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-websites has-image" id="2026-03-website-relaunched-with-new-document-archive" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://assembly.gm/docs/changelog" target="_blank" rel="noopener" title="National Assembly platform changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/f95e588dacc7.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-03">2026-03</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">Website relaunched with new document archive</h3>
         <p class="update-text">The National Assembly moved assembly.gm from WordPress to a new platform with a document archive, in which the Hansards, Votes and Proceedings and Order Papers are PDF documents filed by type. The old WordPress page and PDF URLs no longer resolve. The platform has a REST API, but its reference is behind the admin login and requests need an API key.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembly.gm/docs/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly platform changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-website-relaunched-with-new-document-archive" title="Copy link to this update" aria-label="Copy link to the update Website relaunched with new document archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update" id="2025-ai-assisted-transcription-speeds-up-the-hansard">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-ai" id="2025-ai-assisted-transcription-speeds-up-the-hansard">
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">AI-assisted transcription speeds up the Hansard</h3>
         <p class="update-text">The National Assembly introduced an AI-assisted transcription system for the Hansard, with which uncorrected transcripts are produced within 24 to 48 hours of a sitting; before, the transcripts took several months. The Clerk said that journalists, researchers and the public have quick access to the proceedings, without naming where the uncorrected transcripts are published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://asgp.co/wp-content/uploads/2026/04/19-Apr-AM-Gambia-Kalipha-Mbye-Comm-ENG.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the National Assembly communication to the ASGP</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-ai-assisted-transcription-speeds-up-the-hansard" title="Copy link to this update" aria-label="Copy link to the update AI-assisted transcription speeds up the Hansard"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update" id="2024-assembly-online-tv-studio-inaugurated">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update topic-video" id="2024-assembly-online-tv-studio-inaugurated">
         <div class="update-meta">
           <time datetime="2024">2024</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">Assembly Online TV studio inaugurated</h3>
         <p class="update-text">The National Assembly inaugurated the studio of its Assembly Online TV with GK Partners, funded by the Migration and Sustainable Development in The Gambia (MSDG) project. The online TV streams the sittings live and broadcasts the Assembly&#39;s other programmes; the Assembly&#39;s newsletter gives neither the date nor the platforms.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembly.gm/documents/221" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly newsletter Penchum Reewmi, 2024 edition</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-assembly-online-tv-studio-inaugurated" title="Copy link to this update" aria-label="Copy link to the update Assembly Online TV studio inaugurated"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update" id="2023-01-15-wfd-trains-the-hansard-staff-on-verbatim-reports">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update topic-record" id="2023-01-15-wfd-trains-the-hansard-staff-on-verbatim-reports">
         <div class="update-meta">
           <time datetime="2023-01-15">2023-01-15</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">WFD trains the Hansard staff on verbatim reports</h3>
         <p class="update-text">The Westminster Foundation for Democracy held a one-day training for the staff of the National Assembly&#39;s Hansard Department on producing and editing the verbatim reports. WFD had also given the department transcription software and recorders; its director said the department lacks transcribers and modern equipment.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://standard.gm/westminster-foundation-moves-to-tackle-capacity-gaps-at-assembly-hansard-unit/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Standard article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-01-15-wfd-trains-the-hansard-staff-on-verbatim-reports" title="Copy link to this update" aria-label="Copy link to the update WFD trains the Hansard staff on verbatim reports"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-crpd-starts-the-national-assembly-watch-monitoring-site">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-data" id="2022-crpd-starts-the-national-assembly-watch-monitoring-site">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">CRPD starts the National Assembly Watch monitoring site</h3>
         <p class="update-text">The Center for Research and Policy Development (CRPD) started National Assembly Watch, a site that tracks the sittings, committees and members of the National Assembly and publishes score cards of the members. Its Hansard section holds copies of six sitting records from 2020.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nawatch.org/hansard/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly Watch site notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-crpd-starts-the-national-assembly-watch-monitoring-site" title="Copy link to this update" aria-label="Copy link to the update CRPD starts the National Assembly Watch monitoring site"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update" id="2020-09-14-sittings-streamed-live-on-facebook-and-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update topic-video" id="2020-09-14-sittings-streamed-live-on-facebook-and-youtube">
         <div class="update-meta">
           <time datetime="2020-09-14">2020-09-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">Sittings streamed live on Facebook and YouTube</h3>
         <p class="update-text">For the session from 2020-09-14, held during the Covid-19 pandemic, the Office of the Clerk let few journalists into the chamber and asked the media to take the sittings&#39; live feeds from the Assembly&#39;s Facebook page and YouTube channel, free to use and brand. In her farewell statement of 2022-02-28, the Speaker named the live streams, with a replay service for watching, linking to and downloading recordings, among the Fifth Legislature&#39;s achievements.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://standard.gm/assembly-clarifies-decision-to-deny-journalists-entry/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Standard article quoting the Office of the Clerk</span></a><a class="btn-link update-source" href="http://web.archive.org/web/20240711210712/https://assembly.gm/?p=2618" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Speaker&#39;s farewell statement (archived)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-09-14-sittings-streamed-live-on-facebook-and-youtube" title="Copy link to this update" aria-label="Copy link to the update Sittings streamed live on Facebook and YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-tynwald-hansard-training-for-the-national-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-record" id="2017-07-tynwald-hansard-training-for-the-national-assembly">
         <div class="update-meta">
           <time datetime="2017-07">2017-07</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">Tynwald Hansard training for the National Assembly</h3>
         <p class="update-text">In a week-long programme funded by the Westminster Foundation for Democracy with CPA UK, Tynwald&#39;s Head of Hansard set up digital transcribing equipment in the Hansard department of the National Assembly and trained its seven staff, who transcribed that week&#39;s sittings from digital audio and worked on the backlog of reports. A second phase on editing, led by Hansard staff of the Parliament of Sierra Leone, was to follow in September.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://tynwald.org.im/news/tynwald-hansard-support-to-national-assembly-of-the-gambia-helping-to-bring-parliament-to-the-people" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tynwald news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-tynwald-hansard-training-for-the-national-assembly" title="Copy link to this update" aria-label="Copy link to the update Tynwald Hansard training for the National Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update" id="2012-01-12-national-assembly-launches-its-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update topic-websites" id="2012-01-12-national-assembly-launches-its-website">
         <div class="update-meta">
           <time datetime="2012-01-12">2012-01-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><span class="update-parliament">National Assembly of The Gambia</span></span>
         </div>
         <h3 class="update-title">National Assembly launches its website</h3>
@@ -283,7 +302,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

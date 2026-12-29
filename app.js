@@ -87,7 +87,7 @@ function prepareData(parliaments) {
 async function loadData() {
   try {
     const json = await OPTV.loadJSON('parliaments.json');
-    state.hexmap = json.hexmap || null;
+    state.hexmap = HEXMAP.unpack(json.hexmap);
     setReportRegions(json.regions || []);
     state.data = prepareData(json.parliaments || []);
     state.filteredData = [...state.data];
@@ -336,7 +336,7 @@ function truncate(str, len) {
 // ─── Section 6: Map View ───
 // The map is a hexagon map (hexmap.js; the maps come with the data, drawn in scripts/hexgrid*.txt): the fine map of the
 // world, or, zoomed in with the buttons above it, the map of one world region, on which the countries carry their codes.
-// The map of a region is drawn in cells a third as wide as a hexagon that holds a code, so that a country shows its shape; a small country is one such hexagon.
+// Every map is drawn in cells a third as wide as a hexagon, so that a country shows its shape; a small country is one hexagon.
 // A country has the colour of its national parliament's score if that parliament passes the filters, and a neutral
 // fill if not. The report shows the parliaments of one type at a time. The regional parliaments and the European
 // Parliament have no country of their own on the map: when their type is chosen they are dots at their seats, in the
@@ -678,9 +678,10 @@ function mapFollowsType(start = false) {
   state.mapAuto = region;
 }
 
-// The country of the hexagon of the world nearest to a click or tap, as its national parliament
+// The country of the cell of the world nearest to a click or tap, as its national parliament
 function mapCountryAt(svg, event) {
   const { middle } = HEXMAP;
+  const step = HEXMAP.cell(state.hexmap.world);
   const box = svg.getBoundingClientRect();
   const view = svg.viewBox.baseVal;
   const x = view.x + (event.clientX - box.left) / box.width * view.width;
@@ -689,7 +690,7 @@ function mapCountryAt(svg, event) {
   let nearest = Infinity;
   for (const [code, cells] of Object.entries(state.hexmap.world.hexes)) {
     for (const cell of cells) {
-      const [cx, cy] = middle(cell);
+      const [cx, cy] = middle(cell, step);
       const distance = Math.hypot(cx - x, cy - y);
       if (distance < nearest) {
         nearest = distance;

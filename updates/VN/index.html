@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Viet Nam">
   <meta property="og:description" content="6 updates on video technology, transcripts and open data of the National Assembly of Viet Nam: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/VN/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-VN.jpg?v=e801f6755e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-VN.jpg?v=6d9ffc7883">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Viet Nam, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Viet Nam">
   <meta name="twitter:description" content="6 updates on video technology, transcripts and open data of the National Assembly of Viet Nam: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-VN.jpg?v=e801f6755e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-VN.jpg?v=6d9ffc7883">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,55 +198,61 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update" id="2025-01-15-national-assembly-television-channel-closed">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update topic-video" id="2025-01-15-national-assembly-television-channel-closed">
         <div class="update-meta">
           <time datetime="2025-01-15">2025-01-15</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">National Assembly television channel closed</h3>
         <p class="update-text">The Standing Committee of the National Assembly ended Truyền hình Quốc hội Việt Nam (Resolution 64/2025/UBTVQH15) and moved its functions to Vietnam Television (VTV). The Office of the National Assembly keeps running the web portal quochoi.vn.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://znews.vn/cong-bo-nghi-quyet-ve-ket-thuc-hoat-dong-cua-truyen-hinh-quoc-hoi-vn-post1523128.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Znews article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-15-national-assembly-television-channel-closed" title="Copy link to this update" aria-label="Copy link to the update National Assembly television channel closed"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update" id="2022-11-15-rules-of-procedure-add-debates-to-live-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update topic-video" id="2022-11-15-rules-of-procedure-add-debates-to-live-broadcasts">
         <div class="update-meta">
           <time datetime="2022-11-15">2022-11-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">Rules of procedure add debates to live broadcasts</h3>
         <p class="update-text">The National Assembly adopted new rules of procedure for its sessions (Resolution 71/2022/QH15, in force from 2023-03-15). Besides the opening and closing sittings and question time, which the 2015 rules already required to be broadcast live, the debates on the socio-economic situation and the state budget and the oath ceremony are broadcast live on VOV, VTV and the National Assembly&#39;s television; other sittings only if the session programme says so.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://hethongphapluat.com/nghi-quyet-71-2022-qh15-ve-noi-quy-ky-hop-quoc-hoi.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Resolution 71/2022/QH15 (Hệ thống pháp luật copy)</span></a><a class="btn-link update-source" href="https://thuvienphapluat.vn/hoi-dap-phap-luat/thong-tin-ve-ky-hop-quoc-hoi-264033.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Thư Viện Pháp Luật note on the 2015 rules</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-11-15-rules-of-procedure-add-debates-to-live-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Rules of procedure add debates to live broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update" id="2019-portal-stops-publishing-transcripts-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update topic-record" id="2019-portal-stops-publishing-transcripts-of-sittings">
         <div class="update-meta">
           <time datetime="2019">2019</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">Portal stops publishing transcripts of sittings</h3>
         <p class="update-text">The transcripts of the plenary sittings (bản gỡ băng ghi âm), published on the National Assembly portal for a time, were no longer published there from 2019, according to Hoàng Minh Hiếu, standing member of the Law Committee, in the National Assembly&#39;s newspaper. He proposed that the revised rules of procedure require the publication of the records of sessions and sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://daibieunhandan.vn/sua-doi-noi-quy-ky-hop-va-muc-tieu-xay-dung-quoc-hoi-dien-tu-10292972.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Báo Đại biểu Nhân dân article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-portal-stops-publishing-transcripts-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Portal stops publishing transcripts of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update" id="2015-04-06-national-assembly-portal-quochoi-vn-opens">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update topic-websites" id="2015-04-06-national-assembly-portal-quochoi-vn-opens">
         <div class="update-meta">
           <time datetime="2015-04-06">2015-04-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">National Assembly portal quochoi.vn opens</h3>
         <p class="update-text">The National Assembly opened its electronic information portal quochoi.vn in Vietnamese and English, built by the Office of the National Assembly from the news website it had run since 1998. The portal has an online channel of the National Assembly&#39;s television on which the debates of the sessions, Standing Committee meetings and working sessions can be watched and replayed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thoibaotaichinhvietnam.vn/khai-truong-cong-thong-tin-dien-tu-quoc-hoi-86506.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Thời báo Tài chính Việt Nam report</span></a><a class="btn-link update-source" href="https://baonghean.vn/en/khai-truong-cong-thong-tin-dien-tu-quoc-hoi-10073161.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Báo Nghệ An report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-04-06-national-assembly-portal-quochoi-vn-opens" title="Copy link to this update" aria-label="Copy link to the update National Assembly portal quochoi.vn opens"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-06-national-assembly-tv-channel-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-video" id="2015-01-06-national-assembly-tv-channel-goes-on-air">
         <div class="update-meta">
           <time datetime="2015-01-06">2015-01-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">National Assembly TV channel goes on air</h3>
         <p class="update-text">Truyền hình Quốc hội Việt Nam, the National Assembly&#39;s television channel produced by VOV, was launched in Hanoi. It had been on trial since 2014-10 with five hours a day on the VOV TV channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://en.baochinhphu.vn/national-assembly-tv-channel-launched-11122137.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Government portal report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-01-06-national-assembly-tv-channel-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update National Assembly TV channel goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update" id="2013-05-18-vov-to-build-a-national-assembly-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update topic-video" id="2013-05-18-vov-to-build-a-national-assembly-tv-channel">
         <div class="update-meta">
           <time datetime="2013-05-18">2013-05-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VN/" data-code="VN" title="Show only the updates concerning National Assembly of Viet Nam">VN</a><span class="update-parliament">National Assembly of Viet Nam</span></span>
         </div>
         <h3 class="update-title">VOV to build a National Assembly TV channel</h3>
@@ -254,7 +270,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Swedish Riksdag">
   <meta property="og:description" content="37 updates on video technology, transcripts and open data of the Swedish Riksdag: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SE/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SE.jpg?v=e55db3a35e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SE.jpg?v=922544a86c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Swedish Riksdag, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Swedish Riksdag">
   <meta name="twitter:description" content="37 updates on video technology, transcripts and open data of the Swedish Riksdag: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SE.jpg?v=e55db3a35e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SE.jpg?v=922544a86c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,340 +198,377 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-21-mcp-servers-for-records-of-five-parliaments">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai" id="2026-10-21-mcp-servers-for-records-of-five-parliaments">
         <div class="update-meta">
           <time datetime="2026-10-21">2026-10-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../CH/" data-code="CH" title="Show only the updates concerning Swiss Federal Assembly">CH</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span>
         </div>
         <h3 class="update-title">MCP servers for records of five parliaments</h3>
         <p class="update-text">Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Canada server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Switzerland server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EU server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EU server changelog</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UK server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sweden server release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-21-mcp-servers-for-records-of-five-parliaments" title="Copy link to this update" aria-label="Copy link to the update MCP servers for records of five parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update has-image" id="2026-06-11-ai-subtitles-for-webb-tv-videos" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-video has-image" id="2026-06-11-ai-subtitles-for-webb-tv-videos" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.riksdagen.se/sv/om-webbplatsen/hjalp-och-support/sa-fungerar-webb-tv/" target="_blank" rel="noopener" title="Riksdag help page on Webb-TV" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/e5f5350ea0ee.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-06-11">2026-06-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">AI subtitles for Webb-TV videos</h3>
         <p class="update-text">The Riksdag adds subtitles made with speech-to-text models from KBLab (including KB-Whisper) to a selection of new Webb-TV videos of plenary sittings, introduced step by step; live streams have none. The video data of a debate in the open data API gives the WebVTT file URL and marks it as AI-generated.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/om-webbplatsen/hjalp-och-support/sa-fungerar-webb-tv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag help page on Webb-TV</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-11-ai-subtitles-for-webb-tv-videos" title="Copy link to this update" aria-label="Copy link to the update AI subtitles for Webb-TV videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-06-mcp-server-for-riksdag-documents-and-speeches">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-ai" id="2026-05-06-mcp-server-for-riksdag-documents-and-speeches">
         <div class="update-meta">
           <time datetime="2026-05-06">2026-05-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">MCP server for Riksdag documents and speeches</h3>
         <p class="update-text">Magnus Kolsjö published mcp-for-riksdagens-oppna-data (AGPL-3.0) on GitHub, with 2.0.0 as its first release: an MCP server over the Riksdag&#39;s open data API that searches documents from 1867 on, among them the protocols, with semantic search within a document, and returns the full text of debate speeches (anföranden), votes and members. Scanned documents carry their OCR text and a link to the PDF.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/MagnusKolsjo/mcp-for-riksdagens-oppna-data/releases/tag/v2.0.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release v2.0.0</span></a><a class="btn-link update-source" href="https://github.com/MagnusKolsjo/mcp-for-riksdagens-oppna-data" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub README</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-06-mcp-server-for-riksdag-documents-and-speeches" title="Copy link to this update" aria-label="Copy link to the update MCP server for Riksdag documents and speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update" id="2026-03-30-svt-forum-ends-its-scheduled-riksdag-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-video" id="2026-03-30-svt-forum-ends-its-scheduled-riksdag-broadcasts">
         <div class="update-meta">
           <time datetime="2026-03-30">2026-03-30</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">SVT Forum ends its scheduled Riksdag broadcasts</h3>
         <p class="update-text">SVT announced cost cuts in which SVT Forum, the public broadcaster&#39;s live coverage of Riksdag debates, press conferences and seminars, disappears as a brand and merges into SVT Nyheter. Its scheduled Tuesday-to-Friday broadcasts ended in the autumn of 2026.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://omoss.svt.se/arkiv/bloggarkiv/2026-03-30-sa-bidrar-divisionen-for-nyheter-och-sport-till-svts-kostnadssankning.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SVT blog post</span></a><a class="btn-link update-source" href="https://www.svt.se/kontakt/svt-forum" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SVT help page on SVT Forum</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-30-svt-forum-ends-its-scheduled-riksdag-broadcasts" title="Copy link to this update" aria-label="Copy link to the update SVT Forum ends its scheduled Riksdag broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update has-image" id="2025-11-19-riksdag-regering-mcp-server-for-open-data" style="--image-width:800;--image-height:352">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update topic-ai has-image" id="2025-11-19-riksdag-regering-mcp-server-for-open-data" style="--image-width:800;--image-height:352">
         <a class="update-image" href="https://github.com/isakskogstad/Riksdag-Regering-MCP" target="_blank" rel="noopener" title="GitHub README" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/8e714eb0d805.webp" width="800" height="352" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-11-19">2025-11-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Riksdag &amp; Regering MCP server for open data</h3>
         <p class="update-text">Isak Skogstad published Riksdag &amp; Regering MCP (MIT) on npm and GitHub, an MCP server through which AI assistants query the Riksdag&#39;s open data API, including the speeches (anföranden) of the Chamber, members, documents and votes, and documents of the Government Offices through g0v.se.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/isakskogstad/Riksdag-Regering-MCP" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub README</span></a><a class="btn-link update-source" href="https://registry.npmjs.org/riksdag-regering-mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm registry record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-11-19-riksdag-regering-mcp-server-for-open-data" title="Copy link to this update" aria-label="Copy link to the update Riksdag &amp; Regering MCP server for open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update has-image" id="2025-05-23-rixvox-v2-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-data has-image" id="2025-05-23-rixvox-v2-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2505.17538v1" target="_blank" rel="noopener" title="KBLab paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/980fb33a736f.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-05-23">2025-05-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">RixVox-v2 aligned speech corpus</h3>
         <p class="update-text">KBLab published RixVox-v2 on Hugging Face: about 23,000 hours of Riksdag debate audio from 1966 to 2024, force-aligned at sentence level with the protocols and speeches (ODC-BY 1.0).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2505.17538v1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">KBLab paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-23-rixvox-v2-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update RixVox-v2 aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-data has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener" title="People &amp; Parliament about page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bc8cfbb4c324.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2024-03-13">2024-03-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a></span></span>
         </div>
         <h3 class="update-title">People &amp; Parliament interface for comparative debate research</h3>
         <p class="update-text">The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.17011/jyx/dataset/95451" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">JYX repository record</span></a><a class="btn-link update-source" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People &amp; Parliament about page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-13-people-parliament-interface-for-comparative-debate-research" title="Copy link to this update" aria-label="Copy link to the update People &amp; Parliament interface for comparative debate research"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-15-pre-study-on-subtitling-riksdag-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-video" id="2024-02-15-pre-study-on-subtitling-riksdag-broadcasts">
         <div class="update-meta">
           <time datetime="2024-02-15">2024-02-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Pre-study on subtitling Riksdag broadcasts</h3>
         <p class="update-text">The Riksdag administration reported a pre-study on subtitling the broadcasts and videos from the Riksdag, with the expected result that by 2026 they meet the subtitling requirements of the Swedish law on accessible digital public services.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_hb04rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-15-pre-study-on-subtitling-riksdag-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Pre-study on subtitling Riksdag broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update" id="2023-09-18-open-data-documentation-moves-to-riksdagen-se">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update topic-data" id="2023-09-18-open-data-documentation-moves-to-riksdagen-se">
         <div class="update-meta">
           <time datetime="2023-09-18">2023-09-18</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Open data documentation moves to riksdagen.se</h3>
         <p class="update-text">The information and documentation of the Riksdag&#39;s open data (API, datasets and reports) moved from data.riksdagen.se into riksdagen.se. Integrations built on the open data keep working.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2023/sep/18/riksdagens-oppna-data-hittas-nu-via-riksdagen-se_cmsb439c6a7-72a0-48df-933f-d7642f7dcac7sv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-09-18-open-data-documentation-moves-to-riksdagen-se" title="Copy link to this update" aria-label="Copy link to the update Open data documentation moves to riksdagen.se"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update" id="2023-06-riksdagen-se-relaunched-many-page-addresses-change">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update topic-websites" id="2023-06-riksdagen-se-relaunched-many-page-addresses-change">
         <div class="update-meta">
           <time datetime="2023-06">2023-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">riksdagen.se relaunched; many page addresses change</h3>
         <p class="update-text">The Riksdag launched a rebuilt riksdagen.se at the start of the month and merged its EU information site and the Fira demokratin site into it. Document URLs keep working; many other pages get new addresses.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2023/apr/24/riksdagen-far-en-ny-webbplats-i-maj_cms911f3851-1406-4820-8d1e-194cc3660b24sv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag news item of 2023-04-24</span></a><a class="btn-link update-source" href="https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2023/sep/18/riksdagens-oppna-data-hittas-nu-via-riksdagen-se_cmsb439c6a7-72a0-48df-933f-d7642f7dcac7sv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag news item of 2023-09-18</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-06-riksdagen-se-relaunched-many-page-addresses-change" title="Copy link to this update" aria-label="Copy link to the update riksdagen.se relaunched; many page addresses change"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update topic-data" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-05-05">2023-05-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V3 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V3 on Harvard Dataverse adds the plenary speeches of Cyprus, Czechia, Italy, Slovenia, Spain and Sweden from 2009 to 2019, split into sentences, bringing the dataset to 20 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/IETNNB" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V3 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update" id="2023-03-09-rixvox-aligned-speech-corpus-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update topic-data" id="2023-03-09-rixvox-aligned-speech-corpus-released">
         <div class="update-meta">
           <time datetime="2023-03-09">2023-03-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">RixVox aligned speech corpus released</h3>
         <p class="update-text">KBLab of the National Library of Sweden published RixVox, open for download: 5,500 hours of speech from Riksdag debates, aligned with the transcripts of the written protocols, with the speaker&#39;s gender, electoral district and birth year.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://kb-labb.github.io/posts/2023-03-09-rixvox-a-swedish-speech-corpus/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">KBLab blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-03-09-rixvox-aligned-speech-corpus-released" title="Copy link to this update" aria-label="Copy link to the update RixVox aligned speech corpus released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-webb-tv-media-system-replaced-open-data-rebuilt">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-video" id="2022-webb-tv-media-system-replaced-open-data-rebuilt">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Webb-TV media system replaced; open data rebuilt</h3>
         <p class="update-text">The Riksdag administration completed the upgrade of its media management system, which delivers the live video and publishes the videos to the Webb-TV archive. Videos reach the archive directly after a sitting ends instead of up to several hours later, and large parts of the open data were rebuilt to handle the data of the media system.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_ha04rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-webb-tv-media-system-replaced-open-data-rebuilt" title="Copy link to this update" aria-label="Copy link to the update Webb-TV media system replaced; open data rebuilt"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-15-riksdag-records-corpus-1921-2021-in-parla-clarin">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-data" id="2021-12-15-riksdag-records-corpus-1921-2021-in-parla-clarin">
         <div class="update-meta">
           <time datetime="2021-12-15">2021-12-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Riksdag records corpus 1921–2021 in Parla-CLARIN</h3>
         <p class="update-text">The Westac project released v0.3.0 of its corpus of the Riksdag records (Riksdagens protokoll) on GitHub: the records from 1921 to 2021 in Parla-CLARIN XML, segmented into speeches and linked to lists of members, ministers and speakers. Later releases extend it back to 1867; from 2024 it is the Swedish Parliament Corpus of the SWERIK project.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/welfare-state-analytics/riksdagen-corpus/tree/v0.3.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Westac README at v0.3.0</span></a><a class="btn-link update-source" href="https://aclanthology.org/2024.lrec-main.1400/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SWERIK paper in the ACL Anthology</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-15-riksdag-records-corpus-1921-2021-in-parla-clarin" title="Copy link to this update" aria-label="Copy link to the update Riksdag records corpus 1921–2021 in Parla-CLARIN"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update" id="2020-05-anforanden-corpus-of-riksdag-debates-1993-2018">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update topic-data" id="2020-05-anforanden-corpus-of-riksdag-debates-1993-2018">
         <div class="update-meta">
           <time datetime="2020-05">2020-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Anföranden corpus of Riksdag debates, 1993–2018</h3>
         <p class="update-text">Språkbanken Text published the Riksdag speeches (anföranden) of the sessions 1993/94 to 2017/18 from the open data as a cleaned and structured corpus (CC BY 4.0), with resolved line-end hyphenation, linguistic annotation and metadata on speakers and parties, searchable in Korp and downloadable as XML.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://aclanthology.org/2020.parlaclarin-1.2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken paper in the ACL Anthology</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-05-anforanden-corpus-of-riksdag-debates-1993-2018" title="Copy link to this update" aria-label="Copy link to the update Anföranden corpus of Riksdag debates, 1993–2018"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update" id="2020-03-13-parlspeech-v2-adds-austria-denmark-and-new-zealand">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update topic-data" id="2020-03-13-parlspeech-v2-adds-austria-denmark-and-new-zealand">
         <div class="update-meta">
           <time datetime="2020-03-13">2020-03-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+4 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a></span></span>
         </div>
         <h3 class="update-title">ParlSpeech V2 adds Austria, Denmark and New Zealand</h3>
         <p class="update-text">Christian Rauh and Jan Schwalbach published ParlSpeech V2 on Harvard Dataverse (CC0 1.0): full texts of parliamentary speeches in the chambers of Austria, Czechia, Germany, Denmark, the Netherlands, New Zealand, Spain, Sweden and the United Kingdom over 21 to 32 years, with date, speaker, party and partly the agenda item.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/L4OAKN" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-03-13-parlspeech-v2-adds-austria-denmark-and-new-zealand" title="Copy link to this update" aria-label="Copy link to the update ParlSpeech V2 adds Austria, Denmark and New Zealand"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update" id="2018-03-03-digitised-riksdag-prints-of-450-years-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update topic-record" id="2018-03-03-digitised-riksdag-prints-of-450-years-online">
         <div class="update-meta">
           <time datetime="2018-03-03">2018-03-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Digitised Riksdag prints of 450 years online</h3>
         <p class="update-text">In a project with the National Library of Sweden, the Riksdag administration digitised the older Riksdag prints. Over 200,000 prints from 450 years were published on riksdagen.se, and the prints of the bicameral Riksdag (1867–1970) became available through the open data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://svenskhistoria.se/450-ar-av-riksdagshistoria-pa-natet/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Svensk Historia article</span></a><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h604rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2018</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-03-03-digitised-riksdag-prints-of-450-years-online" title="Copy link to this update" aria-label="Copy link to the update Digitised Riksdag prints of 450 years online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update" id="2018-webb-tv-players-for-live-and-archived-video-replaced">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update topic-video" id="2018-webb-tv-players-for-live-and-archived-video-replaced">
         <div class="update-meta">
           <time datetime="2018">2018</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Webb-TV players for live and archived video replaced</h3>
         <p class="update-text">The Riksdag launched a Webb-TV player for live broadcasts at the start of 2018 and a player for the Webb-TV archive at the start of 2019.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h604rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2018</span></a><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h704rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-webb-tv-players-for-live-and-archived-video-replaced" title="Copy link to this update" aria-label="Copy link to the update Webb-TV players for live and archived video replaced"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-data" id="2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers">
         <div class="update-meta">
           <time datetime="2017-05-24">2017-05-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><button type="button" class="type-badge update-more" aria-expanded="false">+2 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a></span></span>
         </div>
         <h3 class="update-title">ParlSpeech dataset of plenary speeches in seven chambers</h3>
         <p class="update-text">Christian Rauh, Pieter De Wilde and Jan Schwalbach published ParlSpeech on Harvard Dataverse (CC0 1.0): full texts of plenary speeches in the chambers of Czechia, Finland, Germany, the Netherlands, Spain, Sweden and the United Kingdom over 22 to 28 years, with date, speaker and party.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/E4RSP9" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers" title="Copy link to this update" aria-label="Copy link to the update ParlSpeech dataset of plenary speeches in seven chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update" id="2016-10-28-webb-tv-pages-link-record-speeches-to-video">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update topic-video" id="2016-10-28-webb-tv-pages-link-record-speeches-to-video">
         <div class="update-meta">
           <time datetime="2016-10-28">2016-10-28</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Webb-TV pages link record speeches to video</h3>
         <p class="update-text">The Webb-TV page of each Chamber debate shows the full record below the player once the debate has ended; clicking a speaker&#39;s name opens the speech and plays it in a mini player, so that text and video can be followed together.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20170610230505/http://utveckling.riksdagen.se/2016/titta-lyssna-och-las-samtidigt-nu-kan-du-battre-granska-din-ledamot-i-talarstolen/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-28-webb-tv-pages-link-record-speeches-to-video" title="Copy link to this update" aria-label="Copy link to the update Webb-TV pages link record speeches to video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update" id="2016-04-riksdagen-se-relaunched-in-a-rebuilt-version">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update topic-websites" id="2016-04-riksdagen-se-relaunched-in-a-rebuilt-version">
         <div class="update-meta">
           <time datetime="2016-04">2016-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">riksdagen.se relaunched in a rebuilt version</h3>
         <p class="update-text">The Riksdag launched a rebuilt version of riksdagen.se, after betas from 2015-03 with a calendar, Webb-TV and the presentation of documents in the decision process. Its open data was adapted to the rebuilt site architecture.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h404rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2016</span></a><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h304rs1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-04-riksdagen-se-relaunched-in-a-rebuilt-version" title="Copy link to this update" aria-label="Copy link to the update riksdagen.se relaunched in a rebuilt version"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-11-html5-webb-tv-player-plays-recordings-on-mobiles">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-video" id="2014-12-11-html5-webb-tv-player-plays-recordings-on-mobiles">
         <div class="update-meta">
           <time datetime="2014-12-11">2014-12-11</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">HTML5 Webb-TV player plays recordings on mobiles</h3>
         <p class="update-text">The Riksdag replaced its Flash-only Webb-TV player with one that supports HTML5, so that recordings, not only live broadcasts, play on phones and tablets; sharing and embedding clips became easier.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20150322111118/http://utveckling.riksdagen.se/2014/nu-kan-fler-se-webb-tv-fran-riksdagen/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-12-11-html5-webb-tv-player-plays-recordings-on-mobiles" title="Copy link to this update" aria-label="Copy link to the update HTML5 Webb-TV player plays recordings on mobiles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update" id="2014-06-19-api-adds-full-text-search-and-webb-tv-details">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update topic-data" id="2014-06-19-api-adds-full-text-search-and-webb-tv-details">
         <div class="update-meta">
           <time datetime="2014-06-19">2014-06-19</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">API adds full-text search and Webb-TV details</h3>
         <p class="update-text">Over the spring the Riksdag extended the document list of its open data API with full-text search in documents and Webb-TV clips, more detail on Webb-TV, speeches and stakeholders, more filters and sort orders, RSS output, better JSON/JSONP support and CORS.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20140817122220/http://utveckling.riksdagen.se/2014/forbattringar-i-oppna-data-med-fokus-pa-apiet/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-06-19-api-adds-full-text-search-and-webb-tv-details" title="Copy link to this update" aria-label="Copy link to the update API adds full-text search and Webb-TV details"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update" id="2014-04-15-year-long-redevelopment-of-riksdagen-se-starts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update topic-websites" id="2014-04-15-year-long-redevelopment-of-riksdagen-se-starts">
         <div class="update-meta">
           <time datetime="2014-04-15">2014-04-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Year-long redevelopment of riksdagen.se starts</h3>
         <p class="update-text">The Riksdag started a one-year project to redevelop riksdagen.se, with a new Webb-TV player and functions, a better search, new subscription services and a site adapted to mobile devices.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20140817115240/http://utveckling.riksdagen.se/2014/nu-startar-utvecklingen-av-riksdagen-se/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-04-15-year-long-redevelopment-of-riksdagen-se-starts" title="Copy link to this update" aria-label="Copy link to the update Year-long redevelopment of riksdagen.se starts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-22-sagt-och-gjort-dataset-in-test-version">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-data" id="2013-11-22-sagt-och-gjort-dataset-in-test-version">
         <div class="update-meta">
           <time datetime="2013-11-22">2013-11-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Sagt och gjort dataset in test version</h3>
         <p class="update-text">A test version of the CSV dataset Sagt och gjort combined each member&#39;s speeches, written questions, interpellations and motions from the session 2010/11 on, with speaking time and speech length.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20170803205305/http://utveckling.riksdagen.se/2013/nytt-dataset-samlar-uppgifter-om-vad-ledamoterna-sagt-och-gjort/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-11-22-sagt-och-gjort-dataset-in-test-version" title="Copy link to this update" aria-label="Copy link to the update Sagt och gjort dataset in test version"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update" id="2013-10-11-datasets-of-speeches-since-1993-94-and-member-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update topic-data" id="2013-10-11-datasets-of-speeches-since-1993-94-and-member-data">
         <div class="update-meta">
           <time datetime="2013-10-11">2013-10-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Datasets of speeches since 1993/94 and member data</h3>
         <p class="update-text">The Riksdag&#39;s open data added downloadable datasets of the Chamber speeches from the session 1993/94 on, about 250,000 records including ministers&#39; speeches and replies, and of member data from about 1990; the member data comes in CSV, HTML, JSON, SQL and XML.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20170803205510/http://utveckling.riksdagen.se/2013/nya-dataset-for-ledamotsdata-och-anforanden/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-10-11-datasets-of-speeches-since-1993-94-and-member-data" title="Copy link to this update" aria-label="Copy link to the update Datasets of speeches since 1993/94 and member data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2013</h2><article class="update" id="2013-09-09-open-data-relaunched-at-data-riksdagen-se">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2013</h2><article class="update topic-data" id="2013-09-09-open-data-relaunched-at-data-riksdagen-se">
         <div class="update-meta">
           <time datetime="2013-09-09">2013-09-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Open data relaunched at data.riksdagen.se</h3>
         <p class="update-text">The Riksdag relaunched its open data at data.riksdagen.se, with more and clearer information and more ways to fetch the data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h104rs2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2013</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20170803205543/http://utveckling.riksdagen.se/2013/ny-webbplats-for-riksdagens-oppna-data-lanserad/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-09-09-open-data-relaunched-at-data-riksdagen-se" title="Copy link to this update" aria-label="Copy link to the update Open data relaunched at data.riksdagen.se"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2013</h2><article class="update" id="2013-04-22-open-data-redevelopment-with-datasets-planned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2013</h2><article class="update topic-data" id="2013-04-22-open-data-redevelopment-with-datasets-planned">
         <div class="update-meta">
           <time datetime="2013-04-22">2013-04-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Open data redevelopment with datasets planned</h3>
         <p class="update-text">After a pre-study begun in 2012-12, the Riksdag started redeveloping its open data service, with downloadable datasets and a new user interface planned.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20130703043343/http://utveckling.riksdagen.se/2013/arbetet-med-att-utveckla-oppna-data-kan-borja/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-04-22-open-data-redevelopment-with-datasets-planned" title="Copy link to this update" aria-label="Copy link to the update Open data redevelopment with datasets planned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update" id="2012-09-14-live-webb-tv-on-phones-and-tablets-in-beta">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update topic-video" id="2012-09-14-live-webb-tv-on-phones-and-tablets-in-beta">
         <div class="update-meta">
           <time datetime="2012-09-14">2012-09-14</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Live Webb-TV on phones and tablets in beta</h3>
         <p class="update-text">Webb-TV&#39;s live broadcasts became available on phones and tablets in a first beta, at first on iOS and some Android devices; recordings still needed a computer. The Riksdag announced that it would rebuild the player from Flash to HTML5.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20130214011004/http://utveckling.riksdagen.se/2012/forsta-steget-mot-webb-tv-i-mobilen/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20130214010829/http://utveckling.riksdagen.se/2012/se-budgetdebatten-i-din-mobil/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post on the budget debate</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-09-14-live-webb-tv-on-phones-and-tablets-in-beta" title="Copy link to this update" aria-label="Copy link to the update Live Webb-TV on phones and tablets in beta"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2012</h2><article class="update" id="2012-02-08-riksdagen-se-relaunched-with-a-media-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2012</h2><article class="update topic-video" id="2012-02-08-riksdagen-se-relaunched-with-a-media-system">
         <div class="update-meta">
           <time datetime="2012-02-08">2012-02-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">riksdagen.se relaunched with a media system</h3>
         <p class="update-text">The Riksdag launched a rebuilt riksdagen.se. A system for recording and storing sound and video, for Webb-TV and for the stenographers&#39; listening tool went into operation at the same time; Webb-TV shows all Chamber debates and open committee hearings live and on demand.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/framstallning-redogorelse/riksdagsforvaltningens-arsredovisning-for_h004rs2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2012</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20120302211920/http://utveckling.riksdagen.se/2012/betaversionen-pekas-om-till-riksdagen-se/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-02-08-riksdagen-se-relaunched-with-a-media-system" title="Copy link to this update" aria-label="Copy link to the update riksdagen.se relaunched with a media system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update" id="2012-sign-language-versions-of-main-chamber-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update topic-video" id="2012-sign-language-versions-of-main-chamber-debates">
         <div class="update-meta">
           <time datetime="2012">2012</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Sign-language versions of main Chamber debates</h3>
         <p class="update-text">The Riksdag broadcast the party leader debates of 2012 and the debates on the budget bill and the spring fiscal policy bill also with sign-language interpretation, at six sittings against one in 2011.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/framstallning-redogorelse/riksdagsforvaltningens-arsredovisning-for_h004rs2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2012</span></a><a class="btn-link update-source" href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_h104rs2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag administration annual report 2013</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-sign-language-versions-of-main-chamber-debates" title="Copy link to this update" aria-label="Copy link to the update Sign-language versions of main Chamber debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2011</h2><article class="update" id="2011-09-19-public-beta-of-riksdagen-se-streams-all-chamber-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2011</h2><article class="update topic-video" id="2011-09-19-public-beta-of-riksdagen-se-streams-all-chamber-debates">
         <div class="update-meta">
           <time datetime="2011-09-19">2011-09-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Public beta of riksdagen.se streams all Chamber debates</h3>
         <p class="update-text">The Riksdag started the trial operation of the public beta of its new website. Its new Webb-TV system streams all Chamber debates live and shows recordings with the debate title and the speakers&#39; names; debates from 2011 were moved over from the old system step by step.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20170803205824/http://utveckling.riksdagen.se/2011/betaversionen-gar-nu-i-provdrift/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20170831144615/http://utveckling.riksdagen.se/2011/start-for-nya-webb-tv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post on the new Webb-TV</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-09-19-public-beta-of-riksdagen-se-streams-all-chamber-debates" title="Copy link to this update" aria-label="Copy link to the update Public beta of riksdagen.se streams all Chamber debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2011</h2><article class="update" id="2011-02-24-new-webb-tv-system-planned-for-riksdagen-se">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2011</h2><article class="update topic-video" id="2011-02-24-new-webb-tv-system-planned-for-riksdagen-se">
         <div class="update-meta">
           <time datetime="2011-02-24">2011-02-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">New Webb-TV system planned for riksdagen.se</h3>
         <p class="update-text">The Riksdag described its project for a new Webb-TV system: standard video and audio formats that play in free software, whole debates without breaks, audio-only files, four live channels and later playback on mobile phones. Sketches published on 2011-07-01 add a speaker list for jumping between the speeches of a debate.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20140601055355/http://utveckling.riksdagen.se/2011/utgangspunkter-for-ny-webb-tv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20170831060322/http://utveckling.riksdagen.se/2011/ett-nytt-system-for-webb-tv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Riksdag development blog post with sketches</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-02-24-new-webb-tv-system-planned-for-riksdagen-se" title="Copy link to this update" aria-label="Copy link to the update New Webb-TV system planned for riksdagen.se"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2010</h2><article class="update" id="2010-06-18-speeches-from-1993-94-in-the-syndication-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2010</h2><article class="update topic-data" id="2010-06-18-speeches-from-1993-94-in-the-syndication-service">
         <div class="update-meta">
           <time datetime="2010-06-18">2010-06-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Speeches from 1993/94 in the syndication service</h3>
         <p class="update-text">The Riksdag&#39;s syndication service at data.riksdagen.se added the speeches (anföranden) of the Chamber from the session 1993/94 in a first version, as a speech list (anforandelista) and one record per speech (anforande).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20130214012437/http://data.riksdagen.se/uppdateringar" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.riksdagen.se changelog (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-06-18-speeches-from-1993-94-in-the-syndication-service" title="Copy link to this update" aria-label="Copy link to the update Speeches from 1993/94 in the syndication service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update" id="2010-03-riksdag-opens-its-databases-at-data-riksdagen-se">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update topic-data" id="2010-03-riksdag-opens-its-databases-at-data-riksdagen-se">
         <div class="update-meta">
           <time datetime="2010-03">2010-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><span class="update-parliament">Swedish Riksdag</span></span>
         </div>
         <h3 class="update-title">Riksdag opens its databases at data.riksdagen.se</h3>
@@ -539,7 +586,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

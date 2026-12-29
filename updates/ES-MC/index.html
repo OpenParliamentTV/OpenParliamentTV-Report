@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Regional Assembly of Murcia, Spain">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Regional Assembly of Murcia, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-MC/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-MC.jpg?v=0a962c6750">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-MC.jpg?v=bb15352af7">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Regional Assembly of Murcia, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Regional Assembly of Murcia, Spain">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Regional Assembly of Murcia, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-MC.jpg?v=0a962c6750">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-MC.jpg?v=bb15352af7">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai" id="2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions">
         <div class="update-meta">
           <time datetime="2026-01-09">2026-01-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes Parliament of Catalonia sessions</h3>
         <p class="update-text">Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Parliament of Catalonia sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update" id="2024-11-12-tender-for-live-subtitles-and-sign-language">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update topic-video" id="2024-11-12-tender-for-live-subtitles-and-sign-language">
         <div class="update-meta">
           <time datetime="2024-11-12">2024-11-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Tender for live subtitles and sign language</h3>
         <p class="update-text">To continue its accessibility services, the Assembly put out to tender sign language interpretation of plenary sittings and other parliamentary activity, live subtitles of its broadcasts by respeaking or computerised stenotype, with each transcript delivered to the Assembly as a text file, and a web accessibility service. The contracts, signed in 2025-06, went to Mediasur Producciones Audiovisuales (sign language), Rebold Communication (subtitles) and Everycode (web accessibility).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/688826-2024" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/412583-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-11-12-tender-for-live-subtitles-and-sign-language" title="Copy link to this update" aria-label="Copy link to the update Tender for live subtitles and sign language"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update" id="2024-broadcast-video-platform-for-journalists">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update topic-video" id="2024-broadcast-video-platform-for-journalists">
         <div class="update-meta">
           <time datetime="2024">2024</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Broadcast video platform for journalists</h3>
         <p class="update-text">The Assembly gave journalists access to its broadcasts of sittings through a platform on which they can manage and edit the video in real time.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.asambleamurcia.es/sites/default/files/balance-2024_def.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly balance report 2023–2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-broadcast-video-platform-for-journalists" title="Copy link to this update" aria-label="Copy link to the update Broadcast video platform for journalists"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-19-contract-for-automatic-transcription-and-live-subtitles">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-video" id="2021-07-19-contract-for-automatic-transcription-and-live-subtitles">
         <div class="update-meta">
           <time datetime="2021-07-19">2021-07-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Contract for automatic transcription and live subtitles</h3>
         <p class="update-text">The Assembly awarded Distribution as a Service EMEA a minor contract to install and start up a system for automatic transcription and live subtitling.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.asambleamurcia.es/sites/default/files/1t2t3t4t_2021_contratos_menores_web.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly list of minor contracts 2021</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-19-contract-for-automatic-transcription-and-live-subtitles" title="Copy link to this update" aria-label="Copy link to the update Contract for automatic transcription and live subtitles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-12-debate-broadcast-with-subtitles-and-sign-language">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-video" id="2018-06-12-debate-broadcast-with-subtitles-and-sign-language">
         <div class="update-meta">
           <time datetime="2018-06-12">2018-06-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Debate broadcast with subtitles and sign language</h3>
         <p class="update-text">For the first time, the Assembly broadcast a sitting with sign language interpretation and subtitles: the debate on the state of the region on 12 and 13 June, streamed on its website. The deaf people&#39;s federation Fesormu interpreted and the deaf families&#39; confederation FIAPAS subtitled the TV and internet signal.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.asambleamurcia.es/noticias/20180608/376457" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item</span></a><a class="btn-link update-source" href="https://www.asambleamurcia.es/sites/default/files/1t2t3t4tcontratosmenoresweb.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly list of minor contracts 2018</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-12-debate-broadcast-with-subtitles-and-sign-language" title="Copy link to this update" aria-label="Copy link to the update Debate broadcast with subtitles and sign language"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update" id="2017-02-08-contract-to-digitise-audiovisual-records">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update topic-record" id="2017-02-08-contract-to-digitise-audiovisual-records">
         <div class="update-meta">
           <time datetime="2017-02-08">2017-02-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Contract to digitise audiovisual records</h3>
         <p class="update-text">The Assembly awarded Grupo Caip Doc-it a minor contract for the digitisation and description of audiovisual records.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.asambleamurcia.es/arm/informacion/contratacion/contratos-menores-2017" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly list of minor contracts 2017</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-02-08-contract-to-digitise-audiovisual-records" title="Copy link to this update" aria-label="Copy link to the update Contract to digitise audiovisual records"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update" id="2016-04-08-website-relaunched-with-plenary-video-and-audio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update topic-video" id="2016-04-08-website-relaunched-with-plenary-video-and-audio">
         <div class="update-meta">
           <time datetime="2016-04-08">2016-04-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><span class="update-parliament">Regional Assembly of Murcia, Spain</span></span>
         </div>
         <h3 class="update-title">Website relaunched with plenary video and audio</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

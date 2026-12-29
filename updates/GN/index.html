@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Guinea">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the National Assembly of Guinea: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GN/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GN.jpg?v=f3935cc5de">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GN.jpg?v=d1704896cb">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Guinea, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Guinea">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the National Assembly of Guinea: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GN.jpg?v=f3935cc5de">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GN.jpg?v=d1704896cb">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,82 +198,91 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update" id="2025-07-22-parlement-tv-joins-the-canal-bouquet">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update topic-video" id="2025-07-22-parlement-tv-joins-the-canal-bouquet">
         <div class="update-meta">
           <time datetime="2025-07-22">2025-07-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Parlement TV joins the Canal+ bouquet</h3>
         <p class="update-text">Parlement TV, the parliament&#39;s television channel, became available on channel 3 of the Canal+ bouquet in Guinea and on channel 402 for viewers abroad.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://mosaiqueguinee.com/2025/07/la-television-parlementaire-rejoint-le-bouquet-canal-une-avancee-majeure-pour-la-transparence-institutionnelle/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CNT communication directorate statement (Mosaïque Guinée copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-07-22-parlement-tv-joins-the-canal-bouquet" title="Copy link to this update" aria-label="Copy link to the update Parlement TV joins the Canal+ bouquet"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-21-parliament-launches-its-television-channel-parlement-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-video" id="2025-02-21-parliament-launches-its-television-channel-parlement-tv">
         <div class="update-meta">
           <time datetime="2025-02-21">2025-02-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Parliament launches its television channel Parlement TV</h3>
         <p class="update-text">The Transitional National Council launched Parlement TV, the parliament&#39;s television channel. Its YouTube channel streams plenary sittings live and keeps the recordings, which an adapter can list from the channel feed and download with yt-dlp.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembleenationale.gov.gn/television-parlementaire/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CNT news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-21-parliament-launches-its-television-channel-parlement-tv" title="Copy link to this update" aria-label="Copy link to the update Parliament launches its television channel Parlement TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update" id="2024-12-06-parliamentary-radio-streams-live-on-the-cnt-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update topic-video" id="2024-12-06-parliamentary-radio-streams-live-on-the-cnt-website">
         <div class="update-meta">
           <time datetime="2024-12-06">2024-12-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Parliamentary radio streams live on the CNT website</h3>
         <p class="update-text">The communication directorate of the Transitional National Council put the parliamentary radio online as a live stream, linked from the homepage of cnt.gov.gn. The radio broadcasts the council&#39;s plenary sittings live; the statement names no recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://mosaiqueguinee.com/2024/12/medias-la-radio-parlementaire-desormais-accessible-en-streaming-sur-cnt-gov-gn/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CNT communication directorate statement (Mosaïque Guinée copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-12-06-parliamentary-radio-streams-live-on-the-cnt-website" title="Copy link to this update" aria-label="Copy link to the update Parliamentary radio streams live on the CNT website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2024</h2><article class="update" id="2024-06-28-parliamentary-radio-back-on-air-after-three-years">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2024</h2><article class="update topic-video" id="2024-06-28-parliamentary-radio-back-on-air-after-three-years">
         <div class="update-meta">
           <time datetime="2024-06-28">2024-06-28</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Parliamentary radio back on air after three years</h3>
         <p class="update-text">The President of the Transitional National Council relaunched the parliamentary radio, funded by the European Union through the PARD-Guinée project. It broadcasts on 107.5 FM from the Palais du Peuple, daily from 7:00 to 20:00.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembleenationale.gov.gn/ca-y-est-la-radio-du-cnt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CNT news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-06-28-parliamentary-radio-back-on-air-after-three-years" title="Copy link to this update" aria-label="Copy link to the update Parliamentary radio back on air after three years"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-05-assembly-announces-a-parliamentary-television-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-video" id="2021-07-05-assembly-announces-a-parliamentary-television-channel">
         <div class="update-meta">
           <time datetime="2021-07-05">2021-07-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Assembly announces a parliamentary television channel</h3>
         <p class="update-text">In the report on the first year of the ninth legislature, presented at the closing sitting of the session, the National Assembly announced a television channel in addition to the parliamentary radio, to report on its work.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembleenationale.gov.gn/archive.assemblee/www.assemblee.gov.gn/assemblee-nationale-bilan-de-lan-1-de-la-9eme-legislature.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-05-assembly-announces-a-parliamentary-television-channel" title="Copy link to this update" aria-label="Copy link to the update Assembly announces a parliamentary television channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2021-07-05-national-assembly-presents-its-website-assemblee-gov-gn">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2021-07-05-national-assembly-presents-its-website-assemblee-gov-gn">
         <div class="update-meta">
           <time datetime="2021-07-05">2021-07-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">National Assembly presents its website assemblee.gov.gn</h3>
         <p class="update-text">At the closing sitting of its session, the National Assembly presented its website assemblee.gov.gn, which publishes news of the Assembly and the laws passed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://assembleenationale.gov.gn/archive.assemblee/www.assemblee.gov.gn/ceremonie-de-cloture-de-la-session-2021.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly closing ceremony programme</span></a><a class="btn-link update-source" href="https://assembleenationale.gov.gn/archive.assemblee/www.assemblee.gov.gn/assemblee-nationale-bilan-de-lan-1-de-la-9eme-legislature.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-05-national-assembly-presents-its-website-assemblee-gov-gn" title="Copy link to this update" aria-label="Copy link to the update National Assembly presents its website assemblee.gov.gn"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-20-parliamentary-radio-goes-off-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-video" id="2021-05-20-parliamentary-radio-goes-off-air">
         <div class="update-meta">
           <time datetime="2021-05-20">2021-05-20</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Parliamentary radio goes off air</h3>
         <p class="update-text">The parliamentary radio on 107.5 FM stopped broadcasting after technical breakdowns and stayed off air until its relaunch on 2024-06-28.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.eces.eu/en/posts/relaunch-of-guineas-parliamentary-radio-station" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ECES post</span></a><a class="btn-link update-source" href="https://guineenews.org/2024/06/30/guinee-pourquoi-lue-finance-la-relance-de-la-radio-parlementaire-apres-3-ans-dinterruption/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Guinéenews article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-20-parliamentary-radio-goes-off-air" title="Copy link to this update" aria-label="Copy link to the update Parliamentary radio goes off air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-03-national-assembly-launches-its-radio-and-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-video" id="2016-05-03-national-assembly-launches-its-radio-and-website">
         <div class="update-meta">
           <time datetime="2016-05-03">2016-05-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">National Assembly launches its radio and website</h3>
         <p class="update-text">The President of the National Assembly launched the parliamentary radio, which broadcasts on 107.5 FM from the Palais du Peuple within about 150 km, and the parliament&#39;s website. France and the European Union funded both.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://guineematin.com/2016/05/03/lancement-officiel-de-radio-site-parlementaire/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Guinéematin article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-05-03-national-assembly-launches-its-radio-and-website" title="Copy link to this update" aria-label="Copy link to the update National Assembly launches its radio and website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-28-website-and-radio-planned-for-the-future-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-websites" id="2013-11-28-website-and-radio-planned-for-the-future-assembly">
         <div class="update-meta">
           <time datetime="2013-11-28">2013-11-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GN/" data-code="GN" title="Show only the updates concerning National Assembly of Guinea">GN</a><span class="update-parliament">National Assembly of Guinea</span></span>
         </div>
         <h3 class="update-title">Website and radio planned for the future Assembly</h3>
@@ -281,7 +300,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

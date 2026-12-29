@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Zimbabwe">
   <meta property="og:description" content="10 updates on video technology, transcripts and open data of the Parliament of Zimbabwe: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ZW/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ZW.jpg?v=c5b7ea425a">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ZW.jpg?v=acdab6774c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Zimbabwe, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Zimbabwe">
   <meta name="twitter:description" content="10 updates on video technology, transcripts and open data of the Parliament of Zimbabwe: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ZW.jpg?v=c5b7ea425a">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ZW.jpg?v=acdab6774c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,92 +198,102 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-23-ai-tools-for-real-time-hansard-transcription-in-development">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-ai" id="2025-05-23-ai-tools-for-real-time-hansard-transcription-in-development">
         <div class="update-meta">
           <time datetime="2025-05-23">2025-05-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">AI tools for real-time Hansard transcription in development</h3>
         <p class="update-text">At a symposium before the 57th Plenary Assembly of the SADC Parliamentary Forum, the Speaker named AI tools for real-time transcription of the debates for the Hansard Department among the parliament&#39;s ongoing initiatives, and announced an AI needs assessment under the Institutional Strategic Plan 2025–2029.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.zbcnews.co.zw/speaker-mudenda-urges-parliaments-to-embrace-artificial-intelligence-for-democratic-progress/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ZBC News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-23-ai-tools-for-real-time-hansard-transcription-in-development" title="Copy link to this update" aria-label="Copy link to the update AI tools for real-time Hansard transcription in development"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update has-image" id="2025-04-15-hanzi-chatbot-searches-the-hansard-on-whatsapp" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-ai has-image" id="2025-04-15-hanzi-chatbot-searches-the-hansard-on-whatsapp" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://openparly.com/openparlyzws-new-ai-whatsapp-chatbot-that-brings-parliament-to-your-fingertips/" target="_blank" rel="noopener" title="Open Parly ZW announcement" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/cc3a2634c06f.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-04-15">2025-04-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Hanzi chatbot searches the Hansard on WhatsApp</h3>
         <p class="update-text">Open Parly ZW launched Hanzi, an AI chatbot on WhatsApp that searches the Hansard of the National Assembly and the Senate for statements, also by a named member, and follows the progress of Bills.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://openparly.com/openparlyzws-new-ai-whatsapp-chatbot-that-brings-parliament-to-your-fingertips/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Parly ZW announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-15-hanzi-chatbot-searches-the-hansard-on-whatsapp" title="Copy link to this update" aria-label="Copy link to the update Hanzi chatbot searches the Hansard on WhatsApp"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update" id="2017-12-12-zbc-agreement-to-widen-coverage-of-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update topic-video" id="2017-12-12-zbc-agreement-to-widen-coverage-of-parliament">
         <div class="update-meta">
           <time datetime="2017-12-12">2017-12-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">ZBC agreement to widen coverage of Parliament</h3>
         <p class="update-text">Parliament and the state broadcaster ZBC signed a memorandum of understanding. ZBC, which broadcast question time live on Wednesdays and Thursdays, said it would widen its coverage; the Speaker named a channel dedicated to Parliament as the aim.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.heraldonline.co.zw/parliament-zbc-sign-mou/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Herald article</span></a><a class="btn-link update-source" href="https://www.pressreader.com/zimbabwe/the-herald-zimbabwe/20171212/281535111333377" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Herald on PressReader</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-12-12-zbc-agreement-to-widen-coverage-of-parliament" title="Copy link to this update" aria-label="Copy link to the update ZBC agreement to widen coverage of Parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update" id="2017-10-mobile-app-with-the-hansard-and-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update topic-record" id="2017-10-mobile-app-with-the-hansard-and-recordings">
         <div class="update-meta">
           <time datetime="2017-10">2017-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Mobile app with the Hansard and recordings</h3>
         <p class="update-text">The parliament launched a free app for Android, iOS and Windows phones with the Hansard, Acts, Bills and other documents, audio recordings of sittings and the live blog.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.heraldonline.co.zw/parliament-of-zimbabwe-launches-mobile-app/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sunday Mail article</span></a><a class="btn-link update-source" href="https://innovation-village.com/parliament-zimbabwe-embraces-technology-launches-mobile-app/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Innovation Village article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-10-mobile-app-with-the-hansard-and-recordings" title="Copy link to this update" aria-label="Copy link to the update Mobile app with the Hansard and recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-07-website-relaunched-with-debate-audio-on-soundcloud">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-video" id="2016-12-07-website-relaunched-with-debate-audio-on-soundcloud">
         <div class="update-meta">
           <time datetime="2016-12-07">2016-12-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Website relaunched with debate audio on SoundCloud</h3>
         <p class="update-text">The Speaker launched the redesigned parliament website, which offers audio recordings of the debates through SoundCloud and live updates of major events such as the State of the Nation Address. Webcasts of meetings were announced for later, and an app delivering the Hansard and Votes and Proceedings for the first quarter of 2017.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20171115070116/http://www.parlzim.gov.zw/administration/clerk-of-parliament/clerk-s-blog/download/1839_a628ffab507848c6dc8f6614d0529571" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Speaker&#39;s keynote address at the website launch</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-07-website-relaunched-with-debate-audio-on-soundcloud" title="Copy link to this update" aria-label="Copy link to the update Website relaunched with debate audio on SoundCloud"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update" id="2016-10-23-hansard-app-and-live-social-media-coverage-planned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update topic-general" id="2016-10-23-hansard-app-and-live-social-media-coverage-planned">
         <div class="update-meta">
           <time datetime="2016-10-23">2016-10-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Hansard app and live social media coverage planned</h3>
         <p class="update-text">The Clerk of Parliament announced for the end of 2016 a mobile app for downloading the Hansard and other documents, and accounts on Twitter, Facebook and WhatsApp through which the public can follow the proceedings live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.zimbabwesituation.com/news/zimsit-m-zim-parly-goes-technological/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sunday News article reprinted by Zimbabwe Situation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-23-hansard-app-and-live-social-media-coverage-planned" title="Copy link to this update" aria-label="Copy link to the update Hansard app and live social media coverage planned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-open-parly-zw-live-tweets-and-streams-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-video" id="2015-open-parly-zw-live-tweets-and-streams-sittings">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Open Parly ZW live-tweets and streams sittings</h3>
         <p class="update-text">Magamba Network&#39;s Open Parly ZW, a project established in 2015, has citizen journalists accredited with Parliament live-tweet and live-stream sittings and committee hearings from the press gallery on its social media accounts. openparly.com keeps videos of the streams.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://openparly.com/about/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Parly ZW about page</span></a><a class="btn-link update-source" href="https://medium.com/civictech/diy-zimbabwe-opening-the-democratic-space-for-young-zimbabweans-df4c5feeba39" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Magamba Network interview on Medium</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-open-parly-zw-live-tweets-and-streams-sittings" title="Copy link to this update" aria-label="Copy link to the update Open Parly ZW live-tweets and streams sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update" id="2014-04-zbc-tv-broadcasts-question-time-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update topic-video" id="2014-04-zbc-tv-broadcasts-question-time-live">
         <div class="update-meta">
           <time datetime="2014-04">2014-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">ZBC TV broadcasts question time live</h3>
         <p class="update-text">The state broadcaster ZBC began live television coverage of the National Assembly&#39;s question and answer session, every Wednesday. The Speaker hoped that ZBC would later cover all proceedings live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.heraldonline.co.zw/parliamentary-debate-goes-live/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Herald article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-04-zbc-tv-broadcasts-question-time-live" title="Copy link to this update" aria-label="Copy link to the update ZBC TV broadcasts question time live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update" id="2014-03-19-zbc-radio-sfm-broadcasts-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update topic-video" id="2014-03-19-zbc-radio-sfm-broadcasts-sittings-live">
         <div class="update-meta">
           <time datetime="2014-03-19">2014-03-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">ZBC radio SFM broadcasts sittings live</h3>
         <p class="update-text">ZBC&#39;s radio station SFM started live broadcasts of parliamentary proceedings, every Tuesday to Thursday from 2 p.m. until the House adjourns. Before, only the budget presentation and the official opening of Parliament were broadcast live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.heraldonline.co.zw/parliament-broadcasts-sfm-scores-a-first/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chronicle article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-03-19-zbc-radio-sfm-broadcasts-sittings-live" title="Copy link to this update" aria-label="Copy link to the update ZBC radio SFM broadcasts sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2010</h2><article class="update" id="2010-09-22-digital-recording-and-audio-archive-for-the-hansard">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2010</h2><article class="update topic-record" id="2010-09-22-digital-recording-and-audio-archive-for-the-hansard">
         <div class="update-meta">
           <time datetime="2010-09-22">2010-09-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ZW/" data-code="ZW" title="Show only the updates concerning Parliament of Zimbabwe">ZW</a><span class="update-parliament">Parliament of Zimbabwe</span></span>
         </div>
         <h3 class="update-title">Digital recording and audio archive for the Hansard</h3>
@@ -291,7 +311,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

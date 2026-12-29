@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Palau National Congress">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Palau National Congress: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/PW/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PW.jpg?v=d099870ca8">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PW.jpg?v=3e49e187cc">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Palau National Congress, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Palau National Congress">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Palau National Congress: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PW.jpg?v=d099870ca8">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PW.jpg?v=3e49e187cc">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-15-congress-launches-joint-oek-website-palauoek-org">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-websites" id="2026-07-15-congress-launches-joint-oek-website-palauoek-org">
         <div class="update-meta">
           <time datetime="2026-07-15">2026-07-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PW/" data-code="PW" title="Show only the updates concerning Palau National Congress">PW</a><span class="update-parliament">Palau National Congress</span></span>
         </div>
         <h3 class="update-title">Congress launches joint OEK website palauoek.org</h3>
         <p class="update-text">The Senate and the House of Delegates launched palauoek.org, a joint website of the Palau National Congress, with bills and resolutions, members, news and links to both chambers&#39; YouTube recordings. Its WordPress REST API lists these posts; the site publishes no record of the debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://islandtimes.org/house-of-delegates-welcomes-the-public-to-the-official-olbiil-era-kelulau-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Delegates press release in Island Times</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-15-congress-launches-joint-oek-website-palauoek-org" title="Copy link to this update" aria-label="Copy link to the update Congress launches joint OEK website palauoek.org"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-11-undp-hands-over-joint-congress-website-before-launch">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-websites" id="2026-06-11-undp-hands-over-joint-congress-website-before-launch">
         <div class="update-meta">
           <time datetime="2026-06-11">2026-06-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PW/" data-code="PW" title="Show only the updates concerning Palau National Congress">PW</a><span class="update-parliament">Palau National Congress</span></span>
         </div>
         <h3 class="update-title">UNDP hands over joint Congress website before launch</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

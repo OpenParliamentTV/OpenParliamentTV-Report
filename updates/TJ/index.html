@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Supreme Council of Tajikistan">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Supreme Council of Tajikistan: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TJ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TJ.jpg?v=191ba54ebb">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TJ.jpg?v=687905ae87">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Supreme Council of Tajikistan, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Supreme Council of Tajikistan">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Supreme Council of Tajikistan: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TJ.jpg?v=191ba54ebb">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TJ.jpg?v=687905ae87">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-30-house-event-on-media-coverage-of-parliament">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-general" id="2026-11-30-house-event-on-media-coverage-of-parliament">
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TJ/" data-code="TJ" title="Show only the updates concerning Supreme Council of Tajikistan">TJ</a><span class="update-parliament">Supreme Council of Tajikistan</span></span>
         </div>
         <h3 class="update-title">House event on media coverage of parliament</h3>
         <p class="update-text">The House of Representatives&#39; Committee on International Affairs, Public Associations and Information held an event on the media coverage of parliament with the Union of Journalists and the Media Academy of Tajikistan. Participants named an updated House website, a single digital information platform, live broadcasts of open sittings and an electronic archive of audio and video recordings as needed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://khovar.tj/rus/2026/11/v-dushanbe-sostoyalos-meropriyatie-na-temu-osveshhenie-deyatelnosti-parlamenta-v-sredstvah-massovoj-informatsii/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Khovar report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-30-house-event-on-media-coverage-of-parliament" title="Copy link to this update" aria-label="Copy link to the update House event on media coverage of parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-06-house-of-representatives-website-moves-to-egov-tj">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-websites" id="2025-09-06-house-of-representatives-website-moves-to-egov-tj">
         <div class="update-meta">
           <time datetime="2025-09-06">2025-09-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TJ/" data-code="TJ" title="Show only the updates concerning Supreme Council of Tajikistan">TJ</a><span class="update-parliament">Supreme Council of Tajikistan</span></span>
         </div>
         <h3 class="update-title">House of Representatives website moves to egov.tj</h3>
         <p class="update-text">The House of Representatives (Majlisi namoyandagon) launched a new website on the government web platform egov.tj, in Tajik, Russian and English. Its news, including the press reports of the plenary sittings, and its documents are delivered as JSON; the previous site parlament.tj remains linked as the former website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://egov.tj/site/parlament-tj/press/news/details/2096" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Representatives news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-06-house-of-representatives-website-moves-to-egov-tj" title="Copy link to this update" aria-label="Copy link to the update House of Representatives website moves to egov.tj"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-25-digital-transition-concept-plans-website-reconstruction">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-websites" id="2025-06-25-digital-transition-concept-plans-website-reconstruction">
         <div class="update-meta">
           <time datetime="2025-06-25">2025-06-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TJ/" data-code="TJ" title="Show only the updates concerning Supreme Council of Tajikistan">TJ</a><span class="update-parliament">Supreme Council of Tajikistan</span></span>
         </div>
         <h3 class="update-title">Digital transition concept plans website reconstruction</h3>
         <p class="update-text">The House of Representatives adopted a concept for its transition to digital and innovative technologies (Resolution No. 150). Among the tasks for its later strategies and programmes it names the reconstruction of the official website, a web portal, an electronic voting system and an archive of digital documents.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://egov.tj/site/parlament-tj/documents/details/1056" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Representatives concept document</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-25-digital-transition-concept-plans-website-reconstruction" title="Copy link to this update" aria-label="Copy link to the update Digital transition concept plans website reconstruction"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update" id="2013-01-08-redesigned-house-website-goes-online-in-test-mode">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update topic-websites" id="2013-01-08-redesigned-house-website-goes-online-in-test-mode">
         <div class="update-meta">
           <time datetime="2013-01-08">2013-01-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TJ/" data-code="TJ" title="Show only the updates concerning Supreme Council of Tajikistan">TJ</a><span class="update-parliament">Supreme Council of Tajikistan</span></span>
         </div>
         <h3 class="update-title">Redesigned House website goes online in test mode</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

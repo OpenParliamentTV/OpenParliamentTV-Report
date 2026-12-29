@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Parliament of Papua New Guinea">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the National Parliament of Papua New Guinea: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/PG/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PG.jpg?v=495a10c576">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PG.jpg?v=ee1199fde3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Parliament of Papua New Guinea, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Parliament of Papua New Guinea">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the National Parliament of Papua New Guinea: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PG.jpg?v=495a10c576">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PG.jpg?v=ee1199fde3">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,136 +198,151 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-24-sign-language-interpretation-of-sittings-introduced">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-video" id="2026-11-24-sign-language-interpretation-of-sittings-introduced">
         <div class="update-meta">
           <time datetime="2026-11-24">2026-11-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of sittings introduced</h3>
         <p class="update-text">Parliament introduced sign language interpretation of its sittings on 2026-11-24, with two interpreters, so that Deaf citizens can follow the debates. The report does not say whether the interpretation is shown in the live recordings on the Parliament&#39;s YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thepngbulletin.com/news/parliament-makes-proceedings-accessible-to-deaf-community/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PNG Bulletin article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-24-sign-language-interpretation-of-sittings-introduced" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of sittings introduced"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-22-new-website-with-json-document-lists">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-websites" id="2026-07-22-new-website-with-json-document-lists">
         <div class="update-meta">
           <time datetime="2026-07-22">2026-07-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">New website with JSON document lists</h3>
         <p class="update-text">The National Parliament launched a new parliament.gov.pg, built in a UNDP project funded by the Australian Government. The Hansards (2012-08 to 2025-03), notice papers and minutes are listed by JSON from the parliament&#39;s document system and downloaded from it as PDF; the old site&#39;s Hansard file links no longer work.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parliament.gov.pg/press-releases/#pr=national-parliament-launches-new-official-website-1785377350" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament press release</span></a><a class="btn-link update-source" href="https://www.undp.org/papua-new-guinea/news/australia-and-undp-support-png-parliament-launching-its-new-website" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-22-new-website-with-json-document-lists" title="Copy link to this update" aria-label="Copy link to the update New website with JSON document lists"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-16-national-library-of-australia-digitises-png-parliamentary-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-record" id="2025-09-16-national-library-of-australia-digitises-png-parliamentary-debates">
         <div class="update-meta">
           <time datetime="2025-09-16">2025-09-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">National Library of Australia digitises PNG parliamentary debates</h3>
         <p class="update-text">For the 50th anniversary of independence, the National Library of Australia digitised the parliamentary debates of Papua New Guinea in its collection and put them online in Trove. They cover the debates from before independence to the 1990s.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.library.gov.au/news-media/papua-new-guinea-50-years-independence" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Library of Australia blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-16-national-library-of-australia-digitises-png-parliamentary-debates" title="Copy link to this update" aria-label="Copy link to the update National Library of Australia digitises PNG parliamentary debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2025-09-ict-proposes-whisper-speech-recognition-for-committee-hansard">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2025-09-ict-proposes-whisper-speech-recognition-for-committee-hansard">
         <div class="update-meta">
           <time datetime="2025-09">2025-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">ICT proposes Whisper speech recognition for committee Hansard</h3>
         <p class="update-text">The Parliamentary Service&#39;s ICT Division proposed the Whisper speech recognition system to draft the Hansard of committee hearings for correction by the Hansard editors, and searchable archives of the transcripts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://heyzine.com/flip-book/db581080d1.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Service newsletter, September–October 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-ict-proposes-whisper-speech-recognition-for-committee-hansard" title="Copy link to this update" aria-label="Copy link to the update ICT proposes Whisper speech recognition for committee Hansard"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update" id="2025-03-sittings-streamed-on-youtube-with-donated-equipment">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update topic-video" id="2025-03-sittings-streamed-on-youtube-with-donated-equipment">
         <div class="update-meta">
           <time datetime="2025-03">2025-03</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Sittings streamed on YouTube with donated equipment</h3>
         <p class="update-text">The Parliamentary Service streamed the 2025-03 session on its YouTube channel with live streaming equipment donated by the Chinese People&#39;s Political Consultative Conference, which the Clerk called the official launch of the Parliament&#39;s presence on social media. The YouTube channel is the main platform for the live streams of the sittings and the committee hearings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://heyzine.com/flip-book/bc838227af.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Service newsletter, March–April 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-03-sittings-streamed-on-youtube-with-donated-equipment" title="Copy link to this update" aria-label="Copy link to the update Sittings streamed on YouTube with donated equipment"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update" id="2024-09-first-sitting-streamed-live-on-the-parliaments-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update topic-video" id="2024-09-first-sitting-streamed-live-on-the-parliaments-channel">
         <div class="update-meta">
           <time datetime="2024-09">2024-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">First sitting streamed live on the parliament&#39;s channel</h3>
         <p class="update-text">After an upgrade of the chamber&#39;s audio-visual system, the Parliamentary Service streamed the 2024-09 session live on its own channel, the first live stream of a sitting, after a trial at the 40th anniversary of Parliament House in 2024-08. The upgraded Broadcast Room also gives the Reporting Division automated audio-visual recordings of the proceedings for the Hansard.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://heyzine.com/flip-book/74aecdae3e.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Service newsletter, September–October 2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-09-first-sitting-streamed-live-on-the-parliaments-channel" title="Copy link to this update" aria-label="Copy link to the update First sitting streamed live on the parliament&#39;s channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update" id="2024-08-hansard-to-move-to-ftr-speech-to-text-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update topic-ai" id="2024-08-hansard-to-move-to-ftr-speech-to-text-system">
         <div class="update-meta">
           <time datetime="2024-08">2024-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Hansard to move to FTR speech-to-text system</h3>
         <p class="update-text">Staff of the ICT, technical services and Hansard divisions were trained on For The Record (FTR), a recording and speech-to-text system that the Parliamentary Service introduces for the proceedings. In 2025-03 the ICT Division ran FTR with an AI speech recognition plugin in trials during the sittings and began moving the Hansard from Express Scribe to it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://heyzine.com/flip-book/74aecdae3e.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Service newsletter, September–October 2024</span></a><a class="btn-link update-source" href="https://heyzine.com/flip-book/bc838227af.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Service newsletter, March–April 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-08-hansard-to-move-to-ftr-speech-to-text-system" title="Copy link to this update" aria-label="Copy link to the update Hansard to move to FTR speech-to-text system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-21-committee-hearings-streamed-on-parliament-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-video" id="2023-02-21-committee-hearings-streamed-on-parliament-website">
         <div class="update-meta">
           <time datetime="2023-02-21">2023-02-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Committee hearings streamed on parliament website</h3>
         <p class="update-text">The Special Parliamentary Committee on the 2022 General Elections announced that its public hearings at Parliament House, from 2023-02-21 to 2023-02-23, would be streamed live on the parliament&#39;s website and social media platforms and through media organisations.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20231111053311/https://www.parliament.gov.pg/index.php/news/view/media-release-committee-on-2022-general-elections-to-commence-public-hearin" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament media release (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-21-committee-hearings-streamed-on-parliament-website" title="Copy link to this update" aria-label="Copy link to the update Committee hearings streamed on parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update" id="2022-07-01-undp-project-funds-livestreaming-and-digital-archiving">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update topic-video" id="2022-07-01-undp-project-funds-livestreaming-and-digital-archiving">
         <div class="update-meta">
           <time datetime="2022-07-01">2022-07-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">UNDP project funds livestreaming and digital archiving</h3>
         <p class="update-text">UNDP&#39;s Strengthening Papua New Guinea&#39;s Parliament Project, funded by the Australian Government for 2022-07 to 2027-12, supports the National Parliament and the Bougainville House of Representatives. Its activities include livestreaming and digital platforms for the proceedings, the parliament&#39;s ICT systems and digital archiving.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.undp.org/papua-new-guinea/projects/strengthening-papua-new-guineas-parliament-project" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP project page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-07-01-undp-project-funds-livestreaming-and-digital-archiving" title="Copy link to this update" aria-label="Copy link to the update UNDP project funds livestreaming and digital archiving"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update" id="2021-08-18-nbc-broadcasts-sittings-live-beyond-question-time">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update topic-video" id="2021-08-18-nbc-broadcasts-sittings-live-beyond-question-time">
         <div class="update-meta">
           <time datetime="2021-08-18">2021-08-18</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">NBC broadcasts sittings live beyond question time</h3>
         <p class="update-text">The Deputy Speaker announced that the Parliamentary Committee on Broadcast, at the request of NBC, allowed the electronic media to broadcast the sittings beyond question time. NBC radio and television carry the sittings live, including the tabling of bills, ministerial statements and grievance debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.thenational.com.pg/govt-allows-live-broadcast/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The National article</span></a><a class="btn-link update-source" href="https://emtv.com.pg/broadcast-beyond-question-time/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EMTV article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-08-18-nbc-broadcasts-sittings-live-beyond-question-time" title="Copy link to this update" aria-label="Copy link to the update NBC broadcasts sittings live beyond question time"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-24-gbv-committee-hearings-streamed-live-on-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-video" id="2021-05-24-gbv-committee-hearings-streamed-live-on-facebook">
         <div class="update-meta">
           <time datetime="2021-05-24">2021-05-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">GBV committee hearings streamed live on Facebook</h3>
         <p class="update-text">The Special Parliamentary Committee on Gender-Based Violence held its first public hearings on two days at APEC Haus in Port Moresby. They were streamed live on Facebook and shown on big screens in the capital, and witnesses could also testify by Zoom.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rnz.co.nz/international/pacific-news/443352/gender-based-violence-in-png-probed-by-seminal-hearing" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RNZ article</span></a><a class="btn-link update-source" href="https://eastasiaforum.org/2021/09/18/a-new-era-for-gender-based-violence-response-in-png/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">East Asia Forum article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-24-gbv-committee-hearings-streamed-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update GBV committee hearings streamed live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-22-public-accounts-committee-inquiries-aired-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-video" id="2019-10-22-public-accounts-committee-inquiries-aired-live">
         <div class="update-meta">
           <time datetime="2019-10-22">2019-10-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Public Accounts Committee inquiries aired live</h3>
         <p class="update-text">The Public Accounts Committee held public inquiries into Kumul Petroleum Holdings from 2019-10-22 and into the procurement of medicines from 2019-10-29. Its chairman allowed the local media to air the hearings live, and they were televised.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.thenational.com.pg/committee-to-probe-state-firm/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The National article</span></a><a class="btn-link update-source" href="https://www.thenational.com.pg/govt-failing-to-deliver/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The National column of 2020-05-14</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-22-public-accounts-committee-inquiries-aired-live" title="Copy link to this update" aria-label="Copy link to the update Public Accounts Committee inquiries aired live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update" id="2017-11-new-zealand-hansard-editors-review-png-hansard-work">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update topic-record" id="2017-11-new-zealand-hansard-editors-review-png-hansard-work">
         <div class="update-meta">
           <time datetime="2017-11">2017-11</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">New Zealand Hansard editors review PNG Hansard work</h3>
         <p class="update-text">Two Hansard editors of the New Zealand Parliament visited the Hansard team of the National Parliament under UNDP&#39;s Pacific Parliamentary Effectiveness Initiative to review how it records the debates. The PNG Hansard was published about two years after the sittings; the visit named poor internet access, no way to listen to the debates live, and the lack of deadlines, reference databases and an editing style as causes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rnz.co.nz/international/pacific-news/343195/nz-hansard-editors-brainstorm-challenges-with-png-counterparts" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RNZ article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-11-new-zealand-hansard-editors-review-png-hansard-work" title="Copy link to this update" aria-label="Copy link to the update New Zealand Hansard editors review PNG Hansard work"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-29-open-parliament-website-launched-with-hansard">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-websites" id="2013-11-29-open-parliament-website-launched-with-hansard">
         <div class="update-meta">
           <time datetime="2013-11-29">2013-11-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Open Parliament website launched with Hansard</h3>
         <p class="update-text">The Speaker launched the website and SMS service of the Open Parliament Project at parliament.gov.pg, run by Transparency International PNG with EU funding. Its database holds member profiles, bills and papers, committee reports and the Hansard, with records of attendance, votes and questions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.thenational.com.pg/data-available-on-parlt-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The National article</span></a><a class="btn-link update-source" href="https://www.rnz.co.nz/international/pacific-news/248947/png-parliament-extends-website" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RNZ article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-11-29-open-parliament-website-launched-with-hansard" title="Copy link to this update" aria-label="Copy link to the update Open Parliament website launched with Hansard"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2013</h2><article class="update" id="2013-04-15-open-parliament-project-to-build-a-parliament-database">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2013</h2><article class="update topic-websites" id="2013-04-15-open-parliament-project-to-build-a-parliament-database">
         <div class="update-meta">
           <time datetime="2013-04-15">2013-04-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PG/" data-code="PG" title="Show only the updates concerning National Parliament of Papua New Guinea">PG</a><span class="update-parliament">National Parliament of Papua New Guinea</span></span>
         </div>
         <h3 class="update-title">Open Parliament project to build a parliament database</h3>
@@ -335,7 +360,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of La Rioja, Spain">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Parliament of La Rioja, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-RI/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-RI.jpg?v=9bb8182dc4">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-RI.jpg?v=db8d234f84">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of La Rioja, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of La Rioja, Spain">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Parliament of La Rioja, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-RI.jpg?v=9bb8182dc4">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-RI.jpg?v=db8d234f84">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-08-parvel-transcribes-basque-parliament-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai" id="2026-01-08-parvel-transcribes-basque-parliament-sessions">
         <div class="update-meta">
           <time datetime="2026-01-08">2026-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes Basque Parliament sessions</h3>
         <p class="update-text">Parvel added the sessions of the Basque Parliament, the Cortes of Castilla-La Mancha and the Parliament of La Rioja to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-08-parvel-transcribes-basque-parliament-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Basque Parliament sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2022</h2><article class="update" id="2022-01-14-digitised-audiovisual-archive-from-1982-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2022</h2><article class="update topic-record" id="2022-01-14-digitised-audiovisual-archive-from-1982-online">
         <div class="update-meta">
           <time datetime="2022-01-14">2022-01-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Digitised audiovisual archive from 1982 online</h3>
         <p class="update-text">The Parliament of La Rioja completed the digitisation of its audiovisual archive by CAIP DOC-it: minidiscs, audio cassettes and VHS tapes with the plenary, committee and Permanent Deputation meetings and institutional events from 1982 to 2010. With it, the plenary sittings can be consulted on the Parliament&#39;s website from the first legislature to the present.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento-larioja.org/comunicacion/hemeroteca/el-parlamento-de-la-rioja-hace-accesible-toda-la-informacion-sobre-su-actividad-desde-1982" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of La Rioja news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-01-14-digitised-audiovisual-archive-from-1982-online" title="Copy link to this update" aria-label="Copy link to the update Digitised audiovisual archive from 1982 online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-30-budget-plans-weekly-tv-broadcast-of-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-video" id="2021-07-30-budget-plans-weekly-tv-broadcast-of-plenary-sittings">
         <div class="update-meta">
           <time datetime="2021-07-30">2021-07-30</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Budget plans weekly TV broadcast of plenary sittings</h3>
         <p class="update-text">The Parliament of La Rioja&#39;s budget for 2022, approved by the Bureau on 2021-07-23, funds a weekly broadcast of the plenary sittings on a television channel among the new services of the chamber, next to the sign-language interpretation of the broadcasts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento-larioja.org/recursos-de-informacion/publicaciones-oficiales/boletin-oficial/bopr-10-351c" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Boletín Oficial del Parlamento de La Rioja, budget for 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-30-budget-plans-weekly-tv-broadcast-of-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Budget plans weekly TV broadcast of plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-03-plenary-broadcasts-interpreted-into-sign-language">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-video" id="2021-06-03-plenary-broadcasts-interpreted-into-sign-language">
         <div class="update-meta">
           <time datetime="2021-06-03">2021-06-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Plenary broadcasts interpreted into sign language</h3>
         <p class="update-text">The first ordinary plenary sitting of the month was the first with Spanish Sign Language interpretation. The Asociación de Personas Sordas de La Rioja provides it for the broadcasts of the plenary sittings and of institutional events, under a contract whose award the Parliament announced on 2021-05-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento-larioja.org/comunicacion/hemeroteca/el-parlamento-de-la-rioja-adapta-sus-sesiones-plenarias-a-personas-con-discapacidad-auditiva" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of La Rioja news item</span></a><a class="btn-link update-source" href="https://www.parlamento-larioja.org/comunicacion/hemeroteca/el-parlamento-de-la-rioja-cada-dia-mas-inclusivo" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of La Rioja news item on the award</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-03-plenary-broadcasts-interpreted-into-sign-language" title="Copy link to this update" aria-label="Copy link to the update Plenary broadcasts interpreted into sign language"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update" id="2020-10-15-committee-meetings-streamed-live-and-archived">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update topic-video" id="2020-10-15-committee-meetings-streamed-live-and-archived">
         <div class="update-meta">
           <time datetime="2020-10-15">2020-10-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Committee meetings streamed live and archived</h3>
         <p class="update-text">The Bureau of the Parliament of La Rioja opened the standing committees, which its Rules of Procedure treat as not public, to the public: from the Health Committee on 2020-10-15, committee meetings on ordinary business and appearances of government members are streamed live on the website and social media and kept in full in the video library.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento-larioja.org/comunicacion/hemeroteca/la-mesa-del-parlamento-aprueba-el-caracter-abierto-de-las-comisiones" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of La Rioja news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-10-15-committee-meetings-streamed-live-and-archived" title="Copy link to this update" aria-label="Copy link to the update Committee meetings streamed live and archived"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2018</h2><article class="update" id="2018-11-23-tender-to-digitise-the-1982-2010-audiovisual-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2018</h2><article class="update topic-record" id="2018-11-23-tender-to-digitise-the-1982-2010-audiovisual-archive">
         <div class="update-meta">
           <time datetime="2018-11-23">2018-11-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Tender to digitise the 1982–2010 audiovisual archive</h3>
         <p class="update-text">The Parliament of La Rioja tendered the digitisation and cataloguing of the recordings of its plenary, committee, Bureau and Board of Spokespersons meetings and institutional events from 1982 to 2010, held on minidiscs, audio cassettes and VHS tapes. Grupo CAIP DOC-it won the contract on 2019-03-15.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento-larioja.org/recursos-de-informacion/publicaciones-oficiales/boletin-oficial/bopr-9-571c" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">tender notice in the Boletín Oficial del Parlamento de La Rioja</span></a><a class="btn-link update-source" href="https://www.parlamento-larioja.org/recursos-de-informacion/publicaciones-oficiales/boletin-oficial/bopr-9-637c" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">award notice in the Boletín Oficial del Parlamento de La Rioja</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-11-23-tender-to-digitise-the-1982-2010-audiovisual-archive" title="Copy link to this update" aria-label="Copy link to the update Tender to digitise the 1982–2010 audiovisual archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update" id="2017-01-27-website-relaunched-with-video-library-and-live-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update topic-video" id="2017-01-27-website-relaunched-with-video-library-and-live-streams">
         <div class="update-meta">
           <time datetime="2017-01-27">2017-01-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><span class="update-parliament">Parliament of La Rioja, Spain</span></span>
         </div>
         <h3 class="update-title">Website relaunched with video library and live streams</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

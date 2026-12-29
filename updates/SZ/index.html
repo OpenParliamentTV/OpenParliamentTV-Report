@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Eswatini">
   <meta property="og:description" content="6 updates on video technology, transcripts and open data of the Parliament of Eswatini: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SZ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SZ.jpg?v=56f1cf58ed">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SZ.jpg?v=41e546e8fe">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Eswatini, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Eswatini">
   <meta name="twitter:description" content="6 updates on video technology, transcripts and open data of the Parliament of Eswatini: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SZ.jpg?v=56f1cf58ed">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SZ.jpg?v=41e546e8fe">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,55 +198,61 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update" id="2026-02-20-king-opens-parliament-tv-studios-for-live-debates">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-video" id="2026-02-20-king-opens-parliament-tv-studios-for-live-debates">
         <div class="update-meta">
           <time datetime="2026-02-20">2026-02-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">King opens Parliament TV studios for live debates</h3>
         <p class="update-text">At the State Opening of the third session of the 12th Parliament, the King opened the Parliamentary TV Studios and announced that parliamentary debates will be broadcast live. From the budget debate on, sittings were streamed live, with the recordings on YouTube.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://40years.gov.sz/his-majesty-launches-national-dialogue-on-future-development/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Government press release</span></a><a class="btn-link update-source" href="https://times.co.sz/31038/news/senate-president-hails-kings-vision-for-eswatini/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Times of Eswatini report</span></a><a class="btn-link update-source" href="https://www.eswatiniobserver.com/parliament-tv-eswatini-impact-debates/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Eswatini Observer column</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-20-king-opens-parliament-tv-studios-for-live-debates" title="Copy link to this update" aria-label="Copy link to the update King opens Parliament TV studios for live debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-20-parliament-to-launch-a-studio-and-tv-station">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-video" id="2025-06-20-parliament-to-launch-a-studio-and-tv-station">
         <div class="update-meta">
           <time datetime="2025-06-20">2025-06-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">Parliament to launch a studio and TV station</h3>
         <p class="update-text">At an AI training programme for members, the Minister for ICT, Savannah Maziya, announced that Parliament and her ministry would launch Parliament&#39;s own digital studio and television station by the end of 2025, in answer to the King&#39;s call in the Speech from the Throne.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20260611042229/https://app.newsonafrica.com/sz/article/eswatini-parliament-embraces-digital-future-with-ai-training-and-new-media-plans" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">News On Africa report (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-20-parliament-to-launch-a-studio-and-tv-station" title="Copy link to this update" aria-label="Copy link to the update Parliament to launch a studio and TV station"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update" id="2025-01-31-king-calls-for-live-streaming-of-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update topic-video" id="2025-01-31-king-calls-for-live-streaming-of-debates">
         <div class="update-meta">
           <time datetime="2025-01-31">2025-01-31</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">King calls for live streaming of debates</h3>
         <p class="update-text">In the Speech from the Throne at the opening of the second session of the 12th Parliament, the King asked Parliament to respond to emerging technology and said it was time that every citizen had access to the laws passed and to live streaming of Parliament debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20250207022324/https://parliament.gov.sz/media/news/readmore.php?indzaba=Speech%20From%20The%20Throne&amp;nini=2025-01-31&amp;yiphi=125" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-31-king-calls-for-live-streaming-of-debates" title="Copy link to this update" aria-label="Copy link to the update King calls for live streaming of debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update" id="2022-06-09-strategic-plan-sets-live-digital-platforms-for-2023">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update topic-video" id="2022-06-09-strategic-plan-sets-live-digital-platforms-for-2023">
         <div class="update-meta">
           <time datetime="2022-06-09">2022-06-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">Strategic plan sets live digital platforms for 2023</h3>
         <p class="update-text">The Strategic Plan 2022–2026, launched with the website, plans to establish Parliament live digital platforms by 2023-06, to make the virtual link to proceedings accessible to stakeholders, to restore the media centre and to digitise parliamentary systems with development partners.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20220624171525/https://www.parliament.gov.sz/about/strategy/Eswatini_Parliament_Strategic_Plan_2022-2026.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Strategic Plan 2022–2026 (Wayback capture)</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20220614060353/https://parliament.gov.sz/media/speeches/docs/HIS%20EXCELLENCY%20THE%20RT%20HON.%20PRIME%20MINISTER%20KEY%20NOTE%20ADDRESS%20-%20STARTEGIC%20PLAN%20AND%20WEBSITE%20LAUNCH.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Prime Minister&#39;s launch address (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-09-strategic-plan-sets-live-digital-platforms-for-2023" title="Copy link to this update" aria-label="Copy link to the update Strategic plan sets live digital platforms for 2023"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2022-06-09-parliament-website-officially-launched">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2022-06-09-parliament-website-officially-launched">
         <div class="update-meta">
           <time datetime="2022-06-09">2022-06-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">Parliament website officially launched</h3>
         <p class="update-text">The Prime Minister officially launched the parliament&#39;s website parliament.gov.sz, developed with UNDP support. The site publishes the order papers of both chambers; its Hansard pages describe the record and say that copies are available at Parliament.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20220614060353/https://parliament.gov.sz/media/speeches/docs/HIS%20EXCELLENCY%20THE%20RT%20HON.%20PRIME%20MINISTER%20KEY%20NOTE%20ADDRESS%20-%20STARTEGIC%20PLAN%20AND%20WEBSITE%20LAUNCH.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Prime Minister&#39;s launch address (Wayback capture)</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20220614060356/https://parliament.gov.sz/media/speeches/docs/RR-Speech-Parly-Final.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP Resident Representative&#39;s launch speech (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-09-parliament-website-officially-launched" title="Copy link to this update" aria-label="Copy link to the update Parliament website officially launched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2010</h2><article class="update" id="2010-10-ict-master-plan-proposes-parliament-radio-and-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2010</h2><article class="update topic-video" id="2010-10-ict-master-plan-proposes-parliament-radio-and-tv">
         <div class="update-meta">
           <time datetime="2010-10">2010-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SZ/" data-code="SZ" title="Show only the updates concerning Parliament of Eswatini">SZ</a><span class="update-parliament">Parliament of Eswatini</span></span>
         </div>
         <h3 class="update-title">ICT master plan proposes Parliament radio and TV</h3>
@@ -254,7 +270,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

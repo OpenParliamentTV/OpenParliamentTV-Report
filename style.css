@@ -49,6 +49,11 @@
   /* Text on a solid fill and on its lighter step */
   --fx-on-strong: #fff;
   --fx-on-mid: #26243a;
+  /* Topics of the updates that have no colour of the Findings page: an ochre for AI, as far from the score colours and from violet, magenta and petrol as a hue can be, and a grey for the websites */
+  --topic-ai: #96690b;
+  --topic-ai-track: #ece2cd;
+  --topic-websites: #94939f;
+  --topic-websites-track: #e6e6ea;
   /* The marked parliament: a bright yellow with a dark edge, the same in both colour modes. On every fill of the graphics at least one of the two has a contrast of 3.6:1 or more. The yellow is brighter than the score's, which it must not be taken for */
   --fx-mark: #ffd21f;
   --fx-mark-edge: #1b1a26;
@@ -93,6 +98,10 @@
     --fx-link-tint: #455255;
     --fx-on-strong: #26243a;
     --fx-on-mid: #fff;
+    --topic-ai: #c39c18;
+    --topic-ai-track: #655c40;
+    --topic-websites: #d5d6dc;
+    --topic-websites-track: #5b5c65;
 
     --score-high-text: #5bc579;
     --score-good-text: #78b3f6;
@@ -2649,21 +2658,48 @@ html:not(.js) .profile-action-btn {
 }
 
 /* ===== Updates page ===== */
-/* One colour per type of update, shown as a dot next to the type's name (never the colour alone) */
-.update-type-new { --type-color: var(--score-high); }
-.update-type-changed { --type-color: var(--score-good); }
-.update-type-planned { --type-color: var(--score-medium); }
-.update-type-discontinued { --type-color: var(--score-low); }
-.update-type-event { --type-color: var(--val-no); }
+/* One icon per type of update, before the type's name and in its colour: icons of the FrameTrail font (plus-circled, arrows-cw, clock, cancel-circled, calendar) */
+.update-type-new { --type-icon: "\e814"; }
+.update-type-changed { --type-icon: "\e84b"; }
+.update-type-planned { --type-icon: "\e833"; }
+.update-type-discontinued { --type-icon: "\e811"; }
+.update-type-event { --type-icon: "\e86b"; }
 
 .update-type::before,
-.type-chip::before {
-  content: "";
+.type-chip[class*="update-type-"]::before {
+  content: var(--type-icon);
   flex: none;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--type-color);
+  width: 1.2em;
+  font-family: "FrameTrail";
+  text-align: center;
+}
+
+/* One colour per group of topics (groups in db/news.json), always next to the name of the topic, never alone: the colours of the Findings page for video, the written record and data, two of their own for AI and the websites, and none for what belongs to no topic, whose label is an outline. The colours of the score are kept for the score */
+.topic-video { --topic: var(--fx-video); --topic-track: var(--fx-video-track); }
+.topic-record { --topic: var(--fx-record); --topic-track: var(--fx-record-track); }
+.topic-data { --topic: var(--fx-link); --topic-track: var(--fx-link-track); }
+.topic-ai { --topic: var(--topic-ai); --topic-track: var(--topic-ai-track); }
+.topic-websites { --topic: var(--topic-websites); --topic-track: var(--topic-websites-track); }
+.topic-general { --topic: var(--border-hover-color); --topic-track: transparent; }
+
+/* The topics of an update, one or two */
+.update-topics {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+/* A topic as a label on the light step of its colour: on the cards, in the rows of the list and in the filter of the sidebar */
+.update-topic {
+  padding: 1px 6px;
+  border-radius: var(--radius);
+  background: var(--topic-track);
+  white-space: nowrap;
+}
+
+.update-topic.topic-general,
+.topic-general .update-topic {
+  box-shadow: inset 0 0 0 1px var(--border-color);
 }
 
 /* Filters. The search field takes the room the other filters leave in the row, and goes by its own least width, not by that of its content: the room for its × (class filter-on) does not push the end of the row into a new line */
@@ -2782,13 +2818,22 @@ html:not(.js) .profile-action-btn {
 
 /* A bar leaves 2px of its month free as the gap to the next one, but is at least 2px wide: where a month is narrower than 4px the gap shrinks, and below 2px the bars touch */
 .years-bar {
+  display: flex;
+  flex-direction: column-reverse;
   width: max(100% - 2px, min(100%, 2px));
   min-height: 2px;
   border-radius: 1px 1px 0 0;
-  background: var(--primary-fg-color);
+  overflow: hidden;
 }
 
-.years-col.out .years-bar {
+/* A part per group of topics, as high as its share of the updates of the month (updates.js) */
+.years-bar > i {
+  flex: 0 1 0;
+  min-height: 0;
+  background: var(--topic);
+}
+
+.years-col.out .years-bar > i {
   background: var(--bar-track);
 }
 
@@ -3075,6 +3120,16 @@ html:not(.js) .profile-action-btn {
   transition: border-color 0.2s;
 }
 
+/* The button of a topic has the ground of its label */
+.type-chip[class*="topic-"] {
+  border-color: transparent;
+  background: var(--topic-track);
+}
+
+.type-chip.topic-general {
+  border-color: var(--border-color);
+}
+
 @media (hover: hover) {
   .type-chip:hover {
     border-color: var(--border-hover-color);
@@ -3084,6 +3139,7 @@ html:not(.js) .profile-action-btn {
 .type-chip:active,
 .type-chip.active {
   border-color: var(--primary-fg-color);
+  box-shadow: inset 0 0 0 1px var(--primary-fg-color);
 }
 
 .btn-reset:disabled {
@@ -3232,26 +3288,21 @@ html:not(.js) .profile-action-btn {
   margin-top: -24px;
 }
 
-/* A card. An entry linked by its #ID stops below the fixed header */
+/* A card, with a line in the colour of its main topic along its upper edge. An entry linked by its #ID stops below the fixed header */
 .update {
   display: flex;
   flex-direction: column;
   min-width: 0;
   padding: 14px 16px;
   border: 1px solid var(--border-color);
+  border-top: 3px solid var(--topic);
   border-radius: var(--radius);
   background: var(--primary-bg-color);
   scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
-/* An update that concerns several parliaments or none (cell class across, set by the build and by site.js) has a border a little stronger than the others: the border colour with a third of the text colour */
-.updates-cell.across > .update {
-  border-color: color-mix(in srgb, var(--primary-fg-color) 34%, var(--border-color));
-}
-
-.update-target,
-.updates-cell.across > .update.update-target {
-  border-color: var(--primary-fg-color);
+.update-target {
+  border-color: var(--topic) var(--primary-fg-color) var(--primary-fg-color);
   box-shadow: inset 3px 0 0 var(--primary-fg-color);
 }
 
@@ -3313,13 +3364,14 @@ html.js .updates-months .update:not(.open) .update-text {
   }
 }
 
-/* The list view: the table of the Report (.data-table) with one row per update. A row opens to the text and the sources of its update, which stand in the column of the title; the row and its text are then one block. A long name of a parliament wraps beside its badge, not below it */
+/* The list view: the table of the Report (.data-table) with one row per update. A row opens to the text of its update, which starts at the left edge of the table, and its image and sources, which stand in the column of the title; the row and what it opens to are then one block. A long name of a parliament wraps beside its badge, not below it */
 .updates-table td {
   vertical-align: top;
 }
 
 .updates-table .col-date,
-.updates-table .col-type {
+.updates-table .col-type,
+.updates-table .col-topic {
   white-space: nowrap;
 }
 
@@ -3342,7 +3394,14 @@ html.js .updates-months .update:not(.open) .update-text {
   white-space: nowrap;
 }
 
+/* Two topics stand below each other, so that the column stays narrow */
+.updates-table .update-topics {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
 .updates-table .update-type,
+.updates-table .update-topic,
 .updates-table .update-parliament {
   font-weight: 300;
 }
@@ -3378,12 +3437,11 @@ html.js .updates-months .update:not(.open) .update-text {
   padding-top: 0;
 }
 
-.update-row-detail .update-text {
-  max-width: 760px;
-}
-
+/* As wide as the cell, but without a width of their own, so that the columns stay where they are when a row opens */
+.update-row-detail .update-text,
 .update-row-detail .update-foot {
-  clear: both;
+  width: 0;
+  min-width: 100%;
 }
 
 /* The Timeline view (timeline.js): the updates as stacks of cards along a time axis, on a band that is scrolled sideways. The cards are those of the News view with their whole text, the names of the months have the size and weight of its month headings, and the axis is the rule of a row in which a month starts */
@@ -3584,16 +3642,16 @@ html.js .updates-months .update:not(.open) .update-text {
   transition: box-shadow 0.2s;
 }
 
-/* A line along the left edge of the row: under the pointer, and in the text colour on a category in use */
+/* A border around the row, drawn as a shadow, so nothing moves: a thin one under the pointer, and on a category in use one of two pixels in the text colour, like that of a filter in use in the form (.filter-on) */
 @media (hover: hover) {
   .facet-row:hover {
-    box-shadow: inset 2px 0 0 var(--border-hover-color);
+    box-shadow: inset 0 0 0 1px var(--border-hover-color);
   }
 }
 
 .facet-row:active,
 .facet-row.active {
-  box-shadow: inset 2px 0 0 var(--primary-fg-color);
+  box-shadow: inset 0 0 0 2px var(--primary-fg-color);
 }
 
 .facet-row:disabled {
@@ -3610,7 +3668,16 @@ html.js .updates-months .update:not(.open) .update-text {
   font-weight: 400;
 }
 
-/* A count as a bar: 6px high, a fill in the text colour on a light track. The score colours are kept for scores */
+/* A topic has a longer name than a type, so its bar is shorter; the groups of topics are set apart by a small gap */
+.facet-item[class*="topic-"] .facet-row {
+  grid-template-columns: minmax(0, 1fr) 34px 30px;
+}
+
+.facet-group {
+  margin-top: 6px;
+}
+
+/* A count as a bar: 6px high, a fill in the text colour, or in the colour of its topic, on a light track. The score colours are kept for scores */
 .facet-bar {
   height: 6px;
   border-radius: 3px;
@@ -3622,7 +3689,7 @@ html.js .updates-months .update:not(.open) .update-text {
   display: block;
   height: 100%;
   border-radius: 3px;
-  background: var(--primary-fg-color);
+  background: var(--topic, var(--primary-fg-color));
 }
 
 .facet-count {
@@ -3706,7 +3773,7 @@ html.js .updates-months .update:not(.open) .update-text {
   opacity: 1;
 }
 
-/* What the updates come from, above the types */
+/* What the updates come from, above the topics and types */
 .updates-about {
   margin: 0;
   font-size: 15px;
@@ -3735,7 +3802,8 @@ html.js .updates-months .update:not(.open) .update-text {
   font-variant-numeric: tabular-nums;
 }
 
-.update-type {
+.update-type,
+.update-topic {
   display: inline-flex;
   align-items: center;
   gap: 5px;
@@ -3925,19 +3993,11 @@ a.update-code:active {
   }
 }
 
-/* In the list the image stands in the opened row, at the right of the text */
+/* In the list the image stands in the opened row, at the right of the text, above the sources */
 .update-row-detail .update-image {
-  float: right;
-  width: 240px;
-  margin: 4px 0 8px 24px;
-}
-
-@media (max-width: 767px) {
-  .update-row-detail .update-image {
-    float: none;
-    width: auto;
-    margin: 4px 0 8px;
-  }
+  width: 0;
+  min-width: min(100%, 240px);
+  margin: 4px 0 12px;
 }
 
 /* The profile's link to the updates of its parliament (sidebar and profile page) */
@@ -4005,6 +4065,18 @@ a.profile-btn {
 @media (min-width: 1024px) {
   .updates-type-row {
     display: none;
+  }
+}
+
+/* Topics and types as buttons: the label stands before its buttons, also where these take two rows, and both labels are as wide */
+@media (min-width: 768px) {
+  .updates-type-row .filter-group {
+    flex-wrap: nowrap;
+    align-items: baseline;
+  }
+
+  .updates-type-row .score-slider-label {
+    min-width: 44px;
   }
 }
 
@@ -4076,8 +4148,14 @@ a.profile-btn {
   .updates-count {
     display: block;
   }
+}
 
-  /* The list on a phone: no column heads; date, type and parliament in one small line as on a card, the title below */
+/* The list where the table has no room for its columns, on a phone and beside the sidebar on a narrow screen: no column heads; date, type, topics and parliament in one small line as on a card, the title below, and an opened row with its text, image and sources below each other */
+#updatesTable {
+  container: updates-table / inline-size;
+}
+
+@container updates-table (max-width: 839px) {
   .updates-table thead {
     display: none;
   }
@@ -4099,11 +4177,17 @@ a.profile-btn {
 
   .updates-table .col-date,
   .updates-table .col-type,
+  .updates-table .col-topic,
   .updates-table .col-parliament {
     font-size: 12px;
   }
 
+  .updates-table .update-topics {
+    flex-direction: row;
+  }
+
   .updates-table .update-type,
+  .updates-table .update-topic,
   .updates-table .update-parliament {
     font-weight: 400;
   }
@@ -4128,8 +4212,9 @@ a.profile-btn {
     border: 0;
   }
 
-  .updates-table .update-row-detail td:first-child {
-    display: none;
+  .update-row-detail .update-image {
+    min-width: min(100%, 360px);
+    margin-top: 8px;
   }
 }
 

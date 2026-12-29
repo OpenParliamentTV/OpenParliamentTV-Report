@@ -1,10 +1,10 @@
 /* ================================================================
    Hexagon maps — hexmap.js
-   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of cells, hexagons with a corner at the top, every second row half a cell to the right, a cell being [column, row]. On the map of the world a cell is a hexagon of the drawing; on the map of a region it is a third as wide (`cells`, with the map), so that a country shows its shape, a cell with its six neighbours stands for one hexagon that holds a country code, every country has such seven cells (its heart) and a small country is no more than these. Here are the geometry of the cells (where one lies, the outline of several, the shape and the heart of a country), the size of the country codes on a map, the least size of a hexagon on the map of a world region and the sideways move of a map that is wider than its box for it, and the move from one state of a map to another (the world and a world region are two drawings): between the world and a region the countries move into their new shapes, from one region to another the view slides the way the new region lies. Each page draws its own maps with these. Loaded before findings.js and app.js.
+   What the hexagon maps of the Findings and the Report page share. The maps come with the data (db/parliaments.json, `hexmap`, drawn in scripts/hexgrid*.txt): rows of cells, hexagons with a corner at the top, every second row half a cell to the right, a cell being [column, row]. A cell is a third as wide as a hexagon of the drawing (`cells`, with the map), so that a country shows its shape: a cell with its six neighbours stands for one hexagon, every country has such seven cells (its heart) and a small country is no more than these. On the map of a region a hexagon holds a country code; on the map of the world, which is 110 hexagons wide, it is too small for one. The data carries the cells as runs, which unpack turns into cells. Here are the geometry of the cells (where one lies, the outline of several, the shape and the heart of a country), the size of the country codes on a map, the least size of a hexagon on the map of a world region and the sideways move of a map that is wider than its box for it, and the move from one state of a map to another (the world and a world region are two drawings): between the world and a region the countries move into their new shapes, from one region to another the view slides the way the new region lies. Each page draws its own maps with these. Loaded before findings.js and app.js.
    ================================================================ */
 
 const HEXMAP = (() => {
-  const HEX = 20;                       // the width of a hexagon that holds a country code, in the units of the drawing: a cell of the world, three cells of a region
+  const HEX = 20;                       // the width of a hexagon, in the units of the drawing: three cells
   const HEX_CAP = HEX / Math.sqrt(3) / 2; // the height of the slanted part at its top and at its bottom; a vertical side is twice as long
   const HEX_PITCH = HEX_CAP * 3;        // from one row to the next
   const FONT = 7.6;                 // the size of a country code in the units of the drawing: it stands in one hexagon
@@ -13,7 +13,24 @@ const HEXMAP = (() => {
   const HEX_MIN = 24;               // on a touch screen and on a phone a hexagon of a region's map is at least this many pixels wide: its code shows and a finger hits it
   const DRAG_START = 4;             // a mouse that has moved this many pixels with its button down drags the map
 
-  // The width of a cell of a map, in the units of the drawing: a hexagon on the map of the world; on the map of a region, where a hexagon that holds a code is several cells wide (cells, with the data), that part of one
+  // The maps as a page uses them, from the maps as the data brings them: there the cells of the land and of every country are runs, [column, row, how many], here each is a cell, [column, row]
+  function unpack(hexmap) {
+    if (!hexmap) return null;
+    const cells = runs => runs.flatMap(([column, row, many]) => Array.from({ length: many }, (_, i) => [column + i, row]));
+    const grid = packed => ({ ...packed, land: cells(packed.land), hexes: Object.fromEntries(Object.entries(packed.hexes).map(([code, runs]) => [code, cells(runs)])) });
+    return { ...hexmap, ...(hexmap.world && { world: grid(hexmap.world) }), regions: Object.fromEntries(Object.entries(hexmap.regions || {}).map(([region, packed]) => [region, grid(packed)])) };
+  }
+
+  // What is worked out once for the cells of a country and kept with them: a page draws its maps again with every filter, and the cells stay the same
+  const once = work => {
+    const known = new WeakMap();
+    return (cells, step) => {
+      if (!known.has(cells)) known.set(cells, work(cells, step));
+      return known.get(cells);
+    };
+  };
+
+  // The width of a cell of a map, in the units of the drawing: a hexagon is several cells wide (cells, with the data)
   const cell = grid => HEX / ((grid && grid.cells) || 1);
 
   // Where a cell lies; step is the width of a cell (cell)
@@ -85,8 +102,8 @@ const HEXMAP = (() => {
     return pieces.sort((a, b) => b.length - a.length);
   }
 
-  // The cell of a country that holds its code: the one with the most cells of the country around it (on the map of a region every country has one with all six, its heart), and among these the nearest to the middle of the country, or of its largest piece if it is in several (islands)
-  function heart(cells) {
+  // The heart of a country, the cell that holds its code: the one with the most cells of the country around it (every country has one with all six), and among these the nearest to the middle of the country, or of its largest piece if it is in several (islands)
+  const heart = once(cells => {
     const piece = pieces(cells)[0];
     const inside = new Set(piece.map(spot => spot.join()));
     const middles = piece.map(spot => middle(spot));
@@ -98,21 +115,25 @@ const HEXMAP = (() => {
       if (!best || around > best.around || (around === best.around && away < best.away)) best = { spot, around, away };
     });
     return best.spot;
-  }
+  });
 
-  // The shape of a country as a path: the outline of its cells. On the map of a region a small country is its heart and no more, a cell with its six neighbours, which stands for one hexagon that holds a code (plain): it is drawn as that hexagon, three cells wide. The hexagon reaches a little over the cells around the heart, so a page draws these countries last (plainLast) and they lie on top
+  // The shape of a country as a path: the outline of its cells. A small country is its heart and no more, a cell with its six neighbours, which stands for one hexagon (plain): it is drawn as that hexagon, three cells wide, and so is such a piece of a larger country (the Canary Islands of Spain). The hexagon reaches a little over the cells around the heart, so a page draws the small countries last (plainLast) and they lie on top
   function plain(cells, step = HEX) {
     if (cells.length !== 7 || Math.abs(step * 3 - HEX) > 1e-6) return false;
     const inside = new Set(cells.map(spot => spot.join()));
     return neighbours(heart(cells)).every(neighbour => inside.has(neighbour.join()));
   }
 
-  function shape(cells, step = HEX) {
-    if (!plain(cells, step)) return outline(cells, step);
-    const [x, y] = middle(heart(cells), step);
-    const corners = [[0, -2], [1, -1], [1, 1], [0, 2], [-1, 1], [-1, -1]].map(([across, down]) => `${(x + across * HEX / 2).toFixed(1)} ${(y + down * HEX_CAP).toFixed(1)}`);
-    return `M${corners.join('L')}Z`;
-  }
+  const shape = once((cells, step = HEX) => {
+    const parts = pieces(cells);
+    const single = parts.filter(piece => plain(piece, step));
+    const hexagon = piece => {
+      const [x, y] = middle(heart(piece), step);
+      const corners = [[0, -2], [1, -1], [1, 1], [0, 2], [-1, 1], [-1, -1]].map(([across, down]) => `${(x + across * HEX / 2).toFixed(1)} ${(y + down * HEX_CAP).toFixed(1)}`);
+      return `M${corners.join('L')}Z`;
+    };
+    return outline(parts.filter(piece => !single.includes(piece)).flat(), step) + single.map(hexagon).join('');
+  });
 
   // A list of countries with those drawn as one hexagon at its end; cellsOf gives the cells of a country
   const plainLast = (countries, cellsOf, step = HEX) => [...countries.filter(country => !plain(cellsOf(country), step)), ...countries.filter(country => plain(cellsOf(country), step))];
@@ -278,7 +299,7 @@ const HEXMAP = (() => {
     for (const [code, cells] of Object.entries(hexes)) {
       const sum = sums[regionOf(code)];
       if (!sum || !cells.length) continue;
-      const centres = cells.map(middle);
+      const centres = cells.map(spot => middle(spot));
       sum[0] += centres.reduce((total, [x]) => total + x, 0) / cells.length;
       sum[1] += centres.reduce((total, [, y]) => total + y, 0) / cells.length;
       sum[2] += 1;
@@ -302,5 +323,5 @@ const HEXMAP = (() => {
     });
   }
 
-  return { HEX, HEX_CAP, HEX_PITCH, FONT, cell, middle, neighbours, outline, shape, plainLast, pieces, heart, bounds, viewBox, share, least, centreOf, centre, across, pan, snapshot, move, slide, heading, fit };
+  return { HEX, HEX_CAP, HEX_PITCH, FONT, unpack, cell, middle, neighbours, outline, shape, plainLast, pieces, heart, bounds, viewBox, share, least, centreOf, centre, across, pan, snapshot, move, slide, heading, fit };
 })();

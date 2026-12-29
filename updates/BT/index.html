@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Bhutan">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of Bhutan: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BT.jpg?v=a735f3e8c1">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BT.jpg?v=7634242af3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Bhutan, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Bhutan">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of Bhutan: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BT.jpg?v=a735f3e8c1">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BT.jpg?v=7634242af3">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update" id="2023-12-20-joint-parliament-bt-portal-and-relaunched-chamber-websites">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update topic-websites" id="2023-12-20-joint-parliament-bt-portal-and-relaunched-chamber-websites">
         <div class="update-meta">
           <time datetime="2023-12-20">2023-12-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BT/" data-code="BT" title="Show only the updates concerning Parliament of Bhutan">BT</a><span class="update-parliament">Parliament of Bhutan</span></span>
         </div>
         <h3 class="update-title">Joint parliament.bt portal and relaunched chamber websites</h3>
         <p class="update-text">The National Assembly and the National Council launched parliament.bt, their first joint website, with proceedings, legislation and member pages, and relaunched their own websites behind it. The work was supported by Project Nyamdrel and funded by the European Union.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20240203234217/https://www.nab.gov.bt/post/parliament-launches-its-revamped-website" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20240716054720/https://nationalcouncil.bt/post/launch-of-bhutan-parliament-website" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Council news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-12-20-joint-parliament-bt-portal-and-relaunched-chamber-websites" title="Copy link to this update" aria-label="Copy link to the update Joint parliament.bt portal and relaunched chamber websites"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update" id="2020-01-10-national-assembly-hearing-streamed-on-facebook-and-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update topic-video" id="2020-01-10-national-assembly-hearing-streamed-on-facebook-and-youtube">
         <div class="update-meta">
           <time datetime="2020-01-10">2020-01-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BT/" data-code="BT" title="Show only the updates concerning Parliament of Bhutan">BT</a><span class="update-parliament">Parliament of Bhutan</span></span>
         </div>
         <h3 class="update-title">National Assembly hearing streamed on Facebook and YouTube</h3>
         <p class="update-text">The public hearing of the National Assembly&#39;s Economics and Finance Committee on mining was broadcast live on BBS 1 and 2 and live-streamed on the Assembly&#39;s Facebook page and YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20200921154657/https://www.nab.gov.bt/en/media/view_news_detail/647" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-01-10-national-assembly-hearing-streamed-on-facebook-and-youtube" title="Copy link to this update" aria-label="Copy link to the update National Assembly hearing streamed on Facebook and YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update" id="2019-05-09-national-assembly-to-stream-sittings-on-facebook-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update topic-video" id="2019-05-09-national-assembly-to-stream-sittings-on-facebook-youtube">
         <div class="update-meta">
           <time datetime="2019-05-09">2019-05-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BT/" data-code="BT" title="Show only the updates concerning Parliament of Bhutan">BT</a><span class="update-parliament">Parliament of Bhutan</span></span>
         </div>
         <h3 class="update-title">National Assembly to stream sittings on Facebook, YouTube</h3>
         <p class="update-text">The National Assembly announced that the opening, the pay revision report and the budget sittings of the session starting on 2019-05-23 would be broadcast live on Facebook and YouTube.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20190512175056/http://www.nab.gov.bt/en/media/view_news_detail/563" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-05-09-national-assembly-to-stream-sittings-on-facebook-youtube" title="Copy link to this update" aria-label="Copy link to the update National Assembly to stream sittings on Facebook, YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-14-national-assembly-website-relaunched">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-websites" id="2015-01-14-national-assembly-website-relaunched">
         <div class="update-meta">
           <time datetime="2015-01-14">2015-01-14</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BT/" data-code="BT" title="Show only the updates concerning Parliament of Bhutan">BT</a><span class="update-parliament">Parliament of Bhutan</span></span>
         </div>
         <h3 class="update-title">National Assembly website relaunched</h3>
         <p class="update-text">The National Assembly launched a new website on nab.gov.bt, funded by UNDP, together with its Strategic Development Plan 2014–2018. The item says the site is to disseminate parliamentary information, but does not name the documents it holds.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20180629231240/http://www.nab.gov.bt/en/media/view_news_detail/31" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-01-14-national-assembly-website-relaunched" title="Copy link to this update" aria-label="Copy link to the update National Assembly website relaunched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update" id="2012-01-08-bbs-second-channel-airs-both-houses-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update topic-video" id="2012-01-08-bbs-second-channel-airs-both-houses-live">
         <div class="update-meta">
           <time datetime="2012-01-08">2012-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BT/" data-code="BT" title="Show only the updates concerning Parliament of Bhutan">BT</a><span class="update-parliament">Parliament of Bhutan</span></span>
         </div>
         <h3 class="update-title">BBS second channel airs both houses live</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

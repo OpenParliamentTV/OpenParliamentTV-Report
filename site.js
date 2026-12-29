@@ -239,7 +239,12 @@ window.OPTV = (() => {
     return `<div class="update-foot"><div class="update-sources" role="group" aria-label="Sources">${sources}</div><a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
   }
 
-  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page, a code badge links to the updates of its parliament there. The title is no link. selected is the parliament filter, heading the level of the title. brief leaves out the text, the sources and the image, and its title is a link to the update on the Updates page (Intro)
+  // The topics of an update as labels, each in the colour of its group, the main topic first: on the cards and in the rows of the list. The build writes the same (topic_labels in scripts/site_pages.py)
+  function topicLabels(entry) {
+    return `<span class="update-topics">${entry.topics.map((topic, i) => `<span class="update-topic topic-${entry.groups[i]}">${escapeHtml(topic)}</span>`).join('')}</span>`;
+  }
+
+  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page, a code badge links to the updates of its parliament there. The title is no link. selected is the parliament filter, heading the level of the title. brief leaves out the text, the sources and the image, and its title is a link to the update on the Updates page (Intro). The class of the group of its main topic gives the card its colour, the line along its upper edge
   function updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
     let body = '';
     if (!brief) {
@@ -252,10 +257,11 @@ window.OPTV = (() => {
     // An update with an image: the styles take its shape (width by height) from the card, so that nothing moves when it loads
     const image = brief ? '' : imageLink(entry, { page });
     const shape = image && ` style="--image-width:${entry.image.width};--image-height:${entry.image.height}"`;
-    return `<article class="update${image && ' has-image'}" id="${escapeHtml(entry.id)}"${shape}>${image && `\n        ${image}`}
+    return `<article class="update topic-${entry.groups[0]}${image && ' has-image'}" id="${escapeHtml(entry.id)}"${shape}>${image && `\n        ${image}`}
         <div class="update-meta">
           <time datetime="${entry.date}">${entry.date}</time>
           <span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span>
+          ${topicLabels(entry)}
           <span class="update-codes">${codesHtml(entry, parliaments, page, selected)}</span>
         </div>
         <${heading} class="update-title">${title}</${heading}>
@@ -263,11 +269,10 @@ window.OPTV = (() => {
       </article>`;
   }
 
-  // An update in its cell of the list of the Updates page, as the build writes it (update_cell in scripts/site_pages.py; the parity check compares the two). heading is the heading of a month that starts with this update. With mark, an update that concerns several parliaments or none is set apart: its cell has the class across (a stronger border) and, where its text is longer than four lines of a card hold, the class wide (two columns, the whole text). mark is on for the list of all parliaments, and off on the page of a parliament and where every update of the list is such a one
-  function updateCell(entry, parliaments, { page = `${root}updates/`, selected = '', heading = '', mark = false } = {}) {
-    const across = mark && entry.codes.length !== 1;
-    const classes = across ? (entry.text.length > WIDE_TEXT ? ' across wide' : ' across') : '';
-    return `<div class="updates-cell${classes}">${heading}${updateCard(entry, parliaments, { page, selected })}</div>`;
+  // An update in its cell of the list of the Updates page, as the build writes it (update_cell in scripts/site_pages.py; the parity check compares the two). heading is the heading of a month that starts with this update. With wide, the cell of an update that concerns several parliaments or none and whose text is longer than four lines of a card hold has the class wide (two columns, the whole text). wide is on for the list of all parliaments, and off on the page of a parliament and where every update of the list is such a one
+  function updateCell(entry, parliaments, { page = `${root}updates/`, selected = '', heading = '', wide = false } = {}) {
+    const columns = wide && entry.codes.length !== 1 && entry.text.length > WIDE_TEXT ? ' wide' : '';
+    return `<div class="updates-cell${columns}">${heading}${updateCard(entry, parliaments, { page, selected })}</div>`;
   }
 
   return {
@@ -281,6 +286,7 @@ window.OPTV = (() => {
     cutTexts,
     packUpdates,
     updateCard,
+    topicLabels,
     imageLink,
     updateFoot,
     updateCell,

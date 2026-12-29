@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: People&#x27;s Legislative Assembly of Burkina Faso">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the People&#x27;s Legislative Assembly of Burkina Faso: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BF/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BF.jpg?v=fe9c635005">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BF.jpg?v=3048759cb6">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the People&#x27;s Legislative Assembly of Burkina Faso, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: People&#x27;s Legislative Assembly of Burkina Faso">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the People&#x27;s Legislative Assembly of Burkina Faso: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BF.jpg?v=fe9c635005">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BF.jpg?v=3048759cb6">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,64 +198,71 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update" id="2025-03-07-transitional-legislative-assembly-launches-new-website-an-bf">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update topic-websites" id="2025-03-07-transitional-legislative-assembly-launches-new-website-an-bf">
         <div class="update-meta">
           <time datetime="2025-03-07">2025-03-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">Transitional Legislative Assembly launches new website an.bf</h3>
         <p class="update-text">The Transitional Legislative Assembly launched its new website www.an.bf, built in-house, and presented it to the press. Its law section offers each adopted law for download with its explanatory memorandum, and the presentation showed the tools for the parliamentary archives online.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assembleenationale.bf/120" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item</span></a><a class="btn-link update-source" href="https://burkina24.com/2025/03/08/burkina-faso-lalt-lance-son-nouveau-site-web/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Burkina24 article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-03-07-transitional-legislative-assembly-launches-new-website-an-bf" title="Copy link to this update" aria-label="Copy link to the update Transitional Legislative Assembly launches new website an.bf"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update" id="2019-07-29-assembly-president-discusses-parliamentary-tv-channel-project">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update topic-video" id="2019-07-29-assembly-president-discusses-parliamentary-tv-channel-project">
         <div class="update-meta">
           <time datetime="2019-07-29">2019-07-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">Assembly President discusses parliamentary TV channel project</h3>
         <p class="update-text">At an audience on 2019-07-26, the President of the National Assembly and the French ambassador discussed a project for a parliamentary TV channel, which the ambassador said would broadcast the debates. The report names the reconstitution of the archives destroyed in 2014 as a project still in progress.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sidwaya.info/2019/07/29/assemblee-nationale-lambassadeur-francais-fait-ses-adieux-a-bala-sakande/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sidwaya article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-07-29-assembly-president-discusses-parliamentary-tv-channel-project" title="Copy link to this update" aria-label="Copy link to the update Assembly President discusses parliamentary TV channel project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2018</h2><article class="update" id="2018-04-25-apf-noria-programme-plans-speech-to-text-for-reports">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2018</h2><article class="update topic-ai" id="2018-04-25-apf-noria-programme-plans-speech-to-text-for-reports">
         <div class="update-meta">
           <time datetime="2018-04-25">2018-04-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">APF Noria programme plans speech-to-text for reports</h3>
         <p class="update-text">The Noria programme of the Assemblée parlementaire de la Francophonie (APF) presented its work for the National Assembly on 2018-04-24, including speech-to-text software to speed up the record of proceedings (compte rendu) and cabling that links the transcription and information services. It also committed to support the reconstitution of the archives that the fire of 2014-10-30 destroyed. On 2018-07-10 the President of the Assembly told the APF that the automated transcription was being set up.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20180425080749/http://www.fasopresse.net/politique/6091-systeme-de-communication-a-lhemicycle" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sidwaya article on Fasopresse (archived copy)</span></a><a class="btn-link update-source" href="https://apf-francophonie.org/sites/default/files/2023-01/1-recueil_des_bonnes_pratiques-2.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APF compendium of good practices in the digital age</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-04-25-apf-noria-programme-plans-speech-to-text-for-reports" title="Copy link to this update" aria-label="Copy link to the update APF Noria programme plans speech-to-text for reports"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update" id="2014-10-30-fire-destroys-the-national-assemblys-archives">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update topic-record" id="2014-10-30-fire-destroys-the-national-assemblys-archives">
         <div class="update-meta">
           <time datetime="2014-10-30">2014-10-30</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">Fire destroys the National Assembly&#39;s archives</h3>
         <p class="update-text">Protesters set fire to the National Assembly building on 2014-10-30. According to the Assembly&#39;s documentalist, the fire destroyed the archives of the institution, which go back to 1958; he called for the digitisation of archives and documents.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://burkina24.com/2014/11/29/incendie-des-archives-de-lassemblee-nationale-la-necessaire-numerisation/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Burkina24 article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-10-30-fire-destroys-the-national-assemblys-archives" title="Copy link to this update" aria-label="Copy link to the update Fire destroys the National Assembly&#39;s archives"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update" id="2014-09-24-national-assembly-announces-its-own-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update topic-video" id="2014-09-24-national-assembly-announces-its-own-tv-channel">
         <div class="update-meta">
           <time datetime="2014-09-24">2014-09-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">National Assembly announces its own TV channel</h3>
         <p class="update-text">At the launch of the parliamentary radio, the President of the National Assembly announced a television channel of the Assembly on digital terrestrial television within months, and journalists were shown its studio. Taiwan&#39;s ambassador, who had equipped the radio, promised support.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lefaso.net/spip.php?article60952" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Lefaso.net article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-09-24-national-assembly-announces-its-own-tv-channel" title="Copy link to this update" aria-label="Copy link to the update National Assembly announces its own TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2014-09-24-national-assembly-launches-its-radio-on-89-7-fm">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2014-09-24-national-assembly-launches-its-radio-on-89-7-fm">
         <div class="update-meta">
           <time datetime="2014-09-24">2014-09-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">National Assembly launches its radio on 89.7 FM</h3>
         <p class="update-text">The President of the National Assembly officially launched the Radio du Parlement, which broadcasts on 89.7 FM from the Assembly&#39;s premises within about 70 km of Ouagadougou, with programmes such as a &quot;member of the day&quot;. In his speech closing the legislature on 2012-12-26, the President had already called the radio of the parliamentary channel operational.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lefaso.net/spip.php?article60952" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Lefaso.net article</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20130102164932/http://www.an.bf/actua.php?id=623" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly speech of 2012-12-26 (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-09-24-national-assembly-launches-its-radio-on-89-7-fm" title="Copy link to this update" aria-label="Copy link to the update National Assembly launches its radio on 89.7 FM"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update" id="2012-03-26-fm-frequency-89-7-assigned-for-parliamentary-radio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update topic-video" id="2012-03-26-fm-frequency-89-7-assigned-for-parliamentary-radio">
         <div class="update-meta">
           <time datetime="2012-03-26">2012-03-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BF/" data-code="BF" title="Show only the updates concerning People&#39;s Legislative Assembly of Burkina Faso">BF</a><span class="update-parliament">People&#39;s Legislative Assembly of Burkina Faso</span></span>
         </div>
         <h3 class="update-title">FM frequency 89.7 assigned for parliamentary radio</h3>
@@ -263,7 +280,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

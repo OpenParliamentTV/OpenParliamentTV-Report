@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Assembly of the Republic of Mozambique">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Assembly of the Republic of Mozambique: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MZ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MZ.jpg?v=091d41a271">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MZ.jpg?v=09b1c67736">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Assembly of the Republic of Mozambique, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Assembly of the Republic of Mozambique">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Assembly of the Republic of Mozambique: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MZ.jpg?v=091d41a271">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MZ.jpg?v=09b1c67736">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-video" id="2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription">
         <div class="update-meta">
           <time datetime="2026-12-04">2026-12-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Strategic plan foresees TV Parlamento and AI transcription</h3>
         <p class="update-text">The Assembly of the Republic approved its Strategic Plan 2026–2035 on 2026-12-03. Within a Digital Parliament programme, it provides for setting up TV Parlamento and for AI tools for legislative research, recording, transcription and translation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.diarioeconomico.co.mz/2026/12/04/desenvolvimento-2/parlamento-vai-criar-tv-e-adoptar-ia-na-actividade-legislativa/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diário Económico article</span></a><a class="btn-link update-source" href="https://www.correiodamanhacanada.com/assembleia-da-republica-de-mocambique-vai-ter-tv-parlamento-e-apoio-de-ia/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Lusa report (Correio da Manhã Canadá)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-04-strategic-plan-foresees-tv-parlamento-and-ai-transcription" title="Copy link to this update" aria-label="Copy link to the update Strategic plan foresees TV Parlamento and AI transcription"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-27-assembly-seeks-angolas-help-for-parliamentary-television">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-video" id="2026-04-27-assembly-seeks-angolas-help-for-parliamentary-television">
         <div class="update-meta">
           <time datetime="2026-04-27">2026-04-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Assembly seeks Angola&#39;s help for parliamentary television</h3>
         <p class="update-text">After signing a cooperation programme with the National Assembly of Angola, the President of the Assembly said that Mozambique wants to draw on Angola&#39;s experience to set up a parliamentary television channel in the Assembly. The programme provides for exchanges on parliamentary press and communication; no cost or date was given.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.mz/?p=15689" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly press office news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-27-assembly-seeks-angolas-help-for-parliamentary-television" title="Copy link to this update" aria-label="Copy link to the update Assembly seeks Angola&#39;s help for parliamentary television"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-12-activity-programme-plans-live-streams-of-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-video" id="2022-12-12-activity-programme-plans-live-streams-of-plenary-sittings">
         <div class="update-meta">
           <time datetime="2022-12-12">2022-12-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Activity programme plans live streams of plenary sittings</h3>
         <p class="update-text">The Assembly&#39;s activity programme for 2023 (Resolution 17/2022) commits it to stream the plenary sittings live on digital platforms and to continue recording and transcribing the minutes (actas). It also plans a database of parliamentary activities and the legislative process and a new sound system for the plenary chamber.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.mz/wp-content/uploads/2023/01/BR_239_I_SERIE_2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly activity programme in the Boletim da República</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-12-activity-programme-plans-live-streams-of-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Activity programme plans live streams of plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-28-assembly-plans-recording-and-transcription-software-for-minutes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-record" id="2020-04-28-assembly-plans-recording-and-transcription-software-for-minutes">
         <div class="update-meta">
           <time datetime="2020-04-28">2020-04-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Assembly plans recording and transcription software for minutes</h3>
         <p class="update-text">The Assembly&#39;s activity programme for 2020 (Resolution 16/2020) provides for buying a software licence to record and transcribe the minutes (actas). It also continues the modernisation of the editorial and audiovisual system (Redacção e Audiovisual) and the creation of a parliamentary radio and television.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://archive.gazettes.africa/archive/mz/2020/mz-government-gazette-series-i-dated-2020-04-28-no-80.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly activity programme in the Boletim da República</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-28-assembly-plans-recording-and-transcription-software-for-minutes" title="Copy link to this update" aria-label="Copy link to the update Assembly plans recording and transcription software for minutes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update" id="2012-12-28-strategic-plan-calls-for-parliamentary-radio-and-television">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update topic-video" id="2012-12-28-strategic-plan-calls-for-parliamentary-radio-and-television">
         <div class="update-meta">
           <time datetime="2012-12-28">2012-12-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MZ/" data-code="MZ" title="Show only the updates concerning Assembly of the Republic of Mozambique">MZ</a><span class="update-parliament">Assembly of the Republic of Mozambique</span></span>
         </div>
         <h3 class="update-title">Strategic plan calls for parliamentary radio and television</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

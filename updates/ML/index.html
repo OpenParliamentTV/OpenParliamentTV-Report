@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Transitional National Council of Mali">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Transitional National Council of Mali: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ML/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ML.jpg?v=f38a1b8983">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ML.jpg?v=65a89fa339">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Transitional National Council of Mali, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Transitional National Council of Mali">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Transitional National Council of Mali: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ML.jpg?v=f38a1b8983">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ML.jpg?v=65a89fa339">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-06-journal-des-debats-published-on-the-councils-website">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-record" id="2026-09-06-journal-des-debats-published-on-the-councils-website">
         <div class="update-meta">
           <time datetime="2026-09-06">2026-09-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ML/" data-code="ML" title="Show only the updates concerning Transitional National Council of Mali">ML</a><span class="update-parliament">Transitional National Council of Mali</span></span>
         </div>
         <h3 class="update-title">Journal des débats published on the Council&#39;s website</h3>
         <p class="update-text">The Transitional National Council put issues 6 and 7 of its Journal des débats parlementaires online: the verbatim records of 19 plenary sittings from 2022-10-20 to 2023-12-07, as PDFs with a text layer. No record of a later sitting is online.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://cnt-mali.ml/journal-des-debats-parlementaires/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CNT Journal des débats page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-06-journal-des-debats-published-on-the-councils-website" title="Copy link to this update" aria-label="Copy link to the update Journal des débats published on the Council&#39;s website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-28-national-assembly-launches-its-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-websites" id="2016-05-28-national-assembly-launches-its-website">
         <div class="update-meta">
           <time datetime="2016-05-28">2016-05-28</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ML/" data-code="ML" title="Show only the updates concerning Transitional National Council of Mali">ML</a><span class="update-parliament">Transitional National Council of Mali</span></span>
         </div>
         <h3 class="update-title">National Assembly launches its website</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

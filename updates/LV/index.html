@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Saeima of Latvia">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the Saeima of Latvia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/LV/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LV.jpg?v=2c757969e5">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LV.jpg?v=d018cf6e82">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Saeima of Latvia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Saeima of Latvia">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the Saeima of Latvia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LV.jpg?v=2c757969e5">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LV.jpg?v=d018cf6e82">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,138 +198,153 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-26-new-website-with-sitting-archive-from-2006" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-websites has-image" id="2026-10-26-new-website-with-sitting-archive-from-2006" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.saeima.lv/lv/aktualitates/saeima-atklaj-jaunu-timeklvietni-ertaku-un-pieejamaku-ikvienam/" target="_blank" rel="noopener" title="Saeima press release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/cd4daf390719.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-26">2026-10-26</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">New website with sitting archive from 2006</h3>
         <p class="update-text">The Saeima relaunched saeima.lv. Stenograms and video recordings of the sittings from 2006 are on new sitting and stenogram pages, and all events are in a calendar view; the English version is still being prepared, so the content is in Latvian only.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/lv/aktualitates/saeima-atklaj-jaunu-timeklvietni-ertaku-un-pieejamaku-ikvienam/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima press release</span></a><a class="btn-link update-source" href="https://www.saeima.lv/en/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">notice on the English website</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-26-new-website-with-sitting-archive-from-2006" title="Copy link to this update" aria-label="Copy link to the update New website with sitting archive from 2006"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-21-tender-for-sitting-streams-and-video-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-video" id="2026-05-21-tender-for-sitting-streams-and-video-archive">
         <div class="update-meta">
           <time datetime="2026-05-21">2026-05-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Tender for sitting streams and video archive</h3>
         <p class="update-text">The Saeima tendered the live streaming of its sittings and other events on its website, together with taking over, maintaining, extending and publishing the existing audiovisual archive there, for 24 months with an option of 12 more. The contract was signed on 2026-07-31.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://eformsb.pvs.iub.gov.lv/show/d91a4746-728f-4c3a-bd15-73cc2b50caaa" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima contract notice</span></a><a class="btn-link update-source" href="https://www.eis.gov.lv/EKEIS/Supplier/Procurement/173391" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EIS procurement record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-21-tender-for-sitting-streams-and-video-archive" title="Copy link to this update" aria-label="Copy link to the update Tender for sitting streams and video archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-data" id="2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments">
         <div class="update-meta">
           <time datetime="2024-02-12">2024-02-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a></span></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V4 adds eight parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V4 on Harvard Dataverse adds the plenary speeches of Bulgaria, Denmark, Estonia, Greece, Latvia, Lithuania, Malta and Poland from 2009 to 2019, split into sentences, bringing the dataset to 28 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/TLKVWY" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-12-parlee-plenary-speeches-v4-adds-eight-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V4 adds eight parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update" id="2022-11-stenograms-prepared-with-tilde-automated-transcription">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update topic-ai" id="2022-11-stenograms-prepared-with-tilde-automated-transcription">
         <div class="update-meta">
           <time datetime="2022-11">2022-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Stenograms prepared with Tilde automated transcription</h3>
         <p class="update-text">From 2022-11 the Saeima&#39;s stenograms are prepared with an automated transcription system, which gives the text of a sitting faster and eases checking it against the audio recording. Tilde presents the system as its solution for transcribing the Saeima&#39;s sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/wp-content/uploads/2026/10/Saeimasgadaparskats2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima public report 2022</span></a><a class="btn-link update-source" href="https://vvc.gov.lv/lv/media/20286/download" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tilde presentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-11-stenograms-prepared-with-tilde-automated-transcription" title="Copy link to this update" aria-label="Copy link to the update Stenograms prepared with Tilde automated transcription"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
         <div class="update-meta">
           <time datetime="2021-05-10">2021-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><button type="button" class="type-badge update-more" aria-expanded="false">+7 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 2.0 adds twelve parliaments</h3>
         <p class="update-text">ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers&#39; Wikipedia articles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1388" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-10-parlamint-2-0-adds-twelve-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 2.0 adds twelve parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-data" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><button type="button" class="type-badge update-more" aria-expanded="false">+8 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint grants for thirteen more parliaments</h3>
         <p class="update-text">ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/content/parlamint-call-new-languages" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN call page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-parlamint-grants-for-thirteen-more-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint grants for thirteen more parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update" id="2020-committee-sitting-audio-recordings-published-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update topic-video" id="2020-committee-sitting-audio-recordings-published-online">
         <div class="update-meta">
           <time datetime="2020">2020</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Committee sitting audio recordings published online</h3>
         <p class="update-text">During the COVID-19 restrictions the Saeima opened its committee sittings to remote following: the media follow them in real time, and the audio recordings of the open sittings are on saeima.lv after each sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/wp-content/uploads/2026/10/Saeimasgadaparskats2020.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima public report 2020</span></a><a class="btn-link update-source" href="https://www.saeima.lv/lv/aktualitates/29034-par-mediju-iespejam-sekot-saeimas-darbam/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima press notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-committee-sitting-audio-recordings-published-online" title="Copy link to this update" aria-label="Copy link to the update Committee sitting audio recordings published online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update" id="2019-09-plenary-sittings-streamed-live-on-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update topic-video" id="2019-09-plenary-sittings-streamed-live-on-facebook">
         <div class="update-meta">
           <time datetime="2019-09">2019-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Plenary sittings streamed live on Facebook</h3>
         <p class="update-text">Since 2019-09 the Saeima streams its plenary sittings live on its Facebook account, where they stay available afterwards; other events in parliament are streamed there as well.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/wp-content/uploads/2026/10/Saeimasgadaparskats2019.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima public report 2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-09-plenary-sittings-streamed-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings streamed live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update" id="2018-05-07-corpus-of-the-saeima-1993-2017">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update topic-data" id="2018-05-07-corpus-of-the-saeima-1993-2017">
         <div class="update-meta">
           <time datetime="2018-05-07">2018-05-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Corpus of the Saeima, 1993–2017</h3>
         <p class="update-text">CLARIN-LV published the Corpus of the Saeima: the debates of the 5th to the 12th Saeima (1993–2017), with the date and type of each sitting and the speaker&#39;s name and affiliation per utterance. Roberts Darģis and co-authors presented its annotation at the ParlaCLARIN workshop of LREC 2018.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/event/2018/parlaclarinlrec2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaCLARIN 2018 programme</span></a><a class="btn-link update-source" href="https://repository.clarin.lv/repository/xmlui/handle/20.500.12574/50" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN-LV repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-05-07-corpus-of-the-saeima-1993-2017" title="Copy link to this update" aria-label="Copy link to the update Corpus of the Saeima, 1993–2017"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update" id="2015-12-08-search-tool-for-saeima-debates-1993-2014">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update topic-data" id="2015-12-08-search-tool-for-saeima-debates-1993-2014">
         <div class="update-meta">
           <time datetime="2015-12-08">2015-12-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Search tool for Saeima debates 1993–2014</h3>
         <p class="update-text">Rīga Stradiņš University and the AI Laboratory of the University of Latvia published saeima.korpuss.lv, which makes the plenary stenograms from 1993 to the end of 2014 (30 million words) searchable by keyword. Adding the stenograms of the 12th Saeima would need further funding.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lsm.lv/raksts/zinas/latvija/kops-1993.gada-deputati-saeimas-sedes-norunajusi-30-miljonus-vardu.a158632/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LSM report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-12-08-search-tool-for-saeima-debates-1993-2014" title="Copy link to this update" aria-label="Copy link to the update Search tool for Saeima debates 1993–2014"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-15-inquiry-committee-sittings-streamed-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-video" id="2014-12-15-inquiry-committee-sittings-streamed-live">
         <div class="update-meta">
           <time datetime="2014-12-15">2014-12-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Inquiry committee sittings streamed live</h3>
         <p class="update-text">The parliamentary inquiry committee on the Zolitūde tragedy decided to stream its sittings live on saeima.lv, the first inquiry committee to do so; the recordings are on video.saeima.lv. From 2015-02-05 the committee&#39;s site zolitude.saeima.lv also held its agendas, minutes and video and audio recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/lv/aktualitates/22894-zolitudes-tragedijas-parlamentaras-izmeklesanas-komisijas-sedem-var-sekot-lidzi-tiesraide/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima press release</span></a><a class="btn-link update-source" href="https://www.saeima.lv/wp-content/uploads/2026/10/Saeimasgadaparskats2015.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima public report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-12-15-inquiry-committee-sittings-streamed-live" title="Copy link to this update" aria-label="Copy link to the update Inquiry committee sittings streamed live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2014</h2><article class="update" id="2014-02-27-latvijas-radio-moves-riga-sitting-broadcasts-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2014</h2><article class="update topic-video" id="2014-02-27-latvijas-radio-moves-riga-sitting-broadcasts-online">
         <div class="update-meta">
           <time datetime="2014-02-27">2014-02-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Latvijas Radio moves Riga sitting broadcasts online</h3>
         <p class="update-text">The National Electronic Mass Media Council decided that Latvijas Radio broadcasts the Saeima&#39;s sittings in Riga only online at latvijasradio.lv, because its Riga FM channel Radio NABA became the youth channel LR5. Outside Riga the sittings stay on FM on LR3 Klasika until the Rules of Procedure are amended, at the latest until 2014-12-31.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lsm.lv/raksts/zinas/latvija/neplp-latvijas-radio-turpinas-saeimas-sezu-translaciju.a78667/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LSM report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-02-27-latvijas-radio-moves-riga-sitting-broadcasts-online" title="Copy link to this update" aria-label="Copy link to the update Latvijas Radio moves Riga sitting broadcasts online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update" id="2012-09-committee-minutes-published-on-the-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update topic-record" id="2012-09-committee-minutes-published-on-the-website">
         <div class="update-meta">
           <time datetime="2012-09">2012-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Committee minutes published on the website</h3>
         <p class="update-text">Since 2012-09 the minutes of the committee sittings are on saeima.lv, linked from each sitting&#39;s agenda in the events calendar and published within ten days of the sitting. They list the items discussed, the decisions and the vote results.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saeima.lv/lv/aktualitates/20105-saeimas-majaslapa-pieejami-komisiju-sezu-protokoli/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saeima press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-09-committee-minutes-published-on-the-website" title="Copy link to this update" aria-label="Copy link to the update Committee minutes published on the website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update" id="2010-11-02-website-relaunched-with-video-and-photo-galleries">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update topic-websites" id="2010-11-02-website-relaunched-with-video-and-photo-galleries">
         <div class="update-meta">
           <time datetime="2010-11-02">2010-11-02</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><span class="update-parliament">Saeima of Latvia</span></span>
         </div>
         <h3 class="update-title">Website relaunched with video and photo galleries</h3>
@@ -337,7 +362,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

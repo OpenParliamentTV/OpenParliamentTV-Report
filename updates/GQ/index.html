@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Equatorial Guinea">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Parliament of Equatorial Guinea: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GQ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GQ.jpg?v=3bd8ac21a2">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GQ.jpg?v=7b38917e45">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Equatorial Guinea, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Equatorial Guinea">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Parliament of Equatorial Guinea: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GQ.jpg?v=3bd8ac21a2">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GQ.jpg?v=7b38917e45">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update" id="2022-04-13-computerisation-programme-for-the-chamber-of-deputies">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update topic-general" id="2022-04-13-computerisation-programme-for-the-chamber-of-deputies">
         <div class="update-meta">
           <time datetime="2022-04-13">2022-04-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GQ/" data-code="GQ" title="Show only the updates concerning Parliament of Equatorial Guinea">GQ</a><span class="update-parliament">Parliament of Equatorial Guinea</span></span>
         </div>
         <h3 class="update-title">Computerisation programme for the Chamber of Deputies</h3>
         <p class="update-text">The National Centre for the Computerisation of the Public Administration (CNIAPGE) presented to the President of the Chamber of Deputies its programme to computerise the Chamber, which includes a website to publish the Chamber&#39;s activities.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ahoraeg.com/politica/2022/04/14/cniapge-da-un-paso-para-informatizar-la-administracion-de-la-camara-de-los-diputados/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ahora EG report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-04-13-computerisation-programme-for-the-chamber-of-deputies" title="Copy link to this update" aria-label="Copy link to the update Computerisation programme for the Chamber of Deputies"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2020</h2><article class="update" id="2020-07-23-senate-plans-monthly-debates-record-and-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2020</h2><article class="update topic-record" id="2020-07-23-senate-plans-monthly-debates-record-and-website">
         <div class="update-meta">
           <time datetime="2020-07-23">2020-07-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GQ/" data-code="GQ" title="Show only the updates concerning Parliament of Equatorial Guinea">GQ</a><span class="update-parliament">Parliament of Equatorial Guinea</span></span>
         </div>
         <h3 class="update-title">Senate plans monthly debates record and website</h3>
         <p class="update-text">At a staff meeting before the second ordinary session of 2020, the President of the Senate said that the Senate&#39;s record of debates (Diario de Sesiones) would be published monthly and that the Senate intended to put its website into operation. The place of publication of the record was not named.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.guineaecuatorialpress.com/noticias/reunion_de_la_presidenta_del_senado_con_el_personal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate press office report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-07-23-senate-plans-monthly-debates-record-and-website" title="Copy link to this update" aria-label="Copy link to the update Senate plans monthly debates record and website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2018</h2><article class="update" id="2018-11-29-senate-presents-its-institutional-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2018</h2><article class="update topic-websites" id="2018-11-29-senate-presents-its-institutional-website">
         <div class="update-meta">
           <time datetime="2018-11-29">2018-11-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GQ/" data-code="GQ" title="Show only the updates concerning Parliament of Equatorial Guinea">GQ</a><span class="update-parliament">Parliament of Equatorial Guinea</span></span>
         </div>
         <h3 class="update-title">Senate presents its institutional website</h3>
         <p class="update-text">The Senate presented its institutional website (senado-gq.org) to the senators, a project begun in 2016, and put it into service on 2018-11-29. The website shows the Senate&#39;s structure, functioning and activities.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.guineaecuatorialpress.com/noticias/presentacion_de_la_pagina_web_institucional_del_senado" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate press office report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-11-29-senate-presents-its-institutional-website" title="Copy link to this update" aria-label="Copy link to the update Senate presents its institutional website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update" id="2016-06-20-madrid-course-trains-senate-reporters-for-debates-record">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update topic-record" id="2016-06-20-madrid-course-trains-senate-reporters-for-debates-record">
         <div class="update-meta">
           <time datetime="2016-06-20">2016-06-20</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GQ/" data-code="GQ" title="Show only the updates concerning Parliament of Equatorial Guinea">GQ</a><span class="update-parliament">Parliament of Equatorial Guinea</span></span>
         </div>
         <h3 class="update-title">Madrid course trains Senate reporters for debates record</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

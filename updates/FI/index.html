@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Finland">
   <meta property="og:description" content="29 updates on video technology, transcripts and open data of the Parliament of Finland: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/FI/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-FI.jpg?v=6b124ac7dd">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-FI.jpg?v=0dcdee3fae">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Finland, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Finland">
   <meta name="twitter:description" content="29 updates on video technology, transcripts and open data of the Parliament of Finland: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-FI.jpg?v=6b124ac7dd">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-FI.jpg?v=0dcdee3fae">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,270 +198,299 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-02-tender-for-audiovisual-material-management-system">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-video" id="2026-06-02-tender-for-audiovisual-material-management-system">
         <div class="update-meta">
           <time datetime="2026-06-02">2026-06-02</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Tender for audiovisual material management system</h3>
         <p class="update-text">The Parliamentary Office tendered a SaaS system to manage its video, audio, image and graphics material as one archive, including the plenary recordings with their timecoded speaker data, with migration from the current sources, transfer to long-term preservation and interfaces for publishing.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/376391-2026" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-02-tender-for-audiovisual-material-management-system" title="Copy link to this update" aria-label="Copy link to the update Tender for audiovisual material management system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-19-workshop-on-parliamentary-video-and-minutes-as-data" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-19-workshop-on-parliamentary-video-and-minutes-as-data" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://sites.uef.fi/kielitieteenpaivat2026/tyopajat/" target="_blank" rel="noopener" title="Kielitieteen päivät workshop programme" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/3a017e16d8b5.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-19">2026-05-19</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Workshop on parliamentary video and minutes as data</h3>
         <p class="update-text">The Finnish Conference of Linguistics (Kielitieteen päivät) in Joensuu held a workshop on the video recordings and minutes of parliaments as research material. Most talks used the plenary minutes of the Eduskunta, among them one on how the minutes are edited, and the Eduskunta presented the plenary speeches as open data in its renewed web service; other talks used the records of the French, German, British, Belgian and Swiss parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sites.uef.fi/kielitieteenpaivat2026/tyopajat/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kielitieteen päivät workshop programme</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-19-workshop-on-parliamentary-video-and-minutes-as-data" title="Copy link to this update" aria-label="Copy link to the update Workshop on parliamentary video and minutes as data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-12-finnish-parliament-asr-dataset-of-plenary-speaker-turns">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-data" id="2026-04-12-finnish-parliament-asr-dataset-of-plenary-speaker-turns">
         <div class="update-meta">
           <time datetime="2026-04-12">2026-04-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Finnish Parliament ASR Dataset of plenary speaker turns</h3>
         <p class="update-text">Samuli Sillanpää published the Finnish Parliament ASR Dataset (CC BY 4.0) on Hugging Face: 482 hours of speaker turns from 250 plenary sessions of 2016-05 to 2019-02, cut from the web broadcast recordings and aligned with the minutes. Each segment gives the minutes text, a Whisper transcript, the speaker, the party and its start and end second in the session audio; segments with more than 30 % character errors against the minutes are left out.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/samuli/eduskunta-asr" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-12-finnish-parliament-asr-dataset-of-plenary-speaker-turns" title="Copy link to this update" aria-label="Copy link to the update Finnish Parliament ASR Dataset of plenary speaker turns"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update has-image" id="2026-03-30-website-relaunch-and-open-data-api" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-data has-image" id="2026-03-30-website-relaunch-and-open-data-api" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.solita.fi/news/the-parliament-of-finland-and-solita-renew-the-parliaments-website/" target="_blank" rel="noopener" title="Solita news" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/038bc90c972b.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-03-30">2026-03-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Website relaunch and open data API</h3>
         <p class="update-text">The parliament relaunched eduskunta.fi and opened api.eduskunta.fi, a documented API with one JSON record per speech (speaker, party, UTC start and end time, text). The old and the new website ran in parallel until 2026-06. The previous open data service avoindata.eduskunta.fi shuts down at the end of 2026.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.solita.fi/news/the-parliament-of-finland-and-solita-renew-the-parliaments-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Solita news</span></a><a class="btn-link update-source" href="https://avoindata.eduskunta.fi/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">avoindata.eduskunta.fi notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-30-website-relaunch-and-open-data-api" title="Copy link to this update" aria-label="Copy link to the update Website relaunch and open data API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2026</h2><article class="update has-image" id="2026-pre-2015-parliamentary-documents-to-enter-open-data" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2026</h2><article class="update topic-data has-image" id="2026-pre-2015-parliamentary-documents-to-enter-open-data" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2025.pdf" target="_blank" rel="noopener" title="Parliamentary Office activity report 2025" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b8852cb07fd1.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026">2026</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Pre-2015 parliamentary documents to enter open data</h3>
         <p class="update-text">The Parliamentary Office reported that it started a project in 2025 to bring the parliamentary documents from before 2015 into its open data, which held the documents from 2015 on.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2025.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Office activity report 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-pre-2015-parliamentary-documents-to-enter-open-data" title="Copy link to this update" aria-label="Copy link to the update Pre-2015 parliamentary documents to enter open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update has-image" id="2025-09-22-nord-parl-tts-speech-dataset-from-parliament-recordings" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-data has-image" id="2025-09-22-nord-parl-tts-speech-dataset-from-parliament-recordings" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2509.17988" target="_blank" rel="noopener" title="paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/39835ef338f6.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-09-22">2025-09-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Nord-Parl-TTS speech dataset from parliament recordings</h3>
         <p class="update-text">Aalto University and KTH published Nord-Parl-TTS on Hugging Face (gated, CC BY-NC-ND 4.0) for speech synthesis: 900 hours of Finnish speech from recordings of the Finnish Parliament and 5,090 hours of Swedish speech processed from RixVox-v2.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2509.17988" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-22-nord-parl-tts-speech-dataset-from-parliament-recordings" title="Copy link to this update" aria-label="Copy link to the update Nord-Parl-TTS speech dataset from parliament recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2025</h2><article class="update has-image" id="2025-08-20-beta-website-with-new-open-data-api" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2025</h2><article class="update topic-data has-image" id="2025-08-20-beta-website-with-new-open-data-api" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.eduskunta.fi/fi/tiedotteet/kokeile-eduskunnan-beta-sivustoa/" target="_blank" rel="noopener" title="eduskunta.fi press release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/79d9494594dd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-08-20">2025-08-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Beta website with new open data API</h3>
         <p class="update-text">The parliament opened a public beta of its new website at julkinen.beta.eduskunta.fi, with the parliamentary documents published from 2015 on, and an open data API at api.julkinen.beta.eduskunta.fi that returns JSON with documented data structures. Datasets can be downloaded from the search results; older documents were to follow.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.eduskunta.fi/fi/tiedotteet/kokeile-eduskunnan-beta-sivustoa/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/fi/tiedotteet/kokeile-uutta-eduskuntafi-sivustoa-ja-anna-palautetta/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release of 2025-09-22</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-08-20-beta-website-with-new-open-data-api" title="Copy link to this update" aria-label="Copy link to the update Beta website with new open data API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-23-dataset-of-all-plenary-speeches-1907-2018">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-data" id="2025-06-23-dataset-of-all-plenary-speeches-1907-2018">
         <div class="update-meta">
           <time datetime="2025-06-23">2025-06-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Dataset of all plenary speeches 1907–2018</h3>
         <p class="update-text">Salla Simola, Jeremias Nieminen and Janne Tukiainen published on Figshare all plenary speeches of the Finnish Parliament from 1907 to 2018, taken by OCR from the PDF minutes, each with year, source PDF and start page, speaker ID and language (Finnish or Swedish), raw and preprocessed text, and a linked table of speaker characteristics such as party, government membership and electoral district.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nature.com/articles/s41597-025-05056-y" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Scientific Data paper</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-23-dataset-of-all-plenary-speeches-1907-2018" title="Copy link to this update" aria-label="Copy link to the update Dataset of all plenary speeches 1907–2018"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2025-06-11-market-consultation-for-new-plenary-hall-system">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2025-06-11-market-consultation-for-new-plenary-hall-system">
         <div class="update-meta">
           <time datetime="2025-06-11">2025-06-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Market consultation for new plenary hall system</h3>
         <p class="update-text">The Parliamentary Office asked vendors for technical options and estimates of duration and cost for renewing the plenary hall system (istuntosalijärjestelmä), with a tender, if any, in summer 2026 at the earliest. The renewal, the Sali 2030 project, replaces the hardware and software of the plenary hall and is part of the operating and financial plan 2026–2029.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/376353-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED planning notice</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toiminta-ja-talousuunnitelma-2026-2029.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Office operating and financial plan 2026–2029</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-11-market-consultation-for-new-plenary-hall-system" title="Copy link to this update" aria-label="Copy link to the update Market consultation for new plenary hall system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update" id="2025-new-minutes-process-with-llm-speech-recognition">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-ai" id="2025-new-minutes-process-with-llm-speech-recognition">
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">New minutes process with LLM speech recognition</h3>
         <p class="update-text">The Central Office (Keskuskanslia), which drafts the plenary minutes, introduced speech recognition based on a large language model and, after trial periods, a new process for drafting the minutes. During the trials from 2025-03-04 to 2025-03-28 and from 2025-04-22 to 2025-05-30, the minutes of sittings that went on into the evening were completed and published on the next working day.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2025.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Office activity report 2025</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/fi/tiedotteet/taysistunnon-poytakirja-julkaistaan-nykyista-myohemmin-4283-ja-224305/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-new-minutes-process-with-llm-speech-recognition" title="Copy link to this update" aria-label="Copy link to the update New minutes process with LLM speech recognition"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-data has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener" title="People &amp; Parliament about page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bc8cfbb4c324.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2024-03-13">2024-03-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span></span>
         </div>
         <h3 class="update-title">People &amp; Parliament interface for comparative debate research</h3>
         <p class="update-text">The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.17011/jyx/dataset/95451" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">JYX repository record</span></a><a class="btn-link update-source" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People &amp; Parliament about page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-13-people-parliament-interface-for-comparative-debate-research" title="Copy link to this update" aria-label="Copy link to the update People &amp; Parliament interface for comparative debate research"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update has-image" id="2023-10-24-parlamint-4-0-adds-spain-finland-basque-country" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update topic-data has-image" id="2023-10-24-parlamint-4-0-adds-spain-finland-basque-country" style="--image-width:800;--image-height:500">
         <a class="update-image" href="http://hdl.handle.net/11356/1859" target="_blank" rel="noopener" title="CLARIN.SI repository record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6aab1fa14550.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-10-24">2023-10-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a></span>
         </div>
         <h3 class="update-title">ParlaMint 4.0 adds Spain, Finland, Basque Country</h3>
         <p class="update-text">ParlaMint 4.0 at CLARIN.SI holds 29 corpora: it adds Spain, Finland and the Basque Country, extends Austria, Czechia, Hungary and Ukraine with later sittings, and adds each party&#39;s left-to-right orientation (Wikipedia, CHES) and the speakers&#39; minister status to the metadata.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1859" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-10-24-parlamint-4-0-adds-spain-finland-basque-country" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 4.0 adds Spain, Finland, Basque Country"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-14-parliamentsampo-opens-all-plenary-speeches-since-1907">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-data" id="2023-02-14-parliamentsampo-opens-all-plenary-speeches-since-1907">
         <div class="update-meta">
           <time datetime="2023-02-14">2023-02-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">ParliamentSampo opens all plenary speeches since 1907</h3>
         <p class="update-text">The University of Helsinki (HELDIG) and Aalto University published ParliamentSampo: almost a million speeches of all plenary sittings 1907–2023 with data on their 2,800 speakers, as open data in CSV, Parla-CLARIN, ParlaMint and RDF, with a SPARQL endpoint on Linked Data Finland (ldf.fi/dataset/semparl) and the portal parlamenttisampo.fi.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://seco.cs.aalto.fi/events/2023/2023-02-14-parlamenttisampo/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SeCo launch event page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-14-parliamentsampo-opens-all-plenary-speeches-since-1907" title="Copy link to this update" aria-label="Copy link to the update ParliamentSampo opens all plenary speeches since 1907"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-02-14">2023-02-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V2 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VOPK0E" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V2 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2023</h2><article class="update" id="2023-speech-recognition-integrated-into-plenary-recording-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2023</h2><article class="update topic-ai" id="2023-speech-recognition-integrated-into-plenary-recording-system">
         <div class="update-meta">
           <time datetime="2023">2023</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Speech recognition integrated into plenary recording system</h3>
         <p class="update-text">The Parliamentary Office integrated its speech recognition system, used to draft the plenary minutes, into the recording system of the plenary hall.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2023.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Office activity report 2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-speech-recognition-integrated-into-plenary-recording-system" title="Copy link to this update" aria-label="Copy link to the update Speech recognition integrated into plenary recording system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update" id="2022-06-10-finland-swedish-parliament-speech-corpus-for-asr">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update topic-data" id="2022-06-10-finland-swedish-parliament-speech-corpus-for-asr">
         <div class="update-meta">
           <time datetime="2022-06-10">2022-06-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Finland Swedish parliament speech corpus for ASR</h3>
         <p class="update-text">The Aalto University speech recognition group published in the Language Bank of Finland (Kielipankki) the Swedish speeches of the plenary sittings 2015–2020 as 3,889 audio segments (6.4 hours) with their transcripts, under the CLARIN PUB licence. Each segment ID gives the member&#39;s person number, the sitting and the start and end time in the session audio.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.kielipankki.fi/news/new-resource-aalto-finland-swedish-parliament-asr-corpus-2015-2020/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kielipankki news item</span></a><a class="btn-link update-source" href="https://research.fi/en/results/dataset/f3945f70-1315-42bf-87f3-631f46b7fef3" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">research.fi dataset record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-10-finland-swedish-parliament-speech-corpus-for-asr" title="Copy link to this update" aria-label="Copy link to the update Finland Swedish parliament speech corpus for ASR"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2021</h2><article class="update" id="2021-11-19-tender-to-renew-open-data-website-and-search">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2021</h2><article class="update topic-data" id="2021-11-19-tender-to-renew-open-data-website-and-search">
         <div class="update-meta">
           <time datetime="2021-11-19">2021-11-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Tender to renew open data, website and search</h3>
         <p class="update-text">The Parliamentary Office tendered the renewal of its open data, public website and search: the parliament&#39;s public data collected in an AWS cloud service, used for the new website and offered as open data through APIs. The call was repeated in 2023-01, and the work started in 2024-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/591140-2021" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice 591140-2021</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/51189-2023" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice 51189-2023</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/api/assets/globalassets/tiedostot/pdf-tiedostot/eduskunnan-julkaisut/eduskunnan-kanslian-toimintakertomus-2024.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Office activity report 2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-11-19-tender-to-renew-open-data-website-and-search" title="Copy link to this update" aria-label="Copy link to the update Tender to renew open data, website and search"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-07-tender-for-speech-recognition-of-plenary-audio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-ai" id="2021-09-07-tender-for-speech-recognition-of-plenary-audio">
         <div class="update-meta">
           <time datetime="2021-09-07">2021-09-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Tender for speech recognition of plenary audio</h3>
         <p class="update-text">The Parliamentary Office tendered a speech recognition service for Finnish, with Swedish as an option, mainly to create a raw text of the plenary audio from which the minutes are edited, and to help with transcripts and subtitles of recorded web broadcasts. It acquired the service in 2021; in 2022-11 it announced a direct award to integrate it into Solina, the plenary recording system in use since 2018.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/451761-2021" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/662460-2022" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED direct award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-09-07-tender-for-speech-recognition-of-plenary-audio" title="Copy link to this update" aria-label="Copy link to the update Tender for speech recognition of plenary audio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-15-finnish-parliament-asr-corpus-with-aligned-speech">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-15-finnish-parliament-asr-corpus-with-aligned-speech">
         <div class="update-meta">
           <time datetime="2021-05-15">2021-05-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Finnish Parliament ASR corpus with aligned speech</h3>
         <p class="update-text">Aalto University published speech of the plenary sessions of the Finnish Parliament 2008–2020 on Zenodo, segmented and aligned with the transcripts for speech recognition training: 3,100 hours from 460 speakers, with development and evaluation sets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/4581941" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Aalto Zenodo record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-15-finnish-parliament-asr-corpus-with-aligned-speech" title="Copy link to this update" aria-label="Copy link to the update Finnish Parliament ASR corpus with aligned speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update" id="2019-05-03-workshop-on-digital-parliamentary-data-and-research">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update topic-data" id="2019-05-03-workshop-on-digital-parliamentary-data-and-research">
         <div class="update-meta">
           <time datetime="2019-05-03">2019-05-03</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Workshop on digital parliamentary data and research</h3>
         <p class="update-text">The Helsinki Centre for Digital Humanities (HELDIG) held a workshop at Aalto University on digital parliamentary data, in particular that of the Parliament of Finland, and its use in research, with talks on the Language Bank&#39;s plenary corpus, the Semantic Parliament project for linked data of the parliament from 1907, voting data and Yle&#39;s parliament-monitoring robot.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.helsinki.fi/en/helsinki-centre-for-digital-humanities/workshop-digital-parliamentary-data-and-research" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">HELDIG event page</span></a><a class="btn-link update-source" href="https://www.kielipankki.fi/news/workshop-digital-parliamentary-data-and-research-may-3/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kielipankki news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-05-03-workshop-on-digital-parliamentary-data-and-research" title="Copy link to this update" aria-label="Copy link to the update Workshop on digital parliamentary data and research"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update" id="2019-open-data-service-renewed-with-digitised-documents">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update topic-data" id="2019-open-data-service-renewed-with-digitised-documents">
         <div class="update-meta">
           <time datetime="2019">2019</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Open data service renewed with digitised documents</h3>
         <p class="update-text">The open data service avoindata.eduskunta.fi was renewed in summer 2019 and extended with the members&#39; data and the digitised parliamentary documents of 1907–2000, which it offers in a separate section (Digitoidut).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20190916020452/https://www.eduskunta.fi/FI/tiedotteet/Sivut/Eduskunta-on-digitoinut-valtiop%C3%A4iv%C3%A4asiakirjat-vuodesta-1907-alkaen-verkkoon-.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release, edited 2019-09-03 (archived copy)</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/valtiopaivaasiakirjat/K+2/2020" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Library report for 2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-open-data-service-renewed-with-digitised-documents" title="Copy link to this update" aria-label="Copy link to the update Open data service renewed with digitised documents"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update" id="2018-09-28-digitised-parliamentary-documents-1907-2000-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update topic-record" id="2018-09-28-digitised-parliamentary-documents-1907-2000-online">
         <div class="update-meta">
           <time datetime="2018-09-28">2018-09-28</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Digitised parliamentary documents 1907–2000 online</h3>
         <p class="update-text">The parliament put online all Finnish and Swedish parliamentary documents of 1907–2000, among them the plenary minutes and speeches, digitised from print in 2015–2018 (about 1.9 million pages), with full-text search and download. Until then the web service held digital documents from 1980 on.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20190916020452/https://www.eduskunta.fi/FI/tiedotteet/Sivut/Eduskunta-on-digitoinut-valtiop%C3%A4iv%C3%A4asiakirjat-vuodesta-1907-alkaen-verkkoon-.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release (archived copy)</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/valtiopaivaasiakirjat/K+4/2019" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Library report for 2018</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-09-28-digitised-parliamentary-documents-1907-2000-online" title="Copy link to this update" aria-label="Copy link to the update Digitised parliamentary documents 1907–2000 online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update" id="2018-05-31-open-data-service-avoindata-eduskunta-fi-opens">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update topic-data" id="2018-05-31-open-data-service-avoindata-eduskunta-fi-opens">
         <div class="update-meta">
           <time datetime="2018-05-31">2018-05-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Open data service avoindata.eduskunta.fi opens</h3>
         <p class="update-text">The parliament opened its open data service at avoindata.eduskunta.fi, an API through which the parliamentary documents from 2015 on (among them the plenary minutes), the votes and the members&#39; absences can be searched and downloaded, free of charge and with the parliament named as source. It came out of an open data project that the Parliament Library started in 2015.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20190819054956/https://www.eduskunta.fi/FI/tiedotteet/Sivut/Avoindata_eduskunta_avaus_20180531.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release (archived copy)</span></a><a class="btn-link update-source" href="https://www.eduskunta.fi/valtiopaivaasiakirjat/K+6/2016" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Library report for 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-05-31-open-data-service-avoindata-eduskunta-fi-opens" title="Copy link to this update" aria-label="Copy link to the update Open data service avoindata.eduskunta.fi opens"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-data" id="2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers">
         <div class="update-meta">
           <time datetime="2017-05-24">2017-05-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><button type="button" class="type-badge update-more" aria-expanded="false">+2 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span></span>
         </div>
         <h3 class="update-title">ParlSpeech dataset of plenary speeches in seven chambers</h3>
         <p class="update-text">Christian Rauh, Pieter De Wilde and Jan Schwalbach published ParlSpeech on Harvard Dataverse (CC0 1.0): full texts of plenary speeches in the chambers of Czechia, Finland, Germany, the Netherlands, Spain, Sweden and the United Kingdom over 22 to 28 years, with date, speaker and party.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/E4RSP9" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-24-parlspeech-dataset-of-plenary-speeches-in-seven-chambers" title="Copy link to this update" aria-label="Copy link to the update ParlSpeech dataset of plenary speeches in seven chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update" id="2017-02-09-tender-for-web-broadcast-recording-and-distribution">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2017</h2><article class="update topic-video" id="2017-02-09-tender-for-web-broadcast-recording-and-distribution">
         <div class="update-meta">
           <time datetime="2017-02-09">2017-02-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Tender for web broadcast recording and distribution</h3>
         <p class="update-text">The Parliamentary Office tendered the renewal of the recording and distribution of its web broadcasts, live since autumn 2008: streaming of the plenary sittings and other events, storage, search and playback of the archive, and metadata on the course of the sitting attached to the video, for use from the autumn session of 2017. The contract went to Flik Media Group on 2017-09-15 (seven bids).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/49853-2017" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/381158-2017" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-02-09-tender-for-web-broadcast-recording-and-distribution" title="Copy link to this update" aria-label="Copy link to the update Tender for web broadcast recording and distribution"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2017-02-03-kielipankki-plenary-corpus-opens-in-korp">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2017-02-03-kielipankki-plenary-corpus-opens-in-korp">
         <div class="update-meta">
           <time datetime="2017-02-03">2017-02-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Kielipankki plenary corpus opens in Korp</h3>
         <p class="update-text">The Language Bank of Finland (Kielipankki) opened the Korp version of its corpus Plenary Sessions of the Parliament of Finland for public use: the transcripts of all plenary sittings from 2008-09-10 to 2016-07-01, aligned with the session recordings, searchable in the Korp concordance service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.kielipankki.fi/news/the-plenary-sessions-of-the-parliament-of-finland-in-korp/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kielipankki news item</span></a><a class="btn-link update-source" href="https://www.kielipankki.fi/uutiset/eduskunnan-taysistuntojen-paivitetty-latausversio-1-5-julkaistu/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kielipankki news item of 2019-12-18</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-02-03-kielipankki-plenary-corpus-opens-in-korp" title="Copy link to this update" aria-label="Copy link to the update Kielipankki plenary corpus opens in Korp"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update" id="2016-03-04-open-data-and-open-democracy-event-at-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update topic-data" id="2016-03-04-open-data-and-open-democracy-event-at-parliament">
         <div class="update-meta">
           <time datetime="2016-03-04">2016-03-04</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">Open data and open democracy event at Parliament</h3>
         <p class="update-text">The Parliament Library, with Helsinki City Library, Open Knowledge Finland and the D-CENT project, held an event on open data and open democracy at the parliament&#39;s Citizens&#39; Info, with a talk on the parliament&#39;s open data project and the kickoff of a hackathon.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20210517191713/https://www.eduskunta.fi/FI/tiedotteet/Sivut/tilaisuus-kansalaisinfossa-avoin-data-ja-avoin-demokratia.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">eduskunta.fi press release (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-03-04-open-data-and-open-democracy-event-at-parliament" title="Copy link to this update" aria-label="Copy link to the update Open data and open democracy event at Parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-eduskunta-fi-relaunched-as-a-new-web-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-websites" id="2015-eduskunta-fi-relaunched-as-a-new-web-service">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><span class="update-parliament">Parliament of Finland</span></span>
         </div>
         <h3 class="update-title">eduskunta.fi relaunched as a new web service</h3>
@@ -469,7 +508,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

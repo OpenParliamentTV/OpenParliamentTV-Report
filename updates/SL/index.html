@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Sierra Leone">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the Parliament of Sierra Leone: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SL/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SL.jpg?v=566ef74173">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SL.jpg?v=3845c1bffc">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Sierra Leone, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Sierra Leone">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the Parliament of Sierra Leone: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SL.jpg?v=566ef74173">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SL.jpg?v=3845c1bffc">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,65 +198,72 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update" id="2025-04-09-world-bank-funded-e-parliament-system-contracted">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-general" id="2025-04-09-world-bank-funded-e-parliament-system-contracted">
         <div class="update-meta">
           <time datetime="2025-04-09">2025-04-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">World Bank-funded e-Parliament system contracted</h3>
         <p class="update-text">The Sierra Leone Digital Transformation Project, funded by the World Bank, told the Speaker that it had signed the contract for the digitalisation of Parliament: an e-Parliament system that is to move the business of the House to paperless operation and make parliamentary documents easier to access. The consultancy for its blueprint and technical design started with an inception meeting at Parliament on 2025-05-19; the platform is to be built after this study.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20250718190652/https://www.parliament.gov.sl/uploads/press_release/pdf/WORLD%20BANK,%20SLDTP%20UPDATE%20SPEAKER%20THOMAS%20%20ON%20SIERRA%20LEONE%20E-PARLIAMENT%20PROJECT%20-%209th%20April,%202025.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament press release (Wayback copy)</span></a><a class="btn-link update-source" href="https://sldtp.gov.sl/sierra-leone-launches-e-parliament-blueprint-a-new-era-of-digital-governance-begins/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SLDTP news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-09-world-bank-funded-e-parliament-system-contracted" title="Copy link to this update" aria-label="Copy link to the update World Bank-funded e-Parliament system contracted"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-14-ogp-action-plan-commits-to-a-legislative-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-websites" id="2024-02-14-ogp-action-plan-commits-to-a-legislative-portal">
         <div class="update-meta">
           <time datetime="2024-02-14">2024-02-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">OGP action plan commits to a legislative portal</h3>
         <p class="update-text">In Sierra Leone&#39;s fifth Open Government Partnership action plan (2024–2028), the Office of the Clerk of Parliament leads an Open Parliament commitment to launch an online Legislative Transparency Portal with bills, debates and voting records. The commitment also names a citizen feedback platform and open data initiatives for parliamentary data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2024/02/Sierra-Leone_Action-Plan_2024-2028.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OGP action plan 2024–2028</span></a><a class="btn-link update-source" href="https://www.opengovpartnership.org/documents/sierra-leone-action-plan-2024-2028/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OGP document page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-14-ogp-action-plan-commits-to-a-legislative-portal" title="Copy link to this update" aria-label="Copy link to the update OGP action plan commits to a legislative portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update" id="2021-plenary-sittings-streamed-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update topic-video" id="2021-plenary-sittings-streamed-live">
         <div class="update-meta">
           <time datetime="2021">2021</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">Plenary sittings streamed live</h3>
         <p class="update-text">Parliament&#39;s annual summary report for 2021 states that a live video streaming facility for plenary sessions was put into operation in the Chamber with EU support. A public notice of 2022-07-12 directed members of the public without a gallery seat to the live stream on the Parliament&#39;s Facebook page.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20230601172354/https://www.parliament.gov.sl/images/pdf/2021-annual-summary-report.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament annual summary report 2021 (Wayback copy)</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20230602182243/https://www.parliament.gov.sl/uploads/press_release/pdf/PUBLIC%20NOTICE%20-%2012th%20JULY,%202022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament public notice of 2022-07-12 (Wayback copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-plenary-sittings-streamed-live" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings streamed live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2021-website-overhauled-under-the-eu-governance-programme">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2021-website-overhauled-under-the-eu-governance-programme">
         <div class="update-meta">
           <time datetime="2021">2021</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">Website overhauled under the EU governance programme</h3>
         <p class="update-text">Parliament&#39;s annual summary report for 2021 states that the website was overhauled under the EU governance sector support to Sierra Leone, followed by the rollout of the e-Parliament initiative, and that it offers live chats and video streaming.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20230601172354/https://www.parliament.gov.sl/images/pdf/2021-annual-summary-report.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament annual summary report 2021 (Wayback copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-website-overhauled-under-the-eu-governance-programme" title="Copy link to this update" aria-label="Copy link to the update Website overhauled under the EU governance programme"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-04-parliament-app-to-carry-live-sitting-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-video" id="2019-10-04-parliament-app-to-carry-live-sitting-streams">
         <div class="update-meta">
           <time datetime="2019-10-04">2019-10-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">Parliament app to carry live sitting streams</h3>
         <p class="update-text">Parliament launched the free Android app &quot;Sierra Leone Parliament&quot;, built by its ICT and Library, Research and Documentation departments with the Westminster Foundation for Democracy, with member profiles, press releases, the laws passed and the parliamentary calendar. Live video streams of Parliament were to follow in the app.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.wfd.org/story/sierra-leone-parliament-theres-app" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">WFD story</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-04-parliament-app-to-carry-live-sitting-streams" title="Copy link to this update" aria-label="Copy link to the update Parliament app to carry live sitting streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-official-reports-staff-trained-by-tynwalds-hansard-team">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-record" id="2016-09-official-reports-staff-trained-by-tynwalds-hansard-team">
         <div class="update-meta">
           <time datetime="2016-09">2016-09</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><span class="update-parliament">Parliament of Sierra Leone</span></span>
         </div>
         <h3 class="update-title">Official Reports staff trained by Tynwald&#39;s Hansard team</h3>
@@ -264,7 +281,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

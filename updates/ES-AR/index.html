@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Cortes of Aragon, Spain">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Cortes of Aragon, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-AR/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-AR.jpg?v=ed21ace9a1">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-AR.jpg?v=8ee5adf9f9">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Cortes of Aragon, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Cortes of Aragon, Spain">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Cortes of Aragon, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-AR.jpg?v=ed21ace9a1">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-AR.jpg?v=8ee5adf9f9">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai" id="2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions">
         <div class="update-meta">
           <time datetime="2026-01-09">2026-01-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes Parliament of Catalonia sessions</h3>
         <p class="update-text">Parvel added the sessions of the Parliament of Catalonia, the Cortes of Aragon, the Parliament of Cantabria and the Regional Assembly of Murcia to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-09-parvel-transcribes-parliament-of-catalonia-sessions" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes Parliament of Catalonia sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update" id="2023-03-26-etiqmedia-speech-recognition-subtitles-the-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update topic-video" id="2023-03-26-etiqmedia-speech-recognition-subtitles-the-plenary-sittings">
         <div class="update-meta">
           <time datetime="2023-03-26">2023-03-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">Etiqmedia speech recognition subtitles the plenary sittings</h3>
         <p class="update-text">The Zaragoza company Etiqmedia stated that its speech recognition makes the plenary sittings of the Cortes accessible to deaf viewers, a task done by hand before: it gives the agenda item, the speaker and the words spoken. Its model was trained with specific texts to recognise the parliament&#39;s own terms.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://redaccion.camarazaragoza.com/antonio-leon-ceo-etiqmedia-aragon-tenemos-mejores-televisiones-nivel-autonomico/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cámara de Zaragoza interview with the CEO of Etiqmedia</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-03-26-etiqmedia-speech-recognition-subtitles-the-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Etiqmedia speech recognition subtitles the plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-09-committee-backs-study-of-subtitled-plenary-videos">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-video" id="2021-06-09-committee-backs-study-of-subtitled-plenary-videos">
         <div class="update-meta">
           <time datetime="2021-06-09">2021-06-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">Committee backs study of subtitled plenary videos</h3>
         <p class="update-text">The Committee on Citizenship and Social Rights unanimously adopted a motion (proposición no de ley) to study whether the videos of the plenary sittings can be published with subtitles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=15521" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Aragón press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-09-committee-backs-study-of-subtitled-plenary-videos" title="Copy link to this update" aria-label="Copy link to the update Committee backs study of subtitled plenary videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2020</h2><article class="update" id="2020-12-22-sign-language-interpretation-extended-to-more-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2020</h2><article class="update topic-video" id="2020-12-22-sign-language-interpretation-extended-to-more-debates">
         <div class="update-meta">
           <time datetime="2020-12-22">2020-12-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation extended to more debates</h3>
         <p class="update-text">A renewed agreement with the deaf association ASZA adds Spanish Sign Language interpreters to the monographic and budget debates. Since 2006 they had interpreted the constitutive sitting, the investiture, the general policy debate and motions of censure.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=15023" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Aragón press release</span></a><a class="btn-link update-source" href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=14894" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Aragón press release on the earlier agreements</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-12-22-sign-language-interpretation-extended-to-more-debates" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation extended to more debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-24-committee-meetings-streamed-on-youtube-during-lockdown">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-video" id="2020-04-24-committee-meetings-streamed-on-youtube-during-lockdown">
         <div class="update-meta">
           <time datetime="2020-04-24">2020-04-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">Committee meetings streamed on YouTube during lockdown</h3>
         <p class="update-text">During the state of alarm declared on 2020-03-14, the Cortes streamed their committee meetings on their YouTube channel instead of the Mediateca of their website. Aragón Televisión broadcast the first plenary sitting held under the state of alarm, on 2020-04-15, live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=14391" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Aragón press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-24-committee-meetings-streamed-on-youtube-during-lockdown" title="Copy link to this update" aria-label="Copy link to the update Committee meetings streamed on YouTube during lockdown"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-20-new-website-of-the-cortes-goes-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-websites" id="2019-03-20-new-website-of-the-cortes-goes-online">
         <div class="update-meta">
           <time datetime="2019-03-20">2019-03-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">New website of the Cortes goes online</h3>
         <p class="update-text">The Cortes replaced their website with one built on free software by their own staff, with a new presentation of the parliamentary activity, the transparency information and the participation forms.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cortesaragon.es/Nota-de-prensa.2356.0.html?tx_t3comunicacion_pi1%5Buidnot%5D=13758" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cortes de Aragón press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-20-new-website-of-the-cortes-goes-online" title="Copy link to this update" aria-label="Copy link to the update New website of the Cortes goes online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2011</h2><article class="update" id="2011-07-12-cortes-open-a-youtube-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2011</h2><article class="update topic-video" id="2011-07-12-cortes-open-a-youtube-channel">
         <div class="update-meta">
           <time datetime="2011-07-12">2011-07-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><span class="update-parliament">Cortes of Aragon, Spain</span></span>
         </div>
         <h3 class="update-title">Cortes open a YouTube channel</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Bahrain">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the National Assembly of Bahrain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BH/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BH.jpg?v=7f57557ac6">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BH.jpg?v=54221438cd">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Bahrain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Bahrain">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the National Assembly of Bahrain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BH.jpg?v=7f57557ac6">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BH.jpg?v=54221438cd">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update" id="2025-01-22-plan-for-ai-transcription-of-sitting-videos">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update topic-ai" id="2025-01-22-plan-for-ai-transcription-of-sitting-videos">
         <div class="update-meta">
           <time datetime="2025-01-22">2025-01-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Plan for AI transcription of sitting videos</h3>
         <p class="update-text">The Speaker launched the Council of Representatives&#39; 2025–2026 plan for digital transformation and AI projects, with eight AI projects and 30 e-services. Among them, the Analytical Session platform (الجلسة التحليلية) is to transcribe the video of a sitting, recognise the speakers and divide the debate by topic, and the Smart Researcher (الباحث الذكي) is to search videos, audio recordings and documents together.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nuwab.bh/en/speaker-launches-2025-2026-parliamentary-digital-transformation-plan/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of Representatives news item on the plan</span></a><a class="btn-link update-source" href="https://www.nuwab.bh/%D8%A5%D8%AB%D8%B1-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D8%B4%D9%87/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of Representatives news item on the AI programmes</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-22-plan-for-ai-transcription-of-sitting-videos" title="Copy link to this update" aria-label="Copy link to the update Plan for AI transcription of sitting videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update" id="2025-shura-council-transcribes-sessions-with-ai">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-ai" id="2025-shura-council-transcribes-sessions-with-ai">
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Shura Council transcribes sessions with AI</h3>
         <p class="update-text">The Shura Council introduced an Intelligent Hansard System that converts the speech of its sessions into text with AI and supports the editing and verification of the session records.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ipu.org/innovation-tracker/story/continuous-digital-transformation-and-ai-innovation-shura-council-bahrain-towards-fully-integrated-digital-parliament" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IPU Innovation Tracker article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-shura-council-transcribes-sessions-with-ai" title="Copy link to this update" aria-label="Copy link to the update Shura Council transcribes sessions with AI"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-15-sittings-of-both-councils-no-longer-broadcast-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-video" id="2024-10-15-sittings-of-both-councils-no-longer-broadcast-live">
         <div class="update-meta">
           <time datetime="2024-10-15">2024-10-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Sittings of both councils no longer broadcast live</h3>
         <p class="update-text">The Shura Council and the Council of Representatives stopped broadcasting their sittings live on radio and YouTube from the third annual session of the sixth legislative term. The sittings are broadcast two hours after they end.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.gdnonline.com/Details/1335069" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Gulf Daily News report</span></a><a class="btn-link update-source" href="https://akhbar-alkhaleej.com/news/article/1380829" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Akhbar Al Khaleej report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-15-sittings-of-both-councils-no-longer-broadcast-live" title="Copy link to this update" aria-label="Copy link to the update Sittings of both councils no longer broadcast live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-05-shura-council-relaunches-its-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-websites" id="2024-02-05-shura-council-relaunches-its-website">
         <div class="update-meta">
           <time datetime="2024-02-05">2024-02-05</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Shura Council relaunches its website</h3>
         <p class="update-text">The Chairman of the Shura Council opened the council&#39;s redesigned website at shura.bh, with a different design, more content and a changed visual identity. The website holds the council&#39;s session pages and minutes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.newsofbahrain.com/bahrain/96679.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily Tribune report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-05-shura-council-relaunches-its-website" title="Copy link to this update" aria-label="Copy link to the update Shura Council relaunches its website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-21-electronic-minutes-database-to-open-to-citizens">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-record" id="2021-09-21-electronic-minutes-database-to-open-to-citizens">
         <div class="update-meta">
           <time datetime="2021-09-21">2021-09-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Electronic minutes database to open to citizens</h3>
         <p class="update-text">The Secretary-General of the Council of Representatives announced a second phase of the electronic minutes system and said that its database of the text, audio and video of all sittings, of the current and earlier legislative terms, would later be open to all citizens.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nuwab.bh/%D8%AA%D8%AF%D8%B4%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%B1%D9%8A%D8%A8/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of Representatives news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-09-21-electronic-minutes-database-to-open-to-citizens" title="Copy link to this update" aria-label="Copy link to the update Electronic minutes database to open to citizens"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update" id="2020-01-09-agreement-with-information-ministry-on-broadcasting-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update topic-video" id="2020-01-09-agreement-with-information-ministry-on-broadcasting-sittings">
         <div class="update-meta">
           <time datetime="2020-01-09">2020-01-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Agreement with Information Ministry on broadcasting sittings</h3>
         <p class="update-text">The General Secretariats of the Shura Council and the Council of Representatives signed an agreement with the Ministry of Information Affairs on covering and broadcasting the public sittings of both councils and programmes on the legislature. They signed a further agreement on the coverage of the legislature and the broadcasting of the sittings on 2020-12-10.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nuwab.bh/%D9%81%D9%8A-%D8%A5%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%A7%D9%84%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83-%D9%84%D8%A5%D8%A8%D8%B1/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of Representatives news item</span></a><a class="btn-link update-source" href="https://www.nuwab.bh/%D8%A3%D9%85%D8%A7%D9%86%D8%AA%D8%A7-%D8%A7%D9%84%D8%B4%D9%88%D8%B1%D9%89-%D9%88%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of Representatives news item on the 2020-12-10 agreement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-01-09-agreement-with-information-ministry-on-broadcasting-sittings" title="Copy link to this update" aria-label="Copy link to the update Agreement with Information Ministry on broadcasting sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update" id="2019-11-19-electronic-minutes-drafted-with-speech-recognition">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update topic-ai" id="2019-11-19-electronic-minutes-drafted-with-speech-recognition">
         <div class="update-meta">
           <time datetime="2019-11-19">2019-11-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><span class="update-parliament">National Assembly of Bahrain</span></span>
         </div>
         <h3 class="update-title">Electronic minutes drafted with speech recognition</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

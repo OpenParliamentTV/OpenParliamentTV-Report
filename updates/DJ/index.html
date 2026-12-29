@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Djibouti">
   <meta property="og:description" content="3 updates on video technology, transcripts and open data of the National Assembly of Djibouti: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/DJ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DJ.jpg?v=162effcd1e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DJ.jpg?v=6e5c31a715">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Djibouti, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Djibouti">
   <meta name="twitter:description" content="3 updates on video technology, transcripts and open data of the National Assembly of Djibouti: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DJ.jpg?v=162effcd1e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DJ.jpg?v=6e5c31a715">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,28 +198,31 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2022</h2><article class="update" id="2022-10-05-workshop-on-transcribing-the-plenary-debates">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2022</h2><article class="update topic-record" id="2022-10-05-workshop-on-transcribing-the-plenary-debates">
         <div class="update-meta">
           <time datetime="2022-10-05">2022-10-05</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DJ/" data-code="DJ" title="Show only the updates concerning National Assembly of Djibouti">DJ</a><span class="update-parliament">National Assembly of Djibouti</span></span>
         </div>
         <h3 class="update-title">Workshop on transcribing the plenary debates</h3>
         <p class="update-text">The National Assembly held a two-day workshop with IPU experts on its procedure for the minutes of plenary sittings, within the EU-funded project PRAN II: recording the debates, sharing the audio files, drafting, validating and archiving the minutes in digital form. The participants drafted a working document that assigns each step.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lanation.dj/atelier-sur-la-retranscription-des-debats-parlementaires-a-lassemblee-nationale/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">La Nation article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-10-05-workshop-on-transcribing-the-plenary-debates" title="Copy link to this update" aria-label="Copy link to the update Workshop on transcribing the plenary debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update" id="2021-ipu-tender-for-automatic-transcription-of-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update topic-ai" id="2021-ipu-tender-for-automatic-transcription-of-debates">
         <div class="update-meta">
           <time datetime="2021">2021</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DJ/" data-code="DJ" title="Show only the updates concerning National Assembly of Djibouti">DJ</a><span class="update-parliament">National Assembly of Djibouti</span></span>
         </div>
         <h3 class="update-title">IPU tender for automatic transcription of debates</h3>
         <p class="update-text">The IPU and the National Assembly of Djibouti sought a supplier of speech-to-text software that transcribes the plenary debates in French and Arabic into minutes, within the EU-funded project PRAN II; the Assembly had no system for written minutes. Bids were due on 2021-09-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ipu.org/work-with-ipu/vacancies/2021-04/purchase-installation-and-training-automatic-transcription-solution-parliamentary-debates" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IPU tender notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-ipu-tender-for-automatic-transcription-of-debates" title="Copy link to this update" aria-label="Copy link to the update IPU tender for automatic transcription of debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update" id="2017-acepa-project-revamps-the-parliament-webpage">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update topic-websites" id="2017-acepa-project-revamps-the-parliament-webpage">
         <div class="update-meta">
           <time datetime="2017">2017</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DJ/" data-code="DJ" title="Show only the updates concerning National Assembly of Djibouti">DJ</a><span class="update-parliament">National Assembly of Djibouti</span></span>
         </div>
         <h3 class="update-title">ACEPA project revamps the parliament webpage</h3>
@@ -227,7 +240,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

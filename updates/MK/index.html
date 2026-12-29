@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Assembly of the Republic of North Macedonia">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the Assembly of the Republic of North Macedonia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MK/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MK.jpg?v=af4e073916">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MK.jpg?v=9d9aca28fc">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Assembly of the Republic of North Macedonia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Assembly of the Republic of North Macedonia">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the Assembly of the Republic of North Macedonia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MK.jpg?v=af4e073916">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MK.jpg?v=9d9aca28fc">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,138 +198,153 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data" id="2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings">
         <div class="update-meta">
           <time datetime="2026-10-26">2026-10-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Vezilka speech collection holds 1,806 hours of sittings</h3>
         <p class="update-text">vezilka-ai published the Vezilka Macedonian Speech Collection on Hugging Face (CC BY 4.0) for speech recognition. Its parliament part holds 1,806 hours of clips of up to 30 seconds from plenary sittings of the Assembly with automatic transcripts that were not reviewed, split by sitting number.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/vezilka-ai/macedonian-speech" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Hugging Face dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-26-vezilka-speech-collection-holds-1-806-hours-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Vezilka speech collection holds 1,806 hours of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-ai" id="2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings">
         <div class="update-meta">
           <time datetime="2026-09-22">2026-09-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">AI memorandum with FINKI covers stenograms and recordings</h3>
         <p class="update-text">The Assembly and the Faculty of Computer Science and Engineering (FINKI) of Ss. Cyril and Methodius University signed a memorandum on the use of artificial intelligence in the Assembly. Within the Vezilka project (2026-04 to 2029-03), they will prepare, standardise and analyse the Assembly&#39;s documents, stenograms and audiovisual recordings for processing with AI tools, and develop machine translation and tools for analysing bills.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://makfax.com.mk/makedonija/sobranieto-i-finki-potpishaa-memorandum-za-sorabotka-za-primena-na-veshtachkata-inteligencija/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Makfax article</span></a><a class="btn-link update-source" href="https://24-ore.com/kuvendi-dhe-finki-nenshkruajne-memorandum-per-aplikimin-e-inteligjences-artificiale-ne-proceset-parlamentare/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">24 Orë article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-22-ai-memorandum-with-finki-covers-stenograms-and-recordings" title="Copy link to this update" aria-label="Copy link to the update AI memorandum with FINKI covers stenograms and recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update has-image" id="2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-ai has-image" id="2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://feit.ukim.edu.mk/en/news/feeit-team-develops-an-ai-solution-for-real-time-automatic-transcription-for-the-assembly-of-the-republic-of-north-macedonia/" target="_blank" rel="noopener" title="FEEIT news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b7e7871a9dc1.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-07-24">2026-07-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Real-time speech recognition for the Assembly&#39;s transcripts</h3>
         <p class="update-text">A team of the Faculty of Electrical Engineering and Information Technologies (FEEIT) of Ss. Cyril and Methodius University presented a speech recognition system that transcribes the Assembly&#39;s sittings in real time for the preparation of the transcripts. FEEIT deployed and operates it with the Assembly&#39;s ICT department; the project turns the manual preparation of the transcripts into an AI-supported workflow.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://feit.ukim.edu.mk/en/news/feeit-team-develops-an-ai-solution-for-real-time-automatic-transcription-for-the-assembly-of-the-republic-of-north-macedonia/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">FEEIT news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-24-real-time-speech-recognition-for-the-assemblys-transcripts" title="Copy link to this update" aria-label="Copy link to the update Real-time speech recognition for the Assembly&#39;s transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update has-image" id="2025-05-15-ai-assistant-answers-questions-on-sitting-recordings" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-ai has-image" id="2025-05-15-ai-assistant-answers-questions-on-sitting-recordings" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.sobranie.mk/ns-newsarticle-sovremen-parlament-preku-digitalna-strategija.nspx" target="_blank" rel="noopener" title="Assembly news release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/dfcf9682fe49.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-05-15">2025-05-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">AI assistant answers questions on sitting recordings</h3>
         <p class="update-text">The Assembly presented Прашај го Собранието (prashaj.sobranie.mk), the winning application of the Digital Bridge hackathon, built by students of Brainster Next College. A user enters the link of a sitting video on the Assembly&#39;s YouTube channel and asks an AI assistant questions about the sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/ns-newsarticle-sovremen-parlament-preku-digitalna-strategija.nspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news release</span></a><a class="btn-link update-source" href="https://prashaj.sobranie.mk/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">prashaj.sobranie.mk notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-15-ai-assistant-answers-questions-on-sitting-recordings" title="Copy link to this update" aria-label="Copy link to the update AI assistant answers questions on sitting recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2025-05-15-digital-transformation-strategy-covers-audio-video-infrastructure">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2025-05-15-digital-transformation-strategy-covers-audio-video-infrastructure">
         <div class="update-meta">
           <time datetime="2025-05-15">2025-05-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Digital transformation strategy covers audio-video infrastructure</h3>
         <p class="update-text">The Assembly presented its Digital Transformation Strategy for the next five years. One of its five pillars is the improvement of the audio-video infrastructure and public communication; the goals named include AI support and a fully integrated legislative platform.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/ns-newsarticle-sovremen-parlament-preku-digitalna-strategija.nspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-15-digital-transformation-strategy-covers-audio-video-infrastructure" title="Copy link to this update" aria-label="Copy link to the update Digital transformation strategy covers audio-video infrastructure"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update" id="2025-plenary-recordings-1990-2004-to-be-digitised">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-record" id="2025-plenary-recordings-1990-2004-to-be-digitised">
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Plenary recordings 1990–2004 to be digitised</h3>
         <p class="update-text">The Assembly started converting its audiovisual holdings into a long-term digital format. The plan is to digitise and complete the video archive of the plenary sittings from 1990 to 2004.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/godishenizveshtaj2025g.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-plenary-recordings-1990-2004-to-be-digitised" title="Copy link to this update" aria-label="Copy link to the update Plenary recordings 1990–2004 to be digitised"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2025-upgrade-of-the-streaming-media-server-tendered">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2025-upgrade-of-the-streaming-media-server-tendered">
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Upgrade of the streaming media server tendered</h3>
         <p class="update-text">The Assembly started the procurement for upgrading the software of the media server that streams, processes and archives the video of plenary and committee sittings in two language versions. The upgrade is to raise the number of streams the website can carry at once.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/godishenizveshtaj2025g.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-upgrade-of-the-streaming-media-server-tendered" title="Copy link to this update" aria-label="Copy link to the update Upgrade of the streaming media server tendered"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-30-digital-bridge-hackathon-on-parliamentary-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-data" id="2024-10-30-digital-bridge-hackathon-on-parliamentary-open-data">
         <div class="update-meta">
           <time datetime="2024-10-30">2024-10-30</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Digital Bridge hackathon on parliamentary open data</h3>
         <p class="update-text">From 2024-10-30 to 2024-11-01, the Parliamentary Support Programme held a hackathon in the Assembly, at which young programmers built applications on the datasets of the Assembly&#39;s open data portal, the national open data portal and the open finance portal.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.sobranie.mk/mk/vesti/sobraniski-khakaton/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open data portal announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-30-digital-bridge-hackathon-on-parliamentary-open-data" title="Copy link to this update" aria-label="Copy link to the update Digital Bridge hackathon on parliamentary open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-27-all-committee-rooms-streamed-live-on-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-video" id="2024-02-27-all-committee-rooms-streamed-live-on-website">
         <div class="update-meta">
           <time datetime="2024-02-27">2024-02-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">All committee rooms streamed live on website</h3>
         <p class="update-text">The Assembly streams the sittings in all committee rooms and the plenary hall live on its website (section Собранието во живо) and offers the recordings on demand from an events archive with search filters. The Albanian version of the website is to carry the streams with simultaneous interpretation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/ns-newsarticle-site-sednici-na-rabotnite-tela-na-sobranieto-sega-moze-da-se-gledaat-vo-zivo-na-internet-stranicata-na-zakonodavniot-dom.nspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-27-all-committee-rooms-streamed-live-on-website" title="Copy link to this update" aria-label="Copy link to the update All committee rooms streamed live on website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-26-contract-for-tv-studio-and-streaming-equipment">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-video" id="2022-12-26-contract-for-tv-studio-and-streaming-equipment">
         <div class="update-meta">
           <time datetime="2022-12-26">2022-12-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Contract for TV studio and streaming equipment</h3>
         <p class="update-text">The Assembly signed the contract for equipping its TV studio, funded by the Parliamentary Support Programme, with delivery due by 2023-05-26. The studio is to provide internet broadcasting integrated with the website, video search by several criteria and several streams at once.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/IZVESTAJ%202022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-26-contract-for-tv-studio-and-streaming-equipment" title="Copy link to this update" aria-label="Copy link to the update Contract for TV studio and streaming equipment"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-website-relaunched-with-several-parallel-video-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-video" id="2022-05-website-relaunched-with-several-parallel-video-streams">
         <div class="update-meta">
           <time datetime="2022-05">2022-05</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Website relaunched with several parallel video streams</h3>
         <p class="update-text">The Assembly put its relaunched website into operation in 2022-05, built with the Swiss-funded Parliamentary Support Programme. It is linked to the upgraded e-Parliament system and to the open data portal and carries several video streams at once.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/IZVESTAJ%202022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-website-relaunched-with-several-parallel-video-streams" title="Copy link to this update" aria-label="Copy link to the update Website relaunched with several parallel video streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-open-data-portal-of-the-assembly-opens">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-data" id="2022-open-data-portal-of-the-assembly-opens">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Open data portal of the Assembly opens</h3>
         <p class="update-text">The Assembly opened an open data portal (data.sobranie.mk, datasets in CKAN at opendata.sobranie.mk), linked to the relaunched website from 2022-05. By the end of 2022 it held 13 of 22 planned datasets; the annual report names sittings, speeches and votes as its content.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/IZVESTAJ%202022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-open-data-portal-of-the-assembly-opens" title="Copy link to this update" aria-label="Copy link to the update Open data portal of the Assembly opens"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-action-plan-names-open-data-portal-speech-to-text">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-data" id="2021-06-action-plan-names-open-data-portal-speech-to-text">
         <div class="update-meta">
           <time datetime="2021-06">2021-06</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Action plan names open data portal, speech-to-text</h3>
         <p class="update-text">The Assembly adopted its open government action plan 2021–2023. It lists an open data portal, a redesigned website, a reformed TV channel with its own studio, public search in the e-archive, cameras for streaming committee sittings and speech-to-text software.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sobranie.mk/content/izvestai/IZVESTAJ%202021.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly annual report 2021</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-action-plan-names-open-data-portal-speech-to-text" title="Copy link to this update" aria-label="Copy link to the update Action plan names open data portal, speech-to-text"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update" id="2018-action-plan-promises-redesigned-website-and-tv-studio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update topic-websites" id="2018-action-plan-promises-redesigned-website-and-tv-studio">
         <div class="update-meta">
           <time datetime="2018">2018</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Action plan promises redesigned website and TV studio</h3>
         <p class="update-text">In the national open government action plan 2018–2020, the Assembly committed to a redesigned website with a better search and to an equipped studio and a programme scheme for the Parliamentary Channel, which airs all plenary sittings live. Both were due by 2021-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/members/north-macedonia/commitments/MK0142/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Government Partnership commitment page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-action-plan-promises-redesigned-website-and-tv-studio" title="Copy link to this update" aria-label="Copy link to the update Action plan promises redesigned website and TV studio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update" id="2014-04-website-redesigned-with-video-archive-from-2002">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update topic-video" id="2014-04-website-redesigned-with-video-archive-from-2002">
         <div class="update-meta">
           <time datetime="2014-04">2014-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MK/" data-code="MK" title="Show only the updates concerning Assembly of the Republic of North Macedonia">MK</a><span class="update-parliament">Assembly of the Republic of North Macedonia</span></span>
         </div>
         <h3 class="update-title">Website redesigned with video archive from 2002</h3>
@@ -337,7 +362,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Vanuatu">
   <meta property="og:description" content="6 updates on video technology, transcripts and open data of the Parliament of Vanuatu: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/VU/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-VU.jpg?v=e39c8d8108">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-VU.jpg?v=48a4cfd4e3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Vanuatu, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Vanuatu">
   <meta name="twitter:description" content="6 updates on video technology, transcripts and open data of the Parliament of Vanuatu: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-VU.jpg?v=e39c8d8108">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-VU.jpg?v=48a4cfd4e3">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,56 +198,62 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update has-image" id="2025-11-automatic-transcription-of-the-hansard-under-investigation" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update topic-ai has-image" id="2025-11-automatic-transcription-of-the-hansard-under-investigation" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.cpahq.org/news/2025_07-benchmarks-vanuatu/" target="_blank" rel="noopener" title="CPA news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6de7c79f97d0.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-11">2025-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Automatic transcription of the Hansard under investigation</h3>
         <p class="update-text">The CPA Benchmarks report on the Parliament (self-assessment of 2025-07) states that the Parliament is investigating automatic transcription, with reference to Canada and other bilingual parliaments. The Hansard, a near-verbatim record in English and French written after the sitting week from the broadcast footage, has a backlog of final versions, and very few records are published on the website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.cpahq.org/media/iqdjzxly/2025_vanuatu_benchmarks_report.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CPA Benchmarks report</span></a><a class="btn-link update-source" href="https://www.cpahq.org/news/2025_07-benchmarks-vanuatu/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CPA news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-11-automatic-transcription-of-the-hansard-under-investigation" title="Copy link to this update" aria-label="Copy link to the update Automatic transcription of the Hansard under investigation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update" id="2025-10-22-sittings-move-to-temporary-chamber-without-media-space">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-video" id="2025-10-22-sittings-move-to-temporary-chamber-without-media-space">
         <div class="update-meta">
           <time datetime="2025-10-22">2025-10-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Sittings move to temporary chamber without media space</h3>
         <p class="update-text">From the extraordinary session of 2025-10-22, the sittings take place in a temporary chamber set up in the former Parliament Library. It has no public gallery and no space for the media, so the public can follow the sittings only through the parliament&#39;s livestream.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://vbtc.vu/clerk-of-parliament-says-new-setup-will-help-save-millions-of-vatu/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">VBTC News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-22-sittings-move-to-temporary-chamber-without-media-space" title="Copy link to this update" aria-label="Copy link to the update Sittings move to temporary chamber without media space"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-24-parliament-relaunches-its-website-built-in-house">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-websites" id="2024-05-24-parliament-relaunches-its-website-built-in-house">
         <div class="update-meta">
           <time datetime="2024-05-24">2024-05-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Parliament relaunches its website, built in-house</h3>
         <p class="update-text">The Speaker launched a new parliament website and intranet, built by the parliament&#39;s own ICT team, together with an ICT policy, an ICT road map and a disaster recovery plan. The launch statement does not mention the live stream links or the documents on the website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parliament.gov.vu/index.php/news/parliaments-ict-team-breaks-barriers" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-24-parliament-relaunches-its-website-built-in-house" title="Copy link to this update" aria-label="Copy link to the update Parliament relaunches its website, built in-house"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update" id="2020-03-30-sittings-streamed-live-on-facebook-and-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update topic-video" id="2020-03-30-sittings-streamed-live-on-facebook-and-youtube">
         <div class="update-meta">
           <time datetime="2020-03-30">2020-03-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Sittings streamed live on Facebook and YouTube</h3>
         <p class="update-text">The Parliamentary Secretariat decided to stream the sittings of the 12th Legislature live on Facebook and YouTube, in addition to Radio Vanuatu, Television of Vanuatu and its own live stream. The parliament&#39;s YouTube channel holds recordings of the sittings from 2023-03.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sista.com.vu/parliament-sittings-to-be-streamed-live-on-fb-and-youtube/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Vanuatu Daily Post article on Sista</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-03-30-sittings-streamed-live-on-facebook-and-youtube" title="Copy link to this update" aria-label="Copy link to the update Sittings streamed live on Facebook and YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-12-sitting-audio-tapes-of-1980-2010-to-be-digitised">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-record" id="2019-03-12-sitting-audio-tapes-of-1980-2010-to-be-digitised">
         <div class="update-meta">
           <time datetime="2019-03-12">2019-03-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Sitting audio tapes of 1980–2010 to be digitised</h3>
         <p class="update-text">The Speaker handed digitising equipment, funded by the Chinese government, to the Vanuatu Kaljoral Senta to digitise the audio cassettes on which the sittings of Parliament were recorded from 1980 to 2010, most of them kept at the Vanuatu National Archives. The work was expected to take almost three years; the aim named is to preserve the recordings and make them easier to access.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.dailypost.vu/news/parliament-audio-tapes-from-1980-2010-to-be-audio-digitised/article_67204686-59d5-5e6a-be0a-3b3c1ac0f155.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Vanuatu Daily Post article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-12-sitting-audio-tapes-of-1980-2010-to-be-digitised" title="Copy link to this update" aria-label="Copy link to the update Sitting audio tapes of 1980–2010 to be digitised"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-sittings-streamed-live-online-and-on-television">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-video" id="2013-11-sittings-streamed-live-online-and-on-television">
         <div class="update-meta">
           <time datetime="2013-11">2013-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../VU/" data-code="VU" title="Show only the updates concerning Parliament of Vanuatu">VU</a><span class="update-parliament">Parliament of Vanuatu</span></span>
         </div>
         <h3 class="update-title">Sittings streamed live online and on television</h3>
@@ -255,7 +271,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

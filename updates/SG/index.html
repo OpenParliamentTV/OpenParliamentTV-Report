@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Singapore">
   <meta property="og:description" content="11 updates on video technology, transcripts and open data of the Parliament of Singapore: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SG/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SG.jpg?v=7d14088a6e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SG.jpg?v=dfa7ddd5e4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Singapore, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Singapore">
   <meta name="twitter:description" content="11 updates on video technology, transcripts and open data of the Parliament of Singapore: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SG.jpg?v=7d14088a6e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SG.jpg?v=dfa7ddd5e4">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,102 +198,113 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update has-image" id="2026-12-open-hansard-connects-to-ai-assistants-through-mcp" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-ai has-image" id="2026-12-open-hansard-connects-to-ai-assistants-through-mcp" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://openhansard.sg/about/ai-assistants" target="_blank" rel="noopener" title="Open Hansard AI assistants page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/94663efdfada.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12">2026-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Open Hansard connects to AI assistants through MCP</h3>
         <p class="update-text">Open Hansard opened a read-only Model Context Protocol (MCP) endpoint at openhansard.sg/api/mcp, which AI assistants and coding tools can connect to without an account. Its tools search the Official Report by topic, wording, date, speaker, Act or ministry, return the text of a report with its speaker labels and a link to the Official Report, and list a member&#39;s terms and reports.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://openhansard.sg/about/ai-assistants" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Hansard AI assistants page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-open-hansard-connects-to-ai-assistants-through-mcp" title="Copy link to this update" aria-label="Copy link to the update Open Hansard connects to AI assistants through MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-20-open-hansard-publishes-the-official-report-by-speaker" style="--image-width:800;--image-height:400">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data has-image" id="2026-10-20-open-hansard-publishes-the-official-report-by-speaker" style="--image-width:800;--image-height:400">
         <a class="update-image" href="https://github.com/roycehoe/hansard" target="_blank" rel="noopener" title="Open Hansard README" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b73bd0a56967.webp" width="800" height="400" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-20">2026-10-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Open Hansard publishes the Official Report by speaker</h3>
         <p class="update-text">The third-party site openhansard.sg went public. It shows each SPRS report of the Official Report as paragraphs with their speaker, links each speaker to a person record with party and constituency, and serves this as JSON to its web app.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/roycehoe/hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Hansard README</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-20-open-hansard-publishes-the-official-report-by-speaker" title="Copy link to this update" aria-label="Copy link to the update Open Hansard publishes the Official Report by speaker"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-25-speech-recognition-drafts-the-official-report">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-ai" id="2025-02-25-speech-recognition-drafts-the-official-report">
         <div class="update-meta">
           <time datetime="2025-02-25">2025-02-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Speech recognition drafts the Official Report</h3>
         <p class="update-text">The Public Service Division reported that the Official Reports Department drafts the Official Report with Transcribe, GovTech&#39;s speech recognition tool, which produces a raw take from the sitting&#39;s audio and video that the team then edits. GovTech states that Transcribe was first used for Parliament sittings and cut the work on each 15-minute take from 2.5 to 1.5 hours.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.psd.gov.sg/challenge/articles/-nincompoop-strawman-clown-how-every-word-uttered-in-parliament-is-recorded-for-posterity/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Public Service Division article</span></a><a class="btn-link update-source" href="https://www.tech.gov.sg/products-and-services/for-government-agencies/productivity-and-marketing/transcribe/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovTech Transcribe page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-25-speech-recognition-drafts-the-official-report" title="Copy link to this update" aria-label="Copy link to the update Speech recognition drafts the Official Report"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update" id="2024-08-02-democracy-work-sg-shows-bills-and-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update topic-data" id="2024-08-02-democracy-work-sg-shows-bills-and-debates">
         <div class="update-meta">
           <time datetime="2024-08-02">2024-08-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Democracy@Work SG shows bills and debates</h3>
         <p class="update-text">A volunteer project opened democracyat.work, which lists the bills and the agenda items of each sitting with AI-written summaries and links to the Official Report. Its database can be read through the Supabase API with the read-only key given in the README; the code is public domain (CC0).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.reddit.com/r/singapore/comments/1ei4gbw/democracywork_sg_modern_ui_for_viewing_parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Democracy@Work announcement on Reddit</span></a><a class="btn-link update-source" href="https://github.com/limdingwen/parliament-summary" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Democracy@Work README</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-08-02-democracy-work-sg-shows-bills-and-debates" title="Copy link to this update" aria-label="Copy link to the update Democracy@Work SG shows bills and debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-20-telescope-searches-the-parliamentary-questions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-data" id="2024-05-20-telescope-searches-the-parliamentary-questions">
         <div class="update-meta">
           <time datetime="2024-05-20">2024-05-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Telescope searches the parliamentary questions</h3>
         <p class="update-text">A group of volunteers presented Telescope (telescope-sg.vercel.app), a search of all parliamentary questions and their answers in the Official Report, filtered by member and date.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.reddit.com/r/singapore/comments/1cwbylw/telescope_whos_asking_what_in_parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Telescope announcement on Reddit</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-20-telescope-searches-the-parliamentary-questions" title="Copy link to this update" aria-label="Copy link to the update Telescope searches the parliamentary questions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2024-05-06-pair-search-opens-ai-search-of-the-hansard">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2024-05-06-pair-search-opens-ai-search-of-the-hansard">
         <div class="update-meta">
           <time datetime="2024-05-06">2024-05-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Pair Search opens AI search of the Hansard</h3>
         <p class="update-text">Open Government Products, a government technology unit, opened Pair Search (search.pair.gov.sg) to the public: it searches the Official Report from 1955 by keyword and by meaning, shows a snippet per hit, and also covers High Court and Court of Appeal judgments. It was developed in collaboration with Parliament and soft-launched for public officers at the start of 2024.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://asianews.network/ai-powered-search-engine-makes-singapore-parliament-debates-more-accessible/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Straits Times article (ANN copy)</span></a><a class="btn-link update-source" href="https://www.parliament.gov.sg/newsroom/events/details/ai-powered-search-engine-for-singapore&#39;s-hansard-reports" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament events page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-06-pair-search-opens-ai-search-of-the-hansard" title="Copy link to this update" aria-label="Copy link to the update Pair Search opens AI search of the Hansard"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2021</h2><article class="update" id="2021-01-04-parliament-sittings-livestreamed-on-mcis-youtube-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2021</h2><article class="update topic-video" id="2021-01-04-parliament-sittings-livestreamed-on-mcis-youtube-channel">
         <div class="update-meta">
           <time datetime="2021-01-04">2021-01-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Parliament sittings livestreamed on MCI&#39;s YouTube channel</h3>
         <p class="update-text">The Ministry of Communications and Information (MCI, since 2024 MDDI) began livestreaming each sitting on its YouTube channel, in the original languages and with English interpretation. MCI stated that each recording stays on the channel for six months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mddi.gov.sg/newsroom/mci-to-commence-livestream-of-parliamentary-proceedings-in-jan-2021/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">MCI press release</span></a><a class="btn-link update-source" href="https://www.mddi.gov.sg/newsroom/mci-response-pq-historical-video-feeds-previous-parl-sittings/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">MCI answer to a parliamentary question</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-01-04-parliament-sittings-livestreamed-on-mcis-youtube-channel" title="Copy link to this update" aria-label="Copy link to the update Parliament sittings livestreamed on MCI&#39;s YouTube channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update" id="2020-09-04-government-agrees-in-principle-to-livestream-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update topic-video" id="2020-09-04-government-agrees-in-principle-to-livestream-parliament">
         <div class="update-meta">
           <time datetime="2020-09-04">2020-09-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Government agrees in principle to livestream Parliament</h3>
         <p class="update-text">Minister for Communications and Information S Iswaran told Parliament that the Government agreed in principle to livestream the sittings and that his ministry would study the technical details. Until then, the public could watch clips of each speech and exchange, categorised by topic and speaker and uploaded within hours of a sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mddi.gov.sg/newsroom/speech-by-mr-s-iswaran-at-the-debate-on-the-president-address/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">MCI speech in the Debate on the President&#39;s Address</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-09-04-government-agrees-in-principle-to-livestream-parliament" title="Copy link to this update" aria-label="Copy link to the update Government agrees in principle to livestream Parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update" id="2018-official-report-search-moves-to-a-new-platform">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update topic-record" id="2018-official-report-search-moves-to-a-new-platform">
         <div class="update-meta">
           <time datetime="2018">2018</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Official Report search moves to a new platform</h3>
         <p class="update-text">According to the Office of the Clerk of Parliament, the search engine of the Official Report (Hansard) moved in 2018 to the platform it still used in 2024, SPRS.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://asianews.network/ai-powered-search-engine-makes-singapore-parliament-debates-more-accessible/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Straits Times article (ANN copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-official-report-search-moves-to-a-new-platform" title="Copy link to this update" aria-label="Copy link to the update Official Report search moves to a new platform"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update" id="2015-02-23-budget-statement-webcast-with-sign-language-interpretation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update topic-video" id="2015-02-23-budget-statement-webcast-with-sign-language-interpretation">
         <div class="update-meta">
           <time datetime="2015-02-23">2015-02-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">Budget Statement webcast with sign language interpretation</h3>
         <p class="update-text">For the first time, the Ministry of Finance offered simultaneous sign language interpretation by the Singapore Association for the Deaf as a viewing option of the live webcast of the Budget Statement in Parliament, on the Singapore Budget website and app. Channel NewsAsia broadcast the speech live with Mandarin interpretation on dual sound.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mof.gov.sg/news-resources/newsroom/2015-budget-statement-to-be-delivered-at-3-30pm-on-monday-23-february-2015/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ministry of Finance press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-02-23-budget-statement-webcast-with-sign-language-interpretation" title="Copy link to this update" aria-label="Copy link to the update Budget Statement webcast with sign language interpretation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update" id="2013-cna-keeps-parliament-clips-online-for-six-months">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update topic-video" id="2013-cna-keeps-parliament-clips-online-for-six-months">
         <div class="update-meta">
           <time datetime="2013">2013</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SG/" data-code="SG" title="Show only the updates concerning Parliament of Singapore">SG</a><span class="update-parliament">Parliament of Singapore</span></span>
         </div>
         <h3 class="update-title">CNA keeps Parliament clips online for six months</h3>
@@ -301,7 +322,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

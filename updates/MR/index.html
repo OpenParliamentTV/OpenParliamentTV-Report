@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Mauritania">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the National Assembly of Mauritania: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MR/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MR.jpg?v=400d8e18ee">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MR.jpg?v=9b472fbc87">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Mauritania, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Mauritania">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the National Assembly of Mauritania: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MR.jpg?v=400d8e18ee">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MR.jpg?v=9b472fbc87">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,64 +198,71 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-18-undp-project-to-digitise-the-national-assembly">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-general" id="2025-02-18-undp-project-to-digitise-the-national-assembly">
         <div class="update-meta">
           <time datetime="2025-02-18">2025-02-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">UNDP project to digitise the National Assembly</h3>
         <p class="update-text">At a round table of donors for the parliament support project with UNDP (agreement of 2024-06), the President of the National Assembly said that the project would digitise the Assembly and set up interactive platforms on which citizens can follow the debates directly.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ami.mr/fr/archives/265311" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">AMI article</span></a><a class="btn-link update-source" href="https://ami.mr/fr/archives/248103" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">AMI article on the agreement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-18-undp-project-to-digitise-the-national-assembly" title="Copy link to this update" aria-label="Copy link to the update UNDP project to digitise the National Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update" id="2020-01-08-agreement-gives-the-assembly-control-of-al-barlemania">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update topic-video" id="2020-01-08-agreement-gives-the-assembly-control-of-al-barlemania">
         <div class="update-meta">
           <time datetime="2020-01-08">2020-01-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">Agreement gives the Assembly control of Al Barlemania</h3>
         <p class="update-text">The National Assembly and the state broadcaster TVM signed a cooperation agreement on the parliamentary channel Al Barlemania, which had stopped operating months before. The Assembly holds the exclusive right to produce and programme the channel and a monopoly on picture and sound of all parliamentary proceedings; TVM appoints the channel&#39;s director only with the Assembly&#39;s approval. In his closing speech of 2020-01-31, the President of the Assembly said that the channel had resumed its activity.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://saharamedias.net/65045/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sahara Medias article</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20230927122105/https://www.ami.mr/archives/105398" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">AMI report with the closing speech (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-01-08-agreement-gives-the-assembly-control-of-al-barlemania" title="Copy link to this update" aria-label="Copy link to the update Agreement gives the Assembly control of Al Barlemania"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update" id="2019-12-17-budget-sitting-streamed-live-on-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update topic-video" id="2019-12-17-budget-sitting-streamed-live-on-facebook">
         <div class="update-meta">
           <time datetime="2019-12-17">2019-12-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">Budget sitting streamed live on Facebook</h3>
         <p class="update-text">The budget sitting of 2019-12-17 was the first sitting of the National Assembly streamed live on Facebook, by a platform that the Assembly set up in place of the parliamentary channel Al Barlemania after its dispute with the state broadcaster TVM. The stream broke off several times because of weak internet connections.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://saharamedias.net/64163/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sahara Medias article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-12-17-budget-sitting-streamed-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update Budget sitting streamed live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-29-national-assembly-launches-a-new-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-websites" id="2019-10-29-national-assembly-launches-a-new-website">
         <div class="update-meta">
           <time datetime="2019-10-29">2019-10-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">National Assembly launches a new website</h3>
         <p class="update-text">The National Assembly launched a new website with information on its activities and legislative work, together with accounts on social media platforms. According to the report, the website and these platforms were expected to stream the sittings live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://saharamedias.net/62018/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sahara Medias article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-29-national-assembly-launches-a-new-website" title="Copy link to this update" aria-label="Copy link to the update National Assembly launches a new website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update" id="2019-09-26-parliamentary-channel-halted-in-dispute-with-tvm">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update topic-video" id="2019-09-26-parliamentary-channel-halted-in-dispute-with-tvm">
         <div class="update-meta">
           <time datetime="2019-09-26">2019-09-26</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">Parliamentary channel halted in dispute with TVM</h3>
         <p class="update-text">After the state broadcaster TVM moved the director of Al Barlemania, the parliamentary channel that it ran from the National Assembly&#39;s building, the Assembly closed the channel&#39;s premises and returned its equipment to TVM. The channel stopped broadcasting on satellite and for several months was carried only on social media.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://saharamedias.net/60910/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sahara Medias article</span></a><a class="btn-link update-source" href="https://saharamedias.net/65045/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sahara Medias article on the agreement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-09-26-parliamentary-channel-halted-in-dispute-with-tvm" title="Copy link to this update" aria-label="Copy link to the update Parliamentary channel halted in dispute with TVM"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update" id="2019-05-02-parliamentary-tv-channel-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update topic-video" id="2019-05-02-parliamentary-tv-channel-goes-on-air">
         <div class="update-meta">
           <time datetime="2019-05-02">2019-05-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">Parliamentary TV channel goes on air</h3>
         <p class="update-text">At the premises of the state broadcaster TVM, the Minister of Culture and Relations with Parliament launched a thematic parliamentary TV channel in TVM&#39;s bouquet, to cover the activities of the National Assembly and to broadcast its debates and parliamentary programmes live. The government paid for the channel&#39;s equipment.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ami.mr/fr/archives/75273" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">AMI article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-05-02-parliamentary-tv-channel-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update Parliamentary TV channel goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update" id="2019-02-07-government-approves-a-parliamentary-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update topic-video" id="2019-02-07-government-approves-a-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2019-02-07">2019-02-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MR/" data-code="MR" title="Show only the updates concerning National Assembly of Mauritania">MR</a><span class="update-parliament">National Assembly of Mauritania</span></span>
         </div>
         <h3 class="update-title">Government approves a parliamentary TV channel</h3>
@@ -263,7 +280,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

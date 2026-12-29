@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Nigeria">
   <meta property="og:description" content="20 updates on video technology, transcripts and open data of the National Assembly of Nigeria: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NG/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NG.jpg?v=3f96fa0c56">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NG.jpg?v=7c6ab9473e">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Nigeria, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Nigeria">
   <meta name="twitter:description" content="20 updates on video technology, transcripts and open data of the National Assembly of Nigeria: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NG.jpg?v=3f96fa0c56">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NG.jpg?v=7c6ab9473e">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,184 +198,204 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener" title="Philippines dataset card" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/19f7b65bb922.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-19">2026-12-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a></span>
         </div>
         <h3 class="update-title">Debate datasets of six parliaments on Hugging Face</h3>
         <p class="update-text">Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya&#39;s are CC0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/grenada-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Grenada dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/kenya-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kenya dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/nigeria-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nigeria dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Zealand dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Philippines dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Trinidad and Tobago dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" title="Copy link to this update" aria-label="Copy link to the update Debate datasets of six parliaments on Hugging Face"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-14-speaker-orders-digital-archive-of-records-since-1999">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2026-12-14-speaker-orders-digital-archive-of-records-since-1999">
         <div class="update-meta">
           <time datetime="2026-12-14">2026-12-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Speaker orders digital archive of records since 1999</h3>
         <p class="update-text">The Speaker of the House of Representatives directed the Clerks of the National Assembly and of the House to compile, verify and digitise the House&#39;s Votes and Proceedings and Hansard since 1999, with the National Assembly Library, in an archive searchable by date, session and subject. The records are to be published in stages, and the Committee on Rules and Business is to propose deadlines for uploading the records after each sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thejournalnigeria.com/abbas-orders-digitisation-of-national-assembly-records-from-1999/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Journal Nigeria report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-14-speaker-orders-digital-archive-of-records-since-1999" title="Copy link to this update" aria-label="Copy link to the update Speaker orders digital archive of records since 1999"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-07-hansard-reporters-conference-on-records-and-ai">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-ai" id="2026-09-07-hansard-reporters-conference-on-records-and-ai">
         <div class="update-meta">
           <time datetime="2026-09-07">2026-09-07</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Hansard reporters&#39; conference on records and AI</h3>
         <p class="update-text">The Association of Hansard/Verbatim Reporters of Nigeria held its annual delegates conference at the National Assembly Library from 2026-09-07 to 2026-09-09, on the theme &quot;Preserving Legislative History: The Role of Hansard Reporters and Modern Technology (AI)&quot;.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://naltf.gov.ng/event/2026-annual-delegates-conference-of-the-association-of-hansard-verbatim-reporters-of-nigeria-ahvrn/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NALTF event page</span></a><a class="btn-link update-source" href="https://nilds.gov.ng/nilds-dg-commends-hansard-reporters-reaffirms-support-for-capacity-building/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NILDS news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-07-hansard-reporters-conference-on-records-and-ai" title="Copy link to this update" aria-label="Copy link to the update Hansard reporters&#39; conference on records and AI"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-14-library-digitises-4-425-votes-and-proceedings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-record" id="2026-07-14-library-digitises-4-425-votes-and-proceedings">
         <div class="update-meta">
           <time datetime="2026-07-14">2026-07-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Library digitises 4,425 Votes and Proceedings</h3>
         <p class="update-text">The National Assembly Library reported the digitisation of 8,584 legislative materials, among them 4,425 Votes and Proceedings. The report does not say that they are online; the library&#39;s mobile app, announced for the same week, offers a bill tracker and an e-library of research papers and publications.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://naltf.gov.ng/national-assembly-library-celebrates-two-years-of-impact-unveils-digital-expansion-at-nass-open-week/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NALTF news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-14-library-digitises-4-425-votes-and-proceedings" title="Copy link to this update" aria-label="Copy link to the update Library digitises 4,425 Votes and Proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-17-nta-parliament-free-of-charge-on-freetv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-video" id="2026-06-17-nta-parliament-free-of-charge-on-freetv">
         <div class="update-meta">
           <time datetime="2026-06-17">2026-06-17</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">NTA Parliament free of charge on FreeTV</h3>
         <p class="update-text">The federal government launched FreeTV, a digital television platform of the National Broadcasting Commission and NIGCOMSAT without a subscription fee. Its channel list includes NTA Parliament, the state broadcaster&#39;s channel with live coverage of the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fmino.gov.ng/fg-launches-free-tv-platform-projects-major-boost-for-jobs-content-industry-economy/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ministry of Information press release</span></a><a class="btn-link update-source" href="https://gazettengr.com/full-list-of-freetv-channels-nigerians-can-watch-without-paying-subscription-fee/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People&#39;s Gazette article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-17-nta-parliament-free-of-charge-on-freetv" title="Copy link to this update" aria-label="Copy link to the update NTA Parliament free of charge on FreeTV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-04-library-tenders-broadcasting-infrastructure-and-digitisation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-video" id="2026-05-04-library-tenders-broadcasting-infrastructure-and-digitisation">
         <div class="update-meta">
           <time datetime="2026-05-04">2026-05-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Library tenders broadcasting infrastructure and digitisation</h3>
         <p class="update-text">The National Assembly Library Trust Fund invited bids for broadcasting infrastructure, the acquisition of radio and television broadcasting licences, a consultancy on the digitisation of the National Assembly, a National Assembly archives building and a digital disaster recovery site, among its 2026 projects.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://naltf.gov.ng/invitation-for-pre-qualification-and-expression-of-interest/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NALTF tender notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-04-library-tenders-broadcasting-infrastructure-and-digitisation" title="Copy link to this update" aria-label="Copy link to the update Library tenders broadcasting infrastructure and digitisation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update" id="2026-03-09-library-tenders-e-parliament-deployment-for-the-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-general" id="2026-03-09-library-tenders-e-parliament-deployment-for-the-assembly">
         <div class="update-meta">
           <time datetime="2026-03-09">2026-03-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Library tenders e-Parliament deployment for the Assembly</h3>
         <p class="update-text">The National Assembly Library Trust Fund invited bids for a consultancy to deploy e-Parliament for the National Assembly and for a framework for legislative data management, among its 2026 projects.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://naltf.gov.ng/invitation-for-tenders-and-expression-of-interest/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NALTF tender notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-09-library-tenders-e-parliament-deployment-for-the-assembly" title="Copy link to this update" aria-label="Copy link to the update Library tenders e-Parliament deployment for the Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-02-hansard-reporters-conference-on-ai-transcription">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-ai" id="2025-09-02-hansard-reporters-conference-on-ai-transcription">
         <div class="update-meta">
           <time datetime="2025-09-02">2025-09-02</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Hansard reporters&#39; conference on AI transcription</h3>
         <p class="update-text">The National Assembly Library hosted the annual conference of the Association of Hansard/Verbatim Reporters of Nigeria. The Clerk to the National Assembly said that automatic transcription tools render contributions inaccurately and cannot handle Hausa, Igbo, Yoruba and other local languages, so the Hansard reporters stay.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://gazettengr.com/ai-wont-replace-hansard-reporters-national-assembly-promises/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People&#39;s Gazette article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-02-hansard-reporters-conference-on-ai-transcription" title="Copy link to this update" aria-label="Copy link to the update Hansard reporters&#39; conference on AI transcription"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update" id="2025-07-29-sign-language-interpreters-attend-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update topic-video" id="2025-07-29-sign-language-interpreters-attend-plenary-sittings">
         <div class="update-meta">
           <time datetime="2025-07-29">2025-07-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Sign-language interpreters attend plenary sittings</h3>
         <p class="update-text">The Deputy Speaker said that sign-language interpreters are present at plenary sittings and that NASS TV would show them as an inset in its broadcasts. Disability organisations said that the cameras hardly show the interpreters.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://inclusivenews.com.ng/disability-advocates-urge-national-assembly-to-deepen-inclusion-efforts/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Inclusive News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-07-29-sign-language-interpreters-attend-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Sign-language interpreters attend plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update has-image" id="2025-04-16-plac-opens-a-repository-of-legislative-records" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-data has-image" id="2025-04-16-plac-opens-a-repository-of-legislative-records" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://placng.org/Legist/plac-production-launch-of-legislative-digital-platforms/" target="_blank" rel="noopener" title="PLAC Legist newsletter" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b50c69bca93c.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-04-16">2025-04-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">PLAC opens a repository of legislative records</h3>
         <p class="update-text">The Policy and Legal Advocacy Centre (PLAC) launched the PLAC Legislative Repository (repository.placlibrary.org), an online library of legislative documents, among them Votes and Proceedings and Order Papers that can be filtered by chamber and assembly; its Senate Votes and Proceedings start in 2005. PLAC launched a bill tracker and a tracker of the legislative agenda with it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://placng.org/Legist/plac-production-launch-of-legislative-digital-platforms/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PLAC Legist newsletter</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-16-plac-opens-a-repository-of-legislative-records" title="Copy link to this update" aria-label="Copy link to the update PLAC opens a repository of legislative records"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update has-image" id="2025-afrispeech-parliament-speech-test-set" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2025</h2><article class="update topic-data has-image" id="2025-afrispeech-parliament-speech-test-set" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2511.14255v1" target="_blank" rel="noopener" title="Intron Health paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/7dc01654e19d.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025">2025</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">AfriSpeech-Parliament speech test set</h3>
         <p class="update-text">Intron Health published AfriSpeech-Parliament on Hugging Face (gated, CC BY-NC-SA 4.0): 16-second clips from the YouTube channels of the parliaments of Ghana, Kenya, Nigeria and South Africa, with manual transcripts. It is a test set without video IDs or offsets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2511.14255v1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Intron Health paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-afrispeech-parliament-speech-test-set" title="Copy link to this update" aria-label="Copy link to the update AfriSpeech-Parliament speech test set"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-09-senate-approves-sign-language-interpreters-at-plenary">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-video" id="2024-05-09-senate-approves-sign-language-interpreters-at-plenary">
         <div class="update-meta">
           <time datetime="2024-05-09">2024-05-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Senate approves sign-language interpreters at plenary</h3>
         <p class="update-text">The Senate adopted a motion for sign-language interpreters during its plenary sittings and asked the National Commission for Persons with Disabilities to deploy them to the National Assembly.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://inclusivenews.com.ng/senate-approves-use-of-sign-language-interpreters-during-plenary-session/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Inclusive News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-09-senate-approves-sign-language-interpreters-at-plenary" title="Copy link to this update" aria-label="Copy link to the update Senate approves sign-language interpreters at plenary"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update" id="2023-11-14-house-agenda-plans-hansard-publication-and-document-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update topic-record" id="2023-11-14-house-agenda-plans-hansard-publication-and-document-portal">
         <div class="update-meta">
           <time datetime="2023-11-14">2023-11-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">House agenda plans Hansard publication and document portal</h3>
         <p class="update-text">The House of Representatives unveiled its legislative agenda for 2023–2027. It plans the timely publication of the Hansard, the digitisation of Order Papers, Votes and Proceedings and other records, a central portal for legislative documents including the Official Reports, and NASS TV streams of committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://placng.org/i/wp-content/uploads/2023/11/Legislative-Agenda-of-the-10th-House-of-Representatives.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House legislative agenda (PLAC copy)</span></a><a class="btn-link update-source" href="https://www.thisdaylive.com/2023/11/14/abbas-well-partner-tinubu-to-set-nigeria-on-development-path/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ThisDay article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-11-14-house-agenda-plans-hansard-publication-and-document-portal" title="Copy link to this update" aria-label="Copy link to the update House agenda plans Hansard publication and document portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update" id="2023-10-14-house-approves-sign-language-interpreters-at-plenary">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update topic-video" id="2023-10-14-house-approves-sign-language-interpreters-at-plenary">
         <div class="update-meta">
           <time datetime="2023-10-14">2023-10-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">House approves sign-language interpreters at plenary</h3>
         <p class="update-text">Speaker Tajudeen Abbas approved the engagement of sign-language interpreters during plenary sittings and other proceedings of the House of Representatives, announced by the chair of the House Committee on Disability, Bashiru Dawodu.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.withinnigeria.com/news/2023/10/14/reps-approve-sign-language-interpreters-at-plenary/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">WithinNigeria article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-10-14-house-approves-sign-language-interpreters-at-plenary" title="Copy link to this update" aria-label="Copy link to the update House approves sign-language interpreters at plenary"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-20-electronic-hansard-planned-for-early-2021">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-record" id="2020-11-20-electronic-hansard-planned-for-early-2021">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Electronic Hansard planned for early 2021</h3>
         <p class="update-text">The Clerk to the National Assembly, Ojo Amos, announced an electronic Hansard, the record of the debates, for the first quarter of 2021 as part of the e-parliament agenda, to reduce paper work.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.theconclaveng.com/nass-to-introduce-electronic-parliamentary-procedures-in-2021/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Conclave article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-electronic-hansard-planned-for-early-2021" title="Copy link to this update" aria-label="Copy link to the update Electronic Hansard planned for early 2021"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update" id="2019-01-31-nta-parliament-channel-airs-sittings-on-gotv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-video" id="2019-01-31-nta-parliament-channel-airs-sittings-on-gotv">
         <div class="update-meta">
           <time datetime="2019-01-31">2019-01-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">NTA Parliament channel airs sittings on GOtv</h3>
         <p class="update-text">MultiChoice added three channels of the state broadcaster NTA to its GOtv platform, among them NTA Parliament (GOtv channel 115), a 24-hour channel with live coverage of the sittings of the Senate, the House of Representatives and the state assemblies.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.thisdaylive.com/2019/02/06/multichoice-launches-3-nta-channels-on-gotv/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ThisDay article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-31-nta-parliament-channel-airs-sittings-on-gotv" title="Copy link to this update" aria-label="Copy link to the update NTA Parliament channel airs sittings on GOtv"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update" id="2017-11-07-house-streams-its-sittings-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update topic-video" id="2017-11-07-house-streams-its-sittings-live-on-youtube">
         <div class="update-meta">
           <time datetime="2017-11-07">2017-11-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">House streams its sittings live on YouTube</h3>
         <p class="update-text">The House of Representatives began streaming its plenary sittings live on its YouTube channel, on Twitter (@HouseNGR) and on Facebook (HouseNGR), starting with the 2018 budget presentation by the President.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20251007220936/https://africaprimenews.com/2017/11/06/nigerias-house-reps-commences-live-streaming-proceedings-via-youtube-twitter-facebook/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Africa Prime News article (Wayback copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-11-07-house-streams-its-sittings-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update House streams its sittings live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update" id="2016-10-25-senate-streams-its-sittings-live-on-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update topic-video" id="2016-10-25-senate-streams-its-sittings-live-on-facebook">
         <div class="update-meta">
           <time datetime="2016-10-25">2016-10-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Senate streams its sittings live on Facebook</h3>
         <p class="update-text">After a test run on the Senate President&#39;s Facebook page on 2016-10-19, the Senate began streaming its plenary sittings live on Facebook.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://techpoint.africa/general/nigerian-senate-on-facebook-live/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Techpoint article</span></a><a class="btn-link update-source" href="https://qz.com/africa/818556/the-nigerian-senate-is-live-streaming-its-legislative-sessions-on-facebook" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Quartz article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-25-senate-streams-its-sittings-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update Senate streams its sittings live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-19-assembly-plans-its-own-radio-and-tv-stations">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-video" id="2015-10-19-assembly-plans-its-own-radio-and-tv-stations">
         <div class="update-meta">
           <time datetime="2015-10-19">2015-10-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Assembly plans its own radio and TV stations</h3>
         <p class="update-text">Speaker Yakubu Dogara said the National Assembly was working towards radio and television stations of its own for parliamentary business, because public and private stations were too expensive and restrictive for the parliament.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.icirnigeria.org/national-assembly-to-establish-radio-tv-stations-dogara-says/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ICIR article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-19-assembly-plans-its-own-radio-and-tv-stations" title="Copy link to this update" aria-label="Copy link to the update Assembly plans its own radio and TV stations"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2015-10-13-senate-streams-its-sittings-live-online">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2015-10-13-senate-streams-its-sittings-live-online">
         <div class="update-meta">
           <time datetime="2015-10-13">2015-10-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><span class="update-parliament">National Assembly of Nigeria</span></span>
         </div>
         <h3 class="update-title">Senate streams its sittings live online</h3>
@@ -383,7 +413,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

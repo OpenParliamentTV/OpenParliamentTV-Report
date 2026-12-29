@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Montenegro">
   <meta property="og:description" content="14 updates on video technology, transcripts and open data of the Parliament of Montenegro: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ME/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ME.jpg?v=2bb3734211">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ME.jpg?v=d34fb85f4c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Montenegro, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Montenegro">
   <meta name="twitter:description" content="14 updates on video technology, transcripts and open data of the Parliament of Montenegro: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ME.jpg?v=2bb3734211">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ME.jpg?v=d34fb85f4c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,129 +198,143 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update has-image" id="2026-03-fes-parly-charts-the-debates-of-three-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-data has-image" id="2026-03-fes-parly-charts-the-debates-of-three-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://democracy.fes.de/parly.html" target="_blank" rel="noopener" title="FES PARLY page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/9785acc4c871.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-03">2026-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a></span>
         </div>
         <h3 class="update-title">FES PARLY charts the debates of three parliaments</h3>
         <p class="update-text">The Friedrich-Ebert-Stiftung published version 2.0 of PARLY, which searches and charts the plenary speeches of the Dáil Éireann (1919–2025, from the Oireachtas API), the Parliament of Montenegro (2021–2025, from the subtitle data of the sitting videos in the parliament&#39;s API) and the National Assembly of Serbia (2013–2025, from otvoreniparlament.rs) by term, speaker, party and gender. A hit opens the speeches that contain the term.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://democracy.fes.de/parly.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">FES PARLY page</span></a><a class="btn-link update-source" href="https://democracy.fes.de/parly-me" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">FES PARLY Montenegro page</span></a><a class="btn-link update-source" href="https://democracy.fes.de/parly-rs.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">FES PARLY Serbia page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-fes-parly-charts-the-debates-of-three-parliaments" title="Copy link to this update" aria-label="Copy link to the update FES PARLY charts the debates of three parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update" id="2023-12-15-ndi-workshop-on-the-parliaments-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update topic-data" id="2023-12-15-ndi-workshop-on-the-parliaments-open-data">
         <div class="update-meta">
           <time datetime="2023-12-15">2023-12-15</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">NDI workshop on the parliament&#39;s open data</h3>
         <p class="update-text">The National Democratic Institute held a workshop for the parliament&#39;s staff in Podgorica on how open data can strengthen the parliament, led by the open data expert Jean-Noé Landry, on the data the parliament&#39;s services produce and their users.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/realizovana-radionica-na-temu-otvoreni-parlament-kako-otvoreni-podaci-mogu-da-osnaze-instituciju-parlamenta" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-12-15-ndi-workshop-on-the-parliaments-open-data" title="Copy link to this update" aria-label="Copy link to the update NDI workshop on the parliament&#39;s open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-09-stenographic-notes-digitised-available-only-on-request">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-record" id="2023-02-09-stenographic-notes-digitised-available-only-on-request">
         <div class="update-meta">
           <time datetime="2023-02-09">2023-02-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Stenographic notes digitised, available only on request</h3>
         <p class="update-text">With OSCE support, the parliament&#39;s library and archive digitised the stenographic notes of the sittings of 1991–2008 into an application searchable by date, convocation, sitting, party and speaker; the notes are available only on request to the parliament. By the end of 2023, the notes of 1944–2012 were scanned and converted to text by OCR (over 75,000 pages).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://montenegro.osce.org/mission-to-montenegro/537212" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OSCE Mission to Montenegro news item</span></a><a class="btn-link update-source" href="https://api.skupstina.me/media/files/1728310229-izvjestaj-o-radu-skupstine-crne-gore-za-2023-godini.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro activity report 2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-09-stenographic-notes-digitised-available-only-on-request" title="Copy link to this update" aria-label="Copy link to the update Stenographic notes digitised, available only on request"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-26-parliamentary-channel-streamed-live-on-the-rtcg-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-video" id="2022-05-26-parliamentary-channel-streamed-live-on-the-rtcg-portal">
         <div class="update-meta">
           <time datetime="2022-05-26">2022-05-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Parliamentary Channel streamed live on the RTCG portal</h3>
         <p class="update-text">RTCG began streaming the Parliamentary Channel live on its portal rtcg.me, with plenary sittings and committee sittings live and in reruns.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://rtcg.me/tv/Izdvajamo/364314/parlamentarni-kanal-od-danas-uzivo-na-portalu.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTCG news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-26-parliamentary-channel-streamed-live-on-the-rtcg-portal" title="Copy link to this update" aria-label="Copy link to the update Parliamentary Channel streamed live on the RTCG portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update" id="2021-03-25-rtcg-parliamentary-channel-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update topic-video" id="2021-03-25-rtcg-parliamentary-channel-goes-on-air">
         <div class="update-meta">
           <time datetime="2021-03-25">2021-03-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">RTCG Parliamentary Channel goes on air</h3>
         <p class="update-text">RTCG started the Parliamentary Channel (Parlamentarni kanal, later TVCG 3) together with the parliament, as a pilot with plenary and committee sittings live and in reruns. The parliament added sign language interpretation for selected sittings, from the Prime Minister&#39;s question time on the same day.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/parlamentarni-kanal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro announcement</span></a><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/poceo-sa-radom-parlamentarni-kanal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-25-rtcg-parliamentary-channel-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update RTCG Parliamentary Channel goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2021-03-23-chronology-of-debates-links-speeches-to-video">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2021-03-23-chronology-of-debates-links-speeches-to-video">
         <div class="update-meta">
           <time datetime="2021-03-23">2021-03-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Chronology of debates links speeches to video</h3>
         <p class="update-text">With its new website, the parliament opened the chronology of debates (Hronologija rasprave): the authorised phonographic record of each plenary sitting, speech by speech in speaking order, each linked to its position in the sitting&#39;s recording on the official YouTube channel. The website loads it from a JSON API with the text, the YouTube ID and the start offset of each speech.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/skupstina-dostupna-na-novoj-internet-prezentaciji" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro news item on the new website</span></a><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/na-novom-sajtu-skupstine-dostupna-rubrika-hronologija-rasprave" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-23-chronology-of-debates-links-speeches-to-video" title="Copy link to this update" aria-label="Copy link to the update Chronology of debates links speeches to video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2021</h2><article class="update" id="2021-02-08-rtcg-announces-a-parliamentary-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2021</h2><article class="update topic-video" id="2021-02-08-rtcg-announces-a-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2021-02-08">2021-02-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">RTCG announces a parliamentary TV channel</h3>
         <p class="update-text">The public broadcaster RTCG announced a fourth TVCG channel, the Parliamentary Channel (Parlamentarni kanal), to carry plenary sittings, committee sittings and other parliamentary events live, under an agreement with the parliament, the media regulator AEM and the broadcasting centre RDC.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://safejournalists.net/me/tvcg-pokrece-parlamentarni-kanal/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SafeJournalists news item quoting RTCG</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-02-08-rtcg-announces-a-parliamentary-tv-channel" title="Copy link to this update" aria-label="Copy link to the update RTCG announces a parliamentary TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update" id="2020-10-27-committee-sittings-streamed-on-youtube-and-social-media">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update topic-video" id="2020-10-27-committee-sittings-streamed-on-youtube-and-social-media">
         <div class="update-meta">
           <time datetime="2020-10-27">2020-10-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Committee sittings streamed on YouTube and social media</h3>
         <p class="update-text">From 2020-10-27, committee sittings are streamed on the parliament&#39;s social media accounts. The activity report for 2020 names the YouTube channel, live and as recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.skupstina.me/me/clanci/od-danas-sjednice-radnih-tijela-i-putem-drustvenih-mreza" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro news item</span></a><a class="btn-link update-source" href="https://api.skupstina.me/media/files/1618320245-izvjestaj-o-radu-za-2020-godinu.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro activity report 2020</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-10-27-committee-sittings-streamed-on-youtube-and-social-media" title="Copy link to this update" aria-label="Copy link to the update Committee sittings streamed on YouTube and social media"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update" id="2013-05-website-skupstina-me-redesigned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update topic-websites" id="2013-05-website-skupstina-me-redesigned">
         <div class="update-meta">
           <time datetime="2013-05">2013-05</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Website skupstina.me redesigned</h3>
         <p class="update-text">The parliament&#39;s IT section relaunched skupstina.me with a new design and more content, in operation from 2013-05. The site gives the voting lists, the live stream of all sittings and the link to the YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://api.skupstina.me/media/files/1606259076-izvjestaj-o-radu-skupstine-za-2013-godinu.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro activity report 2013</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-05-website-skupstina-me-redesigned" title="Copy link to this update" aria-label="Copy link to the update Website skupstina.me redesigned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update" id="2012-12-04-youtube-channel-publishes-recordings-of-all-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update topic-video" id="2012-12-04-youtube-channel-publishes-recordings-of-all-sittings">
         <div class="update-meta">
           <time datetime="2012-12-04">2012-12-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">YouTube channel publishes recordings of all sittings</h3>
         <p class="update-text">The parliament started its YouTube channel (youtube.com/user/SkupstinaCrneGore) with the video recordings of all sittings of the 25th convocation, constituted in 2012-11, and of other parliamentary events.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://api.skupstina.me/media/files/1606258922-izvjestaj-o-radu-u-2012.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro activity report 2012</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-12-04-youtube-channel-publishes-recordings-of-all-sittings" title="Copy link to this update" aria-label="Copy link to the update YouTube channel publishes recordings of all sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2012</h2><article class="update" id="2012-07-25-law-amendment-to-allow-an-rtcg-parliamentary-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2012</h2><article class="update topic-video" id="2012-07-25-law-amendment-to-allow-an-rtcg-parliamentary-channel">
         <div class="update-meta">
           <time datetime="2012-07-25">2012-07-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Law amendment to allow an RTCG parliamentary channel</h3>
         <p class="update-text">Parliament was to adopt an amendment to the law on public broadcasting services that lets the public broadcaster RTCG carry a parliamentary TV channel over cable and other electronic communications networks, with the channel expected from autumn 2012.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.slobodnaevropa.org/a/24655813.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Radio Free Europe article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-07-25-law-amendment-to-allow-an-rtcg-parliamentary-channel" title="Copy link to this update" aria-label="Copy link to the update Law amendment to allow an RTCG parliamentary channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2010</h2><article class="update" id="2010-06-17-plenary-sittings-streamed-live-on-the-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2010</h2><article class="update topic-video" id="2010-06-17-plenary-sittings-streamed-live-on-the-website">
         <div class="update-meta">
           <time datetime="2010-06-17">2010-06-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Plenary sittings streamed live on the website</h3>
         <p class="update-text">From 2010-06-17, the plenary sittings could be followed live on skupstina.me, which the parliament relaunched in 2010 with live streams of the plenary sittings and of part of the committee sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://api.skupstina.me/media/files/1606258709-izvjestaj-o-radu-skupstine-crne-gore-za-2010-godinu.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Montenegro activity report 2010</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-06-17-plenary-sittings-streamed-live-on-the-website" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings streamed live on the website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update" id="2010-03-03-parliament-produces-its-own-plenary-tv-signal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update topic-video" id="2010-03-03-parliament-produces-its-own-plenary-tv-signal">
         <div class="update-meta">
           <time datetime="2010-03-03">2010-03-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><span class="update-parliament">Parliament of Montenegro</span></span>
         </div>
         <h3 class="update-title">Parliament produces its own plenary TV signal</h3>
@@ -328,7 +352,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

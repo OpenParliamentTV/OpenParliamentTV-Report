@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Legislative Assembly of Tonga">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Legislative Assembly of Tonga: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TO/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TO.jpg?v=ad0e6bf182">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TO.jpg?v=0ee64fd798">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Legislative Assembly of Tonga, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Legislative Assembly of Tonga">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Legislative Assembly of Tonga: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TO.jpg?v=ad0e6bf182">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TO.jpg?v=0ee64fd798">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-26-live-audio-stream-of-the-sittings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-video" id="2024-02-26-live-audio-stream-of-the-sittings">
         <div class="update-meta">
           <time datetime="2024-02-26">2024-02-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TO/" data-code="TO" title="Show only the updates concerning Legislative Assembly of Tonga">TO</a><span class="update-parliament">Legislative Assembly of Tonga</span></span>
         </div>
         <h3 class="update-title">Live audio stream of the sittings</h3>
         <p class="update-text">The Legislative Assembly of Tonga started a live audio stream of its sittings on its website, its Facebook page and its YouTube channel. The website&#39;s audio page keeps no recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20260214230809/https://parliament.gov.to/en/media-centre/latest-news/legislative-assembly-of-tonga-to-live-stream-audio-of-parliamentary-debates" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Assembly of Tonga news item (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-26-live-audio-stream-of-the-sittings" title="Copy link to this update" aria-label="Copy link to the update Live audio stream of the sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update" id="2023-08-16-assembly-stops-paying-for-live-radio-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update topic-video" id="2023-08-16-assembly-stops-paying-for-live-radio-broadcasts">
         <div class="update-meta">
           <time datetime="2023-08-16">2023-08-16</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TO/" data-code="TO" title="Show only the updates concerning Legislative Assembly of Tonga">TO</a><span class="update-parliament">Legislative Assembly of Tonga</span></span>
         </div>
         <h3 class="update-title">Assembly stops paying for live radio broadcasts</h3>
         <p class="update-text">Speaker Lord Fakafanua told the House that the Legislative Assembly no longer pays for the daily live radio broadcast of its sittings by Radio Tonga and Broadcom; neither station carried the sitting of 15 August, and one station carried those of 16 and 17 August. The Assembly&#39;s press release of 30 August says that the two designated stations broadcast from the Assembly&#39;s premises and decide each day whether to carry the sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://matangitonga.to/2023/09/04/disruption-public-information-parliament-concern" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Matangi Tonga report</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20241111014813/https://parliament.gov.to/media-centre/press-releases/parliament-did-not-silence-the-live-radio-broadcasting-of-parliament-debates-on-the-auditor-generals-report" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Assembly press release (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-08-16-assembly-stops-paying-for-live-radio-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Assembly stops paying for live radio broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update" id="2018-12-11-hansard-staff-trained-on-the-ftr-recording-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update topic-record" id="2018-12-11-hansard-staff-trained-on-the-ftr-recording-system">
         <div class="update-meta">
           <time datetime="2018-12-11">2018-12-11</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TO/" data-code="TO" title="Show only the updates concerning Legislative Assembly of Tonga">TO</a><span class="update-parliament">Legislative Assembly of Tonga</span></span>
         </div>
         <h3 class="update-title">Hansard staff trained on the FTR recording system</h3>
         <p class="update-text">Three staff of the Legislative Assembly&#39;s Hansard division trained at the Parliament of Victoria on the For The Record (FTR) system for recording and transcribing the proceedings, with UNDP support. The division moves from Express Scribe to FTR because Cyclone Gita destroyed most of its recording equipment in 2018-02; the Parliament of South Australia donated Hansard, sound and archive storage equipment, handed over on 2018-03-08.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20240823061129/https://parliament.gov.to/media-centre/latest-news/latest-news-in-english/666-la-hansard-catching-up-with-technology" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Assembly news item (Wayback capture)</span></a><a class="btn-link update-source" href="https://www.undp.org/pacific/speeches/handover-event-tongas-legislative-assembly-premises" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP speech at the equipment handover</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-12-11-hansard-staff-trained-on-the-ftr-recording-system" title="Copy link to this update" aria-label="Copy link to the update Hansard staff trained on the FTR recording system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update" id="2010-04-08-assemblys-reform-debates-broadcast-live-on-radio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update topic-video" id="2010-04-08-assemblys-reform-debates-broadcast-live-on-radio">
         <div class="update-meta">
           <time datetime="2010-04-08">2010-04-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TO/" data-code="TO" title="Show only the updates concerning Legislative Assembly of Tonga">TO</a><span class="update-parliament">Legislative Assembly of Tonga</span></span>
         </div>
         <h3 class="update-title">Assembly&#39;s reform debates broadcast live on radio</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

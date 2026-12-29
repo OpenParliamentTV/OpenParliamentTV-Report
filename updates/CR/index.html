@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Legislative Assembly of Costa Rica">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the Legislative Assembly of Costa Rica: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/CR/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CR.jpg?v=a605dd0cc2">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CR.jpg?v=ecff996609">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Legislative Assembly of Costa Rica, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Legislative Assembly of Costa Rica">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the Legislative Assembly of Costa Rica: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CR.jpg?v=a605dd0cc2">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CR.jpg?v=ecff996609">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,137 +198,152 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><button type="button" class="type-badge update-more" aria-expanded="false">+11 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><a class="type-badge update-code" href="../EC/" data-code="EC" title="Show only the updates concerning National Assembly of Ecuador">EC</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../PA/" data-code="PA" title="Show only the updates concerning National Assembly of Panama">PA</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a></span></span>
         </div>
         <h3 class="update-title">ParlaIbero corpora of plenary speeches in 16 countries</h3>
         <p class="update-text">Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VRPUFU" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaIbero-PT Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries" title="Copy link to this update" aria-label="Copy link to the update ParlaIbero corpora of plenary speeches in 16 countries"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-27-legislative-information-system-relaunched-as-sil-web" style="--image-width:800;--image-height:450">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-websites has-image" id="2025-10-27-legislative-information-system-relaunched-as-sil-web" style="--image-width:800;--image-height:450">
         <a class="update-image" href="https://www.youtube.com/watch?v=W_lEE-zW5IY" target="_blank" rel="noopener" title="Asamblea Legislativa induction video" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/78c0fe7154be.webp" width="800" height="450" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-27">2025-10-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Legislative Information System relaunched as SIL WEB</h3>
         <p class="update-text">The Assembly opened its new Legislative Information System, SIL WEB, which brings together the information on the law-making process, starting with the bill files (expedientes). In an induction workshop it published on 2025-12-02, the Assembly showed how to find bills, motions, actas, votes and laws in the SIL.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.diarioextra.com/noticia/ciudadanos-podran-consultar-expedientes-legislativos-en-nuevo-sitio/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diario Extra article</span></a><a class="btn-link update-source" href="https://www.youtube.com/watch?v=W_lEE-zW5IY" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asamblea Legislativa induction video</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-27-legislative-information-system-relaunched-as-sil-web" title="Copy link to this update" aria-label="Copy link to the update Legislative Information System relaunched as SIL WEB"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update" id="2025-04-open-parliament-policy-targets-interpreted-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-video" id="2025-04-open-parliament-policy-targets-interpreted-plenary-sittings">
         <div class="update-meta">
           <time datetime="2025-04">2025-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Open parliament policy targets interpreted plenary sittings</h3>
         <p class="update-text">Version 2.0 of the Assembly&#39;s open parliament policy, in force from 2025-05-01 for five years, sets the target of a sign language (LESCO) interpreter or other accessibility means in 95% of the plenary sittings. It also plans the publication of the documents on the website in open formats.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20260204001244/https://www.asamblea.go.cr/pa/Documentos%20compartidos/Poli%CC%81tica_Institucional_de_Parlamento_Abierto_2019.docx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asamblea Legislativa open parliament policy (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-open-parliament-policy-targets-interpreted-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Open parliament policy targets interpreted plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update" id="2024-plenary-broadcasts-carry-sign-language-interpretation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update topic-video" id="2024-plenary-broadcasts-carry-sign-language-interpretation">
         <div class="update-meta">
           <time datetime="2024">2024</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Plenary broadcasts carry sign language interpretation</h3>
         <p class="update-text">The Assembly&#39;s annual report for 2023–2024 states, without a start date, that the plenary sittings and other activities are broadcast with sign language (LESCO) interpretation on cable television, YouTube and social media, and that the cable channels carry the TV Legislativa signal around the clock. The interpreter was already expected at the sittings in 2020: a member objected to the interpreter&#39;s absence at the first sitting in the new building on 2020-10-19.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://repositorio.ciem.ucr.ac.cr/handle/123456789/728" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asamblea Legislativa annual report 2023–2024</span></a><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/catalina-montero-califica-de-acto-de-discriminacion-ausencia-de-interprete-de-lesco/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-plenary-broadcasts-carry-sign-language-interpretation" title="Copy link to this update" aria-label="Copy link to the update Plenary broadcasts carry sign language interpretation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update" id="2023-10-11-sinart-licensed-to-broadcast-the-assemblys-audiovisual-content">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update topic-video" id="2023-10-11-sinart-licensed-to-broadcast-the-assemblys-audiovisual-content">
         <div class="update-meta">
           <time datetime="2023-10-11">2023-10-11</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">SINART licensed to broadcast the Assembly&#39;s audiovisual content</h3>
         <p class="update-text">The Assembly gave the state broadcaster SINART a free licence, for one year with automatic renewal, to broadcast and rebroadcast its audiovisual content on the free-to-air and subscription channel Canal 13, on the digital platforms that carry its signal, and on Radio Nacional (FM).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://repositorio.ciem.ucr.ac.cr/handle/123456789/728" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asamblea Legislativa annual report 2023–2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-10-11-sinart-licensed-to-broadcast-the-assemblys-audiovisual-content" title="Copy link to this update" aria-label="Copy link to the update SINART licensed to broadcast the Assembly&#39;s audiovisual content"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-01-delfino-cr-relaunches-its-asamblea-monitoring-platform">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-01-delfino-cr-relaunches-its-asamblea-monitoring-platform">
         <div class="update-meta">
           <time datetime="2021-05-01">2021-05-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Delfino.cr relaunches its Asamblea monitoring platform</h3>
         <p class="update-text">The news site Delfino.cr relaunched its Asamblea platform at delfino.cr/asamblea, funded by subscribers and donations, with each member&#39;s plenary attendance and votes, the bills with the history of their texts, and the committees.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://delfino.cr/2021/05/delfino-cr-relanza-asamblea-plataforma-de-fiscalizacion-del-trabajo-de-los-diputados" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Delfino.cr article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-01-delfino-cr-relaunches-its-asamblea-monitoring-platform" title="Copy link to this update" aria-label="Copy link to the update Delfino.cr relaunches its Asamblea monitoring platform"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-22-radio-nacional-contracted-to-broadcast-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-video" id="2019-10-22-radio-nacional-contracted-to-broadcast-plenary-sittings">
         <div class="update-meta">
           <time datetime="2019-10-22">2019-10-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Radio Nacional contracted to broadcast plenary sittings</h3>
         <p class="update-text">The Directorio awarded SINART a contract to broadcast the ordinary and extraordinary plenary sittings and the committees with full legislative powers on Radio Nacional (101.5 FM), with broadcasts to start by 2020-01. The tender followed a Constitutional Chamber ruling of 2018-09-14 that ordered the Assembly to carry its sittings on free media besides the internet and cable television.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://observador.cr/congreso-adjudica-transmisiones-del-plenario-al-sinart-por-c2a21125-millones-anuales/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Observador article</span></a><a class="btn-link update-source" href="https://delfino.cr/2019/10/vuelven-las-transmisiones-por-radio-sinart-y-congreso-se-reconcilian" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Delfino.cr article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-22-radio-nacional-contracted-to-broadcast-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Radio Nacional contracted to broadcast plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2019</h2><article class="update" id="2019-06-17-live-stream-on-the-assembly-website-ends">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2019</h2><article class="update topic-video" id="2019-06-17-live-stream-on-the-assembly-website-ends">
         <div class="update-meta">
           <time datetime="2019-06-17">2019-06-17</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Live stream on the Assembly website ends</h3>
         <p class="update-text">The stream of the sittings on the Assembly&#39;s website stopped on 2019-06-17, when the company that had provided it free of charge ended the service; the internet radio of the sittings ended as well. YouTube became the Assembly&#39;s main channel for the live sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://delfino.cr/2019/09/que-paso-ayer-en-la-asamblea-ahora-hay-que-pagar-television-por-cable-para-enterarse" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Delfino.cr column</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-06-17-live-stream-on-the-assembly-website-ends" title="Copy link to this update" aria-label="Copy link to the update Live stream on the Assembly website ends"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update" id="2018-05-09-delfino-cr-launches-the-asamblea-platform">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update topic-data" id="2018-05-09-delfino-cr-launches-the-asamblea-platform">
         <div class="update-meta">
           <time datetime="2018-05-09">2018-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Delfino.cr launches the #Asamblea platform</h3>
         <p class="update-text">The news site Delfino.cr launched #Asamblea at delfino.cr/asamblea, with profiles of the members, the committees, and the bills with their texts and each member&#39;s vote. It announced a record of the votes and statistics on the members&#39; plenary attendance, which it was already tracking.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://delfino.cr/2018/05/edicion-especial-barra-prensa-les-presentamos-asamblea" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Delfino.cr article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-05-09-delfino-cr-launches-the-asamblea-platform" title="Copy link to this update" aria-label="Copy link to the update Delfino.cr launches the #Asamblea platform"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update" id="2017-01-30-radio-nacional-stops-broadcasting-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update topic-video" id="2017-01-30-radio-nacional-stops-broadcasting-plenary-sittings">
         <div class="update-meta">
           <time datetime="2017-01-30">2017-01-30</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Radio Nacional stops broadcasting plenary sittings</h3>
         <p class="update-text">The state broadcaster SINART stopped carrying the plenary sittings on Radio Nacional (101.5 FM) and on its stream, after the Assembly had refused a higher price and left its fees unpaid since 2016-08. From then on the sittings were carried only on the internet and on cable television.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/sinart-rompe-con-el-congreso-por-millonaria-deuda-y-no-transmitira-mas-las-sesiones-del-plenario/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-01-30-radio-nacional-stops-broadcasting-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Radio Nacional stops broadcasting plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-20-ice-contract-planned-for-radio-tv-and-streaming">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-video" id="2016-12-20-ice-contract-planned-for-radio-tv-and-streaming">
         <div class="update-meta">
           <time datetime="2016-12-20">2016-12-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">ICE contract planned for radio, TV and streaming</h3>
         <p class="update-text">The Directorio ordered the administration to contract the state telecom operator ICE, for ten months, for an integrated service of radio, television and streaming of the Assembly&#39;s sittings. In 2017-03 ICE described its offer as a legislative TV channel on its kölbi TV grid, streaming, and radio over the internet and FM through a partner.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/sinart-rompe-con-el-congreso-por-millonaria-deuda-y-no-transmitira-mas-las-sesiones-del-plenario/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article on the decision</span></a><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/ice-niega-que-vaya-a-alquilar-frecuencia-fm-para-transmitir-sesiones-de-los-diputados/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article on the ICE offer</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-20-ice-contract-planned-for-radio-tv-and-streaming" title="Copy link to this update" aria-label="Copy link to the update ICE contract planned for radio, TV and streaming"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-18-redesigned-assembly-website-to-go-live-in-june">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-websites" id="2016-05-18-redesigned-assembly-website-to-go-live-in-june">
         <div class="update-meta">
           <time datetime="2016-05-18">2016-05-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Redesigned Assembly website to go live in June</h3>
         <p class="update-text">The Assembly announced that its redesigned website, built by DATASOFT, would go live in 2016-06, with a document search and the progress of bills. Its executive director said the site would show how each member voted on a bill.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/nuevo-sitio-web-de-la-asamblea-legislativa-permitira-mas-interaccion-de-usuarios/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article</span></a><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/rediseno-del-sitio-web-de-la-asamblea-legislativa-costo-67-millones/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article on the cost</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-05-18-redesigned-assembly-website-to-go-live-in-june" title="Copy link to this update" aria-label="Copy link to the update Redesigned Assembly website to go live in June"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update" id="2016-04-28-contract-for-e-voting-video-and-transcription-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update topic-general" id="2016-04-28-contract-for-e-voting-video-and-transcription-system">
         <div class="update-meta">
           <time datetime="2016-04-28">2016-04-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Contract for e-voting, video and transcription system</h3>
         <p class="update-text">The Assembly awarded Más Música Internacional a contract for an electronic voting system in the plenary, to be installed in 2016-07, with each member&#39;s votes recorded on a public website. The tender (2016LA-0000-13-01) also covered floor management, sound, video and cameras, quorum control and transcription; in 2019-04 the Assembly planned to replace the system in its new building.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/costarricenses-podran-saber-como-votaron-sus-diputados-los-proyectos-de-ley/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article</span></a><a class="btn-link update-source" href="https://crhoy.com/nacionales/asamblea-gasto-119-millones-en-equipo-pero-presupuesta-otro-por-2-millones/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CRHoy.com article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-04-28-contract-for-e-voting-video-and-transcription-system" title="Copy link to this update" aria-label="Copy link to the update Contract for e-voting, video and transcription system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update" id="2016-03-10-parlamento-abierto-page-with-attendance-and-committee-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update topic-data" id="2016-03-10-parlamento-abierto-page-with-attendance-and-committee-streams">
         <div class="update-meta">
           <time datetime="2016-03-10">2016-03-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Parlamento Abierto page with attendance and committee streams</h3>
         <p class="update-text">A Parlamento Abierto link on the Assembly&#39;s website opened a database, updated every two weeks, with the members&#39; pay, travel and use of official vehicles, their attendance in committees and the plenary, and live streams of the committees.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elmundo.cr/costa-rica/costarricenses-tendran-al-alcance-de-un-link-informacion-sobre-diputados/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Mundo CR article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-03-10-parlamento-abierto-page-with-attendance-and-committee-streams" title="Copy link to this update" aria-label="Copy link to the update Parlamento Abierto page with attendance and committee streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-open-parliament-plan-promises-committee-streams-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-video" id="2015-10-open-parliament-plan-promises-committee-streams-open-data">
         <div class="update-meta">
           <time datetime="2015-10">2015-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><span class="update-parliament">Legislative Assembly of Costa Rica</span></span>
         </div>
         <h3 class="update-title">Open parliament plan promises committee streams, open data</h3>
@@ -336,7 +361,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

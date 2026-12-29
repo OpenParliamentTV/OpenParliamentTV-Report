@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Assembly of the Republic of Portugal">
   <meta property="og:description" content="25 updates on video technology, transcripts and open data of the Assembly of the Republic of Portugal: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/PT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PT.jpg?v=5f892fcce9">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PT.jpg?v=289aba1797">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Assembly of the Republic of Portugal, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Assembly of the Republic of Portugal">
   <meta name="twitter:description" content="25 updates on video technology, transcripts and open data of the Assembly of the Republic of Portugal: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PT.jpg?v=5f892fcce9">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PT.jpg?v=289aba1797">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,230 +198,255 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-data has-image" id="2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento" target="_blank" rel="noopener" title="dataset card on Hugging Face" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/5f2f85f23426.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-23">2026-11-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Democrac_IA corpus of plenary debates by speech</h3>
         <p class="update-text">Democrac_IA was published on Hugging Face: the plenary debates of the Diário da Assembleia da República, I Série, from 2006-11-07 to 2026-10-27 (X to XVII legislature): 603,043 interventions from 2,008 issues, each with the speaker and the party. The code is on GitHub.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/brunuu/Democria_IA_Dataset_Parlamento" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-23-democrac-ia-corpus-of-plenary-debates-by-speech" title="Copy link to this update" aria-label="Copy link to the update Democrac_IA corpus of plenary debates by speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><button type="button" class="type-badge update-more" aria-expanded="false">+11 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><a class="type-badge update-code" href="../EC/" data-code="EC" title="Show only the updates concerning National Assembly of Ecuador">EC</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../PA/" data-code="PA" title="Show only the updates concerning National Assembly of Panama">PA</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a></span></span>
         </div>
         <h3 class="update-title">ParlaIbero corpora of plenary speeches in 16 countries</h3>
         <p class="update-text">Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VRPUFU" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaIbero-PT Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries" title="Copy link to this update" aria-label="Copy link to the update ParlaIbero corpora of plenary speeches in 16 countries"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-26-falar-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-26-falar-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.27062" target="_blank" rel="noopener" title="INESC-ID paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/2f11e7239ef4.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-26">2026-05-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">FalAR aligned speech corpus</h3>
         <p class="update-text">INESC-ID published FalAR on Hugging Face (CC BY 4.0): about 5,800 hours of Assembly of the Republic plenary speech from about 20 years, cut from the per-intervention videos of the audiovisual archive into segments of up to 30 seconds and aligned with the Diário text, with speaker metadata for 4,850 hours.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.27062" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">INESC-ID paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-26-falar-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update FalAR aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-14-upgrade-of-on-the-fly-video-segmentation-contracted">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-video" id="2026-04-14-upgrade-of-on-the-fly-video-segmentation-contracted">
         <div class="update-meta">
           <time datetime="2026-04-14">2026-04-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Upgrade of on-the-fly video segmentation contracted</h3>
         <p class="update-text">The Assembly bought from Clustermedia Labs (direct award) an upgrade of the on-the-fly video segmentation solution it uses. Clustermedia Labs also maintains the ARTV online video platform under contracts of 2021 and 2024.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=14610865" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">base.gov.pt contract record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-14-upgrade-of-on-the-fly-video-segmentation-contracted" title="Copy link to this update" aria-label="Copy link to the update Upgrade of on-the-fly video segmentation contracted"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update" id="2026-02-11-portuguese-parliament-plenary-speeches-1976-2026">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-data" id="2026-02-11-portuguese-parliament-plenary-speeches-1976-2026">
         <div class="update-meta">
           <time datetime="2026-02-11">2026-02-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Portuguese Parliament plenary speeches, 1976–2026</h3>
         <p class="update-text">Manuel João Cruz published the speaker turns of the plenary sessions of the Assembly of the Republic from 1976 to 2026-01 on Harvard Dataverse (CC BY 4.0), with speaker, party, date and full text per intervention.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/H2FEKM" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-11-portuguese-parliament-plenary-speeches-1976-2026" title="Copy link to this update" aria-label="Copy link to the update Portuguese Parliament plenary speeches, 1976–2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update" id="2024-11-21-staar-transcribes-plenary-and-committee-meetings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update topic-ai" id="2024-11-21-staar-transcribes-plenary-and-committee-meetings">
         <div class="update-meta">
           <time datetime="2024-11-21">2024-11-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">STAAR transcribes plenary and committee meetings</h3>
         <p class="update-text">STAAR, an automatic transcription system designed by the Assembly&#39;s IT directorate with OpenAI technology, transcribes plenary and committee meetings as a first draft that the editors of the Diário revise. It runs on internal servers and its output is not published. The Assembly&#39;s 2024 management report states that STAAR was extended to all committees that year.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://pplware.sapo.pt/internet/assembleia-da-republica-ja-tem-sistema-de-transcricao-atraves-de-ia/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Pplware article</span></a><a class="btn-link update-source" href="https://www.parlamento.pt/GestaoAR/Documents/oar/RelCGAR2024.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly management report 2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-11-21-staar-transcribes-plenary-and-committee-meetings" title="Copy link to this update" aria-label="Copy link to the update STAAR transcribes plenary and committee meetings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update" id="2024-01-04-gpus-bought-for-transcribing-parliamentary-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update topic-ai" id="2024-01-04-gpus-bought-for-transcribing-parliamentary-debates">
         <div class="update-meta">
           <time datetime="2024-01-04">2024-01-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">GPUs bought for transcribing parliamentary debates</h3>
         <p class="update-text">The Assembly bought enterprise GPUs for the transcription of parliamentary debates from Digibéria (prior consultation).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=10430719" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">base.gov.pt contract record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-01-04-gpus-bought-for-transcribing-parliamentary-debates" title="Copy link to this update" aria-label="Copy link to the update GPUs bought for transcribing parliamentary debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2023-07-canal-parlamento-plans-ai-transcription-and-live-subtitles">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2023-07-canal-parlamento-plans-ai-transcription-and-live-subtitles">
         <div class="update-meta">
           <time datetime="2023-07">2023-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Canal Parlamento plans AI transcription and live subtitles</h3>
         <p class="update-text">In an account of the channel&#39;s history, the Assembly&#39;s ComunicAR newsletter states that an audio version of Canal Parlamento and AI tools for production and archive are planned: speech-to-text, live subtitling and keywords for automatic cataloguing and indexing.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://app.parlamento.pt/comunicar/V1/202307/91/artigos/art1.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ComunicAR newsletter</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-canal-parlamento-plans-ai-transcription-and-live-subtitles" title="Copy link to this update" aria-label="Copy link to the update Canal Parlamento plans AI transcription and live subtitles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update" id="2023-05-10-parlamentopt-corpus-of-parliamentary-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update topic-data" id="2023-05-10-parlamentopt-corpus-of-parliamentary-debates">
         <div class="update-meta">
           <time datetime="2023-05-10">2023-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">ParlamentoPT corpus of parliamentary debates</h3>
         <p class="update-text">PORTULAN CLARIN published ParlamentoPT on Hugging Face: the transcriptions of debates in the Assembly of the Republic, collected from the parliament&#39;s portal under its open data policy.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/PORTULAN/parlamento-pt" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PORTULAN dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-05-10-parlamentopt-corpus-of-parliamentary-debates" title="Copy link to this update" aria-label="Copy link to the update ParlamentoPT corpus of parliamentary debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update" id="2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update topic-data" id="2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers">
         <div class="update-meta">
           <time datetime="2022-09-09">2022-09-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a></span></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches dataset of eight chambers</h3>
         <p class="update-text">Christine Sylvester, Zachary Greene and Benedikt Ebing published ParlEE Plenary Speeches on Harvard Dataverse: the plenary speeches of the legislative chambers of Austria, Belgium, France, Germany, Hungary, Ireland, Portugal and the United Kingdom from 2009 to 2019, split into sentences with date, speaker and party.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/ZY3RV7" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches dataset of eight chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-09-canal-parlamento-cameras-for-more-rooms-contracted">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-video" id="2020-11-09-canal-parlamento-cameras-for-more-rooms-contracted">
         <div class="update-meta">
           <time datetime="2020-11-09">2020-11-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Canal Parlamento cameras for more rooms contracted</h3>
         <p class="update-text">After a public tender, the Assembly bought television production equipment from Amperel to extend Canal Parlamento&#39;s coverage to more rooms and to replace the plenary cameras.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=7268127" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">base.gov.pt contract record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-09-canal-parlamento-cameras-for-more-rooms-contracted" title="Copy link to this update" aria-label="Copy link to the update Canal Parlamento cameras for more rooms contracted"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update" id="2020-05-12-multichannel-digital-video-recording-system-contracted">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update topic-video" id="2020-05-12-multichannel-digital-video-recording-system-contracted">
         <div class="update-meta">
           <time datetime="2020-05-12">2020-05-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Multichannel digital video recording system contracted</h3>
         <p class="update-text">After a public tender, the Assembly bought a multichannel digital video recording system from Amperel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=7360403" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">base.gov.pt contract record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-05-12-multichannel-digital-video-recording-system-contracted" title="Copy link to this update" aria-label="Copy link to the update Multichannel digital video recording system contracted"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-26-ptparl-d-corpus-of-portuguese-parliament-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-data" id="2020-04-26-ptparl-d-corpus-of-portuguese-parliament-debates">
         <div class="update-meta">
           <time datetime="2020-04-26">2020-04-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">PTPARL-D corpus of Portuguese parliament debates</h3>
         <p class="update-text">PTPARL-D, presented on arXiv, is an annotated corpus of the debates of the Assembly of the Republic from 1976 to 2019.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2004.12502" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-26-ptparl-d-corpus-of-portuguese-parliament-debates" title="Copy link to this update" aria-label="Copy link to the update PTPARL-D corpus of Portuguese parliament debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update" id="2020-02-07-contract-for-a-new-audiovisual-archive-application">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update topic-video" id="2020-02-07-contract-for-a-new-audiovisual-archive-application">
         <div class="update-meta">
           <time datetime="2020-02-07">2020-02-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Contract for a new audiovisual archive application</h3>
         <p class="update-text">The Assembly contracted Metatheke Software (180 days) to develop and implement a new application for its audiovisual archive. Metatheke is credited with the design and development of av.parlamento.pt and maintains the Assembly&#39;s Catálogo Audiovisual and Debates Parlamentares applications.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.base.gov.pt/Base4/pt/detalhe/?type=contratos&amp;id=6645571" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">base.gov.pt contract record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-02-07-contract-for-a-new-audiovisual-archive-application" title="Copy link to this update" aria-label="Copy link to the update Contract for a new audiovisual archive application"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update" id="2018-03-22-relaunched-website-opens-xml-and-json-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update topic-data" id="2018-03-22-relaunched-website-opens-xml-and-json-open-data">
         <div class="update-meta">
           <time datetime="2018-03-22">2018-03-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Relaunched website opens XML and JSON open data</h3>
         <p class="update-text">The Assembly put a renewed parlamento.pt online, with a new content structure, a mobile layout, citizen participation platforms and open data for reuse: datasets in 17 thematic areas, split by legislature, in XML and JSON.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://app.parlamento.pt/comunicar/Seccao.aspx?ID=199" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ComunicAR newsletter</span></a><a class="btn-link update-source" href="https://publicacoes.bad.pt/revistas/index.php/cadernos/article/download/1931/pdf/5132" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Cadernos BAD article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-03-22-relaunched-website-opens-xml-and-json-open-data" title="Copy link to this update" aria-label="Copy link to the update Relaunched website opens XML and JSON open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-22-digital-parliament-report-recommends-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-data" id="2016-12-22-digital-parliament-report-recommends-open-data">
         <div class="update-meta">
           <time datetime="2016-12-22">2016-12-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Digital Parliament report recommends open data</h3>
         <p class="update-text">The Working Group for the Digital Parliament, set up on 2016-06-09, handed its activity report to the President of the Assembly. It recommends publishing the website&#39;s information in an open, structured format for download and reuse, renewing the website, and installing Canal Parlamento cameras in more committee rooms.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.pt/Paginas/2016/dezembro/Relatorio-de-Atividades-do-Grupo-de-Trabalho-para-o-Parlamento-Digital.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parlamento.pt news item</span></a><a class="btn-link update-source" href="https://www.parlamento.pt/sites/COM/XIIILEG/GTARPD/Documents/RelatorioGTPD.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">working group report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-22-digital-parliament-report-recommends-open-data" title="Copy link to this update" aria-label="Copy link to the update Digital Parliament report recommends open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update" id="2016-03-17-renewal-of-the-parlamento-pt-portal-announced">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2016</h2><article class="update topic-websites" id="2016-03-17-renewal-of-the-parlamento-pt-portal-announced">
         <div class="update-meta">
           <time datetime="2016-03-17">2016-03-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Renewal of the parlamento.pt portal announced</h3>
         <p class="update-text">The Assembly announced that it was renewing its internet portal and asked the public for suggestions until 2016-04-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.pt/Paginas/2016/marco/Renovacao-do-portal-da-Assembleia-da-Republica.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parlamento.pt news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-03-17-renewal-of-the-parlamento-pt-portal-announced" title="Copy link to this update" aria-label="Copy link to the update Renewal of the parlamento.pt portal announced"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update" id="2015-12-09-canal-parlamento-web-tv-with-parallel-live-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update topic-video" id="2015-12-09-canal-parlamento-web-tv-with-parallel-live-streams">
         <div class="update-meta">
           <time datetime="2015-12-09">2015-12-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Canal Parlamento Web TV with parallel live streams</h3>
         <p class="update-text">The Assembly launched a Web TV platform that became the Canal Parlamento website (canal.parlamento.pt). It streams the simultaneous meetings (committees, inquiry committees, events) live, not only the linear channel, and holds the recordings on demand with search, user alerts and favourites.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.pt/Paginas/2015/dezembro/ARTV-Canal-Parlamento-na-Web-TV.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parlamento.pt news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-12-09-canal-parlamento-web-tv-with-parallel-live-streams" title="Copy link to this update" aria-label="Copy link to the update Canal Parlamento Web TV with parallel live streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-sign-language-in-live-committee-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-video" id="2015-10-sign-language-in-live-committee-broadcasts">
         <div class="update-meta">
           <time datetime="2015-10">2015-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Sign language in live committee broadcasts</h3>
         <p class="update-text">Since the start of the XIII Legislature, Canal Parlamento has shown Portuguese Sign Language interpretation in its live broadcasts of committee meetings. Before, interpretation was given only in the broadcasts of plenary sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://app.parlamento.pt/comunicar/Seccao.aspx?ID=106" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ComunicAR newsletter</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-sign-language-in-live-committee-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Sign language in live committee broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2015</h2><article class="update" id="2015-07-debates-parlamentares-catalogue-moves-to-new-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2015</h2><article class="update topic-record" id="2015-07-debates-parlamentares-catalogue-moves-to-new-system">
         <div class="update-meta">
           <time datetime="2015-07">2015-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Debates Parlamentares catalogue moves to new system</h3>
         <p class="update-text">The Assembly put the Debates Parlamentares catalogue (debates.parlamento.pt) on a new information system that gives access to the records of the Portuguese parliaments from 1821 to the present. The Assembly&#39;s 2015 management report states that the new application went into production that year and was linked to the parliament&#39;s website through web services.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://app.parlamento.pt/comunicar/Seccao.aspx?ID=74" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ComunicAR newsletter</span></a><a class="btn-link update-source" href="https://www.parlamento.pt/GestaoAR/Documents/oar/RelCGAR2015.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly management report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-07-debates-parlamentares-catalogue-moves-to-new-system" title="Copy link to this update" aria-label="Copy link to the update Debates Parlamentares catalogue moves to new system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update" id="2012-12-27-canal-parlamento-starts-on-digital-terrestrial-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2012</h2><article class="update topic-video" id="2012-12-27-canal-parlamento-starts-on-digital-terrestrial-tv">
         <div class="update-meta">
           <time datetime="2012-12-27">2012-12-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Canal Parlamento starts on digital terrestrial TV</h3>
         <p class="update-text">ARTV Canal Parlamento began experimental free-to-air broadcasts on digital terrestrial television (TDT), on position 5 of the grid (7 in the Azores and Madeira), with regular broadcasts from 2013-01-03. Until then the channel was carried by cable operators and on the internet.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.dn.pt/arquivo/diario-de-noticias/canal-parlamento-estreia-se-hoje-em-sinal-aberto.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diário de Notícias article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-12-27-canal-parlamento-starts-on-digital-terrestrial-tv" title="Copy link to this update" aria-label="Copy link to the update Canal Parlamento starts on digital terrestrial TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2012-12-05-ptparl-corpus-of-portuguese-parliament-sessions">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2012-12-05-ptparl-corpus-of-portuguese-parliament-sessions">
         <div class="update-meta">
           <time datetime="2012-12-05">2012-12-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">PTPARL corpus of Portuguese parliament sessions</h3>
         <p class="update-text">ELRA released the PTPARL Corpus (ELRA-W0060) in its catalogue, free of charge: 1,076 adapted transcriptions of sessions of the Portuguese Parliament with 1,000,441 tokens, as plain text and as a CQPweb file with part-of-speech tags, lemmas and noun-phrase chunks. It is a subset of the Corpus of Reference of Contemporary Portuguese (CRPC), prepared as described by Généreux, Hendrickx and Mendes at PROPOR 2012.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://catalogue.elra.info/en-us/repository/browse/ELRA-W0060/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ELRA catalogue record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-12-05-ptparl-corpus-of-portuguese-parliament-sessions" title="Copy link to this update" aria-label="Copy link to the update PTPARL corpus of Portuguese parliament sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2011</h2><article class="update" id="2011-05-20-demo-cratica-site-with-plenary-transcripts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2011</h2><article class="update topic-data" id="2011-05-20-demo-cratica-site-with-plenary-transcripts">
         <div class="update-meta">
           <time datetime="2011-05-20">2011-05-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><span class="update-parliament">Assembly of the Republic of Portugal</span></span>
         </div>
         <h3 class="update-title">Demo.cratica site with plenary transcripts</h3>
@@ -429,7 +464,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

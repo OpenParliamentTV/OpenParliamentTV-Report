@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Supreme People&#x27;s Assembly of North Korea">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Supreme People&#x27;s Assembly of North Korea: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/KP/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KP.jpg?v=12a97363b0">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KP.jpg?v=46062368c2">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Supreme People&#x27;s Assembly of North Korea, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Supreme People&#x27;s Assembly of North Korea">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Supreme People&#x27;s Assembly of North Korea: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KP.jpg?v=12a97363b0">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KP.jpg?v=46062368c2">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,73 +198,81 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update" id="2024-kcna-deletes-its-archive-before-2023">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">2024</h2><article class="update topic-record" id="2024-kcna-deletes-its-archive-before-2023">
         <div class="update-meta">
           <time datetime="2024">2024</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">KCNA deletes its archive before 2023</h3>
         <p class="update-text">NK News reported that KCNA purged the archive of its website kcna.kp in 2024, deleting all content published before 2023 except some reports on events attended by Kim Jong Un. Among the deleted texts were hundreds that referred to unification or South Korea.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2024/04/why-north-koreas-news-agency-deleted-hundreds-of-articles-from-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-kcna-deletes-its-archive-before-2023" title="Copy link to this update" aria-label="Copy link to the update KCNA deletes its archive before 2023"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update" id="2022-02-21-kcna-website-relaunched-with-linkable-article-pages">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update topic-websites" id="2022-02-21-kcna-website-relaunched-with-linkable-article-pages">
         <div class="update-meta">
           <time datetime="2022-02-21">2022-02-21</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">KCNA website relaunched with linkable article pages</h3>
         <p class="update-text">KCNA unveiled a redesign of kcna.kp that changed media viewing and search and dated the articles in Juche years only. Article links became plain HTML addresses, so that the articles can again be linked, archived by the Wayback Machine and indexed by search engines, which the JavaScript site of 2013-01 had prevented.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2022/02/north-korean-news-agency-switches-to-juche-years-in-website-redesign/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News report</span></a><a class="btn-link update-source" href="https://izbicki.me/blog/fixing-north-korea-kcna-webpage.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Mike Izbicki blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-02-21-kcna-website-relaunched-with-linkable-article-pages" title="Copy link to this update" aria-label="Copy link to the update KCNA website relaunched with linkable article pages"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-12-spa-presidium-newspaper-minju-choson-launches-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-websites" id="2019-03-12-spa-presidium-newspaper-minju-choson-launches-website">
         <div class="update-meta">
           <time datetime="2019-03-12">2019-03-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">SPA Presidium newspaper Minju Choson launches website</h3>
         <p class="update-text">Minju Choson, the newspaper of the Cabinet and of the Presidium of the Supreme People&#39;s Assembly, put a website online at www.minzu.rep.kp, with news, photos and video and an archive from 2018-06. The launch was not announced; NK News found the site live on 2019-03-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2019/03/north-koreas-minju-choson-newspaper-launches-new-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News report</span></a><a class="btn-link update-source" href="https://www.nktechlab.org/2019/03/21/minju-choson-newspaper-is-online/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">North Korea Tech report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-12-spa-presidium-newspaper-minju-choson-launches-website" title="Copy link to this update" aria-label="Copy link to the update SPA Presidium newspaper Minju Choson launches website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2015</h2><article class="update" id="2015-07-japan-based-kcna-site-blocked-outside-japan">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2015</h2><article class="update topic-websites" id="2015-07-japan-based-kcna-site-blocked-outside-japan">
         <div class="update-meta">
           <time datetime="2015-07">2015-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">Japan-based KCNA site blocked outside Japan</h3>
         <p class="update-text">From early 2015-07 the Japan-based KCNA site, run by Korea News Service, a company affiliated with Chongryon, refused connections from outside Japan. The site held an archive of KCNA articles of the previous 18 years, each at its own URL.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nktechlab.org/2015/08/09/kcna-japan-site-isnt-down-its-geo-blocked/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">North Korea Tech report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-07-japan-based-kcna-site-blocked-outside-japan" title="Copy link to this update" aria-label="Copy link to the update Japan-based KCNA site blocked outside Japan"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update" id="2014-06-24-nk-news-relaunches-kcna-watch-as-version-2-0">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update topic-data" id="2014-06-24-nk-news-relaunches-kcna-watch-as-version-2-0">
         <div class="update-meta">
           <time datetime="2014-06-24">2014-06-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">NK News relaunches KCNA Watch as version 2.0</h3>
         <p class="update-text">NK News launched KCNA Watch 2.0, a set of tools to search, track and chart the output of five North Korean state media publications, KCNA among them. KCNA Watch, built by Frank Feinstein, was already part of NK News in 2013 and carried the full text of all KCNA articles in Korean, English and Chinese.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2014/06/nk-news-launches-upgraded-north-korea-media-monitoring-tool/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News announcement</span></a><a class="btn-link update-source" href="https://www.nktechlab.org/2013/10/29/kcna-watch-attracts-bans-in-north-and-south-korea/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">North Korea Tech report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-06-24-nk-news-relaunches-kcna-watch-as-version-2-0" title="Copy link to this update" aria-label="Copy link to the update NK News relaunches KCNA Watch as version 2.0"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update" id="2013-12-16-kcna-deletes-its-online-archive-before-2013-10">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update topic-record" id="2013-12-16-kcna-deletes-its-online-archive-before-2013-10">
         <div class="update-meta">
           <time datetime="2013-12-16">2013-12-16</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">KCNA deletes its online archive before 2013-10</h3>
         <p class="update-text">KCNA deleted more than 35,000 Korean-language articles dated 2013-09 or earlier from its website kcna.kp, the largest removal in its history. Apart from a few articles about Kim Jong Un, the site&#39;s record of reports, those on the Supreme People&#39;s Assembly among them, then reached back only to 2013-10.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2013/12/in-1984-moment-n-korea-deletes-near-entirity-of-news-archives/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-12-16-kcna-deletes-its-online-archive-before-2013-10" title="Copy link to this update" aria-label="Copy link to the update KCNA deletes its online archive before 2013-10"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update" id="2013-01-04-kcna-relaunches-its-website-kcna-kp">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update topic-websites" id="2013-01-04-kcna-relaunches-its-website-kcna-kp">
         <div class="update-meta">
           <time datetime="2013-01-04">2013-01-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">KCNA relaunches its website kcna.kp</h3>
         <p class="update-text">KCNA put a redesigned kcna.kp online with more multimedia content. Article links had opened the texts through JavaScript since 2011; the redesigned site also built the page body through JavaScript, so that neither the articles nor the home page could be linked, archived or indexed by search engines.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nknews.org/2013/01/north-koreas-kcna-news-agency-revamps-its-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NK News report</span></a><a class="btn-link update-source" href="https://izbicki.me/blog/fixing-north-korea-kcna-webpage.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Mike Izbicki blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-01-04-kcna-relaunches-its-website-kcna-kp" title="Copy link to this update" aria-label="Copy link to the update KCNA relaunches its website kcna.kp"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2010</h2><article class="update" id="2010-10-09-kcna-website-goes-online-from-pyongyang">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2010</h2><article class="update topic-websites" id="2010-10-09-kcna-website-goes-online-from-pyongyang">
         <div class="update-meta">
           <time datetime="2010-10-09">2010-10-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KP/" data-code="KP" title="Show only the updates concerning Supreme People&#39;s Assembly of North Korea">KP</a><span class="update-parliament">Supreme People&#39;s Assembly of North Korea</span></span>
         </div>
         <h3 class="update-title">KCNA website goes online from Pyongyang</h3>
@@ -272,7 +290,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

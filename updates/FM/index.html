@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Congress of the Federated States of Micronesia">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Congress of the Federated States of Micronesia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/FM/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-FM.jpg?v=f7744092c1">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-FM.jpg?v=194963149b">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Congress of the Federated States of Micronesia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Congress of the Federated States of Micronesia">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Congress of the Federated States of Micronesia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-FM.jpg?v=f7744092c1">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-FM.jpg?v=194963149b">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-13-first-virtual-session-streamed-on-youtube">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-video" id="2020-04-13-first-virtual-session-streamed-on-youtube">
         <div class="update-meta">
           <time datetime="2020-04-13">2020-04-13</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FM/" data-code="FM" title="Show only the updates concerning Congress of the Federated States of Micronesia">FM</a><span class="update-parliament">Congress of the Federated States of Micronesia</span></span>
         </div>
         <h3 class="update-title">First virtual session streamed on YouTube</h3>
         <p class="update-text">The Congress amended its rules of procedure to allow remote sessions and held its Fifth Special Session (2020-04-13 to 2020-04-22) by video conference, streamed live on its YouTube channel. Its sittings stayed virtual until the in-person session of 2022-11-28.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.undp.org/pacific/blog/fsm-congress-becomes-first-pacific-legislature-convene-virtual-session" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP Pacific Office blog</span></a><a class="btn-link update-source" href="https://www.cfsm.gov.fm/congress-returns-to-chamber-for-session/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-13-first-virtual-session-streamed-on-youtube" title="Copy link to this update" aria-label="Copy link to the update First virtual session streamed on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update" id="2016-05-11-upgraded-congress-website-streams-sessions-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2016</h2><article class="update topic-video" id="2016-05-11-upgraded-congress-website-streams-sessions-live">
         <div class="update-meta">
           <time datetime="2016-05-11">2016-05-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../FM/" data-code="FM" title="Show only the updates concerning Congress of the Federated States of Micronesia">FM</a><span class="update-parliament">Congress of the Federated States of Micronesia</span></span>
         </div>
         <h3 class="update-title">Upgraded Congress website streams sessions live</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

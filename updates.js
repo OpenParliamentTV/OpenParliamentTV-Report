@@ -1,12 +1,12 @@
 /* ================================================================
    Updates page — updates.js
-   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by parliament, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what the type means.
-   Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest, and the months of the row at the top stay in view (initMonths). On the list of all parliaments, an update that concerns several parliaments or none has a stronger border, and where its text is longer than four lines its card is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
+   Shows the news entries of db/news.json (built by scripts/build_report.py) as cards, newest first, with a keyword search, whose words are marked where they are found in the title, the text, the sources and the name of the parliament of an update (markHits), and filters by parliament, topic, type and years: a slider with two handles over a row of bars, twelve per year, each as high as the number of updates the other filters leave in that month, in the colours of their topics. The handles step by years. A sidebar says what the news scans monitor (the figures of db/news.json), above the cards on narrower screens and folded behind an About button on phones, and on wide screens lists the topics and the types with the number of updates each would show; choosing one sets the filter, and the question mark after its name opens what it means. An update has a main topic, whose colour the card and the bars have, and in some cases a second one; the filter finds it under both. Every topic belongs to a group, whose colour it has everywhere (.topic-{group} in style.css); the types have icons.
+   Three views, chosen with the toggle of the filters: News, the grid of cards, a list, the table of the Report with one row per update, which opens to its text and sources, and a timeline, all updates the filters leave as stacks of cards with their whole text along a time axis, on a band that is scrolled sideways (timeline.js; it opens at the newest update, or at the oldest with the order Oldest first, and the Time period filter shows the part in view). In the grid the text of a card ends after four lines, with a button that shows the rest, and the months of the row at the top stay in view (initMonths). On the list of all parliaments, the card of an update that concerns several parliaments or none and whose text is longer than four lines is two columns wide and shows all of it, the text in two columns below the title (updateCell, cutTexts and packUpdates of site.js; the styles in style.css).
    The page arrives with its updates in its HTML, written by the build (scripts/site_pages.py), so that they can be read and found without scripts: /updates/ holds the newest, /updates/{CODE}/ those concerning a parliament and /updates/global/ those concerning none. These cards stay in place; this script adds the filters and the cards that follow. The filters are part of the address, so a filtered list can be linked: a parliament is the folder, the others are the query (/updates/DE-BY/?type=New,Changed&q=api&from=2024&to=2025, the first and the last year shown; ?view=list for the list, ?view=timeline for the timeline), and #ID points to one entry, whose own link is /updates/#{ID}.
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCell, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
+  const { loadJSON, escapeHtml, updateCell, topicLabels, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, relativeDates, cutTexts, packUpdates } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -28,12 +28,13 @@
     entries: [],
     parliaments: {},
     types: [],
+    topics: [],        // key, name, group and meaning of each topic, in their order
     years: [],         // every year from the oldest update to the newest
     view: 'grid',      // grid (the cards), list (one row per update) or timeline (the cards along a time axis)
-    mark: false,       // the updates across parliaments are set apart (applyFilters)
-    filters: { q: '', types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
+    wide: false,       // long updates across parliaments are two columns wide (applyFilters)
+    filters: { q: '', topics: new Set(), types: new Set(), code: '', from: '', to: '', sort: 'new' }, // from, to: a year, '' at the end of the slider
     filtered: [],
-    counts: { types: {}, years: {}, months: {}, yearOnly: {} },
+    counts: { topics: {}, types: {}, years: {}, months: {}, yearOnly: {}, groups: {} },
     rendered: 0,
     lastGroup: null,
     arrived: true,     // the list still holds the cards the page arrived with
@@ -68,6 +69,9 @@
     return [f.from || state.years[0], f.to || state.years[state.years.length - 1]];
   }
 
+  // A month (counted from 0) as the entries write it: 2026-06
+  const monthKey = (year, month) => `${year}-${String(month + 1).padStart(2, '0')}`;
+
   function monthHeading(key) {
     if (key.length === 4) return key;
     const [y, m] = key.split('-').map(Number);
@@ -84,7 +88,7 @@
         const p = state.parliaments[code];
         return p ? `${code} ${p.parliament} ${p.native_name || ''} ${p.country}` : code;
       });
-      entry.search = fold([entry.title, entry.text, entry.type, entry.date, ...names, ...entry.sources.map(s => s.label)].join(' '));
+      entry.search = fold([entry.title, entry.text, entry.type, ...entry.topics, entry.date, ...names, ...entry.sources.map(s => s.label)].join(' '));
     }
     return entry.search;
   }
@@ -103,6 +107,8 @@
     const params = new URLSearchParams(location.search);
     const f = state.filters;
     f.q = (params.get('q') || '').trim();
+    const keys = (params.get('topic') || '').split(',');
+    f.topics = new Set(state.topics.filter(t => keys.includes(t.key)).map(t => t.name));
     f.types = new Set((params.get('type') || '').split(',').filter(t => state.types.includes(t)));
     f.code = '';
     setPeriod(addressYear(params.get('from')), addressYear(params.get('to')));
@@ -118,6 +124,7 @@
     const folder = f.code ? `${codeFolder(f.code)}/` : '';
     const params = new URLSearchParams();
     if (state.view !== 'grid') params.set('view', state.view);
+    if (f.topics.size) params.set('topic', state.topics.filter(t => f.topics.has(t.name)).map(t => t.key).join(','));
     if (f.types.size) params.set('type', state.types.filter(t => f.types.has(t)).join(','));
     if (f.q) params.set('q', f.q);
     if (f.from) params.set('from', f.from);
@@ -145,31 +152,36 @@
     if (canonical && state.canonical) canonical.href = state.canonical + folder;
   }
 
-  // One pass over all entries: those that pass every filter, and the number of entries per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars add it to the middle of the year (MID_YEAR_MONTH)
+  // One pass over all entries: those that pass every filter, and the number of entries per topic and per type (sidebar) and per year and month (slider) that pass all the other filters, so each number says what choosing that topic, type or year would show. An entry dated to a year only is in no month: it is counted for its year apart (yearOnly), and the bars add it to the middle of the year (MID_YEAR_MONTH). An entry with two topics counts for both. groups counts the entries of each bar by the group of their main topic, for its colours
   function applyFilters() {
     const f = state.filters;
     const terms = searchTerms();
-    const counts = { types: {}, years: {}, months: {}, yearOnly: {} };
+    const counts = { topics: {}, types: {}, years: {}, months: {}, yearOnly: {}, groups: {} };
     const add = (bucket, key) => { bucket[key] = (bucket[key] || 0) + 1; };
     const result = [];
     for (const entry of state.entries) {
       if (!terms.every(term => haystack(entry).includes(term))) continue;
+      const topic = !f.topics.size || entry.topics.some(name => f.topics.has(name));
       const type = !f.types.size || f.types.has(entry.type);
       const code = !f.code || (f.code === GLOBAL ? !entry.codes.length : entry.codes.includes(f.code));
       const year = yearOf(entry);
       const date = !(f.from && year < f.from) && !(f.to && year > f.to);
-      if (code && date) add(counts.types, entry.type);
-      if (type && code) {
+      if (type && code && date) entry.topics.forEach(name => add(counts.topics, name));
+      if (topic && code && date) add(counts.types, entry.type);
+      if (topic && type && code) {
+        const yearOnly = entry.date.length === 4;
+        const bar = yearOnly ? monthKey(year, MID_YEAR_MONTH) : entry.date.slice(0, 7);
         add(counts.years, year);
-        if (entry.date.length === 4) add(counts.yearOnly, year);
-        else add(counts.months, entry.date.slice(0, 7));
+        if (yearOnly) add(counts.yearOnly, year);
+        else add(counts.months, bar);
+        add(counts.groups[bar] = counts.groups[bar] || {}, entry.groups[0]);
       }
-      if (type && code && date) result.push(entry);
+      if (topic && type && code && date) result.push(entry);
     }
     state.counts = counts;
     state.filtered = f.sort === 'old' ? result.reverse() : result;
-    // The updates across parliaments are set apart on the list of all parliaments, where they stand among the updates of single ones: not on the page of a parliament, whose updates all concern it, and not where every update shown is such a one
-    state.mark = !f.code && result.some(entry => entry.codes.length === 1);
+    // Long updates across parliaments are two columns wide on the list of all parliaments, where they stand among the updates of single ones: not on the page of a parliament, whose updates all concern it, and not where every update shown is such a one
+    state.wide = !f.code && result.some(entry => entry.codes.length === 1);
   }
 
   // The search words, as the search compares them: without case and accents
@@ -247,7 +259,7 @@
 
   function activeFilterCount() {
     const f = state.filters;
-    return (f.q ? 1 : 0) + f.types.size + (f.code ? 1 : 0) + (f.from || f.to ? 1 : 0);
+    return (f.q ? 1 : 0) + f.topics.size + f.types.size + (f.code ? 1 : 0) + (f.from || f.to ? 1 : 0);
   }
 
   // ---------- Rendering ----------
@@ -272,18 +284,19 @@
       + (rest.length ? `<span class="update-codes-count" title="${escapeHtml(rest.join(', '))}">+${rest.length}</span>` : '');
   }
 
-  // An update as a row of the list and, below it, the row that holds its image, text and foot (the sources and the link icon) in the column of the title, which a click on the row shows
+  // An update as a row of the list and, below it, the row that a click on it shows, over the whole width of the table: the text at the left, and the image and the foot (the sources and the link icon) in the column of the title
   function updateRows(entry) {
     const body = escapeHtml(entry.text).replace(/`([^`]+)`/g, '<code>$1</code>');
     return `<tr class="update-row" id="${escapeHtml(entry.id)}" tabindex="0" aria-expanded="false">
         <td class="col-date"><time datetime="${entry.date}">${entry.date}</time></td>
         <td class="col-type"><span class="update-type update-type-${entry.type.toLowerCase()}">${entry.type}</span></td>
+        <td class="col-topic">${topicLabels(entry)}</td>
         <td class="col-parliament"><span class="update-codes">${rowCodes(entry)}</span></td>
         <td class="col-title">${escapeHtml(entry.title)}</td>
       </tr>
       <tr class="update-row-detail" hidden>
-        <td colspan="3"></td>
-        <td>${imageLink(entry)}<p class="update-text">${body}</p>${updateFoot(entry)}</td>
+        <td colspan="4"><p class="update-text">${body}</p></td>
+        <td>${imageLink(entry)}${updateFoot(entry)}</td>
       </tr>`;
   }
 
@@ -319,7 +332,7 @@
         heading = `<h2 class="updates-group">${monthHeading(group)}</h2>`;
         state.lastGroup = group;
       }
-      html += updateCell(entry, state.parliaments, { selected: state.filters.code, heading, mark: state.mark });
+      html += updateCell(entry, state.parliaments, { selected: state.filters.code, heading, wide: state.wide });
     }
     state.rendered = end;
     if (state.view === 'list') {
@@ -441,8 +454,8 @@
   }
 
   // A category of the sidebar: its name, its number of updates as a bar and a figure. Choosing it sets the filter, choosing it again removes it. What the category means is behind a question mark after its name, which opens it as a popover on a click or tap (bindControls). The row is a button and can hold no other, so the question mark lies over the row: in a line with the padding of the row, after a copy of the name that takes its room and does not show
-  function facetRow({ facet, value, label, note, count, max, on }) {
-    return `<div class="facet-item">
+  function facetRow({ facet, value, label, note, count, max, on, classes = '' }) {
+    return `<div class="facet-item${classes}">
       <button type="button" class="facet-row${on ? ' active' : ''}" data-facet="${facet}" data-value="${escapeHtml(value)}" aria-pressed="${on}"${count || on ? '' : ' disabled'}>
         <span class="facet-label">${label}</span>
         <span class="facet-bar"><span style="width: ${max ? count / max * 100 : 0}%"></span></span>
@@ -460,6 +473,14 @@
     const f = state.filters, c = state.counts;
     const maxOf = bucket => Math.max(0, ...Object.values(bucket));
 
+    // The topics with a small gap between their groups
+    const maxTopic = maxOf(c.topics);
+    el('facetTopics').innerHTML = state.topics.map(({ name, group, note }, i) => facetRow({
+      facet: 'topic', value: name, note, count: c.topics[name] || 0, max: maxTopic, on: f.topics.has(name),
+      label: `<span class="update-topic">${escapeHtml(name)}</span>`,
+      classes: ` topic-${group}${i && state.topics[i - 1].group !== group ? ' facet-group' : ''}`,
+    })).join('');
+
     const max = maxOf(c.types);
     el('facetTypes').innerHTML = state.types.map(type => facetRow({
       facet: 'type', value: type, note: TYPE_NOTES[type], count: c.types[type] || 0, max, on: f.types.has(type),
@@ -467,19 +488,21 @@
     })).join('');
   }
 
-  // The slider of the years: a column per year with a bar per month, lighter outside the years shown, the part of the track between the two handles, and the handles. A bar is as high as the number of updates of its month; the updates dated to the year only are added to the bar of June, the middle of the year, so that every update of a year shows in its column as a bar (spread over the twelve months, they made a thin broken line). A column's own year is chosen with a click (bindControls), and pointing at it gives the number of updates of the year
+  // The slider of the years: a column per year with a bar per month, lighter outside the years shown, the part of the track between the two handles, and the handles. A bar is as high as the number of updates of its month; the updates dated to the year only are added to the bar of June, the middle of the year, so that every update of a year shows in its column as a bar (spread over the twelve months, they made a thin broken line). A bar has the colours of the main topics of its updates, one part per group of topics, as high as its share, in the order of the topics from the baseline up. A column's own year is chosen with a click (bindControls), and pointing at it gives the number of updates of the year
   function renderYears() {
     const [from, to] = period();
     const n = state.years.length;
     const c = state.counts;
     const bars = state.years.map(year => {
       const yearOnly = c.yearOnly[year] || 0;
-      return Array.from({ length: 12 }, (_, m) => (c.months[`${year}-${String(m + 1).padStart(2, '0')}`] || 0) + (m === MID_YEAR_MONTH ? yearOnly : 0));
+      return Array.from({ length: 12 }, (_, m) => (c.months[monthKey(year, m)] || 0) + (m === MID_YEAR_MONTH ? yearOnly : 0));
     });
     const max = Math.max(0, ...bars.flat());
+    const groups = [...new Set(state.topics.map(topic => topic.group))];
+    const parts = key => groups.filter(group => c.groups[key]?.[group]).map(group => `<i class="topic-${group}" style="flex-grow: ${c.groups[key][group]}"></i>`).join('');
     el('yearsCols').innerHTML = state.years.map((year, i) => {
       const count = c.years[year] || 0;
-      const months = bars[i].map(value => `<span class="years-month">${value ? `<span class="years-bar" style="height: ${value / max * 100}%"></span>` : ''}</span>`).join('');
+      const months = bars[i].map((value, m) => `<span class="years-month">${value ? `<span class="years-bar" style="height: ${value / max * 100}%">${parts(monthKey(year, m))}</span>` : ''}</span>`).join('');
       return `<div class="years-col${year < from || year > to ? ' out' : ''}" data-year="${year}" title="${year}: ${count.toLocaleString('en-GB')} ${count === 1 ? 'update' : 'updates'}">
         <span class="years-bar-box">${months}</span>
         <span class="years-label">${year}</span>
@@ -511,11 +534,13 @@
     el('parliamentInput').value = pickerLabel(f.code);
     el('parliamentClear').hidden = !f.code;
     el('sortSelect').value = f.sort;
-    el('typeChips').querySelectorAll('button').forEach(btn => {
-      const on = f.types.has(btn.dataset.type);
-      btn.classList.toggle('active', on);
-      btn.setAttribute('aria-pressed', String(on));
-    });
+    for (const [chips, chosen] of [['topicChips', f.topics], ['typeChips', f.types]]) {
+      el(chips).querySelectorAll('button').forEach(btn => {
+        const on = chosen.has(btn.dataset.value);
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', String(on));
+      });
+    }
     el('viewToggle').querySelectorAll('.view-btn').forEach(btn => {
       const on = btn.dataset.view === state.view;
       btn.classList.toggle('active', on);
@@ -579,8 +604,11 @@
       }),
     ]);
 
+    el('topicChips').innerHTML = state.topics.map(({ name, group }) =>
+      `<button type="button" class="type-chip topic-${group}" data-value="${escapeHtml(name)}" aria-pressed="false">${escapeHtml(name)}</button>`
+    ).join('');
     el('typeChips').innerHTML = state.types.map(type =>
-      `<button type="button" class="type-chip update-type-${type.toLowerCase()}" data-type="${type}" aria-pressed="false">${type}</button>`
+      `<button type="button" class="type-chip update-type-${type.toLowerCase()}" data-value="${type}" aria-pressed="false">${type}</button>`
     ).join('');
 
     // The slider: both handles step through the years. The first stands on the left edge of its year's column and the second on the right edge, so the two are a column apart when they choose the same year; the styles place them by the number of years
@@ -629,12 +657,16 @@
       state.view = btn.dataset.view;
       update();
     });
-    el('typeChips').addEventListener('click', e => {
-      const btn = e.target.closest('button[data-type]');
-      if (!btn) return;
-      if (!f.types.delete(btn.dataset.type)) f.types.add(btn.dataset.type);
-      update();
-    });
+    // Choosing a topic or a type sets its filter, choosing the chosen one removes it
+    const toggle = (chosen, value) => { if (!chosen.delete(value)) chosen.add(value); };
+    for (const [chips, facet] of [['topicChips', 'topics'], ['typeChips', 'types']]) {
+      el(chips).addEventListener('click', e => {
+        const btn = e.target.closest('button[data-value]');
+        if (!btn) return;
+        toggle(f[facet], btn.dataset.value);
+        update();
+      });
+    }
     // The × of a filter in the form switches that filter off (the search words or the period; the parliament picker has its own). The × is gone then: the keyboard focus goes to the filter's field
     el('filterContent').addEventListener('click', e => {
       const btn = e.target.closest('[data-clear]');
@@ -654,11 +686,11 @@
       el('viewToggle').querySelector(`[data-view="${state.view}"]`)?.focus({ preventScroll: true });
     });
     el('resetFilters').addEventListener('click', () => {
-      Object.assign(f, { q: '', types: new Set(), code: '', from: '', to: '' });
+      Object.assign(f, { q: '', topics: new Set(), types: new Set(), code: '', from: '', to: '' });
       update();
     });
 
-    // Sidebar: the question mark of a type opens what the type means, and the next click or tap on it, one elsewhere and Escape close it; choosing a type sets its filter, choosing the chosen one removes it
+    // Sidebar: the question mark of a topic or type opens what it means, and the next click or tap on it, one elsewhere and Escape close it
     const closeHelp = except => document.querySelectorAll('.facet-item.help-open').forEach(item => {
       if (item === except) return;
       item.classList.remove('help-open');
@@ -677,7 +709,7 @@
       const row = e.target.closest('.facet-row');
       if (!row) return;
       const { facet, value } = row.dataset;
-      if (!f.types.delete(value)) f.types.add(value);
+      toggle(facet === 'topic' ? f.topics : f.types, value);
       update();
       // The rows were drawn anew: give the keyboard focus back to the chosen one
       const again = [...el('updatesSidebar').querySelectorAll('.facet-row')].find(r => r.dataset.facet === facet && r.dataset.value === value);
@@ -778,6 +810,7 @@
       state.entries = data.entries;
       state.parliaments = data.parliaments;
       state.types = data.types;
+      state.topics = data.topics;
       const years = data.entries.map(yearOf);
       const oldest = Math.min(...years), newest = Math.max(...years);
       state.years = Array.from({ length: newest - oldest + 1 }, (_, i) => oldest + i);

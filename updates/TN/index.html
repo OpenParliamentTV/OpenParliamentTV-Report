@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Tunisia">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the Parliament of Tunisia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TN/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TN.jpg?v=24e1cc0136">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TN.jpg?v=981defbb8c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Tunisia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Tunisia">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the Parliament of Tunisia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TN.jpg?v=24e1cc0136">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TN.jpg?v=981defbb8c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,74 +198,82 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data" id="2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026">
         <div class="update-meta">
           <time datetime="2026-12-18">2026-12-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Plenary debates corpus by speaker turn, 2014–2026</h3>
         <p class="update-text">Tunisian Parliamentary Debates 2014-2026 was published on Hugging Face (CC BY 4.0) with a preprint that analyses it: the verbatim records of 722 plenary sittings of the Assembly of the Representatives of the People from 2014-12 to 2026-11, taken from the PDFs of archive.arp.tn (OCR for the scanned ones) and split into speaker turns, each with the speaker as written in the record and a link to the PDF.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/akkariexd/tunisian-parliament-debates" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a><a class="btn-link update-source" href="https://zenodo.org/records/25400736" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">preprint on Zenodo</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-18-plenary-debates-corpus-by-speaker-turn-2014-2026" title="Copy link to this update" aria-label="Copy link to the update Plenary debates corpus by speaker turn, 2014–2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-13-al-bawsala-stops-monitoring-the-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-data" id="2022-12-13-al-bawsala-stops-monitoring-the-parliament">
         <div class="update-meta">
           <time datetime="2022-12-13">2022-12-13</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Al Bawsala stops monitoring the parliament</h3>
         <p class="update-text">Al Bawsala, which had observed the parliament&#39;s work since 2012 and published it on Marsad Majles, announced that it would boycott the Assembly of the Representatives of the People elected on 2022-12-17 and not follow its work, blocs or committees.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.albawsala.com/files/2022/12/communiqu%C3%A9.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Al Bawsala communiqué</span></a><a class="btn-link update-source" href="https://www.leconomistemaghrebin.com/2022/12/13/al-bawsala-annonce-boycott-travaux-prochain-parlement/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">L&#39;Economiste Maghrébin article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-13-al-bawsala-stops-monitoring-the-parliament" title="Copy link to this update" aria-label="Copy link to the update Al Bawsala stops monitoring the parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update" id="2020-06-03-wataniya-2-stops-broadcasting-the-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update topic-video" id="2020-06-03-wataniya-2-stops-broadcasting-the-plenary-sittings">
         <div class="update-meta">
           <time datetime="2020-06-03">2020-06-03</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Wataniya 2 stops broadcasting the plenary sittings</h3>
         <p class="update-text">The public channel Wataniya 2, which had carried the plenary sittings of the Assembly of the Representatives of the People live, no longer did so after it became an educational channel. The sitting of 2020-06-03 was streamed live only on the Assembly&#39;s YouTube channel and by some news sites.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://businessnews.com.tn/2020/06/03/article-1170354/1170354/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Business News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-06-03-wataniya-2-stops-broadcasting-the-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Wataniya 2 stops broadcasting the plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-21-parliament-and-national-tv-plan-a-parliamentary-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-video" id="2015-01-21-parliament-and-national-tv-plan-a-parliamentary-channel">
         <div class="update-meta">
           <time datetime="2015-01-21">2015-01-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Parliament and national TV plan a parliamentary channel</h3>
         <p class="update-text">The President of the Assembly of the Representatives of the People and the head of the national television agreed to set their cooperation down in a convention, pending a plan to launch a parliamentary channel. Wataniya 2 continued to broadcast the plenary sittings live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://businessnews.com.tn/2015/01/21/article-1126081/1126081/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Business News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-01-21-parliament-and-national-tv-plan-a-parliamentary-channel" title="Copy link to this update" aria-label="Copy link to the update Parliament and national TV plan a parliamentary channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update" id="2014-09-02-regulator-halts-live-tv-broadcasts-of-plenary-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2014</h2><article class="update topic-video" id="2014-09-02-regulator-halts-live-tv-broadcasts-of-plenary-sittings">
         <div class="update-meta">
           <time datetime="2014-09-02">2014-09-02</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Regulator halts live TV broadcasts of plenary sittings</h3>
         <p class="update-text">In a letter to the National Constituent Assembly and the head of the national television, the audiovisual regulator HAICA called for the live broadcasts of the plenary sittings to stop, because members of the Assembly stood as candidates for the parliament to be chosen in 2014.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://africanmanager.com/tunis-anc-arret-de-la-retransmission-tv-des-plenieres-a-la-demande-de-la-haica/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">African Manager article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-09-02-regulator-halts-live-tv-broadcasts-of-plenary-sittings" title="Copy link to this update" aria-label="Copy link to the update Regulator halts live TV broadcasts of plenary sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update" id="2013-05-07-al-bawsala-presents-third-version-of-marsad-tn">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update topic-data" id="2013-05-07-al-bawsala-presents-third-version-of-marsad-tn">
         <div class="update-meta">
           <time datetime="2013-05-07">2013-05-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Al Bawsala presents third version of Marsad.tn</h3>
         <p class="update-text">The NGO Al Bawsala presented the third version of Marsad.tn, its observatory of the National Constituent Assembly: each member&#39;s attendance at the plenary sittings, votes and committees, and the Assembly&#39;s reports and bills.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://africanmanager.com/tunisie-bawsla-annonce-le-lancement-de-la-3e-version-marsad-tn/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">African Manager article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-05-07-al-bawsala-presents-third-version-of-marsad-tn" title="Copy link to this update" aria-label="Copy link to the update Al Bawsala presents third version of Marsad.tn"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2012</h2><article class="update" id="2012-06-07-constituent-assembly-to-publish-committee-minutes-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2012</h2><article class="update topic-record" id="2012-06-07-constituent-assembly-to-publish-committee-minutes-online">
         <div class="update-meta">
           <time datetime="2012-06-07">2012-06-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><span class="update-parliament">Parliament of Tunisia</span></span>
         </div>
         <h3 class="update-title">Constituent Assembly to publish committee minutes online</h3>
@@ -273,7 +291,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

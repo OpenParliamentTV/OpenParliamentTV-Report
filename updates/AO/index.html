@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Angola">
   <meta property="og:description" content="11 updates on video technology, transcripts and open data of the National Assembly of Angola: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/AO/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AO.jpg?v=22f13a749c">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AO.jpg?v=59932cc5e0">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Angola, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Angola">
   <meta name="twitter:description" content="11 updates on video technology, transcripts and open data of the National Assembly of Angola: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AO.jpg?v=22f13a749c">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AO.jpg?v=59932cc5e0">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,100 +198,111 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-video" id="2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content">
         <div class="update-meta">
           <time datetime="2026-06-02">2026-06-02</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">TV Parlamento regulation bars retransmission of its content</h3>
         <p class="update-text">Resolution 14/26 regulates TV Parlamento, which carries the plenary sittings and the joint meetings of the specialised committees live or recorded. Content produced and broadcast by TV Parlamento is the exclusive property of the National Assembly and may not be retransmitted; licensed operators may carry the signal only with the authorisation of the President of the Assembly and must keep live content intact.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://angolex.com/paginas/resolucoes/regulamento-regime-organizacao-funcionamento-televisao-parlamentar-assembleia-nacional-tv-parlamento-14a-26a.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Angolex text of Resolution 14/26</span></a><a class="btn-link update-source" href="https://angolex.com/paginas/tabelas-legislacoes/resolucoes.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Angolex list of resolutions</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-02-tv-parlamento-regulation-bars-retransmission-of-its-content" title="Copy link to this update" aria-label="Copy link to the update TV Parlamento regulation bars retransmission of its content"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-20-tv-parlamento-channel-goes-on-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-video" id="2026-05-20-tv-parlamento-channel-goes-on-air">
         <div class="update-meta">
           <time datetime="2026-05-20">2026-05-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">TV Parlamento channel goes on air</h3>
         <p class="update-text">The National Assembly opened the studio of TV Parlamento and started its broadcasts on the pay-TV platforms ZAP and DStv Angola and on the Assembly&#39;s digital platforms and social media. Besides the plenary sittings, the channel carries the meetings of the specialised committees.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_72018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-20-tv-parlamento-channel-goes-on-air" title="Copy link to this update" aria-label="Copy link to the update TV Parlamento channel goes on air"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update" id="2024-09-10-regulation-requires-open-data-and-an-electronic-diario">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update topic-data" id="2024-09-10-regulation-requires-open-data-and-an-electronic-diario">
         <div class="update-meta">
           <time datetime="2024-09-10">2024-09-10</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Regulation requires open data and an electronic Diário</h3>
         <p class="update-text">Resolution 101/24 sets the rules for a parliamentary radio and TV channel, the Assembly&#39;s website, its magazine and its social media accounts. The website must hold the electronic Diário da Assembleia Nacional and publish its content in open format, where possible as structured data that third parties can download and reuse; the channel is to carry the plenary sittings, the political declarations and the committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://angolex.com/paginas/resolucoes/regulamento-sobre-o-regime-de-organizacao-e-funcionamento-da-radio-televisao-e-portal-da-assembleia%20nacional-101a-24a.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Angolex text of Resolution 101/24</span></a><a class="btn-link update-source" href="https://angolex.com/paginas/tabelas-legislacoes/resolucoes.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Angolex list of resolutions</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-09-10-regulation-requires-open-data-and-an-electronic-diario" title="Copy link to this update" aria-label="Copy link to the update Regulation requires open data and an electronic Diário"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update" id="2024-03-25-plenary-debates-transcribed-with-audimus-speech-recognition">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-ai" id="2024-03-25-plenary-debates-transcribed-with-audimus-speech-recognition">
         <div class="update-meta">
           <time datetime="2024-03-25">2024-03-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Plenary debates transcribed with Audimus speech recognition</h3>
         <p class="update-text">The Secretary-General of the National Assembly reported that the plenary debates are transcribed with the Audimus speech recognition application, which cut the time to produce the Diário da Assembleia Nacional from 15 to 3 days. The Assembly was testing NCH Suite and Whisper with the aim of producing the Diário on the day after each sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_30627" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-25-plenary-debates-transcribed-with-audimus-speech-recognition" title="Copy link to this update" aria-label="Copy link to the update Plenary debates transcribed with Audimus speech recognition"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-14-contractors-install-parliamentary-tv-and-radio-studios">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-video" id="2024-02-14-contractors-install-parliamentary-tv-and-radio-studios">
         <div class="update-meta">
           <time datetime="2024-02-14">2024-02-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Contractors install parliamentary TV and radio studios</h3>
         <p class="update-text">The Secretary-General of the National Assembly asked TMG, Global Tronic and Criative Touch, the companies charged with setting up the parliamentary TV and radio channels, to finish the technical installations and infrastructure by the end of March; Criative Touch monitors the equipment installed. Staff training was to follow.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_30502" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-14-contractors-install-parliamentary-tv-and-radio-studios" title="Copy link to this update" aria-label="Copy link to the update Contractors install parliamentary TV and radio studios"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-16-assembly-announces-parliamentary-tv-and-radio-channels">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-video" id="2023-02-16-assembly-announces-parliamentary-tv-and-radio-channels">
         <div class="update-meta">
           <time datetime="2023-02-16">2023-02-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Assembly announces parliamentary TV and radio channels</h3>
         <p class="update-text">The President of the National Assembly, Carolina Cerqueira, announced a TV channel and a radio station of the parliament for 2023, to start in October during the 147th IPU Assembly in Luanda. The Secretary-General said the technical conditions were in place, while the legal basis and the editorial line were under review.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_20143" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a><a class="btn-link update-source" href="https://correiokianda.info/canal-de-tv-e-radio-parlamento-serao-lancados-em-outubro/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Correio da Kianda report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-16-assembly-announces-parliamentary-tv-and-radio-channels" title="Copy link to this update" aria-label="Copy link to the update Assembly announces parliamentary TV and radio channels"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update" id="2020-01-plenary-sittings-broadcast-live-on-tpa-again">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update topic-video" id="2020-01-plenary-sittings-broadcast-live-on-tpa-again">
         <div class="update-meta">
           <time datetime="2020-01">2020-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Plenary sittings broadcast live on TPA again</h3>
         <p class="update-text">President João Lourenço announced on 2020-01-17 that the plenary sittings of the National Assembly would be broadcast live on the public broadcaster TPA from that month. TPA had carried the sittings until 1998.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.verangola.net/va/pt/012020/Politica/18065/Presidente-anuncia-que-Assembleia-Nacional-passa-a-transmitir-plen%C3%A1rios.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ver Angola report on the announcement</span></a><a class="btn-link update-source" href="https://www.verangola.net/va/pt/022022/Politica/29632/UNITA-queixa-se-de-censura-no-parlamento.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ver Angola report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-01-plenary-sittings-broadcast-live-on-tpa-again" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings broadcast live on TPA again"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-06-rules-of-procedure-list-sittings-for-live-broadcast">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-video" id="2017-07-06-rules-of-procedure-list-sittings-for-live-broadcast">
         <div class="update-meta">
           <time datetime="2017-07-06">2017-07-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Rules of procedure list sittings for live broadcast</h3>
         <p class="update-text">The rules of procedure (Lei 13/17) let the media broadcast live or recorded the constitutive and solemn sittings, the debates on the budget and the State account, the periodic debates, the political declarations and the quarterly budget reports, pending a parliamentary radio and TV channel; the plenary may add or suspend broadcasts. UNITA criticised that ordinary sittings were not broadcast under these rules.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://angolex.com/paginas/leis/regimento-da-assembleia-nacional.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Angolex text of Lei 13/17</span></a><a class="btn-link update-source" href="https://opais.ao/politica/unita-considera-insuficiente-apenas-transmissoes-extraordinarias-na-an/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">O País report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-06-rules-of-procedure-list-sittings-for-live-broadcast" title="Copy link to this update" aria-label="Copy link to the update Rules of procedure list sittings for live broadcast"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update" id="2017-plenary-sittings-streamed-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update topic-video" id="2017-plenary-sittings-streamed-live-on-youtube">
         <div class="update-meta">
           <time datetime="2017">2017</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Plenary sittings streamed live on YouTube</h3>
         <p class="update-text">The Communication and Image Office of the National Assembly has streamed the plenary sittings live on the Assembly&#39;s YouTube channel without interruption since 2017, according to the Assembly.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_30766" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-plenary-sittings-streamed-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update Plenary sittings streamed live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-digitisation-of-the-parliamentary-archive-begins">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-record" id="2015-digitisation-of-the-parliamentary-archive-begins">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">Digitisation of the parliamentary archive begins</h3>
         <p class="update-text">The National Assembly began in 2015 to digitise its historical parliamentary collection at its headquarters; a second phase is to extend the work to its offices in the provinces. The Secretary-General reported it in 2024 without saying whether the results would be published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamento.ao/Noticia_30627" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-digitisation-of-the-parliamentary-archive-begins" title="Copy link to this update" aria-label="Copy link to the update Digitisation of the parliamentary archive begins"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update" id="2013-01-17-tv-parlamento-to-broadcast-assembly-activities">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update topic-video" id="2013-01-17-tv-parlamento-to-broadcast-assembly-activities">
         <div class="update-meta">
           <time datetime="2013-01-17">2013-01-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AO/" data-code="AO" title="Show only the updates concerning National Assembly of Angola">AO</a><span class="update-parliament">National Assembly of Angola</span></span>
         </div>
         <h3 class="update-title">TV Parlamento to broadcast Assembly activities</h3>
@@ -299,7 +320,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Moldova">
   <meta property="og:description" content="13 updates on video technology, transcripts and open data of the Parliament of Moldova: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MD/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MD.jpg?v=8623ded6a6">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MD.jpg?v=84fa40a154">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Moldova, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Moldova">
   <meta name="twitter:description" content="13 updates on video technology, transcripts and open data of the Parliament of Moldova: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MD.jpg?v=8623ded6a6">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MD.jpg?v=84fa40a154">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,119 +198,132 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-14-rompar-test-corpus-of-parliamentary-speech">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-data" id="2026-06-14-rompar-test-corpus-of-parliamentary-speech">
         <div class="update-meta">
           <time datetime="2026-06-14">2026-06-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a></span>
         </div>
         <h3 class="update-title">ROMPAR test corpus of parliamentary speech</h3>
         <p class="update-text">The ROMPAR paper introduces a 17.80-hour corpus of Romanian and Moldovan parliamentary speech with double-annotated transcripts and labels for word fragments cut off by the segmentation. The dataset is on Hugging Face (avramandrei/rompar), without a dataset card.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2606.15984" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ROMPAR paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-14-rompar-test-corpus-of-parliamentary-speech" title="Copy link to this update" aria-label="Copy link to the update ROMPAR test corpus of parliamentary speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-secretariat-plans-ai-transcription-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-ai" id="2025-02-secretariat-plans-ai-transcription-of-sittings">
         <div class="update-meta">
           <time datetime="2025-02">2025-02</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Secretariat plans AI transcription of sittings</h3>
         <p class="update-text">The Parliament Secretariat named the automatic transcription of parliamentary sittings with artificial intelligence as a priority for 2025. Its report for 2025 adds IT equipment from GIZ for AI-assisted stenography and a planned cooperation with the European Parliament&#39;s office in Chișinău on the transcription system the European Parliament uses.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.md/content/content/SP-Raport-activitate-2024.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat activity report 2024</span></a><a class="btn-link update-source" href="https://www.parlament.md/content/SPRM2026/DAD/SP-Raport-activitate-2025_red.%20final.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat activity report 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-secretariat-plans-ai-transcription-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Secretariat plans AI transcription of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update" id="2024-12-24-new-parliament-website-on-the-e-parlament-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update topic-websites" id="2024-12-24-new-parliament-website-on-the-e-parlament-system">
         <div class="update-meta">
           <time datetime="2024-12-24">2024-12-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">New parliament website on the e-Parlament system</h3>
         <p class="update-text">The Parliament launched a new website as part of the e-Parlament information system, developed by NextSense in a UNDP project. It has sections on draft laws, plenary sittings and committee meetings and links to the live broadcasts, and holds the legislative initiatives registered from 2023-01-01. The old site stays online at old.parlament.md and is updated until the end of 2024.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://realitatea.md/a-fost-lansat-noul-site-al-parlamentului-sunt-accesibile-initiativele-legislative-inregistrate-din-1-ianuarie-2023/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Realitatea.md article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-12-24-new-parliament-website-on-the-e-parlament-system" title="Copy link to this update" aria-label="Copy link to the update New parliament website on the e-Parlament system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update" id="2023-06-05-promo-lex-platform-on-the-parliaments-activity">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update topic-data" id="2023-06-05-promo-lex-platform-on-the-parliaments-activity">
         <div class="update-meta">
           <time datetime="2023-06-05">2023-06-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Promo-LEX platform on the Parliament&#39;s activity</h3>
         <p class="update-text">The Promo-LEX Association launched 101.promolex.md, an alternative source on the legislature elected in 2021: each member&#39;s votes, plenary attendance, initiatives and asset declarations, the registered bills with their status, and the plenary sittings live and by date. Promo-LEX adds its own summary of each plenary sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://promolex.md/en/101-promolex-md-parliaments-activity-at-a-click-away/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Promo-LEX news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-06-05-promo-lex-platform-on-the-parliaments-activity" title="Copy link to this update" aria-label="Copy link to the update Promo-LEX platform on the Parliament&#39;s activity"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-09-electronic-voting-records-each-members-vote">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-general" id="2021-09-09-electronic-voting-records-each-members-vote">
         <div class="update-meta">
           <time datetime="2021-09-09">2021-09-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Electronic voting records each member&#39;s vote</h3>
         <p class="update-text">The Parliament started counting plenary votes electronically, with Bosch DCN-CW conference software and a seat-bound card for each member. Each vote&#39;s result is shown as totals, by faction and by member and archived as a PDF report; the report on each draft act is to be published on the Parliament&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.moldpres.md/eng/politics/parliament-to-apply-electronic-voting" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Moldpres article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-09-09-electronic-voting-records-each-members-vote" title="Copy link to this update" aria-label="Copy link to the update Electronic voting records each member&#39;s vote"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update" id="2020-05-26-multimedia-platform-for-the-press-and-the-public">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2020</h2><article class="update topic-video" id="2020-05-26-multimedia-platform-for-the-press-and-the-public">
         <div class="update-meta">
           <time datetime="2020-05-26">2020-05-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Multimedia platform for the press and the public</h3>
         <p class="update-text">The Parliament launched multimedia.parlament.md, a site for the press and the public with press releases, the agenda, podcasts and the YouTube playlists of the plenary sittings and committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.md/Actualitate/Comunicatedepresa/tabid/90/ContentId/6216/language/ro-RO/Default.aspx" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament press release</span></a><a class="btn-link update-source" href="https://www.parlament.md/content/Raport%20de%20activitate%20SP%202020.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat activity report 2020</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-05-26-multimedia-platform-for-the-press-and-the-public" title="Copy link to this update" aria-label="Copy link to the update Multimedia platform for the press and the public"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update" id="2020-02-14-e-parliament-system-contracted-to-nextsense">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update topic-general" id="2020-02-14-e-parliament-system-contracted-to-nextsense">
         <div class="update-meta">
           <time datetime="2020-02-14">2020-02-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">e-Parliament system contracted to NextSense</h3>
         <p class="update-text">The Secretary General of the Parliament reported that NextSense won the tender to develop the e-Parliament information system, a contract mostly funded by Sweden through UNDP. The system covers the electronic management of the legislative process, a new parliament website and electronic voting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.strategeast.org/undp-supports-implementation-of-e-parliament-system-in-moldova/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">StrategEast news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-02-14-e-parliament-system-contracted-to-nextsense" title="Copy link to this update" aria-label="Copy link to the update e-Parliament system contracted to NextSense"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update" id="2020-lost-2008-2009-plenary-stenograms-reconstituted">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update topic-record" id="2020-lost-2008-2009-plenary-stenograms-reconstituted">
         <div class="update-meta">
           <time datetime="2020">2020</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Lost 2008–2009 plenary stenograms reconstituted</h3>
         <p class="update-text">The Parliament Secretariat reconstituted 39 stenograms of plenary sittings of 2008 and 2009, which had been destroyed in the unrest of 2009-04-07. The report does not say whether the reconstituted stenograms are published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.md/content/Raport%20de%20activitate%20SP%202020.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament Secretariat activity report 2020</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-lost-2008-2009-plenary-stenograms-reconstituted" title="Copy link to this update" aria-label="Copy link to the update Lost 2008–2009 plenary stenograms reconstituted"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update" id="2017-12-22-parliament-reform-promises-live-streams-of-committees">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update topic-video" id="2017-12-22-parliament-reform-promises-live-streams-of-committees">
         <div class="update-meta">
           <time datetime="2017-12-22">2017-12-22</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Parliament reform promises live streams of committees</h3>
         <p class="update-text">Speaker Andrian Candu announced a reform of the Parliament, backed by all parties in the Standing Bureau, to be completed by the end of the first session of 2018. It includes an e-Parliament system for the electronic circulation of legislative documents, electronic voting and live broadcasts of all meetings of the standing committees.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.zdg.md/stiri/politic/ultima-ora-candu-anunta-reforma-parlamentului/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ziarul de Gardă article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-12-22-parliament-reform-promises-live-streams-of-committees" title="Copy link to this update" aria-label="Copy link to the update Parliament reform promises live streams of committees"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-communication-strategy-2017-2020-plans-committee-live-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-video" id="2017-07-communication-strategy-2017-2020-plans-committee-live-streams">
         <div class="update-meta">
           <time datetime="2017-07">2017-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">Communication strategy 2017–2020 plans committee live streams</h3>
         <p class="update-text">The Parliament&#39;s communication strategy for 2017–2020, prepared with UNDP, plans live online streams of every public meeting of the standing committees from the fourth quarter of 2017. The committee rooms are to be equipped with cameras as the building is renovated.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.md/content/documents/Strategia%20de%20comunicare%20final%2005.07.2017_1.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament communication strategy 2017–2020</span></a><a class="btn-link update-source" href="https://www.parlament.md/content/PROGRESS%20REPORT_January_October_2019.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP project progress report 2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-communication-strategy-2017-2020-plans-committee-live-streams" title="Copy link to this update" aria-label="Copy link to the update Communication strategy 2017–2020 plans committee live streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-15-undp-tender-to-digitise-the-parliaments-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-record" id="2017-05-15-undp-tender-to-digitise-the-parliaments-archive">
         <div class="update-meta">
           <time datetime="2017-05-15">2017-05-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">UNDP tender to digitise the Parliament&#39;s archive</h3>
         <p class="update-text">UNDP Moldova asked for quotations for the digitisation of the archive of the Parliament (RfQ17/01514), with offers due by 2017-06-02 after two extensions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sc.undp.md/tnddetails2/1514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP Moldova tender notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-15-undp-tender-to-digitise-the-parliaments-archive" title="Copy link to this update" aria-label="Copy link to the update UNDP tender to digitise the Parliament&#39;s archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2011</h2><article class="update" id="2011-it-strategy-plans-stenograms-linked-to-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2011</h2><article class="update topic-record" id="2011-it-strategy-plans-stenograms-linked-to-recordings">
         <div class="update-meta">
           <time datetime="2011">2011</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><span class="update-parliament">Parliament of Moldova</span></span>
         </div>
         <h3 class="update-title">IT strategy plans stenograms linked to recordings</h3>
@@ -318,7 +341,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

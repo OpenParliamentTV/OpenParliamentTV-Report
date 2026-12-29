@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Canada">
   <meta property="og:description" content="23 updates on video technology, transcripts and open data of the Parliament of Canada: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/CA/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CA.jpg?v=793d34f95b">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CA.jpg?v=607a8dbcba">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Canada, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Canada">
   <meta name="twitter:description" content="23 updates on video technology, transcripts and open data of the Parliament of Canada: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CA.jpg?v=793d34f95b">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CA.jpg?v=607a8dbcba">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,209 +198,232 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-21-mcp-servers-for-records-of-five-parliaments">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai" id="2026-10-21-mcp-servers-for-records-of-five-parliaments">
         <div class="update-meta">
           <time datetime="2026-10-21">2026-10-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../CH/" data-code="CH" title="Show only the updates concerning Swiss Federal Assembly">CH</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span>
         </div>
         <h3 class="update-title">MCP servers for records of five parliaments</h3>
         <p class="update-text">Unofficial MCP servers for five parliaments were published on npm and GitHub between 2026-10-21 and 2026-10-25, for bills, votes, members and speeches. They search Canadian House Hansard (through OpenParliament.ca), spoken UK Hansard, the Swiss Amtliches Bulletin since the 1999 winter session and European Parliament speeches of the tenth term (with their text since version 0.2.3 of 2026-11-13). The Swedish server finds Riksdag speeches since 1993/94 by debate heading, member or party and returns their text.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/cyanheads/canada-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Canada server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/switzerland-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Switzerland server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/eu-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EU server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/eu-parliament-mcp-server/blob/main/CHANGELOG.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">EU server changelog</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/uk-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UK server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/sweden-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sweden server release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-21-mcp-servers-for-records-of-five-parliaments" title="Copy link to this update" aria-label="Copy link to the update MCP servers for records of five parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-08-speech-level-house-of-commons-debates-from-2006">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-08-speech-level-house-of-commons-debates-from-2006">
         <div class="update-meta">
           <time datetime="2026-09-08">2026-09-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Speech-level House of Commons debates from 2006</h3>
         <p class="update-text">Nathaniel Arfin published the English debates (Hansard) of the House of Commons from the 39th Parliament (2006) onwards on Hugging Face, one row per speech, parsed from the official XML archive at ourcommons.ca, together with a tokenised copy for language-model training.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/NathanielArfin/canadian-hansard-2006-now" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dataset card on Hugging Face</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-08-speech-level-house-of-commons-debates-from-2006" title="Copy link to this update" aria-label="Copy link to the update Speech-level House of Commons debates from 2006"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-ai" id="2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates">
         <div class="update-meta">
           <time datetime="2026-05-13">2026-05-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a></span>
         </div>
         <h3 class="update-title">Pipeworx MCP servers for Canadian and French debates</h3>
         <p class="update-text">Pipeworx published two unofficial MCP servers (MIT) on npm and GitHub, part of its MCP gateway, which search debates through the APIs of civic sites, without a key: House of Commons Hansard contributions by words, date, member and party through OpenParliament.ca, and contributions in the French National Assembly through NosDéputés.fr. Both also list recorded votes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.npmjs.com/package/@pipeworx/mcp-openparliament-ca" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm package for OpenParliament.ca</span></a><a class="btn-link update-source" href="https://www.npmjs.com/package/@pipeworx/mcp-nosdeputes-fr" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm package for NosDéputés.fr</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-13-pipeworx-mcp-servers-for-canadian-and-french-debates" title="Copy link to this update" aria-label="Copy link to the update Pipeworx MCP servers for Canadian and French debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-06-mcp-canada-server-includes-house-of-commons-hansard-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-ai" id="2026-04-06-mcp-canada-server-includes-house-of-commons-hansard-debates">
         <div class="update-meta">
           <time datetime="2026-04-06">2026-04-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">mcp-canada server includes House of Commons Hansard debates</h3>
         <p class="update-text">Reyem Tech published mcp-canada (MIT) on PyPI and GitHub, an MCP server for Canadian government data. Its Open Parliament module gives AI assistants the bills, MPs, recorded votes and Hansard debate transcripts of the House of Commons through the OpenParliament.ca API, without a key.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://pypi.org/project/mcp-canada/0.1.0/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PyPI release 0.1.0</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-06-mcp-canada-server-includes-house-of-commons-hansard-debates" title="Copy link to this update" aria-label="Copy link to the update mcp-canada server includes House of Commons Hansard debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update" id="2024-11-senate-live-captions-on-any-device">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2024</h2><article class="update topic-video" id="2024-11-senate-live-captions-on-any-device">
         <div class="update-meta">
           <time datetime="2024-11">2024-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Senate live captions on any device</h3>
         <p class="update-text">The Senate launched its in-house Communication Access Realtime Translation (CART) system: live captions of committee meetings and Chamber sittings can be followed on one&#39;s own device from anywhere.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sencanada.ca/en/accessibility/progress-reports/2024/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate accessibility progress report 2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-11-senate-live-captions-on-any-device" title="Copy link to this update" aria-label="Copy link to the update Senate live captions on any device"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-data has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener" title="People &amp; Parliament about page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bc8cfbb4c324.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2024-03-13">2024-03-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span></span>
         </div>
         <h3 class="update-title">People &amp; Parliament interface for comparative debate research</h3>
         <p class="update-text">The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.17011/jyx/dataset/95451" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">JYX repository record</span></a><a class="btn-link update-source" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People &amp; Parliament about page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-13-people-parliament-interface-for-comparative-debate-research" title="Copy link to this update" aria-label="Copy link to the update People &amp; Parliament interface for comparative debate research"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update" id="2020-01-audio-only-committee-rooms-upgraded-to-video">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2020</h2><article class="update topic-video" id="2020-01-audio-only-committee-rooms-upgraded-to-video">
         <div class="update-meta">
           <time datetime="2020-01">2020-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Audio-only committee rooms upgraded to video</h3>
         <p class="update-text">The House of Commons upgraded committee rooms that had carried audio only so that their meetings can be webcast with video: the first in 2020-01, two others in 2020-02 and 2020-03.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ourcommons.ca/About/ReportToCanadians/2020/Reporttocanadians_2020_Eng.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Commons Report to Canadians 2020</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-01-audio-only-committee-rooms-upgraded-to-video" title="Copy link to this update" aria-label="Copy link to the update Audio-only committee rooms upgraded to video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update" id="2019-03-18-senate-chamber-sittings-broadcast-on-video">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2019</h2><article class="update topic-video" id="2019-03-18-senate-chamber-sittings-broadcast-on-video">
         <div class="update-meta">
           <time datetime="2019-03-18">2019-03-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Senate Chamber sittings broadcast on video</h3>
         <p class="update-text">The Senate began regular video broadcasting of its Chamber sittings from the temporary Chamber in the Senate of Canada Building, live and recorded on ParlVU and on CPAC. Until then the Chamber&#39;s debates had been streamed as audio only; most Senate committee meetings were already broadcast on video.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sencanada.ca/en/newsroom/the-speaker-of-the-senate-senate-chamber-launches-video-broadcasting" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate news release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-03-18-senate-chamber-sittings-broadcast-on-video" title="Copy link to this update" aria-label="Copy link to the update Senate Chamber sittings broadcast on video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-15-house-of-commons-website-relaunched-at-ourcommons-ca">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-websites" id="2017-05-15-house-of-commons-website-relaunched-at-ourcommons-ca">
         <div class="update-meta">
           <time datetime="2017-05-15">2017-05-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">House of Commons website relaunched at ourcommons.ca</h3>
         <p class="update-text">The House of Commons relaunched its website at ourcommons.ca, adapted to mobile devices, with a calendar of parliamentary business, a live view of House proceedings and easier access to open data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ourcommons.ca/Content/Newsroom/Articles/2017-05-15-Release-e.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Commons news release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-15-house-of-commons-website-relaunched-at-ourcommons-ca" title="Copy link to this update" aria-label="Copy link to the update House of Commons website relaunched at ourcommons.ca"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update" id="2017-03-01-senate-rolls-out-its-revamped-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update topic-websites" id="2017-03-01-senate-rolls-out-its-revamped-website">
         <div class="update-meta">
           <time datetime="2017-03-01">2017-03-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Senate rolls out its revamped website</h3>
         <p class="update-text">The Senate celebrated the rollout of its revamped website at an event with members of the media. The Speaker of the Senate said that information on the Senate&#39;s work was easier to find than before.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sencanada.ca/en/speakers/georgefurey/news-events/2017-03-01-news" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate Speaker news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-03-01-senate-rolls-out-its-revamped-website" title="Copy link to this update" aria-label="Copy link to the update Senate rolls out its revamped website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update" id="2016-04-12-lipad-corpus-of-house-debates-since-1901">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2016</h2><article class="update topic-data" id="2016-04-12-lipad-corpus-of-house-debates-since-1901">
         <div class="update-meta">
           <time datetime="2016-04-12">2016-04-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">LiPaD corpus of House debates since 1901</h3>
         <p class="update-text">The Linked Parliamentary Data project (LiPaD) at the University of Toronto released lipad.ca, with the digitised English debates of the House of Commons from 1901, searchable per speech and offered for download as open data, with each speech linked to the member&#39;s data. The corpus is described in a paper in the Canadian Journal of Political Science (2017).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lipad.ca/blog/welcome-to-lipad/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LiPaD blog post</span></a><a class="btn-link update-source" href="https://doi.org/10.1017/S0008423916001165" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Canadian Journal of Political Science paper</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-04-12-lipad-corpus-of-house-debates-since-1901" title="Copy link to this update" aria-label="Copy link to the update LiPaD corpus of House debates since 1901"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update" id="2015-12-04-committees-website-redesigned-for-mobile-devices">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2015</h2><article class="update topic-websites" id="2015-12-04-committees-website-redesigned-for-mobile-devices">
         <div class="update-meta">
           <time datetime="2015-12-04">2015-12-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Committees website redesigned for mobile devices</h3>
         <p class="update-text">The House of Commons relaunched its committees website with simplified navigation and support for smartphones and tablets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ourcommons.ca/Content/Newsroom/Articles/2015-12-04-Advisory-b.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Commons media advisory</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-12-04-committees-website-redesigned-for-mobile-devices" title="Copy link to this update" aria-label="Copy link to the update Committees website redesigned for mobile devices"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2015</h2><article class="update" id="2015-05-14-historical-journals-since-1867-put-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2015</h2><article class="update topic-record" id="2015-05-14-historical-journals-since-1867-put-online">
         <div class="update-meta">
           <time datetime="2015-05-14">2015-05-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Historical Journals since 1867 put online</h3>
         <p class="update-text">The Library of Parliament and Canadiana.org added the Journals of the Senate and of the House of Commons, the official record of their decisions, to the Canadian Parliamentary Historical Resources portal. They cover the first session of 1867 until the coverage of the parliamentary website begins, in both official languages, and can be searched together with the Debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20151208215201/http://www.parl.gc.ca/content/lop/about/parliament/HistoricalJournals/JournalsPressRelease2015-e.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Parliament announcement (Wayback Machine copy)</span></a><a class="btn-link update-source" href="https://www.slaw.ca/2015/05/14/library-of-parliament-adds-digitized-journals-from-1867-onwards-to-its-historical-resources-database/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Slaw post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-05-14-historical-journals-since-1867-put-online" title="Copy link to this update" aria-label="Copy link to the update Historical Journals since 1867 put online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update" id="2015-04-20-search-of-all-interventions-since-2001">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update topic-record" id="2015-04-20-search-of-all-interventions-since-2001">
         <div class="update-meta">
           <time datetime="2015-04-20">2015-04-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Search of all interventions since 2001</h3>
         <p class="update-text">The Parliament of Canada website opened a full-text and subject search of all interventions in the House of Commons and its committees from the 37th Parliament (2001) onwards. Results can be exported and followed by RSS, and link to the audio and video of each intervention where available.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ourcommons.ca/Content/Newsroom/Articles/2015-04-20-Advisory-b.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Commons media advisory</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-04-20-search-of-all-interventions-since-2001" title="Copy link to this update" aria-label="Copy link to the update Search of all interventions since 2001"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2014</h2><article class="update" id="2014-11-24-parlvu-adds-clip-downloads-and-mobile-access">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2014</h2><article class="update topic-video" id="2014-11-24-parlvu-adds-clip-downloads-and-mobile-access">
         <div class="update-meta">
           <time datetime="2014-11-24">2014-11-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">ParlVU adds clip downloads and mobile access</h3>
         <p class="update-text">ParlVU added access from mobile devices to the live audio and video of committee meetings and to live and on-demand video of the Chamber, and a desktop tool to cut and download audio and video clips of Chamber proceedings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ourcommons.ca/Content/Newsroom/Articles/2014-11-24-Advisory-b.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House of Commons media advisory</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-11-24-parlvu-adds-clip-downloads-and-mobile-access" title="Copy link to this update" aria-label="Copy link to the update ParlVU adds clip downloads and mobile access"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update" id="2014-01-16-tender-for-live-captioning-of-house-proceedings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update topic-video" id="2014-01-16-tender-for-live-captioning-of-house-proceedings">
         <div class="update-meta">
           <time datetime="2014-01-16">2014-01-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Tender for live captioning of House proceedings</h3>
         <p class="update-text">The Translation Bureau tendered real-time closed captioning in French and English of the daily House sittings, the televised committee meetings and special events broadcast on ParlVU and CPAC, for one year with up to five one-year extensions. It reissued the tender with changes on 2015-07-03.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-zf-515-26802" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CanadaBuys notice 2014</span></a><a class="btn-link update-source" href="https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/pw-zf-526-29313" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CanadaBuys notice 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-01-16-tender-for-live-captioning-of-house-proceedings" title="Copy link to this update" aria-label="Copy link to the update Tender for live captioning of House proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update" id="2013-12-13-senate-working-group-on-chamber-video">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update topic-video" id="2013-12-13-senate-working-group-on-chamber-video">
         <div class="update-meta">
           <time datetime="2013-12-13">2013-12-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Senate working group on Chamber video</h3>
         <p class="update-text">The Speaker of the Senate announced a working group of four senators on live video streaming from the Senate Chamber, whose debates were available as audio only; some Senate committee meetings were already televised.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rcinet.ca/en/2013/12/13/live-video-from-canadas-senate-now-being-considered/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Radio Canada International article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-12-13-senate-working-group-on-chamber-video" title="Copy link to this update" aria-label="Copy link to the update Senate working group on Chamber video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-19-historical-debates-since-1867-put-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-record" id="2013-11-19-historical-debates-since-1867-put-online">
         <div class="update-meta">
           <time datetime="2013-11-19">2013-11-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Historical debates since 1867 put online</h3>
         <p class="update-text">The Library of Parliament and Canadiana.org launched the Historical Debates of the Parliament of Canada portal (parl.canadiana.ca), with page images and full-text search of all published debates of the Senate and the House of Commons in both official languages, from the first session of 1867 until the coverage of the parliamentary website begins (1994 for the House, 1996 for the Senate).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20131202214604/http://www.parl.gc.ca/content/lop/about/parliament/HistoricalDebates/DebatesCanadiana40-e.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Parliament announcement (Wayback Machine copy)</span></a><a class="btn-link update-source" href="https://current.ndl.go.jp/car/24932" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NDL Current Awareness report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-11-19-historical-debates-since-1867-put-online" title="Copy link to this update" aria-label="Copy link to the update Historical debates since 1867 put online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update" id="2013-10-closed-captions-for-house-sittings-on-parlvu">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update topic-video" id="2013-10-closed-captions-for-house-sittings-on-parlvu">
         <div class="update-meta">
           <time datetime="2013-10">2013-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Closed captions for House sittings on ParlVU</h3>
         <p class="update-text">From 2013-10, ParlVU offered closed captions for House sittings and televised committee meetings, switched on with a CC button in the player.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20140227212554/http://parlvu.parl.gc.ca/parlvu/upcomingevents.aspx?lang=en" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlVU notice (Wayback Machine copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-10-closed-captions-for-house-sittings-on-parlvu" title="Copy link to this update" aria-label="Copy link to the update Closed captions for House sittings on ParlVU"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2012</h2><article class="update" id="2012-10-13-online-hansard-links-each-speech-to-its-video">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2012</h2><article class="update topic-record" id="2012-10-13-online-hansard-links-each-speech-to-its-video">
         <div class="update-meta">
           <time datetime="2012-10-13">2012-10-13</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">Online Hansard links each speech to its video</h3>
         <p class="update-text">The House of Commons recoded the online Hansard so that each speech shows its video clip next to the transcript, with links for sharing and an automatic feed; before, the ParlVU video of a sitting was not indexed by speaker. The page code was also split up so that parts of the Hansard can be reused.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://globalnews.ca/news/296747/canadas-132-year-old-hansard-system-gets-modern-day-online-upgrade-2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Global News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-10-13-online-hansard-links-each-speech-to-its-video" title="Copy link to this update" aria-label="Copy link to the update Online Hansard links each speech to its video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update" id="2010-04-13-house-to-publish-the-hansard-as-xml">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update topic-data" id="2010-04-13-house-to-publish-the-hansard-as-xml">
         <div class="update-meta">
           <time datetime="2010-04-13">2010-04-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">House to publish the Hansard as XML</h3>
         <p class="update-text">David Eaves reported that the parliament&#39;s IT staff had agreed to publish the Hansard, member biographies and committee calendars as XML before the end of 2010. In an open letter of 2010-12-07 he wrote that the parliamentary website would start releasing the Hansard as XML in 2011-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://eaves.ca/2010/04/13/opening-parliament-and-other-big-announcements/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">David Eaves blog post</span></a><a class="btn-link update-source" href="https://macleans.ca/politics/ottawa/the-post-paper-era/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Maclean&#39;s article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-04-13-house-to-publish-the-hansard-as-xml" title="Copy link to this update" aria-label="Copy link to the update House to publish the Hansard as XML"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2010-04-openparliament-ca-republishes-the-house-debates">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2010-04-openparliament-ca-republishes-the-house-debates">
         <div class="update-meta">
           <time datetime="2010-04">2010-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">openparliament.ca republishes the House debates</h3>
         <p class="update-text">Michael Mulley launched openparliament.ca, a volunteer site that republishes the House of Commons debates (Hansard) by topic and date and links each member, back to 1994, to their speeches, with e-mail alerts when a member speaks.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.slaw.ca/2010/04/13/open-parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Slaw article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-04-openparliament-ca-republishes-the-house-debates" title="Copy link to this update" aria-label="Copy link to the update openparliament.ca republishes the House debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update" id="2010-parlvu-to-link-video-to-the-transcripts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update topic-video" id="2010-parlvu-to-link-video-to-the-transcripts">
         <div class="update-meta">
           <time datetime="2010">2010</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><span class="update-parliament">Parliament of Canada</span></span>
         </div>
         <h3 class="update-title">ParlVU to link video to the transcripts</h3>
@@ -408,7 +441,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Council of Monaco">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the National Council of Monaco: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MC/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MC.jpg?v=2c393aa8df">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MC.jpg?v=6627fe513d">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Council of Monaco, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Council of Monaco">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the National Council of Monaco: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MC.jpg?v=2c393aa8df">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MC.jpg?v=6627fe513d">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-24-conseil-national-website-relaunched">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-websites" id="2026-11-24-conseil-national-website-relaunched">
         <div class="update-meta">
           <time datetime="2026-11-24">2026-11-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Conseil National website relaunched</h3>
         <p class="update-text">The National Council put a new website online at conseil-national.mc, adapted to smartphones, with access to the debates of the public sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://monaco-hebdo.com/politique/le-conseil-national-lance-un-nouveau-site-internet-et-prepare-sa-premiere-newsletter/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Monaco Hebdo report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-24-conseil-national-website-relaunched" title="Copy link to this update" aria-label="Copy link to the update Conseil National website relaunched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update" id="2020-06-12-conseil-national-website-redesigned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update topic-websites" id="2020-06-12-conseil-national-website-redesigned">
         <div class="update-meta">
           <time datetime="2020-06-12">2020-06-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Conseil National website redesigned</h3>
         <p class="update-text">The Conseil National gave conseil-national.mc a new design, with news, the bills voted or under discussion and pages on the members. Its programme Conseil National TV got a new format, with the first broadcast on 2020-06-15 about the following day&#39;s legislative sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://monacolife.net/national-council-gets-new-media-look/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Monaco Life article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-06-12-conseil-national-website-redesigned" title="Copy link to this update" aria-label="Copy link to the update Conseil National website redesigned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-15-journal-de-monaco-archive-from-1858-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-record" id="2016-09-15-journal-de-monaco-archive-from-1858-online">
         <div class="update-meta">
           <time datetime="2016-09-15">2016-09-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Journal de Monaco archive from 1858 online</h3>
         <p class="update-text">The official gazette put all its issues since the first one of 1858-05-30 online as PDFs at journaldemonaco.gouv.mc. The issues include the stenographic records of the Conseil National&#39;s sittings that the gazette published, e.g. in its annex of 1920.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20250524161849/https://www.monacomatin.mc/medias/toutes-les-archives-du-journal-de-monaco-desormais-consultables-sur-le-net-78236" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Monaco-Matin article (Wayback capture)</span></a><a class="btn-link update-source" href="https://journaldemonaco.gouv.mc/content/download/49371/1145985/file/JO_1920_A.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Journal de Monaco annex of 1920</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-09-15-journal-de-monaco-archive-from-1858-online" title="Copy link to this update" aria-label="Copy link to the update Journal de Monaco archive from 1858 online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update" id="2015-09-08-sitting-recordings-on-monaco-channel-web-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update topic-video" id="2015-09-08-sitting-recordings-on-monaco-channel-web-tv">
         <div class="update-meta">
           <time datetime="2015-09-08">2015-09-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Sitting recordings on Monaco Channel web TV</h3>
         <p class="update-text">The Conseil National opened its own channel on Monaco Channel (monacochannel.mc), a web video platform of 39 Monegasque channels. The channel had a section for the public sittings and the parliamentary programmes and held the recordings of the legislative sittings of 2015-05 and 2015-06.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.conseil-national.mc/2015/09/08/ouverture-des-chaines-du-conseil-national-et-de-la-mairie-de-monaco/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Conseil National news item</span></a><a class="btn-link update-source" href="https://web.archive.org/web/20150915071401/http://www.monacochannel.mc/Chaines/Conseil-National-de-Monaco" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Conseil National channel on Monaco Channel (Wayback capture)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-09-08-sitting-recordings-on-monaco-channel-web-tv" title="Copy link to this update" aria-label="Copy link to the update Sitting recordings on Monaco Channel web TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-10-budget-sittings-broadcast-in-full-on-monaco-info">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-video" id="2014-12-10-budget-sittings-broadcast-in-full-on-monaco-info">
         <div class="update-meta">
           <time datetime="2014-12-10">2014-12-10</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MC/" data-code="MC" title="Show only the updates concerning National Council of Monaco">MC</a><span class="update-parliament">National Council of Monaco</span></span>
         </div>
         <h3 class="update-title">Budget sittings broadcast in full on Monaco Info</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

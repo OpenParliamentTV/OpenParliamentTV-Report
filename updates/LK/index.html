@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Sri Lanka">
   <meta property="og:description" content="19 updates on video technology, transcripts and open data of the Parliament of Sri Lanka: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/LK/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LK.jpg?v=e646d73a0c">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LK.jpg?v=fe117168e9">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Sri Lanka, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Sri Lanka">
   <meta name="twitter:description" content="19 updates on video technology, transcripts and open data of the Parliament of Sri Lanka: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LK.jpg?v=e646d73a0c">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LK.jpg?v=fe117168e9">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,176 +198,195 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" style="--image-width:800;--image-height:420">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-general has-image" id="2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://wevis.info/aaporegionalcon2026/" target="_blank" rel="noopener" title="WeVis article" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/5a4dd1da3e8e.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-26">2026-10-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><a class="type-badge update-code" href="../JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><button type="button" class="type-badge update-more" aria-expanded="false">+4 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a></span></span>
         </div>
         <h3 class="update-title">Asian Parliamentary Openness Index launched in Bangkok</h3>
         <p class="update-text">The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan&#39;s Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://wevis.info/aaporegionalcon2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">WeVis article</span></a><a class="btn-link update-source" href="https://aapo-apoi.com/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asian Parliamentary Openness Index website</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" title="Copy link to this update" aria-label="Copy link to the update Asian Parliamentary Openness Index launched in Bangkok"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update has-image" id="2025-11-27-parliament-website-relaunched" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update topic-websites has-image" id="2025-11-27-parliament-website-relaunched" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.parliament.lk/en/home/parliament-news/view/4971" target="_blank" rel="noopener" title="Parliament of Sri Lanka news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/92dd6abd6baf.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-11-27">2025-11-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Parliament website relaunched</h3>
         <p class="update-text">The Parliament of Sri Lanka relaunched parliament.lk, its third major redesign since 2006, with a registration portal for citizens (My Parliament). The site holds the Hansard PDFs and the on-demand plenary video archive.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/4971" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-11-27-parliament-website-relaunched" title="Copy link to this update" aria-label="Copy link to the update Parliament website relaunched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update" id="2025-10-05-sri-lanka-document-datasets-include-the-hansards">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data" id="2025-10-05-sri-lanka-document-datasets-include-the-hansards">
         <div class="update-meta">
           <time datetime="2025-10-05">2025-10-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Sri Lanka Document Datasets include the Hansards</h3>
         <p class="update-text">The Sri Lanka Document Datasets publish parliamentary proceedings (Hansards), court judgments, government publications and news as machine-readable datasets in Sinhala, Tamil and English. They are updated daily and mirrored on GitHub and Hugging Face.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.04124" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-05-sri-lanka-document-datasets-include-the-hansards" title="Copy link to this update" aria-label="Copy link to the update Sri Lanka Document Datasets include the Hansards"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update has-image" id="2025-07-15-ai-pilot-for-hansard-and-committee-minutes" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2025</h2><article class="update topic-ai has-image" id="2025-07-15-ai-pilot-for-hansard-and-committee-minutes" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.parliament.lk/en/home/parliament-news/view/4669" target="_blank" rel="noopener" title="Parliament of Sri Lanka news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/f8cb81420ae0.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-07-15">2025-07-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">AI pilot for Hansard and committee minutes</h3>
         <p class="update-text">At a meeting of the Committee on Public Finance, Parliament ran a pilot of a secure AI platform that converts voice recordings to text for the Hansard reports and committee minutes, a Google AI integration implemented by FinetechHQ. The performance report for 2025 puts the preparation of the Hansard with AI at 20% complete at the end of the year.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/4669" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a><a class="btn-link update-source" href="https://www.dailymirror.lk/breaking-news/Parliament-to-use-AI-to-prepare-Hansard/108-314327" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily Mirror report</span></a><a class="btn-link update-source" href="https://www.parliament.lk/uploads/businessdocs/english/24016_english_2026-07-24.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Annual Performance Report 2025</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-07-15-ai-pilot-for-hansard-and-committee-minutes" title="Copy link to this update" aria-label="Copy link to the update AI pilot for Hansard and committee minutes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2021</h2><article class="update" id="2021-11-12-sign-language-interpretation-in-budget-debate-telecast">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2021</h2><article class="update topic-video" id="2021-11-12-sign-language-interpretation-in-budget-debate-telecast">
         <div class="update-meta">
           <time datetime="2021-11-12">2021-11-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Sign-language interpretation in budget debate telecast</h3>
         <p class="update-text">The live telecast of the 2022 budget debate carried a simultaneous sign-language interpretation, for the first time in the Parliament&#39;s history. The sittings were streamed live on the Parliament&#39;s Facebook page and YouTube channel and on PEO TV channel 91.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/2334" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-11-12-sign-language-interpretation-in-budget-debate-telecast" title="Copy link to this update" aria-label="Copy link to the update Sign-language interpretation in budget debate telecast"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2020</h2><article class="update" id="2020-08-20-sittings-streamed-live-on-youtube-and-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2020</h2><article class="update topic-video" id="2020-08-20-sittings-streamed-live-on-youtube-and-facebook">
         <div class="update-meta">
           <time datetime="2020-08-20">2020-08-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Sittings streamed live on YouTube and Facebook</h3>
         <p class="update-text">With the first sitting of the Ninth Parliament, the Department of Communication started streaming the sittings live on the Parliament&#39;s YouTube channel and Facebook page, on 51 sitting days in 2020.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/uploads/documents/paperspresented/1650359815038174.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Annual Performance Report 2020</span></a><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/1881" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-08-20-sittings-streamed-live-on-youtube-and-facebook" title="Copy link to this update" aria-label="Copy link to the update Sittings streamed live on YouTube and Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2019</h2><article class="update" id="2019-08-21-media-allowed-to-broadcast-copa-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2019</h2><article class="update topic-video" id="2019-08-21-media-allowed-to-broadcast-copa-sittings-live">
         <div class="update-meta">
           <time datetime="2019-08-21">2019-08-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Media allowed to broadcast COPA sittings live</h3>
         <p class="update-text">The media were allowed to broadcast the proceedings of the Committee on Public Accounts (COPA) live, twelve days after the Committee on Public Enterprises (COPE) was opened to the media.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://adaderana.lk/news/57176" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ada Derana report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-08-21-media-allowed-to-broadcast-copa-sittings-live" title="Copy link to this update" aria-label="Copy link to the update Media allowed to broadcast COPA sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2019-08-09-broadcast-cameras-open-cope-sittings-to-media">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2019-08-09-broadcast-cameras-open-cope-sittings-to-media">
         <div class="update-meta">
           <time datetime="2019-08-09">2019-08-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Broadcast cameras open COPE sittings to media</h3>
         <p class="update-text">A broadcast-quality camera system was installed in the room of the Committee on Public Enterprises (COPE), and COPE sittings were opened to the media from then on.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/1756" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-08-09-broadcast-cameras-open-cope-sittings-to-media" title="Copy link to this update" aria-label="Copy link to the update Broadcast cameras open COPE sittings to media"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-05-parliament-live-adds-simultaneous-interpretation">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-video" id="2018-06-05-parliament-live-adds-simultaneous-interpretation">
         <div class="update-meta">
           <time datetime="2018-06-05">2018-06-05</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Parliament Live adds simultaneous interpretation</h3>
         <p class="update-text">The live stream on the website and in the mobile app carries the simultaneous interpretation of the speeches: users switch between the original language and Sinhala, Tamil or English.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/1532" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-05-parliament-live-adds-simultaneous-interpretation" title="Copy link to this update" aria-label="Copy link to the update Parliament Live adds simultaneous interpretation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update" id="2018-usaid-funded-digitisation-of-old-hansard-reports">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update topic-record" id="2018-usaid-funded-digitisation-of-old-hansard-reports">
         <div class="update-meta">
           <time datetime="2018">2018</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">USAID-funded digitisation of old Hansard reports</h3>
         <p class="update-text">The Parliament Library started a programme funded by USAID to digitise its historic documents, among them old Hansard reports, Acts and session reports, with a target of 2019-08. The performance report for 2020 describes the digitisation as completed; neither report mentions an online release.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/uploads/documents/paperspresented/performance-report-parliament-of-srilanka-2018.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Annual Performance Report 2018</span></a><a class="btn-link update-source" href="https://www.parliament.lk/uploads/documents/paperspresented/1650359815038174.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Annual Performance Report 2020</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-usaid-funded-digitisation-of-old-hansard-reports" title="Copy link to this update" aria-label="Copy link to the update USAID-funded digitisation of old Hansard reports"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update" id="2016-11-21-eye-channel-telecasts-the-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update topic-video" id="2016-11-21-eye-channel-telecasts-the-sittings-live">
         <div class="update-meta">
           <time datetime="2016-11-21">2016-11-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Eye Channel telecasts the sittings live</h3>
         <p class="update-text">Rupavahini&#39;s Eye Channel started telecasting the sittings live; on days when it showed one-day cricket internationals, Rupavahini carried them instead. Speaker Karu Jayasuriya announced a TV channel carrying only the parliamentary proceedings within about three months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dailymirror.lk/breaking-news/Special-TV-channel-for-live-Parliamentary-sessions/108-119471" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily Mirror report</span></a><a class="btn-link update-source" href="https://www.media.gov.lk/media-gallery/latest-news/1447-special-tv-channel-for-live-parliamentary-sessions" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ministry of Mass Media news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-11-21-eye-channel-telecasts-the-sittings-live" title="Copy link to this update" aria-label="Copy link to the update Eye Channel telecasts the sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2016</h2><article class="update" id="2016-01-parliament-website-streams-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2016</h2><article class="update topic-video" id="2016-01-parliament-website-streams-sittings-live">
         <div class="update-meta">
           <time datetime="2016-01">2016-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Parliament website streams sittings live</h3>
         <p class="update-text">The parliament website started streaming the sittings live. Its archive of recorded sittings goes back to 2010-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/1532" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-01-parliament-website-streams-sittings-live" title="Copy link to this update" aria-label="Copy link to the update Parliament website streams sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-08-rupavahini-telecasts-sittings-live-two-hours-daily">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-video" id="2015-10-08-rupavahini-telecasts-sittings-live-two-hours-daily">
         <div class="update-meta">
           <time datetime="2015-10-08">2015-10-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Rupavahini telecasts sittings live two hours daily</h3>
         <p class="update-text">The state broadcaster Rupavahini started telecasting the sittings live for two hours on each sitting day, from 1 to 3 p.m. (Fridays 1.30 to 3.30 p.m.), as decided by the Consultative Committee on Parliamentary Affairs under the Speaker. Until then the sittings had been carried live only over a private cable network.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sundaytimes.lk/online/news-online/parliament-proceedings-telecast-live-today/2-85684" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sunday Times report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-08-rupavahini-telecasts-sittings-live-two-hours-daily" title="Copy link to this update" aria-label="Copy link to the update Rupavahini telecasts sittings live two hours daily"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update" id="2013-12-03-peo-tv-carries-live-sittings-on-channel-91">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2013</h2><article class="update topic-video" id="2013-12-03-peo-tv-carries-live-sittings-on-channel-91">
         <div class="update-meta">
           <time datetime="2013-12-03">2013-12-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">PEO TV carries live sittings on channel 91</h3>
         <p class="update-text">Subscribers of Sri Lanka Telecom&#39;s PEO TV service can watch the sittings live on channel 91, free of charge.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.lk/en/home/parliament-news/view/842" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Sri Lanka news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-12-03-peo-tv-carries-live-sittings-on-channel-91" title="Copy link to this update" aria-label="Copy link to the update PEO TV carries live sittings on channel 91"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2013</h2><article class="update" id="2013-08-23-manthri-lk-ranks-mps-from-coded-hansard-statements">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2013</h2><article class="update topic-data" id="2013-08-23-manthri-lk-ranks-mps-from-coded-hansard-statements">
         <div class="update-meta">
           <time datetime="2013-08-23">2013-08-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Manthri.lk ranks MPs from coded Hansard statements</h3>
         <p class="update-text">Verité Research launched Manthri.lk, a website in Sinhala, Tamil and English that codes each longer statement in the Hansard by member, type of contribution, topic and language, and ranks the members of Parliament by their contributions. Saberion and the National Endowment for Democracy contributed to it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.colombotelegraph.com/index.php/sri-lankas-pioneering-mp-monitoring-website-now-online/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Colombo Telegraph press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-08-23-manthri-lk-ranks-mps-from-coded-hansard-statements" title="Copy link to this update" aria-label="Copy link to the update Manthri.lk ranks MPs from coded Hansard statements"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update" id="2013-05-07-website-relaunch-to-stream-daily-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update topic-video" id="2013-05-07-website-relaunch-to-stream-daily-sittings-live">
         <div class="update-meta">
           <time datetime="2013-05-07">2013-05-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Website relaunch to stream daily sittings live</h3>
         <p class="update-text">Parliament announced a relaunch of its website within two weeks, with a live stream of the daily sittings and easier access to video clips of the proceedings for journalists. Speaker Chamal Rajapaksa agreed to start live broadcasting with a radio channel as a pilot, to be developed into a television channel later.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ft.lk/news/ranil-wants-live-telecast-of-pment-proceedings/56-149682" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily FT report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-05-07-website-relaunch-to-stream-daily-sittings-live" title="Copy link to this update" aria-label="Copy link to the update Website relaunch to stream daily sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2011</h2><article class="update" id="2011-05-07-live-radio-broadcast-of-sittings-planned">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2011</h2><article class="update topic-video" id="2011-05-07-live-radio-broadcast-of-sittings-planned">
         <div class="update-meta">
           <time datetime="2011-05-07">2011-05-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Live radio broadcast of sittings planned</h3>
         <p class="update-text">Deputy Speaker Chandima Weerakkody told the BBC Sinhala service that Parliament would start live broadcasts of its sittings, on radio only at first as a trial, without television coverage. No start date was set.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dailymirror.lk/breaking-news/parliament-to-introduce-live-broadcast/108-11265" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily Mirror report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-05-07-live-radio-broadcast-of-sittings-planned" title="Copy link to this update" aria-label="Copy link to the update Live radio broadcast of sittings planned"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2010</h2><article class="update" id="2010-08-31-parliament-website-adds-rss-feeds">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2010</h2><article class="update topic-data" id="2010-08-31-parliament-website-adds-rss-feeds">
         <div class="update-meta">
           <time datetime="2010-08-31">2010-08-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><span class="update-parliament">Parliament of Sri Lanka</span></span>
         </div>
         <h3 class="update-title">Parliament website adds RSS feeds</h3>
@@ -375,7 +404,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Galicia, Spain">
   <meta property="og:description" content="10 updates on video technology, transcripts and open data of the Parliament of Galicia, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-GA/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-GA.jpg?v=598cc2a517">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-GA.jpg?v=bf4adb7d82">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Galicia, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Galicia, Spain">
   <meta name="twitter:description" content="10 updates on video technology, transcripts and open data of the Parliament of Galicia, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-GA.jpg?v=598cc2a517">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-GA.jpg?v=bf4adb7d82">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,93 +198,103 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update" id="2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-ai" id="2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia">
         <div class="update-meta">
           <time datetime="2025-12-23">2025-12-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes sessions of the Parliament of Galicia</h3>
         <p class="update-text">Parvel (formerly Parlamento AI) added the sessions of the Parliament of Galicia, the Assembly of Madrid and the General Junta of Asturias to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes sessions of the Parliament of Galicia"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update" id="2023-05-09-nos-parlaspeech-gl-aligned-speech-corpus-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update topic-data" id="2023-05-09-nos-parlaspeech-gl-aligned-speech-corpus-released">
         <div class="update-meta">
           <time datetime="2023-05-09">2023-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Nos_ParlaSpeech-GL aligned speech corpus released</h3>
         <p class="update-text">The Nós project of the Universidade de Santiago de Compostela published Nos_ParlaSpeech-GL on Zenodo: 1,675 hours of Galician plenary speech of 2015 to 2022, cut into segments aligned with the official transcripts, each with a speaker ID. Access is granted on request after accepting the terms; a Hugging Face copy needs a login.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/7913218" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Zenodo record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-05-09-nos-parlaspeech-gl-aligned-speech-corpus-released" title="Copy link to this update" aria-label="Copy link to the update Nos_ParlaSpeech-GL aligned speech corpus released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update" id="2023-01-10-spica-contracted-for-a-transcription-module">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update topic-ai" id="2023-01-10-spica-contracted-for-a-transcription-module">
         <div class="update-meta">
           <time datetime="2023-01-10">2023-01-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Spica contracted for a transcription module</h3>
         <p class="update-text">The Parliament awarded Spica, which supplies its audiovisual systems and the Séneca platform of the Mediateca, a minor contract for a phonetic transcription module, and on 2023-03-17 one for a transcription service. The list of contracts gives no further details.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamentodegalicia.gal/sitios/web/Transparencia/DocsTransparencia/5.a.11_Contratos_menores_2023_gal.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament list of minor contracts 2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-01-10-spica-contracted-for-a-transcription-module" title="Copy link to this update" aria-label="Copy link to the update Spica contracted for a transcription module"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update" id="2018-01-15-updated-website-goes-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update topic-websites" id="2018-01-15-updated-website-goes-online">
         <div class="update-meta">
           <time datetime="2018-01-15">2018-01-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Updated website goes online</h3>
         <p class="update-text">An updated version of the Parliament&#39;s website went into service, described as more accessible and intuitive, with more options for citizen participation, and was to be improved periodically.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamentodegalicia.gal/Actualidade/2535/santalices-invoca-os-valores-da-transicion-e-anima-a-recuperar-desde-o-parlamento-o-espirito-e-a-paixon-pola-democracia-que-rebulia-nas-ruas-hai-40-anos" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-01-15-updated-website-goes-online" title="Copy link to this update" aria-label="Copy link to the update Updated website goes online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update" id="2017-new-version-of-the-audiovisual-application">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2017</h2><article class="update topic-video" id="2017-new-version-of-the-audiovisual-application">
         <div class="update-meta">
           <time datetime="2017">2017</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">New version of the audiovisual application</h3>
         <p class="update-text">The Parliament put an advanced version of its audiovisual application into service in the summer of 2017, as its president recalled on 2018-01-15. The statement does not describe the application further.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamentodegalicia.gal/Actualidade/2535/santalices-invoca-os-valores-da-transicion-e-anima-a-recuperar-desde-o-parlamento-o-espirito-e-a-paixon-pola-democracia-que-rebulia-nas-ruas-hai-40-anos" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-new-version-of-the-audiovisual-application" title="Copy link to this update" aria-label="Copy link to the update New version of the audiovisual application"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-26-live-streams-playable-on-mobile-devices">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-video" id="2014-12-26-live-streams-playable-on-mobile-devices">
         <div class="update-meta">
           <time datetime="2014-12-26">2014-12-26</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Live streams playable on mobile devices</h3>
         <p class="update-text">Changes to the website in the preceding weeks let phones and tablets play the live streams of plenary and committee sittings without an app; RSS subscriptions to the site&#39;s updates had been added before. A later phase was to allow downloading the video of each sitting, or parts of it, almost in real time, and the material of the audiovisual archive.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamentodegalicia.gal/Actualidade/1784/a-web-do-parlamento-incorpora-melloras-para-seguir-a-traves-de-dispositivos-mobiles-as-emisions-en-directo-das-diferentes-sesions" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-12-26-live-streams-playable-on-mobile-devices" title="Copy link to this update" aria-label="Copy link to the update Live streams playable on mobile devices"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2014</h2><article class="update" id="2014-07-25-website-reachable-under-gal-domains">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2014</h2><article class="update topic-websites" id="2014-07-25-website-reachable-under-gal-domains">
         <div class="update-meta">
           <time datetime="2014-07-25">2014-07-25</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Website reachable under .gal domains</h3>
         <p class="update-text">The Parliament activated the .gal domain for its website, which from then on was also reachable at www.parlamento.gal and www.parlamentodegalicia.gal besides parlamentodegalicia.es.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlamentodegalicia.gal/Actualidade/1880/o-correo-electronico-do-parlamento-de-galicia-incorpora-o-dominio-puntogal" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-07-25-website-reachable-under-gal-domains" title="Copy link to this update" aria-label="Copy link to the update Website reachable under .gal domains"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2011</h2><article class="update" id="2011-01-30-website-relaunched-with-a-new-home-page">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2011</h2><article class="update topic-websites" id="2011-01-30-website-relaunched-with-a-new-home-page">
         <div class="update-meta">
           <time datetime="2011-01-30">2011-01-30</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><span class="update-parliament">Parliament of Galicia, Spain</span></span>
         </div>
         <h3 class="update-title">Website relaunched with a new home page</h3>
@@ -292,7 +312,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

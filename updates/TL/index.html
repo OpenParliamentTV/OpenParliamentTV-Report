@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Parliament of Timor-Leste">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the National Parliament of Timor-Leste: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TL/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TL.jpg?v=c89843c317">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TL.jpg?v=292e99788c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Parliament of Timor-Leste, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Parliament of Timor-Leste">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the National Parliament of Timor-Leste: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TL.jpg?v=c89843c317">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TL.jpg?v=292e99788c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,82 +198,91 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update" id="2023-09-26-strategic-plan-2023-2027-names-parliament-radio-and-tv">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update topic-video" id="2023-09-26-strategic-plan-2023-2027-names-parliament-radio-and-tv">
         <div class="update-meta">
           <time datetime="2023-09-26">2023-09-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Strategic plan 2023–2027 names parliament radio and TV</h3>
         <p class="update-text">The parliament approved its Strategic Plan 2023–2027 (Resolution 32/2023, published 2023-10-04). It plans to consolidate the Rádio e Televisão do Parlamento Nacional (RTPN), with weekly news programmes in both official languages and nationwide coverage, along with a system for the electronic management of the legislative process and an electronic parliament.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://mj.gov.tl/jornal/public/docs/2023/serie_1/SERIE_I_NO_37.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Jornal da República, Série I, N.º 37 (PDF)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-09-26-strategic-plan-2023-2027-names-parliament-radio-and-tv" title="Copy link to this update" aria-label="Copy link to the update Strategic plan 2023–2027 names parliament radio and TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-16-rttl-to-carry-the-parliament-radio-nationwide">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-video" id="2021-06-16-rttl-to-carry-the-parliament-radio-nationwide">
         <div class="update-meta">
           <time datetime="2021-06-16">2021-06-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">RTTL to carry the parliament radio nationwide</h3>
         <p class="update-text">The parliament&#39;s Secretary-General and the president of the public broadcaster RTTL signed a two-year memorandum under which the parliament&#39;s radio uses RTTL&#39;s facilities and satellite to reach at least 70% of the territory, and RTTL&#39;s channel carries the parliament&#39;s programmes directly.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://tatoli.tl/2021/06/16/rttl-sei-apoia-radiu-pn-transmite-atividade-parlamentar/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tatoli report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-16-rttl-to-carry-the-parliament-radio-nationwide" title="Copy link to this update" aria-label="Copy link to the update RTTL to carry the parliament radio nationwide"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-03-eu-undp-media-centre-a-step-toward-parliament-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-video" id="2021-05-03-eu-undp-media-centre-a-step-toward-parliament-tv">
         <div class="update-meta">
           <time datetime="2021-05-03">2021-05-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">EU-UNDP media centre a step toward Parliament TV</h3>
         <p class="update-text">The European Union and UNDP handed over Uma Komunikasaun, a media centre in the parliament grounds with a press room and a radio studio, together with video equipment and a video production training for parliament staff. UNDP described them as a step toward a parliament television channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.undp.org/timor-leste/news/world-press-freedom-day-european-union-and-undp-partnership-national-parliament-timor-leste-inaugurate-new-media-centre-uma" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-03-eu-undp-media-centre-a-step-toward-parliament-tv" title="Copy link to this update" aria-label="Copy link to the update EU-UNDP media centre a step toward Parliament TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update" id="2019-05-24-brazilian-project-to-bring-interlegis-portal-modelo">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update topic-websites" id="2019-05-24-brazilian-project-to-bring-interlegis-portal-modelo">
         <div class="update-meta">
           <time datetime="2019-05-24">2019-05-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Brazilian project to bring Interlegis Portal Modelo</h3>
         <p class="update-text">Under a 24-month project of the Brazilian Cooperation Agency (ABC), a technician of the Canoinhas municipal chamber was to set up the Interlegis Portal Modelo as the parliament&#39;s website, in Portuguese, English and Tetum, and to offer the SAPL legislative process system. The project also covered support and training in shorthand, drafting and transcription, and radio.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www12.senado.leg.br/interlegis/noticias/2019/parlamento-nacional-do-timor-leste-vai-adotar-portal-modelo" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Interlegis news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-05-24-brazilian-project-to-bring-interlegis-portal-modelo" title="Copy link to this update" aria-label="Copy link to the update Brazilian project to bring Interlegis Portal Modelo"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-06-parliament-launches-radio-92-9-fm-and-relaunches-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-video" id="2018-06-06-parliament-launches-radio-92-9-fm-and-relaunches-portal">
         <div class="update-meta">
           <time datetime="2018-06-06">2018-06-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Parliament launches radio 92.9 FM and relaunches portal</h3>
         <p class="update-text">The National Parliament started its radio channel &quot;A Voz da Casa da Democracia&quot; on 92.9 MHz FM, which carries its work and interactive programmes, and relaunched its portal www.parlamento.tl. The Speaker said the parliament chose radio over television, which the deputies had asked for, because of the lower cost.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://tatoli.tl/2018/06/06/pn-lansa-radiu-no-versaun-foun-portal/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tatoli report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-06-06-parliament-launches-radio-92-9-fm-and-relaunches-portal" title="Copy link to this update" aria-label="Copy link to the update Parliament launches radio 92.9 FM and relaunches portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2015</h2><article class="update" id="2015-08-05-resolution-sets-rules-of-the-jornal-do-parlamento">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2015</h2><article class="update topic-record" id="2015-08-05-resolution-sets-rules-of-the-jornal-do-parlamento">
         <div class="update-meta">
           <time datetime="2015-08-05">2015-08-05</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Resolution sets rules of the Jornal do Parlamento</h3>
         <p class="update-text">Resolution 8/2015, approved on 2015-07-14, set the rules of the Jornal do Parlamento Nacional: its I Série-A carries the full transcript of each plenary sitting and its I Série-B that of committee meetings where decided. Both are published on paper and in electronic form on the parliament&#39;s portal, and the electronic edition is authoritative. The audio and video recordings of each sitting are kept in the parliament&#39;s audiovisual archive.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.mj.gov.tl/jornal/public/docs/2015/serie_1/SERIE_I_NO_29.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Jornal da República, Série I, N.º 29 (PDF)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-08-05-resolution-sets-rules-of-the-jornal-do-parlamento" title="Copy link to this update" aria-label="Copy link to the update Resolution sets rules of the Jornal do Parlamento"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update" id="2014-03-24-parliament-plans-its-own-radio-and-television">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update topic-video" id="2014-03-24-parliament-plans-its-own-radio-and-television">
         <div class="update-meta">
           <time datetime="2014-03-24">2014-03-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Parliament plans its own radio and television</h3>
         <p class="update-text">Vice-President Adérito Hugo said that a radio and television service in the parliament was part of the cooperation with the Assembly of the Republic of Portugal and that the 2014 budget held funds to buy its equipment. A FRETILIN deputy said that there was no budget and not enough space for the service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thediliweekly.com/2014/03/24/instala-radio-no-tv-iha-pn-bianco-laiha-orsamentu/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Dili Weekly report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-03-24-parliament-plans-its-own-radio-and-television" title="Copy link to this update" aria-label="Copy link to the update Parliament plans its own radio and television"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update" id="2014-01-parliament-launches-its-website-parlamento-tl">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update topic-websites" id="2014-01-parliament-launches-its-website-parlamento-tl">
         <div class="update-meta">
           <time datetime="2014-01">2014-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">Parliament launches its website parlamento.tl</h3>
         <p class="update-text">The National Parliament officially launched its website www.parlamento.tl, which it had started in 2010 and finished in 2013-12 with advisers of the UNDP Parliament Project. The UNDP report gives 2014-01-07 as the launch date, a Tatoli report of 2018 gives 2014-01-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://undpngddlsprod01.blob.core.windows.net/pdc/EU%202013_AnnualReport%20-%20final%20draft%2014Feb14%20%282%29.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP annual report to the EU 2013 (PDF)</span></a><a class="btn-link update-source" href="https://tatoli.tl/2018/06/06/pn-lansa-radiu-no-versaun-foun-portal/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Tatoli report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-01-parliament-launches-its-website-parlamento-tl" title="Copy link to this update" aria-label="Copy link to the update Parliament launches its website parlamento.tl"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2012</h2><article class="update" id="2012-08-01-undp-trains-the-parliaments-first-transcribers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2012</h2><article class="update topic-record" id="2012-08-01-undp-trains-the-parliaments-first-transcribers">
         <div class="update-meta">
           <time datetime="2012-08-01">2012-08-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TL/" data-code="TL" title="Show only the updates concerning National Parliament of Timor-Leste">TL</a><span class="update-parliament">National Parliament of Timor-Leste</span></span>
         </div>
         <h3 class="update-title">UNDP trains the parliament&#39;s first transcribers</h3>
@@ -281,7 +300,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: House of Representatives of Indonesia">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the House of Representatives of Indonesia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ID/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ID.jpg?v=28ad76fad7">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ID.jpg?v=080903a1ff">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the House of Representatives of Indonesia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: House of Representatives of Indonesia">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the House of Representatives of Indonesia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ID.jpg?v=28ad76fad7">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ID.jpg?v=080903a1ff">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,84 +198,93 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-ai has-image" id="2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://overheardri.github.io/cara-kerja.html" target="_blank" rel="noopener" title="Overheard RI how-it-works page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/0f3ead7003b6.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-01">2026-11-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">Overheard RI publishes AI transcripts of DPR meetings</h3>
         <p class="update-text">Overheard RI, a citizen project not affiliated with the DPR, transcribes selected open DPR meetings, plenary sittings included, from the official YouTube recordings with Whisper. It publishes the transcripts with a time per line and AI-written summaries that link each point to its second in the video; the transcripts have no speaker labels, and the summaries are labelled as unchecked AI drafts until a person checks them.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://overheardri.github.io/cara-kerja.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Overheard RI how-it-works page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-01-overheard-ri-publishes-ai-transcripts-of-dpr-meetings" title="Copy link to this update" aria-label="Copy link to the update Overheard RI publishes AI transcripts of DPR meetings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" style="--image-width:800;--image-height:420">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-general has-image" id="2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://wevis.info/aaporegionalcon2026/" target="_blank" rel="noopener" title="WeVis article" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/5a4dd1da3e8e.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-26">2026-10-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><a class="type-badge update-code" href="../JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><button type="button" class="type-badge update-more" aria-expanded="false">+4 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a></span></span>
         </div>
         <h3 class="update-title">Asian Parliamentary Openness Index launched in Bangkok</h3>
         <p class="update-text">The Asian Alliance for Parliamentary Openness, a network of parliamentary monitoring organisations around Taiwan&#39;s Citizen Congress Watch, presented its first index at a conference in the Thai parliament building. Its members assess their parliaments every two years from public information against 32 indicators, among them whether session recordings, verbatim transcripts and voting records are published. The results per country and the raw data are on the index&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://wevis.info/aaporegionalcon2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">WeVis article</span></a><a class="btn-link update-source" href="https://aapo-apoi.com/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asian Parliamentary Openness Index website</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-26-asian-parliamentary-openness-index-launched-in-bangkok" title="Copy link to this update" aria-label="Copy link to the update Asian Parliamentary Openness Index launched in Bangkok"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-14-dpr-relaunches-its-website-dpr-go-id">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-websites" id="2025-02-14-dpr-relaunches-its-website-dpr-go-id">
         <div class="update-meta">
           <time datetime="2025-02-14">2025-02-14</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">DPR relaunches its website dpr.go.id</h3>
         <p class="update-text">The Secretariat General&#39;s IT centre (Pustekinfo) put the redesigned dpr.go.id online on 2025-02-14 and presented it on 2025-02-21. The redesign adds a site search, a quick menu, accessibility features and a map of the members.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://emedia.dpr.go.id/news/2025/02/21/re-desain-website-dpr-ri-upaya-optimalkan-dukungan-digital-parlemen" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">E-Media DPR RI report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-14-dpr-relaunches-its-website-dpr-go-id" title="Copy link to this update" aria-label="Copy link to the update DPR relaunches its website dpr.go.id"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update" id="2025-01-21-sign-language-interpreter-in-plenary-live-stream">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update topic-video" id="2025-01-21-sign-language-interpreter-in-plenary-live-stream">
         <div class="update-meta">
           <time datetime="2025-01-21">2025-01-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">Sign language interpreter in plenary live stream</h3>
         <p class="update-text">TVR Parlemen&#39;s live stream of the plenary sitting that opened the second sitting period of 2024–2025 showed a sign language interpreter, for the first time according to the head of the DPR&#39;s news bureau.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://suarapemerintah.id/2025/01/pembukaan-masa-sidang-dpr-ri-tampilkan-bahasa-isyarat-untuk-pertama-kalinya/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Suara Pemerintah report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-21-sign-language-interpreter-in-plenary-live-stream" title="Copy link to this update" aria-label="Copy link to the update Sign language interpreter in plenary live stream"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2025-01-17-dpr-secretariat-launches-new-tvr-parlemen-website">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2025-01-17-dpr-secretariat-launches-new-tvr-parlemen-website">
         <div class="update-meta">
           <time datetime="2025-01-17">2025-01-17</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">DPR Secretariat launches new TVR Parlemen website</h3>
         <p class="update-text">At its TVR Days Rebranding Website event, the DPR Secretariat General launched a new website for its broadcaster TVR Parlemen at tvrparlemen.dpr.go.id, with news, video on demand and live streams of the committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.harianterbit.com/megapolitan/27414365289/sekretariat-jenderal-dpr-ri-luncurkan-website-baru-tvr-parlemen" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Harian Terbit article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-17-dpr-secretariat-launches-new-tvr-parlemen-website" title="Copy link to this update" aria-label="Copy link to the update DPR Secretariat launches new TVR Parlemen website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-03-secretariat-presents-planned-redesign-of-dpr-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-websites" id="2024-05-03-secretariat-presents-planned-redesign-of-dpr-website">
         <div class="update-meta">
           <time datetime="2024-05-03">2024-05-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">Secretariat presents planned redesign of DPR website</h3>
         <p class="update-text">The DPR Secretariat General held a seminar with the government public relations network (Bakohumas) to present the redesign of dpr.go.id for the 2024–2029 term. The redesigned site went online on 2025-02-14 (see that entry).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://emedia.dpr.go.id/news/2024/05/03/abs-tidak-hanya-tampilan-redesain-website-dpr-harus-juga-perhatikan-konten-informatif" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">E-Media DPR RI report</span></a><a class="btn-link update-source" href="https://jabarprov.go.id/en/berita/sekretariat-jenderal-dpr-ri-gelar-forum-bakohumas-bertajuk-redesain-website-dpr-ri-13358" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Portal Jabar report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-03-secretariat-presents-planned-redesign-of-dpr-website" title="Copy link to this update" aria-label="Copy link to the update Secretariat presents planned redesign of DPR website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update" id="2020-10-action-plan-promises-open-data-and-video-network">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update topic-data" id="2020-10-action-plan-promises-open-data-and-video-network">
         <div class="update-meta">
           <time datetime="2020-10">2020-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">Action plan promises open data and video network</h3>
         <p class="update-text">The DPR&#39;s second Open Parliament Indonesia action plan (2020–2022) commits to a parliamentary big data infrastructure, a Parliamentary Data and Video Network (PDVN), open data standards for parliamentary documents and a redesign of dpr.go.id, as well as a standard data format and a publication procedure for the minutes (risalah). The OGP end-of-term report found that the data and video network was built and the other open data milestones were not completed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://iap2.or.id/iap2-indonesia-menghadiri-forum-multipihak-parlemen-indonesia/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IAP2 Indonesia article</span></a><a class="btn-link update-source" href="https://drive.google.com/file/d/1fWwoznEQHX8e-bbsmh6tspovTn8PhgSP/view" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">DPR action plan 2020–2022</span></a><a class="btn-link update-source" href="https://www.opengovpartnership.org/members/indonesia/commitments/ID0130/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OGP commitment page ID0130</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-10-action-plan-promises-open-data-and-video-network" title="Copy link to this update" aria-label="Copy link to the update Action plan promises open data and video network"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update" id="2018-08-29-dpr-declares-open-parliament-indonesia">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2018</h2><article class="update topic-general" id="2018-08-29-dpr-declares-open-parliament-indonesia">
         <div class="update-meta">
           <time datetime="2018-08-29">2018-08-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">DPR declares Open Parliament Indonesia</h3>
         <p class="update-text">At its 73rd anniversary, the DPR declared Open Parliament Indonesia, an initiative for a more open and transparent parliament linked to the Open Government Partnership. Its first action plan (2018–2020) has five commitments, among them services for data and information on legislation and the use of parliamentary information technology, and the initiative is to make the minutes and summaries of a number of meetings public.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/stories/open-up-giving-the-indonesian-parliament-the-ogp-treatment/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OGP story</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-08-29-dpr-declares-open-parliament-indonesia" title="Copy link to this update" aria-label="Copy link to the update DPR declares Open Parliament Indonesia"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update" id="2014-wikidpr-civic-site-summarises-dpr-meetings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update topic-data" id="2014-wikidpr-civic-site-summarises-dpr-meetings">
         <div class="update-meta">
           <time datetime="2014">2014</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ID/" data-code="ID" title="Show only the updates concerning House of Representatives of Indonesia">ID</a><span class="update-parliament">House of Representatives of Indonesia</span></span>
         </div>
         <h3 class="update-title">WikiDPR civic site summarises DPR meetings</h3>
@@ -283,7 +302,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

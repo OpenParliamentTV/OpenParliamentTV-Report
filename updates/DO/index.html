@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Congress of the Dominican Republic">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the National Congress of the Dominican Republic: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/DO/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DO.jpg?v=3e0d5b3596">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DO.jpg?v=a84a5fce10">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Congress of the Dominican Republic, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Congress of the Dominican Republic">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the National Congress of the Dominican Republic: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DO.jpg?v=3e0d5b3596">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DO.jpg?v=a84a5fce10">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,82 +198,91 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><button type="button" class="type-badge update-more" aria-expanded="false">+11 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../CR/" data-code="CR" title="Show only the updates concerning Legislative Assembly of Costa Rica">CR</a><a class="type-badge update-code" href="../EC/" data-code="EC" title="Show only the updates concerning National Assembly of Ecuador">EC</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GT/" data-code="GT" title="Show only the updates concerning Congress of the Republic of Guatemala">GT</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../PA/" data-code="PA" title="Show only the updates concerning National Assembly of Panama">PA</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../SV/" data-code="SV" title="Show only the updates concerning Legislative Assembly of El Salvador">SV</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a></span></span>
         </div>
         <h3 class="update-title">ParlaIbero corpora of plenary speeches in 16 countries</h3>
         <p class="update-text">Rodrigo Rodrigues-Silveira published ParlaIbero on Harvard Dataverse (CC BY 4.0): one corpus per country of the plenary speeches of the lower or sole chamber of 16 parliaments, with each intervention linked to a roster of members. The Portuguese corpus, for example, covers the Assembly of the Republic from 1976-06-03 to 2025-12-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VRPUFU" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaIbero-PT Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaibero-corpora-of-plenary-speeches-in-16-countries" title="Copy link to this update" aria-label="Copy link to the update ParlaIbero corpora of plenary speeches in 16 countries"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update" id="2024-08-chamber-posts-deputies-clips-as-youtube-shorts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update topic-video" id="2024-08-chamber-posts-deputies-clips-as-youtube-shorts">
         <div class="update-meta">
           <time datetime="2024-08">2024-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Chamber posts deputies&#39; clips as YouTube Shorts</h3>
         <p class="update-text">In the legislative year 2023–2024 the Chamber of Deputies began to post clips of the deputies, cut from the live broadcasts of the sittings, as Shorts on its YouTube channel, according to its annual report.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://camaradediputados.gob.do/download/68/memorias/23200/informe-de-gestion-2023-2024.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber of Deputies annual report 2023–2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-08-chamber-posts-deputies-clips-as-youtube-shorts" title="Copy link to this update" aria-label="Copy link to the update Chamber posts deputies&#39; clips as YouTube Shorts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2024-08-new-chamber-of-deputies-portal-nearly-finished">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2024-08-new-chamber-of-deputies-portal-nearly-finished">
         <div class="update-meta">
           <time datetime="2024-08">2024-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">New Chamber of Deputies portal nearly finished</h3>
         <p class="update-text">The Chamber of Deputies reported in its annual report for 2023–2024 that its new institutional web portal was about 95 % complete and would go into service in the following months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://camaradediputados.gob.do/download/68/memorias/23200/informe-de-gestion-2023-2024.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber of Deputies annual report 2023–2024</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-08-new-chamber-of-deputies-portal-nearly-finished" title="Copy link to this update" aria-label="Copy link to the update New Chamber of Deputies portal nearly finished"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update" id="2023-08-01-sign-language-law-covers-broadcasts-of-congress-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update topic-video" id="2023-08-01-sign-language-law-covers-broadcasts-of-congress-sittings">
         <div class="update-meta">
           <time datetime="2023-08-01">2023-08-01</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Sign-language law covers broadcasts of Congress sittings</h3>
         <p class="update-text">Law 43-23, promulgated on 2023-08-01, requires sign-language interpreters in national or state network broadcasts of the sittings of the National Congress. It also charges the chambers with promoting interpreters in the transmissions of the sittings of the Senate and the Chamber of Deputies.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://presidencia.gob.do/noticias/presidente-abinader-encabeza-promulgacion-de-la-ley-que-reconoce-la-lengua-de-senas-en-la" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Presidency news item</span></a><a class="btn-link update-source" href="https://diariolibre.com/actualidad/nacional/2023/08/01/donde-la-ley-43-23-ordena-usar-lengua-de-senas/2420153" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diario Libre report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-08-01-sign-language-law-covers-broadcasts-of-congress-sittings" title="Copy link to this update" aria-label="Copy link to the update Sign-language law covers broadcasts of Congress sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update" id="2022-06-15-senate-puts-30-000-historical-documents-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update topic-record" id="2022-06-15-senate-puts-30-000-historical-documents-online">
         <div class="update-meta">
           <time datetime="2022-06-15">2022-06-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Senate puts 30,000 historical documents online</h3>
         <p class="update-text">The Senate added more than 30,000 historical documents from 1931 onwards to its website under &quot;Memoria Histórica&quot;, digitised under its agreement with the Archivo General de la Nación. They include laws, contracts, appointments, resolutions and the plenary actas with attendance, agenda, debates and votes, and can be searched and downloaded.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senadord.gob.do/el-senado-incorpora-a-su-pagina-web-mas-de-30-mil-documentos-historicos/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-15-senate-puts-30-000-historical-documents-online" title="Copy link to this update" aria-label="Copy link to the update Senate puts 30,000 historical documents online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update" id="2022-04-07-senate-introduces-automated-voting-and-upgrades-its-stream">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update topic-video" id="2022-04-07-senate-introduces-automated-voting-and-upgrades-its-stream">
         <div class="update-meta">
           <time datetime="2022-04-07">2022-04-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Senate introduces automated voting and upgrades its stream</h3>
         <p class="update-text">After months of trial, the Senate put an automated voting system into use in its plenary sittings. It records each senator&#39;s vote, shows the results on screens and keeps a record of the individual votes that is to be available to citizens. For the system the Senate also updated its audiovisual platform and online transmission and installed robotic 4K cameras in the chamber.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senadord.gob.do/senado-de-la-republica-implementa-sistema-de-voto-automatizado-para-las-sesiones-del-pleno/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-04-07-senate-introduces-automated-voting-and-upgrades-its-stream" title="Copy link to this update" aria-label="Copy link to the update Senate introduces automated voting and upgrades its stream"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update" id="2021-08-16-new-chamber-of-deputies-website-due-in-september">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update topic-websites" id="2021-08-16-new-chamber-of-deputies-website-due-in-september">
         <div class="update-meta">
           <time datetime="2021-08-16">2021-08-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">New Chamber of Deputies website due in September</h3>
         <p class="update-text">In his speech on taking office again, the President of the Chamber of Deputies announced that the Chamber&#39;s new website would be fully enabled in 2021-09. He also reported that 4K robotic video cameras had been put into use in the plenary hall for the first time.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20210816144109/https://hoy.com.do/wp-content/uploads/2021/08/Discurso-16-agosto-revisado.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber of Deputies President&#39;s speech (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-08-16-new-chamber-of-deputies-website-due-in-september" title="Copy link to this update" aria-label="Copy link to the update New Chamber of Deputies website due in September"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-10-senate-agrees-to-digitise-legislative-files-since-1931">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-record" id="2021-06-10-senate-agrees-to-digitise-legislative-files-since-1931">
         <div class="update-meta">
           <time datetime="2021-06-10">2021-06-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Senate agrees to digitise legislative files since 1931</h3>
         <p class="update-text">The Senate and the national archive (Archivo General de la Nación) agreed to digitise the Senate&#39;s legislative files from 1931 to the present as colour TIFF images and as PDF with text recognition (OCR), and to make them available to the public.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senadord.gob.do/el-senado-y-el-archivo-general-de-nacion-acuerdan-digitalizar-expedientes-legislativos-desde-1931/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-10-senate-agrees-to-digitise-legislative-files-since-1931" title="Copy link to this update" aria-label="Copy link to the update Senate agrees to digitise legislative files since 1931"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update" id="2018-06-19-legislative-information-system-sil-opens-to-the-public">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2018</h2><article class="update topic-websites" id="2018-06-19-legislative-information-system-sil-opens-to-the-public">
         <div class="update-meta">
           <time datetime="2018-06-19">2018-06-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DO/" data-code="DO" title="Show only the updates concerning National Congress of the Dominican Republic">DO</a><span class="update-parliament">National Congress of the Dominican Republic</span></span>
         </div>
         <h3 class="update-title">Legislative Information System SIL opens to the public</h3>
@@ -281,7 +300,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

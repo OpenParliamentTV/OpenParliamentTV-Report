@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Cambodia">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of Cambodia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/KH/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KH.jpg?v=c9a2a08c87">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KH.jpg?v=1b46dd3bd0">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Cambodia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Cambodia">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of Cambodia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KH.jpg?v=c9a2a08c87">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KH.jpg?v=1b46dd3bd0">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-19-new-national-assembly-website-and-app-in-trial">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-websites" id="2026-10-19-new-national-assembly-website-and-app-in-trial">
         <div class="update-meta">
           <time datetime="2026-10-19">2026-10-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KH/" data-code="KH" title="Show only the updates concerning Parliament of Cambodia">KH</a><span class="update-parliament">Parliament of Cambodia</span></span>
         </div>
         <h3 class="update-title">New National Assembly website and app in trial</h3>
         <p class="update-text">At a consultation workshop on the National Assembly&#39;s e-Parliament system, the Secretariat-General presented a mobile app and a new official website of the Assembly in trial operation, to be launched in full after improvements. The report gives no address of the new website and does not say whether it carries the sitting reports or videos.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.tvk.gov.kh/%e1%9e%af%e1%9e%80%e1%9e%a7%e1%9e%8f%e1%9f%92%e1%9e%8f%e1%9e%98%e1%9e%a2%e1%9e%93%e1%9e%bb%e1%9e%94%e1%9f%92%e1%9e%9a%e1%9e%92%e1%9e%b6%e1%9e%93%e1%9e%91%e1%9e%b8%e1%9f%a2-%e1%9e%9a%e1%9e%8a%e1%9f%92/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TVK report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-19-new-national-assembly-website-and-app-in-trial" title="Copy link to this update" aria-label="Copy link to the update New National Assembly website and app in trial"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update" id="2026-05-02-seminar-on-digital-technology-and-ai-in-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-ai" id="2026-05-02-seminar-on-digital-technology-and-ai-in-parliaments">
         <div class="update-meta">
           <time datetime="2026-05-02">2026-05-02</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KH/" data-code="KH" title="Show only the updates concerning Parliament of Cambodia">KH</a><span class="update-parliament">Parliament of Cambodia</span></span>
         </div>
         <h3 class="update-title">Seminar on digital technology and AI in parliaments</h3>
         <p class="update-text">The Parliament of Cambodia, the Assemblée parlementaire de la Francophonie (APF) and the OIF held a seminar in Siem Reap on the framework and use of digital technology and AI in parliaments, with members and staff of parliaments from 15 countries. It covered the state of AI, the role of members of parliament, the regulation of AI and the use of AI tools for parliamentary work.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://senate.gov.kh/foreign-affairs-news/95465/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate news item</span></a><a class="btn-link update-source" href="https://senate.gov.kh/press-release/95631/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-02-seminar-on-digital-technology-and-ai-in-parliaments" title="Copy link to this update" aria-label="Copy link to the update Seminar on digital technology and AI in parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-21-senate-website-relaunched-in-a-new-format">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-websites" id="2026-04-21-senate-website-relaunched-in-a-new-format">
         <div class="update-meta">
           <time datetime="2026-04-21">2026-04-21</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KH/" data-code="KH" title="Show only the updates concerning Parliament of Cambodia">KH</a><span class="update-parliament">Parliament of Cambodia</span></span>
         </div>
         <h3 class="update-title">Senate website relaunched in a new format</h3>
         <p class="update-text">The Senate&#39;s General Secretariat announced that senate.gov.kh had been updated to a new format, to make it easier to visit, to search data and to follow the Senate&#39;s daily news. The notice does not say whether the URLs or the archive of sitting reports changed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://senate.gov.kh/press-release/94140/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate General Secretariat notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-21-senate-website-relaunched-in-a-new-format" title="Copy link to this update" aria-label="Copy link to the update Senate website relaunched in a new format"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-senate-plan-names-sitting-recordings-and-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-video" id="2022-senate-plan-names-sitting-recordings-and-open-data">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KH/" data-code="KH" title="Show only the updates concerning Parliament of Cambodia">KH</a><span class="update-parliament">Parliament of Cambodia</span></span>
         </div>
         <h3 class="update-title">Senate plan names sitting recordings and open data</h3>
         <p class="update-text">The Senate&#39;s Master Plan on Digital Transformation 2022–2030 provides that the substance of its meetings is recorded as video, audio and text and published after each meeting. It plans software for the detailed minutes of the plenary and Standing Committee sittings, an automated studio and speech-to-text in the meeting halls, online radio and TV, and an e-portal with open data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.opendevelopmentcambodia.net/library_record/master-plan-on-digital-transformation-of-the-senate-2022-2030" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate master plan in the Open Development Cambodia library</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-senate-plan-names-sitting-recordings-and-open-data" title="Copy link to this update" aria-label="Copy link to the update Senate plan names sitting recordings and open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update" id="2015-09-15-ict-seminar-backs-televised-national-assembly-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2015</h2><article class="update topic-video" id="2015-09-15-ict-seminar-backs-televised-national-assembly-sittings">
         <div class="update-meta">
           <time datetime="2015-09-15">2015-09-15</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KH/" data-code="KH" title="Show only the updates concerning Parliament of Cambodia">KH</a><span class="update-parliament">Parliament of Cambodia</span></span>
         </div>
         <h3 class="update-title">ICT seminar backs televised National Assembly sittings</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

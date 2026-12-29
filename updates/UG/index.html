@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Uganda">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the Parliament of Uganda: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/UG/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-UG.jpg?v=ff54846992">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-UG.jpg?v=d9e7d95ff8">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Uganda, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Uganda">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the Parliament of Uganda: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-UG.jpg?v=ff54846992">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-UG.jpg?v=d9e7d95ff8">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,65 +198,72 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update has-image" id="2025-09-26-strategic-plan-names-e-parliament-project-and-web-tv" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-general has-image" id="2025-09-26-strategic-plan-names-e-parliament-project-and-web-tv" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.parliament.go.ug/news/4207/digital-parliament-processes-be-implemented" target="_blank" rel="noopener" title="Parliament news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/a23bb5872410.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-09-26">2025-09-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Strategic plan names e-Parliament project and Web TV</h3>
         <p class="update-text">The Parliamentary Commission launched its strategic plan for 2025/26–2029/30, which provides for an e-Parliament project to automate parliamentary processes and digitise committee operations, and for rolling out the Parliament App and the Web TV. The plan notes that the committee rooms have no cameras or audio-visual recording equipment.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.go.ug/news/4207/digital-parliament-processes-be-implemented" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a><a class="btn-link update-source" href="https://www.parliament.go.ug/sites/default/files/2025-09/POU%20Strategic%20Plan_2025_2030_compressed.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Strategic plan 2025/26–2029/30</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-26-strategic-plan-names-e-parliament-project-and-web-tv" title="Copy link to this update" aria-label="Copy link to the update Strategic plan names e-Parliament project and Web TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update" id="2025-04-25-parliament-app-streams-sittings-and-lists-hansards">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-video" id="2025-04-25-parliament-app-streams-sittings-and-lists-hansards">
         <div class="update-meta">
           <time datetime="2025-04-25">2025-04-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Parliament App streams sittings and lists Hansards</h3>
         <p class="update-text">Parliament presented its mobile app for Android and iOS. The app&#39;s user guide of 2025-05 lists a live stream of the plenary, videos of past plenary sittings and documents by category (Order Paper, Hansards, Acts, Bills), besides a bill tracker and member profiles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.youtube.com/watch?v=Q2sdAx4nPrY" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Uganda YouTube video</span></a><a class="btn-link update-source" href="https://www.parliament.go.ug/sites/default/files/2025-05/User%20Guide%20Parliament%20APp.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament App user guide</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-25-parliament-app-streams-sittings-and-lists-hansards" title="Copy link to this update" aria-label="Copy link to the update Parliament App streams sittings and lists Hansards"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update" id="2023-03-03-parliament-drops-its-own-radio-and-tv-project">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update topic-video" id="2023-03-03-parliament-drops-its-own-radio-and-tv-project">
         <div class="update-meta">
           <time datetime="2023-03-03">2023-03-03</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Parliament drops its own radio and TV project</h3>
         <p class="update-text">The Parliamentary Commission abandoned the radio and television station it had pursued since 2018 and gave the transmitters and studio equipment, donated by UNDP, to the public broadcaster UBC, which said it would use them for its coverage of Parliament. The project had stalled over the frequency: the regulator UCC went back on the allocation of UBC&#39;s 98.0 FM frequency announced to the House on 2019-03-07.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.independent.co.ug/parliament-abandons-radio-and-tv-project-equipment-offered-to-ubc/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Independent (URN) report</span></a><a class="btn-link update-source" href="https://www.independent.co.ug/ucc-backtracks-on-radio-frequency-for-parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Independent (URN) report of 2019-03-30</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-03-03-parliament-drops-its-own-radio-and-tv-project" title="Copy link to this update" aria-label="Copy link to the update Parliament drops its own radio and TV project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update" id="2023-01-nbs-tv-broadcasts-sittings-live-every-day">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update topic-video" id="2023-01-nbs-tv-broadcasts-sittings-live-every-day">
         <div class="update-meta">
           <time datetime="2023-01">2023-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">NBS TV broadcasts sittings live every day</h3>
         <p class="update-text">The private broadcaster NBS TV started live coverage of Parliament, about four hours a day of plenary sittings and committee meetings, and carried the feeds on the Afro Mobile app and on social media. By 2023-06 it had shown 121 hours of plenary and 91 hours of committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nilepost.co.ug/news/163361/nbs-tv-revolutionises-ugandan-parliamentary-coverage" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nile Post article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-01-nbs-tv-broadcasts-sittings-live-every-day" title="Copy link to this update" aria-label="Copy link to the update NBS TV broadcasts sittings live every day"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update" id="2017-10-06-live-broadcasts-of-parliament-allowed-again">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update topic-video" id="2017-10-06-live-broadcasts-of-parliament-allowed-again">
         <div class="update-meta">
           <time datetime="2017-10-06">2017-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Live broadcasts of Parliament allowed again</h3>
         <p class="update-text">The Uganda Communications Commission lifted its ban on live coverage of Parliament after a meeting with the broadcasters&#39; association, on condition that television stations install live editing equipment, for which it gave them three months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.newvision.co.ug/news/1463133/live-broadcast-ban-lifted" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Vision report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-10-06-live-broadcasts-of-parliament-allowed-again" title="Copy link to this update" aria-label="Copy link to the update Live broadcasts of Parliament allowed again"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2017</h2><article class="update" id="2017-09-26-regulator-halts-live-broadcasts-of-plenary-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2017</h2><article class="update topic-video" id="2017-09-26-regulator-halts-live-broadcasts-of-plenary-debates">
         <div class="update-meta">
           <time datetime="2017-09-26">2017-09-26</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Regulator halts live broadcasts of plenary debates</h3>
         <p class="update-text">After a brawl in the House over the constitutional amendment on the presidential age limit, the Uganda Communications Commission directed all broadcasters to stop live feeds that breach its broadcasting standards, and radio and television stations stopped relaying the plenary debate live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nation.africa/kenya/news/africa/uganda-bans-live-coverage-of-parliament-456328" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Daily Monitor report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-09-26-regulator-halts-live-broadcasts-of-plenary-debates" title="Copy link to this update" aria-label="Copy link to the update Regulator halts live broadcasts of plenary debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update" id="2017-08-24-parliament-plans-its-own-television-and-radio-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update topic-video" id="2017-08-24-parliament-plans-its-own-television-and-radio-service">
         <div class="update-meta">
           <time datetime="2017-08-24">2017-08-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UG/" data-code="UG" title="Show only the updates concerning Parliament of Uganda">UG</a><span class="update-parliament">Parliament of Uganda</span></span>
         </div>
         <h3 class="update-title">Parliament plans its own television and radio service</h3>
@@ -264,7 +281,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

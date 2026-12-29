@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Slovenia">
   <meta property="og:description" content="20 updates on video technology, transcripts and open data of the National Assembly of Slovenia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SI/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SI.jpg?v=6c6a4d458e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SI.jpg?v=854afe3011">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Slovenia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Slovenia">
   <meta name="twitter:description" content="20 updates on video technology, transcripts and open data of the National Assembly of Slovenia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SI.jpg?v=6c6a4d458e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SI.jpg?v=854afe3011">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,186 +198,206 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-01-tv-slo-3-adds-automatic-live-subtitles">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-video" id="2026-12-01-tv-slo-3-adds-automatic-live-subtitles">
         <div class="update-meta">
           <time datetime="2026-12-01">2026-12-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">TV SLO 3 adds automatic live subtitles</h3>
         <p class="update-text">RTV Slovenija extended live automatic subtitling, produced by its own Slovenian speech recognizer, from TV SLO 1 and TV SLO 2 to TV SLO 3, its parliamentary channel, which broadcasts the sessions of the National Assembly live. National Assembly sessions shown on TV SLO 2 already had such subtitles, for example the extraordinary session of 2026-06-04.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/program-tv-slo-3-od-1-decembra-tudi-s-samodejnimi-podnapisi/801862" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija press release</span></a><a class="btn-link update-source" href="https://www.rtvslo.si/dostopno/napovedi/izredna-seja-dz-v-cetrtek-4-6-prenos-od-8-55-dalje-na-tv-slo-2/784181" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija programme note</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-01-tv-slo-3-adds-automatic-live-subtitles" title="Copy link to this update" aria-label="Copy link to the update TV SLO 3 adds automatic live subtitles"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data has-image" id="2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener" title="ParlaSpeech documentation" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/236ce100787f.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-22">2026-10-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaSpeech 4.0 adds the Slovenian parliament</h3>
         <p class="update-text">CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1885" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaSpeech documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech 4.0 adds the Slovenian parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-04-parlaspeech-si-aligned-speech-corpus-pre-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-04-parlaspeech-si-aligned-speech-corpus-pre-released">
         <div class="update-meta">
           <time datetime="2026-09-04">2026-09-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">ParlaSpeech-SI aligned speech corpus pre-released</h3>
         <p class="update-text">CLARIN.SI made ParlaSpeech-SI searchable in its NoSketch Engine concordancer: 4,080 hours of National Assembly speech with the ParlaMint-SI transcripts, aligned sentence by sentence with the audio. The final version is to be published in the CLARIN.SI repository after a two-week feedback period.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.si/info/parlaspeech-si-en/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a><a class="btn-link update-source" href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaSpeech documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-04-parlaspeech-si-aligned-speech-corpus-pre-released" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech-SI aligned speech corpus pre-released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update has-image" id="2026-07-speech-recognizer-drafts-the-session-transcripts" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-ai has-image" id="2026-07-speech-recognizer-drafts-the-session-transcripts" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2022-2026/Porocilo_o_delu_Drzavnega_zbora_v_mandatnem_obdobju_2022-2026__.pdf" target="_blank" rel="noopener" title="National Assembly report on the 2022–2026 term" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/4e47cba712f8.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-07">2026-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">Speech recognizer drafts the session transcripts</h3>
         <p class="update-text">The National Assembly&#39;s report on its 2022–2026 term lists the introduction of the Slovenian speech recognizer, extended with an Italian one. The recognizer produces the transcript (prepis) of plenary and committee sessions during the sitting, without editorial checks; from the 10th term on, plenary sessions have both this transcript and the edited record (zapis) online, where earlier terms show only the edited record.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2022-2026/Porocilo_o_delu_Drzavnega_zbora_v_mandatnem_obdobju_2022-2026__.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly report on the 2022–2026 term</span></a><a class="btn-link update-source" href="https://www.dz-rs.si/wps/portal/Home/seje/prepisi-zapisi" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly page on transcripts and records</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-speech-recognizer-drafts-the-session-transcripts" title="Copy link to this update" aria-label="Copy link to the update Speech recognizer drafts the session transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update" id="2023-06-28-speech-recognizer-contract-awarded-to-vitasis">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update topic-ai" id="2023-06-28-speech-recognizer-contract-awarded-to-vitasis">
         <div class="update-meta">
           <time datetime="2023-06-28">2023-06-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">Speech recognizer contract awarded to Vitasis</h3>
         <p class="update-text">The National Assembly awarded Vitasis the purchase, installation and operation of a Slovenian speech recognizer, after an open tender published on 2023-04-28, with operation planned from 2023-07 to 2025-10.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/257298-2023" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/415604-2023" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-06-28-speech-recognizer-contract-awarded-to-vitasis" title="Copy link to this update" aria-label="Copy link to the update Speech recognizer contract awarded to Vitasis"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update topic-data" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-05-05">2023-05-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V3 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V3 on Harvard Dataverse adds the plenary speeches of Cyprus, Czechia, Italy, Slovenia, Spain and Sweden from 2009 to 2019, split into sentences, bringing the dataset to 20 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/IETNNB" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V3 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-27-artur-speech-database-includes-national-assembly-speech">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-data" id="2023-02-27-artur-speech-database-includes-national-assembly-speech">
         <div class="update-meta">
           <time datetime="2023-02-27">2023-02-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">ARTUR speech database includes National Assembly speech</h3>
         <p class="update-text">CLARIN.SI published ARTUR 1.0, a Slovenian speech recognition database whose transcriptions were made or corrected manually. Its part Artur-P holds 201 hours of speech from the National Assembly.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1776" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-27-artur-speech-database-includes-national-assembly-speech" title="Copy link to this update" aria-label="Copy link to the update ARTUR speech database includes National Assembly speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update" id="2021-10-14-rtv-365-replaces-the-rtv-4d-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update topic-video" id="2021-10-14-rtv-365-replaces-the-rtv-4d-portal">
         <div class="update-meta">
           <time datetime="2021-10-14">2021-10-14</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">RTV 365 replaces the RTV 4D portal</h3>
         <p class="update-text">RTV Slovenija launched its new portal RTV 365 and announced that the RTV 4D portal would be shut down after the new year, with all content moved to RTV 365. This includes the recordings of the National Assembly sittings broadcast on TV SLO 3.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rtvslo.si/rtv/za-medije/sporocila-za-javnost/nov-spletni-portal-rtv-365/597404" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-10-14-rtv-365-replaces-the-rtv-4d-portal" title="Copy link to this update" aria-label="Copy link to the update RTV 365 replaces the RTV 4D portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update" id="2021-03-website-relaunch-adds-live-streams-and-video-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update topic-video" id="2021-03-website-relaunch-adds-live-streams-and-video-archive">
         <div class="update-meta">
           <time datetime="2021-03">2021-03</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">Website relaunch adds live streams and video archive</h3>
         <p class="update-text">The National Assembly presented its relaunched web portal in 2021-03. According to its report on the 2018–2022 term, the portal shows live video of all sessions of the National Assembly, its working bodies and its inquiry committees, also through a link to RTV&#39;s MMC portal, and keeps the videos of past sessions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2018%E2%80%932022/Porocilo_o_delu_Drzavnega_zbora_v_mandatnem_obdobju_2018-2022_SI_komplet.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly report on the 2018–2022 term</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-website-relaunch-adds-live-streams-and-video-archive" title="Copy link to this update" aria-label="Copy link to the update Website relaunch adds live streams and video archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update has-image" id="2020-10-15-parlamint-1-0-corpora-of-four-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update topic-data has-image" id="2020-10-15-parlamint-1-0-corpora-of-four-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="http://hdl.handle.net/11356/1345" target="_blank" rel="noopener" title="CLARIN.SI repository record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/f8f2e83f184d.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2020-10-15">2020-10-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaMint 1.0 corpora of four parliaments</h3>
         <p class="update-text">ParlaMint 1.0 was published at CLARIN.SI (CC BY 4.0): the debates of the parliaments of Bulgaria, Croatia, Poland and Slovenia from the end of 2015 to mid-2020 in the ParlaMint TEI encoding (a stricter form of Parla-CLARIN), with each speech marked by its speaker and role, speaker metadata (name, gender, party, MP status) and a linguistically annotated variant.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1345" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-10-15-parlamint-1-0-corpora-of-four-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 1.0 corpora of four parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-13-siparl-2-0-encoded-in-parla-clarin">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-data" id="2020-04-13-siparl-2-0-encoded-in-parla-clarin">
         <div class="update-meta">
           <time datetime="2020-04-13">2020-04-13</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">siParl 2.0 encoded in Parla-CLARIN</h3>
         <p class="update-text">siParl 2.0 on CLARIN.SI encodes the Slovenian parliamentary corpus in the Parla-CLARIN schema, one file per session, in a source and a linguistically annotated version. Version 1.0 was plain TEI.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1300" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-13-siparl-2-0-encoded-in-parla-clarin" title="Copy link to this update" aria-label="Copy link to the update siParl 2.0 encoded in Parla-CLARIN"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update" id="2019-12-13-national-council-hires-skledar-tv-to-film-sessions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2019</h2><article class="update topic-video" id="2019-12-13-national-council-hires-skledar-tv-to-film-sessions">
         <div class="update-meta">
           <time datetime="2019-12-13">2019-12-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">National Council hires Skledar TV to film sessions</h3>
         <p class="update-text">The National Council awarded the filming and photographing of its work and of its councillors&#39; media appearances for two years to the Skledar institute, the only bidder. Skledar TV shows the Council&#39;s sessions on its cable channel and on YouTube.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.zurnal24.si/slovenija/drzavni-svet-skledar-tv-338645" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Žurnal24 article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-12-13-national-council-hires-skledar-tv-to-film-sessions" title="Copy link to this update" aria-label="Copy link to the update National Council hires Skledar TV to film sessions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update" id="2019-05-03-siparl-corpus-of-slovenian-parliamentary-minutes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2019</h2><article class="update topic-data" id="2019-05-03-siparl-corpus-of-slovenian-parliamentary-minutes">
         <div class="update-meta">
           <time datetime="2019-05-03">2019-05-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">siParl corpus of Slovenian parliamentary minutes</h3>
         <p class="update-text">CLARIN.SI published siParl 1.0 (CC BY 4.0): the minutes of the National Assembly 1992–2018, of its working bodies 1996–2018 and of the Assembly of the Republic of Slovenia 1990–1992, over one million speeches in TEI, also with linguistic annotation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1236" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-05-03-siparl-corpus-of-slovenian-parliamentary-minutes" title="Copy link to this update" aria-label="Copy link to the update siParl corpus of Slovenian parliamentary minutes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update has-image" id="2019-01-08-parlameter-corpora-for-croatia-and-slovenia" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-data has-image" id="2019-01-08-parlameter-corpora-for-croatia-and-slovenia" style="--image-width:800;--image-height:500">
         <a class="update-image" href="http://hdl.handle.net/11356/1208" target="_blank" rel="noopener" title="ParlaMeter-sl CLARIN.SI record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/1ee514d59cd2.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2019-01-08">2019-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaMeter corpora for Croatia and Slovenia</h3>
         <p class="update-text">CLARIN.SI published ParlaMeter-sl 1.0 and ParlaMeter-hr 1.0 (CC BY-SA 4.0): the minutes of the Slovenian National Assembly from 2014-08-01 to 2018-06-22 and of the Croatian Parliament from 2016-11-15 to 2018-11-21, with speaker metadata and linguistic annotation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1208" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaMeter-sl CLARIN.SI record</span></a><a class="btn-link update-source" href="http://hdl.handle.net/11356/1209" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaMeter-hr CLARIN.SI record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-08-parlameter-corpora-for-croatia-and-slovenia" title="Copy link to this update" aria-label="Copy link to the update ParlaMeter corpora for Croatia and Slovenia"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update" id="2018-03-23-xml-open-data-listed-under-cc-by-4-0">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update topic-data" id="2018-03-23-xml-open-data-listed-under-cc-by-4-0">
         <div class="update-meta">
           <time datetime="2018-03-23">2018-03-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">XML open data listed under CC BY 4.0</h3>
         <p class="update-text">The National Assembly&#39;s report on its 2014–2018 term lists open data in machine-readable form among the additions to its web portal. Its twelve XML datasets with XSD schemas, among them the sessions of the plenary and of the working bodies, have been listed on the national open data portal OPSI since 2018-03-23 under CC BY 4.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2014%E2%80%932018/Mandatno_porocilo_-_2014-2018.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly report on the 2014–2018 term</span></a><a class="btn-link update-source" href="https://podatki.gov.si/dataset/dzseje-drzavnega-zbora" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">OPSI dataset record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-03-23-xml-open-data-listed-under-cc-by-4-0" title="Copy link to this update" aria-label="Copy link to the update XML open data listed under CC BY 4.0"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-04-parlameter-launched-for-the-national-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-data" id="2016-12-04-parlameter-launched-for-the-national-assembly">
         <div class="update-meta">
           <time datetime="2016-12-04">2016-12-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">Parlameter launched for the National Assembly</h3>
         <p class="update-text">The NGO Danes je nov dan presented and launched Parlameter (parlameter.si), which analyses the votes and speech transcripts of the National Assembly. It has a search of the speeches and votes and shows its analyses as cards that can be shared or embedded in other websites.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lokalne-ajdovscina.si/novice/2016120523313102/zazivelo_je_spletno_orodje_parlameter/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Lokalne Ajdovščina article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-04-parlameter-launched-for-the-national-assembly" title="Copy link to this update" aria-label="Copy link to the update Parlameter launched for the National Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update" id="2014-digitised-session-records-of-1990-1996-put-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update topic-record" id="2014-digitised-session-records-of-1990-1996-put-online">
         <div class="update-meta">
           <time datetime="2014">2014</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">Digitised session records of 1990–1996 put online</h3>
         <p class="update-text">The National Assembly&#39;s project to digitise the records of its earlier terms put the session records of the 1992–1996 term online by the end of 2011, and by 2014 those of the three chambers and the joint sessions of the Assembly of the Republic of Slovenia of 1990–1992.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2008%E2%80%932011/Mandatno_porocilo_2008-2011.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly report on the 2008–2011 term</span></a><a class="btn-link update-source" href="https://fotogalerija.dz-rs.si/datoteke/Publikacije/PorocilaDZ/Mandat_2011%E2%80%932014/Mandatno_porocilo__2011-2014.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly report on the 2011–2014 term</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-digitised-session-records-of-1990-1996-put-online" title="Copy link to this update" aria-label="Copy link to the update Digitised session records of 1990–1996 put online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update" id="2013-10-18-rtv-4d-replaces-rtv-slovenijas-online-video-pages">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update topic-video" id="2013-10-18-rtv-4d-replaces-rtv-slovenijas-online-video-pages">
         <div class="update-meta">
           <time datetime="2013-10-18">2013-10-18</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">RTV 4D replaces RTV Slovenija&#39;s online video pages</h3>
         <p class="update-text">RTV Slovenija presented RTV 4D, which was to replace its web pages and mobile apps for live TV and radio, the archive of programmes and the schedules. Until RTV 365 replaced it, RTV 4D held the recordings of National Assembly sittings broadcast on TV SLO 3.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rtvslo.si/news-in-english/rtv-4d-contents-by-rtv-slovenija-entering-a-new-dimension/320485" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTV Slovenija article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-10-18-rtv-4d-replaces-rtv-slovenijas-online-video-pages" title="Copy link to this update" aria-label="Copy link to the update RTV 4D replaces RTV Slovenija&#39;s online video pages"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update" id="2011-10-26-national-assembly-relaunches-dz-rs-si-on-a-web-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update topic-websites" id="2011-10-26-national-assembly-relaunches-dz-rs-si-on-a-web-portal">
         <div class="update-meta">
           <time datetime="2011-10-26">2011-10-26</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><span class="update-parliament">National Assembly of Slovenia</span></span>
         </div>
         <h3 class="update-title">National Assembly relaunches dz-rs.si on a web portal</h3>
@@ -385,7 +415,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

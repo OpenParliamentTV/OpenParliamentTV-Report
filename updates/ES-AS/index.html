@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: General Junta of the Principality of Asturias, Spain">
   <meta property="og:description" content="7 updates on video technology, transcripts and open data of the General Junta of the Principality of Asturias, Spain: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ES-AS/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-AS.jpg?v=34777b0c05">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ES-AS.jpg?v=44292fe92b">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the General Junta of the Principality of Asturias, Spain, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: General Junta of the Principality of Asturias, Spain">
   <meta name="twitter:description" content="7 updates on video technology, transcripts and open data of the General Junta of the Principality of Asturias, Spain: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-AS.jpg?v=34777b0c05">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ES-AS.jpg?v=44292fe92b">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,65 +198,72 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" style="--image-width:800;--image-height:393">
         <a class="update-image" href="https://parvel.com/p/changelog" target="_blank" rel="noopener" title="Parvel changelog" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/88d2d6cb0110.webp" width="800" height="393" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-06">2026-10-06</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-AR/" data-code="ES-AR" title="Show only the updates concerning Cortes of Aragon, Spain">ES-AR</a><button type="button" class="type-badge update-more" aria-expanded="false">+14 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-CB/" data-code="ES-CB" title="Show only the updates concerning Parliament of Cantabria, Spain">ES-CB</a><a class="type-badge update-code" href="../ES-CM/" data-code="ES-CM" title="Show only the updates concerning Cortes of Castilla-La Mancha, Spain">ES-CM</a><a class="type-badge update-code" href="../ES-CN/" data-code="ES-CN" title="Show only the updates concerning Parliament of the Canary Islands, Spain">ES-CN</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-EX/" data-code="ES-EX" title="Show only the updates concerning Assembly of Extremadura, Spain">ES-EX</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-IB/" data-code="ES-IB" title="Show only the updates concerning Parliament of the Balearic Islands, Spain">ES-IB</a><a class="type-badge update-code" href="../ES-MC/" data-code="ES-MC" title="Show only the updates concerning Regional Assembly of Murcia, Spain">ES-MC</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a><a class="type-badge update-code" href="../ES-PV/" data-code="ES-PV" title="Show only the updates concerning Basque Parliament, Spain">ES-PV</a><a class="type-badge update-code" href="../ES-RI/" data-code="ES-RI" title="Show only the updates concerning Parliament of La Rioja, Spain">ES-RI</a><a class="type-badge update-code" href="../ES-VC/" data-code="ES-VC" title="Show only the updates concerning Valencian Corts, Spain">ES-VC</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a></span></span>
         </div>
         <h3 class="update-title">Parvel transcripts reachable through API and MCP</h3>
         <p class="update-text">Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account&#39;s coverage.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a><a class="btn-link update-source" href="https://parvel.com/docs/integrations/mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel MCP documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp" title="Copy link to this update" aria-label="Copy link to the update Parvel transcripts reachable through API and MCP"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update" id="2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-ai" id="2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia">
         <div class="update-meta">
           <time datetime="2025-12-23">2025-12-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../ES-MD/" data-code="ES-MD" title="Show only the updates concerning Assembly of Madrid, Spain">ES-MD</a></span>
         </div>
         <h3 class="update-title">Parvel transcribes sessions of the Parliament of Galicia</h3>
         <p class="update-text">Parvel (formerly Parlamento AI) added the sessions of the Parliament of Galicia, the Assembly of Madrid and the General Junta of Asturias to its subscription transcription service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parvel.com/p/changelog" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parvel changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-23-parvel-transcribes-sessions-of-the-parliament-of-galicia" title="Copy link to this update" aria-label="Copy link to the update Parvel transcribes sessions of the Parliament of Galicia"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update" id="2020-03-09-transparency-portal-rules-set-open-data-section">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2020</h2><article class="update topic-data" id="2020-03-09-transparency-portal-rules-set-open-data-section">
         <div class="update-meta">
           <time datetime="2020-03-09">2020-03-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><span class="update-parliament">General Junta of the Principality of Asturias, Spain</span></span>
         </div>
         <h3 class="update-title">Transparency portal rules set open data section</h3>
         <p class="update-text">The Mesa approved the rules of the transparency portal, whose open data section has to offer, for automated reuse, the plenary vote results, the latest official bulletins and Diarios de Sesiones, and the members and bodies of the Junta General, each in XML. The open data page documents the RSS feed of bulletins and Diarios, the XML file of members, groups and bodies, and the vote results in XML.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://agoranet.jgpa.es/documentos/Boletines/PDF/11C-021.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BOJG XI Legislature, Serie C, no. 21</span></a><a class="btn-link update-source" href="https://www.jgpa.es/datos-abiertos" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open data page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-03-09-transparency-portal-rules-set-open-data-section" title="Copy link to this update" aria-label="Copy link to the update Transparency portal rules set open data section"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2016</h2><article class="update" id="2016-07-05-seneca-fx-update-and-migration-awarded">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2016</h2><article class="update topic-video" id="2016-07-05-seneca-fx-update-and-migration-awarded">
         <div class="update-meta">
           <time datetime="2016-07-05">2016-07-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><span class="update-parliament">General Junta of the Principality of Asturias, Spain</span></span>
         </div>
         <h3 class="update-title">Séneca FX update and migration awarded</h3>
         <p class="update-text">The Mesa awarded the update, migration and deployment of the Séneca FX platform, the software of the live stream and the Videoteca, after maintenance contracts for Séneca version 7.6 in 2015 (contract B5003/2016/2). Two recording units for the start of the platform followed in 2016-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;p_p_col_id=column-1&amp;p_p_col_count=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=351&amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contractor profile, contract B5003/2016/2</span></a><a class="btn-link update-source" href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;p_p_col_id=column-1&amp;p_p_col_count=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingAuthorityId=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingProcedureId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingTypeId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingStateId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractYear=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_searchText=SENECA&amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=searchContractAction&amp;_perfilcontratante_WAR_perfilcontratanteportlet_delta=50" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contractor profile, Séneca contracts</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-07-05-seneca-fx-update-and-migration-awarded" title="Copy link to this update" aria-label="Copy link to the update Séneca FX update and migration awarded"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-18-digitisation-of-the-archives-sound-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-record" id="2014-12-18-digitisation-of-the-archives-sound-recordings">
         <div class="update-meta">
           <time datetime="2014-12-18">2014-12-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><span class="update-parliament">General Junta of the Principality of Asturias, Spain</span></span>
         </div>
         <h3 class="update-title">Digitisation of the archive&#39;s sound recordings</h3>
         <p class="update-text">The Mesa awarded the digitisation and description of the sound recordings of the archive of the Junta General (contract B5004/2014/18). The Videoteca holds audio recordings of sittings from 1988 beside the video from 2009.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;p_p_col_id=column-1&amp;p_p_col_count=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=152&amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contractor profile, contract B5004/2014/18</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-12-18-digitisation-of-the-archives-sound-recordings" title="Copy link to this update" aria-label="Copy link to the update Digitisation of the archive&#39;s sound recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2014</h2><article class="update" id="2014-07-31-sign-language-interpretation-for-plenary-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2014</h2><article class="update topic-video" id="2014-07-31-sign-language-interpretation-for-plenary-broadcasts">
         <div class="update-meta">
           <time datetime="2014-07-31">2014-07-31</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><span class="update-parliament">General Junta of the Principality of Asturias, Spain</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation for plenary broadcasts</h3>
         <p class="update-text">The Mesa awarded the interpretation of the broadcasts of the plenary sittings into Spanish sign language for the session period of 2014-09 to 2014-12 (contract B5004/2014/11). The service has been contracted for every session period since, with the contract for 2024 to 2027 in force.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;p_p_col_id=column-1&amp;p_p_col_count=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractId=147&amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=detail" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contractor profile, contract B5004/2014/11</span></a><a class="btn-link update-source" href="https://www.jgpa.es/perfil-de-contratante?p_p_id=perfilcontratante_WAR_perfilcontratanteportlet&amp;p_p_lifecycle=1&amp;p_p_state=normal&amp;p_p_mode=view&amp;p_p_col_id=column-1&amp;p_p_col_count=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingAuthorityId=1&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingProcedureId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingTypeId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingStateId=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_contractingContractYear=0&amp;_perfilcontratante_WAR_perfilcontratanteportlet_searchText=signos&amp;_perfilcontratante_WAR_perfilcontratanteportlet_javax.portlet.action=searchContractAction&amp;_perfilcontratante_WAR_perfilcontratanteportlet_delta=50" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Contractor profile, contracts for sign language interpretation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-07-31-sign-language-interpretation-for-plenary-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation for plenary broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update" id="2014-01-21-website-modernisation-contract-awarded">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update topic-websites" id="2014-01-21-website-modernisation-contract-awarded">
         <div class="update-meta">
           <time datetime="2014-01-21">2014-01-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ES-AS/" data-code="ES-AS" title="Show only the updates concerning General Junta of the Principality of Asturias, Spain">ES-AS</a><span class="update-parliament">General Junta of the Principality of Asturias, Spain</span></span>
         </div>
         <h3 class="update-title">Website modernisation contract awarded</h3>
@@ -264,7 +281,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

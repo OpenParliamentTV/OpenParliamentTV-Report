@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Norwegian Parliament">
   <meta property="og:description" content="39 updates on video technology, transcripts and open data of the Norwegian Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NO/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NO.jpg?v=7b4f722b88">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NO.jpg?v=ca87868684">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Norwegian Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Norwegian Parliament">
   <meta name="twitter:description" content="39 updates on video technology, transcripts and open data of the Norwegian Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NO.jpg?v=7b4f722b88">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NO.jpg?v=ca87868684">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,356 +198,395 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-ai" id="2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings">
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">AI assistant skills read Storting debates and proceedings</h3>
         <p class="update-text">Stian Øby Johansen added the skill stortinget to his GPL-3.0 collection of legal skills for an AI assistant on GitHub: it reads the Storting&#39;s documents, cases, decisions, written questions and debates (Stortingstidende, referater) from 1993–94 on, live from stortinget.no and data.stortinget.no, with printed-page references. The skill stortinget-historisk, released the same day, reads the scanned Stortingsforhandlinger of 1814–2005.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-284" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release with stortinget 0.1.0</span></a><a class="btn-link update-source" href="https://github.com/StianOby/claude-legal-tools/releases/tag/skills-2026.11.30-293" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release with stortinget-historisk 0.1.0</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-30-ai-assistant-skills-read-storting-debates-and-proceedings" title="Copy link to this update" aria-label="Copy link to the update AI assistant skills read Storting debates and proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update has-image" id="2025-02-statistics-and-publication-downloads-move-to-stortinget-no" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-data has-image" id="2025-02-statistics-and-publication-downloads-move-to-stortinget-no" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://data.stortinget.no/nyhetsoversikt/statistikktjenester-flyttet/" target="_blank" rel="noopener" title="data.stortinget.no news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/d39f727e1ee5.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-02">2025-02</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Statistics and publication downloads move to stortinget.no</h3>
         <p class="update-text">The Stortinget moved six statistics services from data.stortinget.no to stortinget.no, among them the speaking time statistics and the download of publications (Referats and other documents as XML). data.stortinget.no stays the source of the open parliamentary data for the time being.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/statistikktjenester-flyttet/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a><a class="btn-link update-source" href="https://www.stortinget.no/no/Stortinget-og-demokratiet/statistikktjenester/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">stortinget.no statistics services page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-statistics-and-publication-downloads-move-to-stortinget-no" title="Copy link to this update" aria-label="Copy link to the update Statistics and publication downloads move to stortinget.no"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update" id="2025-01-02-norwegian-parliamentary-debates-dataset-1945-2024">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2025</h2><article class="update topic-data" id="2025-01-02-norwegian-parliamentary-debates-dataset-1945-2024">
         <div class="update-meta">
           <time datetime="2025-01-02">2025-01-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Norwegian Parliamentary Debates Dataset, 1945–2024</h3>
         <p class="update-text">Jon H. Fiva, Oda Nedregård and Henning Øien presented in Scientific Data the Norwegian Parliamentary Debates Dataset (CC BY, on figshare): close to one million Storting speeches from 1945 to 2024 with full text, date and chamber, and the speaker&#39;s status, party, committee, district, gender and birth year.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nature.com/articles/s41597-024-04142-x" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper in Scientific Data</span></a><a class="btn-link update-source" href="https://doi.org/10.6084/m9.figshare.27118044" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">figshare dataset</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-01-02-norwegian-parliamentary-debates-dataset-1945-2024" title="Copy link to this update" aria-label="Copy link to the update Norwegian Parliamentary Debates Dataset, 1945–2024"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update" id="2024-12-20-parliamentary-questions-get-other-ids-in-the-api">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update topic-data" id="2024-12-20-parliamentary-questions-get-other-ids-in-the-api">
         <div class="update-meta">
           <time datetime="2024-12-20">2024-12-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Parliamentary questions get other IDs in the API</h3>
         <p class="update-text">As part of the renewal of its data systems, the Stortinget gave parliamentary questions other IDs in the open data service. The question, question time and agenda endpoints changed; requests with old IDs are redirected (HTTP 301), and the old IDs stay in a legacy_id field.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/endring-i-id-er/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-12-20-parliamentary-questions-get-other-ids-in-the-api" title="Copy link to this update" aria-label="Copy link to the update Parliamentary questions get other IDs in the API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-data has-image" id="2024-03-13-people-parliament-interface-for-comparative-debate-research" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener" title="People &amp; Parliament about page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bc8cfbb4c324.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2024-03-13">2024-03-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../CA/" data-code="CA" title="Show only the updates concerning Parliament of Canada">CA</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a></span></span>
         </div>
         <h3 class="update-title">People &amp; Parliament interface for comparative debate research</h3>
         <p class="update-text">The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.17011/jyx/dataset/95451" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">JYX repository record</span></a><a class="btn-link update-source" href="https://people-and-parliament.hum.uu.nl/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">People &amp; Parliament about page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-13-people-parliament-interface-for-comparative-debate-research" title="Copy link to this update" aria-label="Copy link to the update People &amp; Parliament interface for comparative debate research"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update" id="2023-11-15-stortinget-speech-corpus-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update topic-data" id="2023-11-15-stortinget-speech-corpus-released">
         <div class="update-meta">
           <time datetime="2023-11-15">2023-11-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Stortinget Speech Corpus released</h3>
         <p class="update-text">Språkbanken at the National Library of Norway published the Stortinget Speech Corpus 1.0 (CC0): 5,190 hours of audio segments of up to 30 seconds from the plenary videos of 2010 to 2022, matched to the proceedings text of ParlaMint-NO.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-91/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken resource catalogue entry</span></a><a class="btn-link update-source" href="https://aclanthology.org/2023.resourceful-1.7.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken paper in the ACL Anthology</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-11-15-stortinget-speech-corpus-released" title="Copy link to this update" aria-label="Copy link to the update Stortinget Speech Corpus released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-13-npsc-2-0-with-revised-transcriptions">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data" id="2023-07-13-npsc-2-0-with-revised-transcriptions">
         <div class="update-meta">
           <time datetime="2023-07-13">2023-07-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">NPSC 2.0 with revised transcriptions</h3>
         <p class="update-text">Språkbanken published version 2.0 of the Norwegian Parliamentary Speech Corpus (Stortingskorpuset, CC0), with revised transcriptions and corrected errors. It covers 140 hours of plenary meetings from 2017 and 2018, with one audio file per sentence.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-84/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken resource catalogue entry</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-13-npsc-2-0-with-revised-transcriptions" title="Copy link to this update" aria-label="Copy link to the update NPSC 2.0 with revised transcriptions"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-09-sprakbanken-releases-parlamint-no-with-storting-referats">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-data" id="2023-02-09-sprakbanken-releases-parlamint-no-with-storting-referats">
         <div class="update-meta">
           <time datetime="2023-02-09">2023-02-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Språkbanken releases ParlaMint-NO with Storting Referats</h3>
         <p class="update-text">Språkbanken at the National Library published ParlaMint-NO (CC0): the Referats of the Storting from 1998-10 to 2022-05 in TEI XML with speaker metadata, and a version annotated at word and sentence level, about 400,000 speeches from 3,267 meetings. It is the Norwegian part of the ParlaMint project.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-77/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken resource catalogue entry</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-09-sprakbanken-releases-parlamint-no-with-storting-referats" title="Copy link to this update" aria-label="Copy link to the update Språkbanken releases ParlaMint-NO with Storting Referats"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update" id="2022-09-28-statsmaktene-closed-proceedings-stay-in-nettbiblioteket">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update topic-record" id="2022-09-28-statsmaktene-closed-proceedings-stay-in-nettbiblioteket">
         <div class="update-meta">
           <time datetime="2022-09-28">2022-09-28</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Statsmaktene closed, proceedings stay in Nettbiblioteket</h3>
         <p class="update-text">The National Library shut down its original Statsmaktene service, which ran on outdated technology. The digitised Stortingsforhandlinger stay searchable in the library&#39;s Nettbiblioteket and on Statsmaktene pages by document type, which also link to the Storting&#39;s own pages ordered by the main registers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/statsmaktene/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Library Statsmaktene page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-09-28-statsmaktene-closed-proceedings-stay-in-nettbiblioteket" title="Copy link to this update" aria-label="Copy link to the update Statsmaktene closed, proceedings stay in Nettbiblioteket"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2022-09-07-digitised-storting-proceedings-1814-2000">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2022-09-07-digitised-storting-proceedings-1814-2000">
         <div class="update-meta">
           <time datetime="2022-09-07">2022-09-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Digitised Storting proceedings, 1814–2000</h3>
         <p class="update-text">Språkbanken published Stortingsforhandlinger 1814–2000 (NLOD): the published historical proceedings of the Storting, 2,136 volumes digitised and processed with OCR.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-74/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken resource catalogue entry</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-09-07-digitised-storting-proceedings-1814-2000" title="Copy link to this update" aria-label="Copy link to the update Digitised Storting proceedings, 1814–2000"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update" id="2022-06-07-stortingscrape-r-package-for-the-open-data-api">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2022</h2><article class="update topic-data" id="2022-06-07-stortingscrape-r-package-for-the-open-data-api">
         <div class="update-meta">
           <time datetime="2022-06-07">2022-06-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">stortingscrape R package for the open data API</h3>
         <p class="update-text">Martin Søyland released stortingscrape on CRAN, an R package that retrieves data from the data.stortinget.no API, among them debates, votes, questions, hearings and member biographies, and links them by their IDs.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://cran.r-project.org/web/packages/stortingscrape/index.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CRAN package page</span></a><a class="btn-link update-source" href="https://cran.r-project.org/src/contrib/Archive/stortingscrape/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CRAN archive of releases</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-06-07-stortingscrape-r-package-for-the-open-data-api" title="Copy link to this update" aria-label="Copy link to the update stortingscrape R package for the open data API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-speech-to-text-in-use-for-the-referat">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-ai" id="2022-speech-to-text-in-use-for-the-referat">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Speech-to-text in use for the Referat</h3>
         <p class="update-text">In spring 2022 the Stortinget put into operation a speech recognition system that transcribes each speech in the Chamber from the audio into Bokmål or Nynorsk as a first version, which the reporters then check. The source material developed in the project is to be shared with Språkbanken in 2023.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/arsrapport_2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-speech-to-text-in-use-for-the-referat" title="Copy link to this update" aria-label="Copy link to the update Speech-to-text in use for the Referat"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update" id="2021-08-07-stortinget-renews-video-platform-contract-with-qbrick">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2021</h2><article class="update topic-video" id="2021-08-07-stortinget-renews-video-platform-contract-with-qbrick">
         <div class="update-meta">
           <time datetime="2021-08-07">2021-08-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Stortinget renews video platform contract with Qbrick</h3>
         <p class="update-text">Qbrick won the Stortinget&#39;s tender for its video platform, a contract of up to six years; the Stortinget had used Qbrick since 2012. The new contract adds a video archive on stortinget.no, a media bank and automatic captioning.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://cdn.bequoted.com/media/1/b47116ad-aa6d-4068-b77a-5aa3e9818d8e/Qbrick_Pressrelease_2021-08-07.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Qbrick press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-08-07-stortinget-renews-video-platform-contract-with-qbrick" title="Copy link to this update" aria-label="Copy link to the update Stortinget renews video platform contract with Qbrick"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2021</h2><article class="update" id="2021-04-02-tender-for-live-stream-delivery-and-video-programme-bank">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2021</h2><article class="update topic-video" id="2021-04-02-tender-for-live-stream-delivery-and-video-programme-bank">
         <div class="update-meta">
           <time datetime="2021-04-02">2021-04-02</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Tender for live-stream delivery and video programme bank</h3>
         <p class="update-text">The Stortinget put out to tender a cloud-based content delivery network for its live video streams and a video programme bank, for two years with up to four one-year renewals. The contract went to Qbrick.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/169741-2021" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-04-02-tender-for-live-stream-delivery-and-video-programme-bank" title="Copy link to this update" aria-label="Copy link to the update Tender for live-stream delivery and video programme bank"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update" id="2021-norwegian-parliamentary-speech-corpus-npsc-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update topic-data" id="2021-norwegian-parliamentary-speech-corpus-npsc-released">
         <div class="update-meta">
           <time datetime="2021">2021</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Norwegian Parliamentary Speech Corpus (NPSC) released</h3>
         <p class="update-text">The Language Bank (Språkbanken) of the National Library of Norway published the NPSC: recordings of meetings of the Storting, manually transcribed and annotated with language codes and speakers, for speech recognition training. Version 1.1 of 2021-11-30 adds official training, evaluation and test sets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nb.no/sprakbanken/ressurskatalog/oai-nb-no-sbr-58/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken resource catalogue entry</span></a><a class="btn-link update-source" href="https://arxiv.org/abs/2201.10881" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Språkbanken paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-norwegian-parliamentary-speech-corpus-npsc-released" title="Copy link to this update" aria-label="Copy link to the update Norwegian Parliamentary Speech Corpus (NPSC) released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update" id="2020-09-29-speech-to-text-contract-for-the-referat-with-dictus">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update topic-ai" id="2020-09-29-speech-to-text-contract-for-the-referat-with-dictus">
         <div class="update-meta">
           <time datetime="2020-09-29">2020-09-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Speech-to-text contract for the Referat with Dictus</h3>
         <p class="update-text">The Stortinget signed a contract with Dictus ApS for a speech-to-text system for producing the Referat, adapted with Språkbanken&#39;s parliamentary corpus, with commissioning planned about one year after signing. The source material developed in the project is to be published in Språkbanken&#39;s resource catalogue.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/506173-2020" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract award notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/151855-2020" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-09-29-speech-to-text-contract-for-the-referat-with-dictus" title="Copy link to this update" aria-label="Copy link to the update Speech-to-text contract for the Referat with Dictus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update" id="2018-09-05-referats-and-other-publications-as-download-datasets">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update topic-data" id="2018-09-05-referats-and-other-publications-as-download-datasets">
         <div class="update-meta">
           <time datetime="2018-09-05">2018-09-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Referats and other publications as download datasets</h3>
         <p class="update-text">The open data service added manual downloads of two datasets: the distribution of members since 1945, and the publications, with the XML and HTML files of the Referats, committee recommendations, members&#39; bills and other documents.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/manuell-nedlasting-av-datasett/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-09-05-referats-and-other-publications-as-download-datasets" title="Copy link to this update" aria-label="Copy link to the update Referats and other publications as download datasets"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2018</h2><article class="update" id="2018-02-13-talk-of-norway-corpus-of-storting-speeches">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2018</h2><article class="update topic-data" id="2018-02-13-talk-of-norway-corpus-of-storting-speeches">
         <div class="update-meta">
           <time datetime="2018-02-13">2018-02-13</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Talk of Norway corpus of Storting speeches</h3>
         <p class="update-text">The Talk of Norway corpus, presented in Language Resources and Evaluation, holds the Storting speeches from 1998 to 2016 with metadata from several sources and linguistic annotation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://link.springer.com/article/10.1007/s10579-018-9411-5" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper in Language Resources and Evaluation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-02-13-talk-of-norway-corpus-of-storting-speeches" title="Copy link to this update" aria-label="Copy link to the update Talk of Norway corpus of Storting speeches"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update" id="2018-01-12-market-survey-on-speech-to-text-for-the-referat">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update topic-ai" id="2018-01-12-market-survey-on-speech-to-text-for-the-referat">
         <div class="update-meta">
           <time datetime="2018-01-12">2018-01-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Market survey on speech-to-text for the Referat</h3>
         <p class="update-text">The Stortinget asked the market for information on speech-to-text technology for writing the verbatim minutes (Referat) of its sittings, about 500 hours of speech a year, as a basis for a possible tender. The system has to handle Bokmål and Nynorsk and transcribe the audio recordings directly, with an editing tool for the raw text.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/15053-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED prior information notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-01-12-market-survey-on-speech-to-text-for-the-referat" title="Copy link to this update" aria-label="Copy link to the update Market survey on speech-to-text for the Referat"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update" id="2018-radio-stortinget-streams-live-audio-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2018</h2><article class="update topic-video" id="2018-radio-stortinget-streams-live-audio-of-sittings">
         <div class="update-meta">
           <time datetime="2018">2018</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Radio Stortinget streams live audio of sittings</h3>
         <p class="update-text">The Stortinget launched Radio Stortinget, a web player with the live audio of Chamber meetings and hearings, which needs far less bandwidth than the video. Like the video player, it can delay playback by up to six hours.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/arsrapport_2018.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2018</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-radio-stortinget-streams-live-audio-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Radio Stortinget streams live audio of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update" id="2017-03-17-data-stortinget-no-relaunched-with-optional-api-registration">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update topic-data" id="2017-03-17-data-stortinget-no-relaunched-with-optional-api-registration">
         <div class="update-meta">
           <time datetime="2017-03-17">2017-03-17</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">data.stortinget.no relaunched with optional API registration</h3>
         <p class="update-text">The open data website moved to another content management system and to the Stortinget&#39;s visual identity. Users can register for an API key, which is optional; the export URIs did not change.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/data.stortinget.no-fornyes/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news overview</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-03-17-data-stortinget-no-relaunched-with-optional-api-registration" title="Copy link to this update" aria-label="Copy link to the update data.stortinget.no relaunched with optional API registration"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-08-referat-xml-back-to-1998-1999-speech-activity-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-data" id="2016-12-08-referat-xml-back-to-1998-1999-speech-activity-data">
         <div class="update-meta">
           <time datetime="2016-12-08">2016-12-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Referat XML back to 1998-1999, speech activity data</h3>
         <p class="update-text">The open data service added the Referats back to session 1998-1999 as XML files, coded biographies and portraits of members back to 1945, and each member&#39;s contributions in the Chamber per session (talerlisteaktivitet).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/referater-biografier-representantaktivitet-og-feilrettinger/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-08-referat-xml-back-to-1998-1999-speech-activity-data" title="Copy link to this update" aria-label="Copy link to the update Referat XML back to 1998-1999, speech activity data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update" id="2016-11-18-speaker-register-search-of-debates-back-to-1857">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update topic-record" id="2016-11-18-speaker-register-search-of-debates-back-to-1857">
         <div class="update-meta">
           <time datetime="2016-11-18">2016-11-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Speaker register search of debates back to 1857</h3>
         <p class="update-text">The Stortinget launched a search in the speaker register (talerregister) of the Stortingsforhandlinger on stortinget.no. It finds the contributions of a speaker or the debates of a case back to 1857, with links to their Referats.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Hva-skjer-nyheter/2016-2017/lurer-du-pa-hva-som-har-blitt-sagt-fra-stortingets-talerstol/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-11-18-speaker-register-search-of-debates-back-to-1857" title="Copy link to this update" aria-label="Copy link to the update Speaker register search of debates back to 1857"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update" id="2016-10-20-new-xml-format-for-plenary-referats">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update topic-data" id="2016-10-20-new-xml-format-for-plenary-referats">
         <div class="update-meta">
           <time datetime="2016-10-20">2016-10-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">New XML format for plenary Referats</h3>
         <p class="update-text">The open data service introduced a new XML format and naming pattern for the Referats (proceedings). Referats from session 2016-2017 follow the DTD forhandlinger.dtd and have IDs such as refs-201617-01-10; older Referats keep the previous DTD.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news overview</span></a><a class="btn-link update-source" href="https://data.stortinget.no/dokumentasjon-og-hjelp/publikasjon/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no publikasjon documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-20-new-xml-format-for-plenary-referats" title="Copy link to this update" aria-label="Copy link to the update New XML format for plenary Referats"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2016-10-referats-on-stortinget-no-linked-to-the-video">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2016-10-referats-on-stortinget-no-linked-to-the-video">
         <div class="update-meta">
           <time datetime="2016-10">2016-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Referats on stortinget.no linked to the video</h3>
         <p class="update-text">A production system for Referats and committee recommendations went into use at the start of the autumn session 2016. The Referats on stortinget.no link to the video playback from the time the preliminary Referat is published, and they are published faster.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/arsrapport_2016.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2016</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-referats-on-stortinget-no-linked-to-the-video" title="Copy link to this update" aria-label="Copy link to the update Referats on stortinget.no linked to the video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update" id="2016-06-28-tender-for-nett-tv-streaming-and-video-archive-hosting">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update topic-video" id="2016-06-28-tender-for-nett-tv-streaming-and-video-archive-hosting">
         <div class="update-meta">
           <time datetime="2016-06-28">2016-06-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Tender for Nett-TV streaming and video archive hosting</h3>
         <p class="update-text">The Storting administration tendered the live streaming of its TV production (about 1,000 hours a year from the Chamber and hearing rooms, up to four channels) over the contractor&#39;s CDN, including the storage and streaming of the existing video archive and support for the planned Stortinget Live!. The contract went to Arkena on 2016-09-16.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/219796-2016" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/344774-2016" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-06-28-tender-for-nett-tv-streaming-and-video-archive-hosting" title="Copy link to this update" aria-label="Copy link to the update Tender for Nett-TV streaming and video archive hosting"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update" id="2015-03-02-stortinget-no-relaunched-for-pc-tablet-and-mobile">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update topic-websites" id="2015-03-02-stortinget-no-relaunched-for-pc-tablet-and-mobile">
         <div class="update-meta">
           <time datetime="2015-03-02">2015-03-02</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">stortinget.no relaunched for PC, tablet and mobile</h3>
         <p class="update-text">The Stortinget relaunched stortinget.no with a layout that adapts to PC, tablet and mobile screens. The Nett-TV, which streams all Chamber meetings and most hearings live, was improved and plays at once during a meeting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/no/Hva-skjer-pa-Stortinget/Nyhetsarkiv/Hva-skjer-nyheter/2014-2015/velkommen-til-nye-stortinget.no/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-03-02-stortinget-no-relaunched-for-pc-tablet-and-mobile" title="Copy link to this update" aria-label="Copy link to the update stortinget.no relaunched for PC, tablet and mobile"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update" id="2015-02-12-meeting-lists-and-agendas-in-the-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update topic-data" id="2015-02-12-meeting-lists-and-agendas-in-the-open-data">
         <div class="update-meta">
           <time datetime="2015-02-12">2015-02-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Meeting lists and agendas in the open data</h3>
         <p class="update-text">The open data service added datasets for the Chamber meetings of a session, the agenda of each meeting, the hearings and their programmes, and the full procedure of each case.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/nye-og-oppdaterte-datasett/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-02-12-meeting-lists-and-agendas-in-the-open-data" title="Copy link to this update" aria-label="Copy link to the update Meeting lists and agendas in the open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-stortinget-live-project-for-nett-tv-and-video-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-video" id="2015-stortinget-live-project-for-nett-tv-and-video-archive">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Stortinget Live! project for Nett-TV and video archive</h3>
         <p class="update-text">The Stortinget completed the pre-project for Stortinget Live!, an improved display of the Nett-TV broadcasts of Chamber meetings and hearings that includes a replacement of the video archive system. The timing of the project was to be decided in 2016.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/aarsrapporten_2015.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-stortinget-live-project-for-nett-tv-and-video-archive" title="Copy link to this update" aria-label="Copy link to the update Stortinget Live! project for Nett-TV and video archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2014</h2><article class="update" id="2014-11-14-referat-xml-back-to-session-2008-2009">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2014</h2><article class="update topic-data" id="2014-11-14-referat-xml-back-to-session-2008-2009">
         <div class="update-meta">
           <time datetime="2014-11-14">2014-11-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Referat XML back to session 2008-2009</h3>
         <p class="update-text">The open data service added the XML files of the Referats (proceedings) of sessions 2008-2009 to 2013-2014. Session 2010-2011, left out by mistake, followed on 2014-11-19.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/eldre-referater-i-xml-lagt-til/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/referater-fra-2010-2011-sesjonen-lagt-ut/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item on session 2010-2011</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-11-14-referat-xml-back-to-session-2008-2009" title="Copy link to this update" aria-label="Copy link to the update Referat XML back to session 2008-2009"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update" id="2014-10-14-referat-xml-published-in-the-open-data-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2014</h2><article class="update topic-data" id="2014-10-14-referat-xml-published-in-the-open-data-service">
         <div class="update-meta">
           <time datetime="2014-10-14">2014-10-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Referat XML published in the open data service</h3>
         <p class="update-text">The open data service started to publish the XML file of each plenary Referat, the version made for print, as soon as it is ready. It also added JSON-P output for its datasets.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news overview</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-10-14-referat-xml-published-in-the-open-data-service" title="Copy link to this update" aria-label="Copy link to the update Referat XML published in the open data service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update" id="2014-06-11-digitised-storting-proceedings-searchable-at-the-national-library">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2014</h2><article class="update topic-record" id="2014-06-11-digitised-storting-proceedings-searchable-at-the-national-library">
         <div class="update-meta">
           <time datetime="2014-06-11">2014-06-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Digitised Storting proceedings searchable at the National Library</h3>
         <p class="update-text">For the constitutional jubilee, the National Library and the Storting Archive digitised the Stortingsforhandlinger (published proceedings) from 1814 and made them searchable on nb.no, in the general search and through the entry Statsmaktene. The 2.4 million pages hold all printed documents from 1814 to the spring session of 2001.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.utdanningsnytt.no/ny-portal-gir-tilgang-til-digitalt-stoff-om-statsmaktene/192298" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Utdanningsnytt report</span></a><a class="btn-link update-source" href="https://www.nb.no/content/uploads/2018/03/aarsmelding2014.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Library annual report 2014</span></a><a class="btn-link update-source" href="https://www.nb.no/statsmaktene/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Library Statsmaktene page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-06-11-digitised-storting-proceedings-searchable-at-the-national-library" title="Copy link to this update" aria-label="Copy link to the update Digitised Storting proceedings searchable at the National Library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update" id="2014-04-23-live-speaker-list-in-the-open-data-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2014</h2><article class="update topic-data" id="2014-04-23-live-speaker-list-in-the-open-data-service">
         <div class="update-meta">
           <time datetime="2014-04-23">2014-04-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Live speaker list in the open data service</h3>
         <p class="update-text">The open data service added datasets for persons, their portraits and the speaker list (talerliste). The speaker list endpoint returns the speakers of the meeting in progress in the Chamber, in order and with the start time of each contribution.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/utvidet-med-nye-datasett/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news item</span></a><a class="btn-link update-source" href="https://data.stortinget.no/dokumentasjon-og-hjelp/talerliste/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no talerliste documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-04-23-live-speaker-list-in-the-open-data-service" title="Copy link to this update" aria-label="Copy link to the update Live speaker list in the open data service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update" id="2013-11-27-digistorting-puts-the-proceedings-1814-2001-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2013</h2><article class="update topic-record" id="2013-11-27-digistorting-puts-the-proceedings-1814-2001-online">
         <div class="update-meta">
           <time datetime="2013-11-27">2013-11-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">DigiStorting puts the proceedings 1814–2001 online</h3>
         <p class="update-text">The President of the Storting opened DigiStorting, the Stortingsforhandlinger 1814–2001 on stortinget.no, digitised with the National Library: about three million pages of documents and Referats, searchable through the main registers, which link to the volumes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/aarsrapport_2013.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2013</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-11-27-digistorting-puts-the-proceedings-1814-2001-online" title="Copy link to this update" aria-label="Copy link to the update DigiStorting puts the proceedings 1814–2001 online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update" id="2012-05-02-open-data-service-data-stortinget-no-in-production">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update topic-data" id="2012-05-02-open-data-service-data-stortinget-no-in-production">
         <div class="update-meta">
           <time datetime="2012-05-02">2012-05-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Open data service data.stortinget.no in production</h3>
         <p class="update-text">The Stortinget&#39;s open data service data.stortinget.no went from beta testing into production.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stortinget.no/nyhetsoversikt/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.stortinget.no news overview</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-05-02-open-data-service-data-stortinget-no-in-production" title="Copy link to this update" aria-label="Copy link to the update Open data service data.stortinget.no in production"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update" id="2010-digitisation-of-the-stortingsforhandlinger-with-the-national-library">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update topic-record" id="2010-digitisation-of-the-stortingsforhandlinger-with-the-national-library">
         <div class="update-meta">
           <time datetime="2010">2010</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Digitisation of the Stortingsforhandlinger with the National Library</h3>
         <p class="update-text">For the constitutional jubilee of 2014, the Stortinget planned to digitise the Stortingsforhandlinger 1814–1998/1999 with the National Library for searchable publication online. A pilot scanned the volumes of 1900/1901–1910 (210,000 pages) in 2010; the main project, 2.5 million pages with links between the registers and the volumes, was to start in 2011-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.stortinget.no/globalassets/pdf/arsrapporter/arsrapport-stortingets-administrasjon/arsrapport-2010.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stortinget administration annual report 2010</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-digitisation-of-the-stortingsforhandlinger-with-the-national-library" title="Copy link to this update" aria-label="Copy link to the update Digitisation of the Stortingsforhandlinger with the National Library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2010-hearing-rooms-equipped-for-parallel-tv-broadcasts">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2010-hearing-rooms-equipped-for-parallel-tv-broadcasts">
         <div class="update-meta">
           <time datetime="2010">2010</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><span class="update-parliament">Norwegian Parliament</span></span>
         </div>
         <h3 class="update-title">Hearing rooms equipped for parallel TV broadcasts</h3>
@@ -555,7 +604,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Yemen">
   <meta property="og:description" content="3 updates on video technology, transcripts and open data of the Parliament of Yemen: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/YE/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-YE.jpg?v=5ff2406fba">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-YE.jpg?v=5d29026fc6">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Yemen, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Yemen">
   <meta name="twitter:description" content="3 updates on video technology, transcripts and open data of the Parliament of Yemen: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-YE.jpg?v=5ff2406fba">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-YE.jpg?v=5d29026fc6">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,28 +198,31 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update" id="2023-03-11-shura-council-relaunches-its-updated-website">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2023</h2><article class="update topic-websites" id="2023-03-11-shura-council-relaunches-its-updated-website">
         <div class="update-meta">
           <time datetime="2023-03-11">2023-03-11</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../YE/" data-code="YE" title="Show only the updates concerning Parliament of Yemen">YE</a><span class="update-parliament">Parliament of Yemen</span></span>
         </div>
         <h3 class="update-title">Shura Council relaunches its updated website</h3>
         <p class="update-text">The Speaker of the Shura Council in Sana&#39;a launched an updated version of the Council&#39;s website, built by its General Secretariat and Technical Office, with a redesigned home page, links to social media and updated sections and data on the Council. The launch statement does not mention records of the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saba.ye/ar/news3228347.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saba news agency report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-03-11-shura-council-relaunches-its-updated-website" title="Copy link to this update" aria-label="Copy link to the update Shura Council relaunches its updated website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-14-shura-council-website-back-online-in-new-design">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-websites" id="2022-05-14-shura-council-website-back-online-in-new-design">
         <div class="update-meta">
           <time datetime="2022-05-14">2022-05-14</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../YE/" data-code="YE" title="Show only the updates concerning Parliament of Yemen">YE</a><span class="update-parliament">Parliament of Yemen</span></span>
         </div>
         <h3 class="update-title">Shura Council website back online in new design</h3>
         <p class="update-text">The Shura Council in Sana&#39;a put its website shoora.gov.ye back online in a new design after it had been offline for several years. Per the launch, the site presents the Council&#39;s activities and the studies of its committees; records of its sittings are not mentioned.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.saba.ye/ar/news3186807.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Saba news agency report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-14-shura-council-website-back-online-in-new-design" title="Copy link to this update" aria-label="Copy link to the update Shura Council website back online in new design"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update" id="2018-10-21-sanaa-house-relaunches-its-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update topic-websites" id="2018-10-21-sanaa-house-relaunches-its-website">
         <div class="update-meta">
           <time datetime="2018-10-21">2018-10-21</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../YE/" data-code="YE" title="Show only the updates concerning Parliament of Yemen">YE</a><span class="update-parliament">Parliament of Yemen</span></span>
         </div>
         <h3 class="update-title">Sana&#39;a House relaunches its website</h3>
@@ -227,7 +240,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

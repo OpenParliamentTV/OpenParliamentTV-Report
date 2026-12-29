@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Haiti">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the National Assembly of Haiti: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/HT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-HT.jpg?v=d51d4451e4">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-HT.jpg?v=d4d3535b18">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Haiti, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Haiti">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the National Assembly of Haiti: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-HT.jpg?v=d51d4451e4">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-HT.jpg?v=d4d3535b18">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-17-chamber-restructuring-plans-website-and-archive-digitisation">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-websites" id="2023-07-17-chamber-restructuring-plans-website-and-archive-digitisation">
         <div class="update-meta">
           <time datetime="2023-07-17">2023-07-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HT/" data-code="HT" title="Show only the updates concerning National Assembly of Haiti">HT</a><span class="update-parliament">National Assembly of Haiti</span></span>
         </div>
         <h3 class="update-title">Chamber restructuring plans website and archive digitisation</h3>
         <p class="update-text">The Secretary General of the Chamber of Deputies, which has had no members since 2020-01-13, launched a project to restructure the chamber before the next legislature. Its planned activities include the creation of a website of the Chamber of Deputies and the digitisation of the parliament&#39;s archives.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://vantbefinfo.com/haiti-vers-la-restructuration-de-la-chambre-des-deputes/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Vant Bèf Info article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-17-chamber-restructuring-plans-website-and-archive-digitisation" title="Copy link to this update" aria-label="Copy link to the update Chamber restructuring plans website and archive digitisation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2012</h2><article class="update" id="2012-06-usaid-programme-backs-parliament-website-and-youtube-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2012</h2><article class="update topic-websites" id="2012-06-usaid-programme-backs-parliament-website-and-youtube-channel">
         <div class="update-meta">
           <time datetime="2012-06">2012-06</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HT/" data-code="HT" title="Show only the updates concerning National Assembly of Haiti">HT</a><span class="update-parliament">National Assembly of Haiti</span></span>
         </div>
         <h3 class="update-title">USAID programme backs parliament website and YouTube channel</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

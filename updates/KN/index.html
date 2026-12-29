@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Saint Kitts and Nevis">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the National Assembly of Saint Kitts and Nevis: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/KN/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KN.jpg?v=b1b7c14c75">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-KN.jpg?v=ef3087e6ea">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Saint Kitts and Nevis, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Saint Kitts and Nevis">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the National Assembly of Saint Kitts and Nevis: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KN.jpg?v=b1b7c14c75">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-KN.jpg?v=ef3087e6ea">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,38 +198,42 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-record has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/0ed41dcdce35.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-02-05">2026-02-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BZ/" data-code="BZ" title="Show only the updates concerning National Assembly of Belize">BZ</a><a class="type-badge update-code" href="../DM/" data-code="DM" title="Show only the updates concerning House of Assembly of Dominica">DM</a><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a></span>
         </div>
         <h3 class="update-title">Caribbean parliaments digitise records with ParlLink</h3>
         <p class="update-text">POPVOX Foundation&#39;s Digital Parliaments Project gave its partner parliaments (Belize, Dominica, Grenada, Jamaica, Saint Lucia and, through an MOU, Saint Kitts and Nevis) access to ParlLink in 2025-12: staff upload scans of legislative documents, which the open-source platform converts into structured data with OCR, accessible through an API or bulk download. A visit to Saint Lucia and Dominica in 2026-02 was planned to pilot mobile OCR for document digitisation. An AI transcription platform is planned for 2026.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-05-caribbean-parliaments-digitise-records-with-parllink" title="Copy link to this update" aria-label="Copy link to the update Caribbean parliaments digitise records with ParlLink"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update" id="2025-10-17-parlamericas-to-help-build-website-and-digitise-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-general" id="2025-10-17-parlamericas-to-help-build-website-and-digitise-parliament">
         <div class="update-meta">
           <time datetime="2025-10-17">2025-10-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><span class="update-parliament">National Assembly of Saint Kitts and Nevis</span></span>
         </div>
         <h3 class="update-title">ParlAmericas to help build website and digitise Parliament</h3>
         <p class="update-text">The Office of the Speaker named a formal engagement with ParlAmericas to modernise and digitise the Parliament, develop an official website and design an AI-driven parliamentary management system. According to the same statement, the Clerk&#39;s Office had no Hansard system in 2022-10; a stenographer has since helped the Clerk prepare the minutes, which record attendance, decisions and divisions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sknis.gov.kn/2025/10/17/statement-from-the-office-of-the-speaker-of-the-national-assembly/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Office of the Speaker statement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-17-parlamericas-to-help-build-website-and-digitise-parliament" title="Copy link to this update" aria-label="Copy link to the update ParlAmericas to help build website and digitise Parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update" id="2023-04-04-sign-language-interpretation-added-to-sittings-and-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update topic-video" id="2023-04-04-sign-language-interpretation-added-to-sittings-and-broadcasts">
         <div class="update-meta">
           <time datetime="2023-04-04">2023-04-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><span class="update-parliament">National Assembly of Saint Kitts and Nevis</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation added to sittings and broadcasts</h3>
         <p class="update-text">From the sitting of 2023-04-04, a sign language interpreter is a regular feature of the National Assembly&#39;s sittings and of their television broadcast.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.sknis.gov.kn/2023/04/04/federal-parliament-welcomes-deaf-and-hard-of-hearing-as-sign-language-is-introduced-at-sitting/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SKNIS article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-04-04-sign-language-interpretation-added-to-sittings-and-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation added to sittings and broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update" id="2017-06-08-speaker-plans-hansard-and-recording-equipment">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update topic-record" id="2017-06-08-speaker-plans-hansard-and-recording-equipment">
         <div class="update-meta">
           <time datetime="2017-06-08">2017-06-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><span class="update-parliament">National Assembly of Saint Kitts and Nevis</span></span>
         </div>
         <h3 class="update-title">Speaker plans Hansard and recording equipment</h3>
@@ -237,7 +251,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

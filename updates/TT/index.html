@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Trinidad and Tobago">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of Trinidad and Tobago: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TT.jpg?v=504c6bdd30">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TT.jpg?v=f5445b2807">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Trinidad and Tobago, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Trinidad and Tobago">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of Trinidad and Tobago: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TT.jpg?v=504c6bdd30">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TT.jpg?v=f5445b2807">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,47 +198,52 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data has-image" id="2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener" title="Philippines dataset card" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/19f7b65bb922.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-19">2026-12-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../NG/" data-code="NG" title="Show only the updates concerning National Assembly of Nigeria">NG</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a></span>
         </div>
         <h3 class="update-title">Debate datasets of six parliaments on Hugging Face</h3>
         <p class="update-text">Debate datasets of six parliaments were published on Hugging Face, with the text of the official PDFs split into speeches at the printed speaker labels: Grenada (2018–2026), Kenya (both houses, 2013–2026, no licence stated), Nigeria (1999–2018, with large gaps), the Philippine House of Representatives (1987–2026) and Trinidad and Tobago (1990–2026). The New Zealand dataset (1987–2025) takes the years to 2019-07 from ParlSpeech V2 and parses the bound volumes after that; all but Kenya&#39;s are CC0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/grenada-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Grenada dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/kenya-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Kenya dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/nigeria-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nigeria dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/new-zealand-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Zealand dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/philippines-house-congressional-record" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Philippines dataset card</span></a><a class="btn-link update-source" href="https://huggingface.co/datasets/ascorbic/trinidad-and-tobago-hansard" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Trinidad and Tobago dataset card</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-19-debate-datasets-of-six-parliaments-on-hugging-face" title="Copy link to this update" aria-label="Copy link to the update Debate datasets of six parliaments on Hugging Face"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update" id="2016-10-parlview-live-and-on-demand-video-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2016</h2><article class="update topic-video" id="2016-10-parlview-live-and-on-demand-video-service">
         <div class="update-meta">
           <time datetime="2016-10">2016-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a><span class="update-parliament">Parliament of Trinidad and Tobago</span></span>
         </div>
         <h3 class="update-title">ParlView live and on-demand video service</h3>
         <p class="update-text">The Parliament&#39;s ParlView site, a live and on-demand service with archived footage of the sittings of both Houses and of public committee meetings, became fully operational; the first live broadcast was the 2016/2017 budget presentation. The recordings are annotated in real time with Sliq&#39;s Harmony Suite, which marks each speaker and topic with its time and links it to the Hansard.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-10-parlview-live-and-on-demand-video-service" title="Copy link to this update" aria-label="Copy link to the update ParlView live and on-demand video service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-hansard-produced-with-sliq-harmony-time-stamping">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-record" id="2015-01-hansard-produced-with-sliq-harmony-time-stamping">
         <div class="update-meta">
           <time datetime="2015-01">2015-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a><span class="update-parliament">Parliament of Trinidad and Tobago</span></span>
         </div>
         <h3 class="update-title">Hansard produced with Sliq Harmony time-stamping</h3>
         <p class="update-text">The Hansard office began using Sliq&#39;s Harmony Suite in 2015-01. Each speaker, topic and event is logged with its time and synchronised with the Hansard of the computer-aided transcription (CAT) reporters and with the video and audio recording, and the Parliament published this content on its website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-01-hansard-produced-with-sliq-harmony-time-stamping" title="Copy link to this update" aria-label="Copy link to the update Hansard produced with Sliq Harmony time-stamping"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-parlview-streams-sittings-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-video" id="2015-parlview-streams-sittings-live-on-youtube">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a><span class="update-parliament">Parliament of Trinidad and Tobago</span></span>
         </div>
         <h3 class="update-title">ParlView streams sittings live on YouTube</h3>
         <p class="update-text">ParlView, the Parliament&#39;s YouTube channel, began in 2015 for the 11th Parliament with live streams of the sittings and of public committee meetings, which stay available on demand. The ParlView site on the Parliament&#39;s website followed in 2016-10 (see that entry).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ttparliament.org/wp-content/uploads/2021/10/CrossTalk-Issue-05-April-2017.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament of Trinidad and Tobago CrossTalk newsletter, April 2017</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-parlview-streams-sittings-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update ParlView streams sittings live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2014</h2><article class="update" id="2014-08-19-parliament-selects-sliq-harmony-for-recording-and-streaming">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2014</h2><article class="update topic-video" id="2014-08-19-parliament-selects-sliq-harmony-for-recording-and-streaming">
         <div class="update-meta">
           <time datetime="2014-08-19">2014-08-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TT/" data-code="TT" title="Show only the updates concerning Parliament of Trinidad and Tobago">TT</a><span class="update-parliament">Parliament of Trinidad and Tobago</span></span>
         </div>
         <h3 class="update-title">Parliament selects Sliq Harmony for recording and streaming</h3>
@@ -246,7 +261,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

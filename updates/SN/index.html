@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Senegal">
   <meta property="og:description" content="13 updates on video technology, transcripts and open data of the National Assembly of Senegal: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SN/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SN.jpg?v=d3c78907d0">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SN.jpg?v=f467d4f98d">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Senegal, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Senegal">
   <meta name="twitter:description" content="13 updates on video technology, transcripts and open data of the National Assembly of Senegal: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SN.jpg?v=d3c78907d0">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SN.jpg?v=f467d4f98d">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,119 +198,132 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-05-inquiry-committee-hearings-streamed-live">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-video" id="2026-10-05-inquiry-committee-hearings-streamed-live">
         <div class="update-meta">
           <time datetime="2026-10-05">2026-10-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Inquiry committee hearings streamed live</h3>
         <p class="update-text">The National Assembly broadcast the hearings of its parliamentary inquiry committees live on its official platforms, starting with the committee on the programme &quot;Un étudiant, un ordinateur&quot;. The press reported the live broadcast of committee hearings as a first.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/communique-commission-denquete-parlementaire--debut-des-auditions-sur-le-programme--un-etudiant-un-ordinateur-" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly communiqué</span></a><a class="btn-link update-source" href="https://senego.com/retransmission-des-auditions-babacar-gaye-conteste-la-legalite-lassemblee-precise-les-regles_2010895.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senego article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-05-inquiry-committee-hearings-streamed-live" title="Copy link to this update" aria-label="Copy link to the update Inquiry committee hearings streamed live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update topic-record has-image" id="2026-08-27-african-parliaments-join-the-digital-parliaments-project" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/4a228bd16fe8.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-08-27">2026-08-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../GH/" data-code="GH" title="Show only the updates concerning Parliament of Ghana">GH</a><a class="type-badge update-code" href="../GM/" data-code="GM" title="Show only the updates concerning National Assembly of The Gambia">GM</a><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a></span>
         </div>
         <h3 class="update-title">African parliaments join the Digital Parliaments Project</h3>
         <p class="update-text">POPVOX Foundation, with the House Democracy Partnership, launched its Digital Parliaments Project in Africa at a workshop that the Parliament of Ghana hosted in Accra from 4 to 6 August. The delegations of the Parliaments of Ghana, Botswana, The Gambia, Senegal and South Africa and of the Pan-African Parliament each left as a partner of the project, whose platform ParlLink turns scans of legislative records into structured data. The project began in the Caribbean in 2025.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/dpp-launches-in-africa" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-08-27-african-parliaments-join-the-digital-parliaments-project" title="Copy link to this update" aria-label="Copy link to the update African parliaments join the Digital Parliaments Project"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update" id="2026-02-18-law-creates-the-parliamentary-television-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-video" id="2026-02-18-law-creates-the-parliamentary-television-channel">
         <div class="update-meta">
           <time datetime="2026-02-18">2026-02-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Law creates the parliamentary television channel</h3>
         <p class="update-text">The National Assembly adopted law proposal no. 02/2026 creating a parliamentary channel (La Chaîne parlementaire) with an editorial council that oversees its programmes. The channel is to broadcast the debates, plenary sittings and committee work live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/examen-de-la-proposition-de-loi-n02-2026-portant-creation-dune-chaine-parlementaire" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item on the vote</span></a><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/bon-a-savoir-sur-la-chaine-parlementaire" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item on the channel</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-18-law-creates-the-parliamentary-television-channel" title="Copy link to this update" aria-label="Copy link to the update Law creates the parliamentary television channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-30-parliamentary-tv-starts-test-broadcasts-on-tnt">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-video" id="2025-06-30-parliamentary-tv-starts-test-broadcasts-on-tnt">
         <div class="update-meta">
           <time datetime="2025-06-30">2025-06-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Parliamentary TV starts test broadcasts on TNT</h3>
         <p class="update-text">The parliamentary television channel of the National Assembly started test broadcasts on channel 99 of the digital terrestrial network (TNT). The President of the Assembly told the deputies in plenary that the test was the prelude to the full launch of the channel, which is to cover the plenary and committee debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lesoleil.sn/actualites/societe-fait-divers/assemblee-nationale-la-television-parlementaire-emet-deja-sur-la-tnt-une-premiere-historique/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Le Soleil article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-30-parliamentary-tv-starts-test-broadcasts-on-tnt" title="Copy link to this update" aria-label="Copy link to the update Parliamentary TV starts test broadcasts on TNT"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-15-new-assemblee-sn-website-launched">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-websites" id="2025-05-15-new-assemblee-sn-website-launched">
         <div class="update-meta">
           <time datetime="2025-05-15">2025-05-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">New assemblee.sn website launched</h3>
         <p class="update-text">The National Assembly launched its new website at assemblee.sn. It shows the live stream and videos of the Assembly&#39;s YouTube channel and holds bills, committee reports and policy statements per legislature, but no records of the debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://senego.com/malick-ndiaye-annonce-des-reformes-majeures-pour-lassemblee-nationale-du-senegal_1837882.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senego article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-15-new-assemblee-sn-website-launched" title="Copy link to this update" aria-label="Copy link to the update New assemblee.sn website launched"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update" id="2025-04-16-seminar-on-a-parliamentary-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-video" id="2025-04-16-seminar-on-a-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2025-04-16">2025-04-16</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Seminar on a parliamentary TV channel</h3>
         <p class="update-text">The National Assembly held a seminar with representatives of the Presidency, the Prime Minister&#39;s office and the regulators and with experts in television and media law, to prepare the legal framework, financing, editorial independence and distribution (TNT, satellite, internet) of a parliamentary television channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/le-president-de-lassemblee-nationale-monsieur-el-malick-ndiaye-a-preside-ce-mercredi-16-avril-un-seminaire-dechanges-consacre-a-la-mise-en-place-dune-chaine-de-television-parlementaire" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item</span></a><a class="btn-link update-source" href="https://fr.apanews.net/communication/senegal-une-chaine-tv-pour-rapprocher-le-parlement-des-citoyens/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APA article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-16-seminar-on-a-parliamentary-tv-channel" title="Copy link to this update" aria-label="Copy link to the update Seminar on a parliamentary TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update" id="2024-12-13-website-with-live-broadcasts-and-a-parliamentary-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2024</h2><article class="update topic-video" id="2024-12-13-website-with-live-broadcasts-and-a-parliamentary-tv">
         <div class="update-meta">
           <time datetime="2024-12-13">2024-12-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Website with live broadcasts and a parliamentary TV</h3>
         <p class="update-text">The new President of the National Assembly set up a project team to build an institutional website that would carry live broadcasts of the parliamentary proceedings, and confirmed his plan for a parliamentary television channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/le-president-de-lassemblee-nationale-monsieur-malick-ndiaye-a-preside-ce-vendredi-13-decembre-une-importante-reunion-consacree-a-la-communication-et-au-developpement-numerique-au-sein-de-linstitution-parlementaire" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-12-13-website-with-live-broadcasts-and-a-parliamentary-tv" title="Copy link to this update" aria-label="Copy link to the update Website with live broadcasts and a parliamentary TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2024</h2><article class="update" id="2024-06-28-renovated-chamber-gets-cameras-and-digital-platforms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2024</h2><article class="update topic-general" id="2024-06-28-renovated-chamber-gets-cameras-and-digital-platforms">
         <div class="update-meta">
           <time datetime="2024-06-28">2024-06-28</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Renovated chamber gets cameras and digital platforms</h3>
         <p class="update-text">The KOICA-funded renovation of the chamber of the National Assembly was completed: six cameras, audio and video equipment that records speaking, voting and vote counting digitally, new interpretation booths and new digital platforms. The project coordinator named two Assembly websites, a main one and one for the archives and the library, and a planned digitisation of the library.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://osiris.sn/L-Assemblee-nationale-modernise.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APS article (Osiris copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-06-28-renovated-chamber-gets-cameras-and-digital-platforms" title="Copy link to this update" aria-label="Copy link to the update Renovated chamber gets cameras and digital platforms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2024</h2><article class="update" id="2024-04-civic-portal-vie-publique-sn-collects-assembly-documents">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2024</h2><article class="update topic-data" id="2024-04-civic-portal-vie-publique-sn-collects-assembly-documents">
         <div class="update-meta">
           <time datetime="2024-04">2024-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Civic portal vie-publique.sn collects Assembly documents</h3>
         <p class="update-text">Volunteers of Code for Senegal launched vie-publique.sn, an open-source portal that gathers official documents of the Senegalese state. Its Assembly section holds bills, committee reports, written questions and verbatim records of some older sittings; the portal&#39;s own content is under CC BY 4.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.vie-publique.sn/a-propos/qui-sommes-nous" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">vie-publique.sn about page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-04-civic-portal-vie-publique-sn-collects-assembly-documents" title="Copy link to this update" aria-label="Copy link to the update Civic portal vie-publique.sn collects Assembly documents"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-14-koica-grant-to-modernise-the-assemblys-communication">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-general" id="2023-02-14-koica-grant-to-modernise-the-assemblys-communication">
         <div class="update-meta">
           <time datetime="2023-02-14">2023-02-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">KOICA grant to modernise the Assembly&#39;s communication</h3>
         <p class="update-text">The Senegalese state signed the grant agreements with the Korean agency KOICA for a project to modernise the National Assembly&#39;s means of communication with the public; announced in 2022, it covers an electronic voting and conference system, the digitisation of the results of parliamentary work and better access to legislative information for research. At the close of the project on 2025-12-18, the Assembly named electronic voting, a modernised control room and the digitisation of the parliamentary archives as its results.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://web.archive.org/web/20230323142652/http://www.assemblee-nationale.sn/ceremonie-de-signature-des-accords-de-dons-relatifs-au-projet-d-appui-a-la-modernisation-des-moyens-de-communication-de-l-assemblee-nationale-a340.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly speech at the signing (Wayback capture)</span></a><a class="btn-link update-source" href="https://senego.com/assemblee-nationale-3-milliards-fcfa-pour-renover-et-moderniser-linfrastructure-moustapha-niasse_1442188.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senego article</span></a><a class="btn-link update-source" href="https://www.assemblee.sn/fr/actualite/ceremonie-de-cloture-du-partenariat-assemblee-nationale---koica" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-14-koica-grant-to-modernise-the-assemblys-communication" title="Copy link to this update" aria-label="Copy link to the update KOICA grant to modernise the Assembly&#39;s communication"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update" id="2018-01-17-citizen-observatory-pencumrewmi-sn-covers-the-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update topic-data" id="2018-01-17-citizen-observatory-pencumrewmi-sn-covers-the-assembly">
         <div class="update-meta">
           <time datetime="2018-01-17">2018-01-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Citizen observatory pencumrewmi.sn covers the Assembly</h3>
         <p class="update-text">The Senegalese association of ICT users (ASUTIC) presented pencumrewmi.sn, a citizen observatory of the National Assembly with a profile of each deputy and some activities of the 13th legislature. It planned to rank the deputies by their speeches, proposals and attendance from the Journal des débats and to let citizens put questions to them.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lequotidien.sn/acces-a-linformation-parlementaire-au-senegal-lasutic-met-en-ligne-sur-pencumrewmi-sn/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Le Quotidien article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-01-17-citizen-observatory-pencumrewmi-sn-covers-the-assembly" title="Copy link to this update" aria-label="Copy link to the update Citizen observatory pencumrewmi.sn covers the Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-14-assembly-plans-its-own-radio-station">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-video" id="2015-01-14-assembly-plans-its-own-radio-station">
         <div class="update-meta">
           <time datetime="2015-01-14">2015-01-14</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Assembly plans its own radio station</h3>
         <p class="update-text">The National Assembly&#39;s director of communication announced that the Assembly would soon start a parliamentary radio station, in addition to its website and magazine, and that an international consultant was preparing it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ndarinfo.com/Moustapha-Niasse-va-lancer-la-radio-de-l-Assemblee-nationale-Une-innovation_a11729.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Ndarinfo article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-01-14-assembly-plans-its-own-radio-station" title="Copy link to this update" aria-label="Copy link to the update Assembly plans its own radio station"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update" id="2014-12-02-debates-interpreted-into-six-national-languages">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2014</h2><article class="update topic-video" id="2014-12-02-debates-interpreted-into-six-national-languages">
         <div class="update-meta">
           <time datetime="2014-12-02">2014-12-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SN/" data-code="SN" title="Show only the updates concerning National Assembly of Senegal">SN</a><span class="update-parliament">National Assembly of Senegal</span></span>
         </div>
         <h3 class="update-title">Debates interpreted into six national languages</h3>
@@ -318,7 +341,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Afghanistan">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the National Assembly of Afghanistan: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/AF/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AF.jpg?v=c8a444f38e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AF.jpg?v=ef7e88d8f4">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Afghanistan, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Afghanistan">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the National Assembly of Afghanistan: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AF.jpg?v=c8a444f38e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AF.jpg?v=ef7e88d8f4">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update" id="2021-10-18-taliban-turn-parliament-broadcaster-into-al-hijra">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update topic-video" id="2021-10-18-taliban-turn-parliament-broadcaster-into-al-hijra">
         <div class="update-meta">
           <time datetime="2021-10-18">2021-10-18</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AF/" data-code="AF" title="Show only the updates concerning National Assembly of Afghanistan">AF</a><span class="update-parliament">National Assembly of Afghanistan</span></span>
         </div>
         <h3 class="update-title">Taliban turn parliament broadcaster into Al-Hijra</h3>
         <p class="update-text">The Taliban renamed Wolesi Jirga Radio and Television, the broadcaster of the dissolved lower house, to Al-Hijra and gave it Islamic programmes. Its YouTube channel, WJ Radio &amp; TV, has no uploads after 2021-08-15.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.aninews.in/news/world/asia/taliban-rename-afghan-parliaments-broadcaster-air-islamic-programs-report20211018222542/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ANI report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-10-18-taliban-turn-parliament-broadcaster-into-al-hijra" title="Copy link to this update" aria-label="Copy link to the update Taliban turn parliament broadcaster into Al-Hijra"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update" id="2019-07-both-houses-post-plenary-recordings-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update topic-video" id="2019-07-both-houses-post-plenary-recordings-on-youtube">
         <div class="update-meta">
           <time datetime="2019-07">2019-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AF/" data-code="AF" title="Show only the updates concerning National Assembly of Afghanistan">AF</a><span class="update-parliament">National Assembly of Afghanistan</span></span>
         </div>
         <h3 class="update-title">Both houses post plenary recordings on YouTube</h3>
         <p class="update-text">UNDP&#39;s final evaluation of its project for the National Assembly (ICSPA, 2014–2019) reports that the Wolesi Jirga and the Meshrano Jirga set up YouTube channels with the project&#39;s support and upload their plenary sittings daily, that the Meshrano Jirga started digital feeds of its plenary sittings, and that committee hearings of both houses were broadcast on national television. The channels hold Wolesi Jirga sittings from 2016-09 and Meshrano Jirga sittings from 2019-09, both to 2021.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://erc.undp.org/evaluation/documents/download/14949" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP ICSPA final evaluation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-07-both-houses-post-plenary-recordings-on-youtube" title="Copy link to this update" aria-label="Copy link to the update Both houses post plenary recordings on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2019-07-both-houses-publish-hansard-on-their-websites">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2019-07-both-houses-publish-hansard-on-their-websites">
         <div class="update-meta">
           <time datetime="2019-07">2019-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AF/" data-code="AF" title="Show only the updates concerning National Assembly of Afghanistan">AF</a><span class="update-parliament">National Assembly of Afghanistan</span></span>
         </div>
         <h3 class="update-title">Both houses publish Hansard on their websites</h3>
         <p class="update-text">UNDP&#39;s final evaluation of its project for the National Assembly (ICSPA, 2014–2019) reports that the Wolesi Jirga and the Meshrano Jirga publish their Hansard, a record of each plenary sitting in the languages spoken, on their websites, usually three or four days after the sitting; earlier Hansard reports were not published online. Wayback Machine copies of the two websites (wolesi.website, meshran.website) hold the Hansard pages, for the Wolesi Jirga up to the sitting of 2021-08-02.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://erc.undp.org/evaluation/documents/download/14949" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP ICSPA final evaluation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-07-both-houses-publish-hansard-on-their-websites" title="Copy link to this update" aria-label="Copy link to the update Both houses publish Hansard on their websites"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update" id="2012-media-pool-films-wolesi-jirga-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update topic-video" id="2012-media-pool-films-wolesi-jirga-sittings">
         <div class="update-meta">
           <time datetime="2012">2012</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AF/" data-code="AF" title="Show only the updates concerning National Assembly of Afghanistan">AF</a><span class="update-parliament">National Assembly of Afghanistan</span></span>
         </div>
         <h3 class="update-title">Media pool films Wolesi Jirga sittings</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

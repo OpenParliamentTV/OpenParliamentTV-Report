@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Nitijela of the Marshall Islands">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Nitijela of the Marshall Islands: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/MH/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MH.jpg?v=b898bb3049">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-MH.jpg?v=fe01dfdc37">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Nitijela of the Marshall Islands, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Nitijela of the Marshall Islands">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Nitijela of the Marshall Islands: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MH.jpg?v=b898bb3049">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-MH.jpg?v=fe01dfdc37">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">August 2025</h2><article class="update" id="2025-08-26-fire-destroys-the-nitijelas-library-and-archives">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">August 2025</h2><article class="update topic-record" id="2025-08-26-fire-destroys-the-nitijelas-library-and-archives">
         <div class="update-meta">
           <time datetime="2025-08-26">2025-08-26</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MH/" data-code="MH" title="Show only the updates concerning Nitijela of the Marshall Islands">MH</a><span class="update-parliament">Nitijela of the Marshall Islands</span></span>
         </div>
         <h3 class="update-title">Fire destroys the Nitijela&#39;s library and archives</h3>
         <p class="update-text">A fire after midnight on 2025-08-26 destroyed the Nitijela building in Majuro with its chamber, library and archives, which held original documents back to the Nitijela&#39;s establishment in 1979. Nitijela staff said that the documents had been digitised; how completely, and where the digital copies are, was not clear. Many adopted bills and resolutions remain on the Nitijela website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rnz.co.nz/news/pacific/571088/all-destroyed-fire-engulfs-marshall-islands-parliament-complex" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RNZ Pacific report</span></a><a class="btn-link update-source" href="https://marshallislandsjournal.com/nitijela-rebuild-fast-track/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Marshall Islands Journal article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-08-26-fire-destroys-the-nitijelas-library-and-archives" title="Copy link to this update" aria-label="Copy link to the update Fire destroys the Nitijela&#39;s library and archives"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update" id="2024-09-20-nitijela-website-relaunched">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update topic-websites" id="2024-09-20-nitijela-website-relaunched">
         <div class="update-meta">
           <time datetime="2024-09-20">2024-09-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../MH/" data-code="MH" title="Show only the updates concerning Nitijela of the Marshall Islands">MH</a><span class="update-parliament">Nitijela of the Marshall Islands</span></span>
         </div>
         <h3 class="update-title">Nitijela website relaunched</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

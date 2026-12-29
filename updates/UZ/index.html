@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Oliy Majlis of Uzbekistan">
   <meta property="og:description" content="11 updates on video technology, transcripts and open data of the Oliy Majlis of Uzbekistan: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/UZ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-UZ.jpg?v=d838be224e">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-UZ.jpg?v=9997903625">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Oliy Majlis of Uzbekistan, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Oliy Majlis of Uzbekistan">
   <meta name="twitter:description" content="11 updates on video technology, transcripts and open data of the Oliy Majlis of Uzbekistan: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-UZ.jpg?v=d838be224e">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-UZ.jpg?v=9997903625">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,100 +198,111 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update" id="2026-04-13-legislative-chamber-plans-speech-to-text-for-its-stenograms">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">April 2026</h2><article class="update topic-ai" id="2026-04-13-legislative-chamber-plans-speech-to-text-for-its-stenograms">
         <div class="update-meta">
           <time datetime="2026-04-13">2026-04-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Legislative Chamber plans speech-to-text for its stenograms</h3>
         <p class="update-text">The Council of the Legislative Chamber adopted resolution 1941-V on introducing AI into the Chamber&#39;s work, with a project office at its Parliamentary Research Institute. Its plan prepares the audio recordings of plenary sittings and committee hearings and the archive&#39;s texts as training data by 2027-01, and introduces from 2029-01 to 2029-03 an automatic stenogram system that transcribes Uzbek speech in the plenary hall by speaker and drafts the minutes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lex.uz/en/docs/-8199446" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">lex.uz text of Council resolution 1941-V</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-04-13-legislative-chamber-plans-speech-to-text-for-its-stenograms" title="Copy link to this update" aria-label="Copy link to the update Legislative Chamber plans speech-to-text for its stenograms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update" id="2026-01-plenary-streams-move-from-youtube-to-parliament-gov-uz">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-video" id="2026-01-plenary-streams-move-from-youtube-to-parliament-gov-uz">
         <div class="update-meta">
           <time datetime="2026-01">2026-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Plenary streams move from YouTube to parliament.gov.uz</h3>
         <p class="update-text">From the start of 2026 the Legislative Chamber streams its plenary sittings on its website instead of its YouTube channel, which keeps posting excerpts. Older recordings drop off the website as further sittings are added; on 2026-07-07 only the sittings since early 2026-06 were online.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://t.me/latipovsblog/742" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Latipov Telegram post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-plenary-streams-move-from-youtube-to-parliament-gov-uz" title="Copy link to this update" aria-label="Copy link to the update Plenary streams move from YouTube to parliament.gov.uz"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update" id="2025-03-27-legislative-chamber-reports-a-rebuilt-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update topic-websites" id="2025-03-27-legislative-chamber-reports-a-rebuilt-website">
         <div class="update-meta">
           <time datetime="2025-03-27">2025-03-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Legislative Chamber reports a rebuilt website</h3>
         <p class="update-text">In its report on a meeting with private TV channels, the Legislative Chamber states that parliament.gov.uz has been thoroughly reworked and relaunched with revised content and added technical functions. It names neither the date nor the changes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parliament.gov.uz/news/nodavlat-telekanallar-bilan-hamkorlikda-yangi-loyihalar-tayyorlanadi" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Chamber press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-03-27-legislative-chamber-reports-a-rebuilt-website" title="Copy link to this update" aria-label="Copy link to the update Legislative Chamber reports a rebuilt website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update" id="2024-09-09-koica-broadcasting-project-signed-with-both-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update topic-video" id="2024-09-09-koica-broadcasting-project-signed-with-both-chambers">
         <div class="update-meta">
           <time datetime="2024-09-09">2024-09-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">KOICA broadcasting project signed with both chambers</h3>
         <p class="update-text">KOICA signed a Record of Discussion with the Senate and the Legislative Chamber on a parliament broadcasting project, to be completed by 2027. It installs real-time broadcasting systems in both chambers and video conference links with the regional and local councils, so that the public can follow all activities of the Oliy Majlis on one website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.uzdaily.uz/en/koica-signs-record-of-discussion-on-oda-project-in-uzbekistan-with-the-senate-and-legislative-chamber-of-oliy-majlis/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UzDaily report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-09-09-koica-broadcasting-project-signed-with-both-chambers" title="Copy link to this update" aria-label="Copy link to the update KOICA broadcasting project signed with both chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update" id="2023-06-02-koica-grant-for-a-legislative-chamber-broadcasting-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2023</h2><article class="update topic-video" id="2023-06-02-koica-grant-for-a-legislative-chamber-broadcasting-system">
         <div class="update-meta">
           <time datetime="2023-06-02">2023-06-02</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">KOICA grant for a Legislative Chamber broadcasting system</h3>
         <p class="update-text">The government and the Korea International Cooperation Agency (KOICA) signed three grant projects. One of them develops the Legislative Chamber&#39;s e-parliament system and sets up a real-time broadcasting system for the chamber, from 2023 to 2025.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.trend.az/casia/uzbekistan/3756958.html" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Trend report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-06-02-koica-grant-for-a-legislative-chamber-broadcasting-system" title="Copy link to this update" aria-label="Copy link to the update KOICA grant for a Legislative Chamber broadcasting system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2023</h2><article class="update" id="2023-senat-uz-relaunched-built-by-online-service-group">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2023</h2><article class="update topic-websites" id="2023-senat-uz-relaunched-built-by-online-service-group">
         <div class="update-meta">
           <time datetime="2023">2023</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">senat.uz relaunched, built by Online Service Group</h3>
         <p class="update-text">The Tashkent web studio Online Service Group lists the Senate&#39;s website senat.uz among its projects, with a front end built in four months and published in 2023.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20240616064425/https://osg.uz/projects/senat-olij-mazhlisa-respub" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Online Service Group project page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-senat-uz-relaunched-built-by-online-service-group" title="Copy link to this update" aria-label="Copy link to the update senat.uz relaunched, built by Online Service Group"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-legislative-chamber-streams-sittings-on-its-youtube-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-video" id="2022-05-legislative-chamber-streams-sittings-on-its-youtube-channel">
         <div class="update-meta">
           <time datetime="2022-05">2022-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Legislative Chamber streams sittings on its YouTube channel</h3>
         <p class="update-text">According to its press service, 14 of the Legislative Chamber&#39;s 19 sittings from 2022-01 to 2022-05 were broadcast live by the TV channels O‘zbekiston and UzReport, on the chamber&#39;s Facebook page and on the YouTube channels of UzReport and Xalq so‘zi. On 2022-05-31 the chamber announced a sitting streamed live on its own YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://parliament.gov.uz/news/ustuvor-vazifalar-belgilab-olindi" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Chamber press release</span></a><a class="btn-link update-source" href="https://t.me/qonunchilikpalatasi/10032" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Legislative Chamber Telegram post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-legislative-chamber-streams-sittings-on-its-youtube-channel" title="Copy link to this update" aria-label="Copy link to the update Legislative Chamber streams sittings on its YouTube channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update" id="2021-06-16-decree-orders-live-broadcasts-of-both-chambers-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2021</h2><article class="update topic-video" id="2021-06-16-decree-orders-live-broadcasts-of-both-chambers-sittings">
         <div class="update-meta">
           <time datetime="2021-06-16">2021-06-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Decree orders live broadcasts of both chambers&#39; sittings</h3>
         <p class="update-text">Presidential decree PF-6247 tasks the national broadcaster MTRK and the Anti-Corruption Agency with broadcasting the sittings of the Legislative Chamber and the Senate live on TV and the internet from 2021-12-01, closed sittings excepted. It also recommends that both chambers publish on their websites each member&#39;s participation in the vote on each bill.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://lex.uz/docs/5459107" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Presidential decree PF-6247</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-06-16-decree-orders-live-broadcasts-of-both-chambers-sittings" title="Copy link to this update" aria-label="Copy link to the update Decree orders live broadcasts of both chambers&#39; sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update" id="2021-parliament-gov-uz-relaunched-built-by-online-service-group">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2021</h2><article class="update topic-websites" id="2021-parliament-gov-uz-relaunched-built-by-online-service-group">
         <div class="update-meta">
           <time datetime="2021">2021</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">parliament.gov.uz relaunched, built by Online Service Group</h3>
         <p class="update-text">The Tashkent web studio Online Service Group lists the Legislative Chamber&#39;s website parliament.gov.uz among its projects, built in three months with Python and published in 2021.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20240616044611/https://osg.uz/projects/zakonodatelna-palata-ol" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Online Service Group project page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-parliament-gov-uz-relaunched-built-by-online-service-group" title="Copy link to this update" aria-label="Copy link to the update parliament.gov.uz relaunched, built by Online Service Group"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-11-senate-streams-a-plenary-sitting-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-video" id="2019-10-11-senate-streams-a-plenary-sitting-online">
         <div class="update-meta">
           <time datetime="2019-10-11">2019-10-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Senate streams a plenary sitting online</h3>
         <p class="update-text">The Senate streamed a plenary sitting for the first time: its 23rd sitting, which opened on 2019-10-11, went out live on senat.uz and on the Senate&#39;s social media pages.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://senat.uz/plenary-sessions/post-1150" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate report on the sitting</span></a><a class="btn-link update-source" href="https://senat.uz/plenary-sessions/post-1149" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate report on its first day</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-11-senate-streams-a-plenary-sitting-online" title="Copy link to this update" aria-label="Copy link to the update Senate streams a plenary sitting online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-31-legislative-chamber-sitting-broadcast-live-for-first-time">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-video" id="2017-07-31-legislative-chamber-sitting-broadcast-live-for-first-time">
         <div class="update-meta">
           <time datetime="2017-07-31">2017-07-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../UZ/" data-code="UZ" title="Show only the updates concerning Oliy Majlis of Uzbekistan">UZ</a><span class="update-parliament">Oliy Majlis of Uzbekistan</span></span>
         </div>
         <h3 class="update-title">Legislative Chamber sitting broadcast live for first time</h3>
@@ -299,7 +320,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

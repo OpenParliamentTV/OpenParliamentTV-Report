@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Advisory Council for the Refoundation of Niger">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Advisory Council for the Refoundation of Niger: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NE/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NE.jpg?v=1c2a2a2e20">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NE.jpg?v=44c29be358">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Advisory Council for the Refoundation of Niger, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Advisory Council for the Refoundation of Niger">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Advisory Council for the Refoundation of Niger: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NE.jpg?v=1c2a2a2e20">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NE.jpg?v=44c29be358">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update" id="2021-09-27-speaker-revives-plan-for-parliamentary-tv-channel">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2021</h2><article class="update topic-video" id="2021-09-27-speaker-revives-plan-for-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2021-09-27">2021-09-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NE/" data-code="NE" title="Show only the updates concerning Advisory Council for the Refoundation of Niger">NE</a><span class="update-parliament">Advisory Council for the Refoundation of Niger</span></span>
         </div>
         <h3 class="update-title">Speaker revives plan for parliamentary TV channel</h3>
         <p class="update-text">Opening the budget session, Speaker Seini Oumarou announced that the National Assembly would revive its old project of a parliamentary television channel. He also called for extending the coverage of the Assembly&#39;s radio station, which broadcasts the debates live, to the regional and department capitals.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nigerinter.com/2021/09/27/discours-de-sem-seini-oumarou-a-louverture-de-la-2eme-session-ordinaire-de-lassemblee-nationale-au-titre-de-lannee-2021/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Niger Inter text of the Speaker&#39;s speech</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-09-27-speaker-revives-plan-for-parliamentary-tv-channel" title="Copy link to this update" aria-label="Copy link to the update Speaker revives plan for parliamentary TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update" id="2017-03-interpellation-and-question-debates-broadcast-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2017</h2><article class="update topic-video" id="2017-03-interpellation-and-question-debates-broadcast-live">
         <div class="update-meta">
           <time datetime="2017-03">2017-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NE/" data-code="NE" title="Show only the updates concerning Advisory Council for the Refoundation of Niger">NE</a><span class="update-parliament">Advisory Council for the Refoundation of Niger</span></span>
         </div>
         <h3 class="update-title">Interpellation and question debates broadcast live</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

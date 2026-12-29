@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Saint Lucia">
   <meta property="og:description" content="3 updates on video technology, transcripts and open data of the Parliament of Saint Lucia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/LC/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LC.jpg?v=68ecedd07d">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-LC.jpg?v=a2b6ee6b07">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Saint Lucia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Saint Lucia">
   <meta name="twitter:description" content="3 updates on video technology, transcripts and open data of the Parliament of Saint Lucia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LC.jpg?v=68ecedd07d">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-LC.jpg?v=a2b6ee6b07">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,30 +198,33 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-23-slpa-publishes-searchable-transcripts-of-selected-sittings" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai has-image" id="2026-10-23-slpa-publishes-searchable-transcripts-of-selected-sittings" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://saintluciapolicy.org/editorial/senate-october-22-2026/transcript" target="_blank" rel="noopener" title="SLPA Senate transcript page" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/34a42985ddc3.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-23">2026-10-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a><span class="update-parliament">Parliament of Saint Lucia</span></span>
         </div>
         <h3 class="update-title">SLPA publishes searchable transcripts of selected sittings</h3>
         <p class="update-text">The independent research site Saint Lucia Policy Analysis (SLPA) published an uncorrected machine transcript of the Senate sitting of 2026-10-22 with its review of the sitting, searchable, timed to the recording and downloadable as Markdown and JSON. For the House sitting of 2026-12-15 it published the YouTube captions of the broadcast with the speakers identified, also as CSV.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://saintluciapolicy.org/editorial/senate-october-22-2026/transcript" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SLPA Senate transcript page</span></a><a class="btn-link update-source" href="https://saintluciapolicy.org/research/parliament-december-15-2026/transcript" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SLPA House transcript page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-23-slpa-publishes-searchable-transcripts-of-selected-sittings" title="Copy link to this update" aria-label="Copy link to the update SLPA publishes searchable transcripts of selected sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-record has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/0ed41dcdce35.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-02-05">2026-02-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BZ/" data-code="BZ" title="Show only the updates concerning National Assembly of Belize">BZ</a><a class="type-badge update-code" href="../DM/" data-code="DM" title="Show only the updates concerning House of Assembly of Dominica">DM</a><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a></span>
         </div>
         <h3 class="update-title">Caribbean parliaments digitise records with ParlLink</h3>
         <p class="update-text">POPVOX Foundation&#39;s Digital Parliaments Project gave its partner parliaments (Belize, Dominica, Grenada, Jamaica, Saint Lucia and, through an MOU, Saint Kitts and Nevis) access to ParlLink in 2025-12: staff upload scans of legislative documents, which the open-source platform converts into structured data with OCR, accessible through an API or bulk download. A visit to Saint Lucia and Dominica in 2026-02 was planned to pilot mobile OCR for document digitisation. An AI transcription platform is planned for 2026.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">POPVOX Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-05-caribbean-parliaments-digitise-records-with-parllink" title="Copy link to this update" aria-label="Copy link to the update Caribbean parliaments digitise records with ParlLink"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update" id="2010-04-22-ntn-web-stream-adds-on-demand-budget-debate-speeches">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update topic-video" id="2010-04-22-ntn-web-stream-adds-on-demand-budget-debate-speeches">
         <div class="update-meta">
           <time datetime="2010-04-22">2010-04-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a><span class="update-parliament">Parliament of Saint Lucia</span></span>
         </div>
         <h3 class="update-title">NTN web stream adds on-demand budget debate speeches</h3>
@@ -229,7 +242,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

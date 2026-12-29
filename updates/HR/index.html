@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Croatian Parliament">
   <meta property="og:description" content="15 updates on video technology, transcripts and open data of the Croatian Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/HR/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-HR.jpg?v=a303ed6367">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-HR.jpg?v=7ed383723d">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Croatian Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Croatian Parliament">
   <meta name="twitter:description" content="15 updates on video technology, transcripts and open data of the Croatian Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-HR.jpg?v=a303ed6367">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-HR.jpg?v=7ed383723d">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,142 +198,157 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-data has-image" id="2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener" title="ParlaSpeech documentation" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/236ce100787f.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-22">2026-10-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaSpeech 4.0 adds the Slovenian parliament</h3>
         <p class="update-text">CLARIN.SI published ParlaSpeech 4.0 (CC BY-SA 4.0) as one repository entry for the parliaments of Croatia, Czechia, Poland, Serbia and Slovenia: more than 10,000 hours of speech in 3.9 million sentences aligned with the ParlaMint transcripts, with silent pauses and CAP topic labels added. The Slovenian corpus, new in this version, holds 4,080 hours of National Assembly speech; word-level alignment is available for Croatia and Serbia only.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1885" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://clarinsi.github.io/parlaspeech/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaSpeech documentation</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-22-parlaspeech-4-0-adds-the-slovenian-parliament" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech 4.0 adds the Slovenian parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update" id="2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data" id="2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws">
         <div class="update-meta">
           <time datetime="2026-09-19">2026-09-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a></span></span>
         </div>
         <h3 class="update-title">ParlLawSpeech collection of speeches, bills and laws</h3>
         <p class="update-text">The ParlLawSpeech collection, presented in Scientific Data, publishes more than three million speeches, bills and laws of the parliaments of Austria, Croatia, Czechia, Denmark, Germany, Hungary and Spain and of the European Parliament, each covering more than two decades, as linkable full-text data on GESIS.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nature.com/articles/s41597-026-08335-4" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">paper in Scientific Data</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-19-parllawspeech-collection-of-speeches-bills-and-laws" title="Copy link to this update" aria-label="Copy link to the update ParlLawSpeech collection of speeches, bills and laws"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update has-image" id="2025-06-12-parlaspeech-3-0-adds-precise-word-alignment" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-data has-image" id="2025-06-12-parlaspeech-3-0-adds-precise-word-alignment" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/repository/xmlui/handle/11356/1833" target="_blank" rel="noopener" title="CLARIN.SI repository record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/65ff03aeb121.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-06-12">2025-06-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a></span>
         </div>
         <h3 class="update-title">ParlaSpeech 3.0 adds precise word alignment</h3>
         <p class="update-text">ParlaSpeech 3.0 was published at CLARIN.SI (CC BY-SA 4.0) for the Croatian, Czech, Polish and Serbian corpora, on the audio of the earlier versions. For Croatia and Serbia it adds a precise word- and grapheme-level alignment next to the earlier word timings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.si/repository/xmlui/handle/11356/1833" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-12-parlaspeech-3-0-adds-precise-word-alignment" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech 3.0 adds precise word alignment"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update" id="2024-01-25-parlaspeech-hr-2-0-aligned-speech-corpus-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2024</h2><article class="update topic-data" id="2024-01-25-parlaspeech-hr-2-0-aligned-speech-corpus-released">
         <div class="update-meta">
           <time datetime="2024-01-25">2024-01-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">ParlaSpeech-HR 2.0 aligned speech corpus released</h3>
         <p class="update-text">ParlaSpeech-HR 2.0 was published at CLARIN.SI (CC BY-SA 4.0): 3,061 hours of Sabor speech from the parliament&#39;s YouTube channel, cut into segments that correspond to sentences of the ParlaMint-HR 4.0 transcripts, with word-level alignments. It replaces version 1.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.si/repository/xmlui/handle/11356/1914" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-01-25-parlaspeech-hr-2-0-aligned-speech-corpus-released" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech-HR 2.0 aligned speech corpus released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-data" id="2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-02-14">2023-02-14</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../EU/" data-code="EU" title="Show only the updates concerning European Parliament">EU</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V2 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V2 on Harvard Dataverse adds the plenary speeches of Croatia, the European Parliament, Finland, the Netherlands, Romania and Slovakia from 2009 to 2019, split into sentences, bringing the dataset to 14 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/VOPK0E" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-14-parlee-plenary-speeches-v2-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V2 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update has-image" id="2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-data has-image" id="2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://zenodo.org/records/6517698" target="_blank" rel="noopener" title="BiHCorp Zenodo record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/7203e64a86a2.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2022-05-09">2022-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a></span>
         </div>
         <h3 class="update-title">BiHCorp, CROCorp and SRBCorp debate corpora</h3>
         <p class="update-text">Michal Mochtak, Josip Glaurdić and Christophe Lesschaeve published cleaned corpora of parliamentary debates on Zenodo, with metadata on the members and their parties: the Parliamentary Assembly of Bosnia and Herzegovina 1998–2018 (127,000 speeches), the Croatian Parliament 2003–2020 (500,000) and the National Assembly of Serbia 1997–2020 (300,000).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/6517698" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BiHCorp Zenodo record</span></a><a class="btn-link update-source" href="https://zenodo.org/records/6521373" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CROCorp Zenodo record</span></a><a class="btn-link update-source" href="https://zenodo.org/records/6521649" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SRBCorp Zenodo record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" title="Copy link to this update" aria-label="Copy link to the update BiHCorp, CROCorp and SRBCorp debate corpora"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update" id="2022-04-04-parlaspeech-hr-aligned-speech-corpus-released">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update topic-data" id="2022-04-04-parlaspeech-hr-aligned-speech-corpus-released">
         <div class="update-meta">
           <time datetime="2022-04-04">2022-04-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">ParlaSpeech-HR aligned speech corpus released</h3>
         <p class="update-text">ParlaSpeech-HR 1.0 was published at CLARIN.SI (CC BY-SA 4.0): 1,816 hours of Sabor recordings aligned with the ParlaMint transcripts, as segments for speech recognition training.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.si/repository/xmlui/handle/11356/1494" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-04-04-parlaspeech-hr-aligned-speech-corpus-released" title="Copy link to this update" aria-label="Copy link to the update ParlaSpeech-HR aligned speech corpus released"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update has-image" id="2020-10-15-parlamint-1-0-corpora-of-four-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2020</h2><article class="update topic-data has-image" id="2020-10-15-parlamint-1-0-corpora-of-four-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="http://hdl.handle.net/11356/1345" target="_blank" rel="noopener" title="CLARIN.SI repository record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/f8f2e83f184d.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2020-10-15">2020-10-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaMint 1.0 corpora of four parliaments</h3>
         <p class="update-text">ParlaMint 1.0 was published at CLARIN.SI (CC BY 4.0): the debates of the parliaments of Bulgaria, Croatia, Poland and Slovenia from the end of 2015 to mid-2020 in the ParlaMint TEI encoding (a stricter form of Parla-CLARIN), with each speech marked by its speaker and role, speaker metadata (name, gender, party, MP status) and a linguistically annotated variant.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1345" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-10-15-parlamint-1-0-corpora-of-four-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 1.0 corpora of four parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update has-image" id="2019-01-08-parlameter-corpora-for-croatia-and-slovenia" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-data has-image" id="2019-01-08-parlameter-corpora-for-croatia-and-slovenia" style="--image-width:800;--image-height:500">
         <a class="update-image" href="http://hdl.handle.net/11356/1208" target="_blank" rel="noopener" title="ParlaMeter-sl CLARIN.SI record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/1ee514d59cd2.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2019-01-08">2019-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlaMeter corpora for Croatia and Slovenia</h3>
         <p class="update-text">CLARIN.SI published ParlaMeter-sl 1.0 and ParlaMeter-hr 1.0 (CC BY-SA 4.0): the minutes of the Slovenian National Assembly from 2014-08-01 to 2018-06-22 and of the Croatian Parliament from 2016-11-15 to 2018-11-21, with speaker metadata and linguistic annotation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1208" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaMeter-sl CLARIN.SI record</span></a><a class="btn-link update-source" href="http://hdl.handle.net/11356/1209" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ParlaMeter-hr CLARIN.SI record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-08-parlameter-corpora-for-croatia-and-slovenia" title="Copy link to this update" aria-label="Copy link to the update ParlaMeter corpora for Croatia and Slovenia"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2019-01-new-sabor-hr-website-without-a-public-api">
+      </article></div><div class="updates-cell"><article class="update topic-websites" id="2019-01-new-sabor-hr-website-without-a-public-api">
         <div class="update-meta">
           <time datetime="2019-01">2019-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">New sabor.hr website without a public API</h3>
         <p class="update-text">The Croatian Parliament replaced its website, last redesigned in 2003, and took the old site offline. The new sabor.hr exports lists as CSV or XLS but offers no public API, which GONG reported cut off Parlametar.hr from its data; the Parliament answered that the site&#39;s API services exist but serve internal tasks.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://gong.hr/2019/01/15/hrvatski-sabor-zalupio-vrata-otvorenim-podacima/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GONG news item</span></a><a class="btn-link update-source" href="https://gong.hr/2019/01/16/sabor-ispravak-objavljenih-informacija/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Croatian Parliament correction published by GONG</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-new-sabor-hr-website-without-a-public-api" title="Copy link to this update" aria-label="Copy link to the update New sabor.hr website without a public API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update" id="2019-debate-videos-linked-to-each-acts-page">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2019</h2><article class="update topic-video" id="2019-debate-videos-linked-to-each-acts-page">
         <div class="update-meta">
           <time datetime="2019">2019</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">Debate videos linked to each act&#39;s page</h3>
         <p class="update-text">During 2019 the Sabor linked the video recording of each debate and the voting results to the page of the act instead of the agenda item, so that an act debated at several sittings shows all its debates on one page. The Government&#39;s end-of-term self-assessment of the open government plan reports the change.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2021/03/Croatia_End-of-Term_Self-Assessment_2018-2020_CRO.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Government end-of-term self-assessment</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-debate-videos-linked-to-each-acts-page" title="Copy link to this update" aria-label="Copy link to the update Debate videos linked to each act&#39;s page"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update" id="2018-12-20-open-government-plan-promises-plenary-video-downloads">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update topic-video" id="2018-12-20-open-government-plan-promises-plenary-video-downloads">
         <div class="update-meta">
           <time datetime="2018-12-20">2018-12-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">Open government plan promises plenary video downloads</h3>
         <p class="update-text">The Government adopted its Open Government Partnership action plan up to 2020, in which the Sabor commits to a redesigned website with data in open formats, search through an XML web service, the votes of each member and an option to download the video recordings of plenary sittings, due by the end of 2018.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2019/02/Croatia_Action-Plan_2018-2020_EN.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Government Partnership action plan</span></a><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2021/03/Croatia_End-of-Term_Self-Assessment_2018-2020_CRO.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Government end-of-term self-assessment</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-12-20-open-government-plan-promises-plenary-video-downloads" title="Copy link to this update" aria-label="Copy link to the update Open government plan promises plenary video downloads"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update" id="2018-09-17-parlametar-hr-launched-for-the-croatian-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2018</h2><article class="update topic-data" id="2018-09-17-parlametar-hr-launched-for-the-croatian-parliament">
         <div class="update-meta">
           <time datetime="2018-09-17">2018-09-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">Parlametar.hr launched for the Croatian Parliament</h3>
         <p class="update-text">GONG and the Slovenian NGO Danes je nov dan launched Parlametar.hr, which analyses the votes and the transcripts of members&#39; speeches in the Croatian Parliament. Its data come from the websites of the Parliament and of its information and documentation service.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://gong.hr/2018/09/17/parlametarhr-alat-za-pracenje-rada-hrvatskog-sabor/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GONG news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-09-17-parlametar-hr-launched-for-the-croatian-parliament" title="Copy link to this update" aria-label="Copy link to the update Parlametar.hr launched for the Croatian Parliament"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update" id="2017-10-04-plenary-broadcasts-interpreted-into-sign-language">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update topic-video" id="2017-10-04-plenary-broadcasts-interpreted-into-sign-language">
         <div class="update-meta">
           <time datetime="2017-10-04">2017-10-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><span class="update-parliament">Croatian Parliament</span></span>
         </div>
         <h3 class="update-title">Plenary broadcasts interpreted into sign language</h3>
@@ -341,7 +366,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

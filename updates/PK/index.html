@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Pakistan">
   <meta property="og:description" content="16 updates on video technology, transcripts and open data of the Parliament of Pakistan: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/PK/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PK.jpg?v=7d7126bb36">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-PK.jpg?v=6b32939229">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Pakistan, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Pakistan">
   <meta name="twitter:description" content="16 updates on video technology, transcripts and open data of the Parliament of Pakistan: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PK.jpg?v=7d7126bb36">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-PK.jpg?v=6b32939229">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,147 +198,163 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-09-senate-launches-a-redesigned-website">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-websites" id="2026-12-09-senate-launches-a-redesigned-website">
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Senate launches a redesigned website</h3>
         <p class="update-text">The Chairman of the Senate launched a redesigned Senate website, meant to remove barriers to parliamentary information for persons with disabilities.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.app.com.pk/national/gilani-launches-accessible-senate-website-pledges-digital-inclusion-for-all/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-09-senate-launches-a-redesigned-website" title="Copy link to this update" aria-label="Copy link to the update Senate launches a redesigned website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update has-image" id="2025-04-21-pips-workshop-on-hansard-reporting-and-ai" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-record has-image" id="2025-04-21-pips-workshop-on-hansard-reporting-and-ai" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.pips.gov.pk/?p=4345" target="_blank" rel="noopener" title="PIPS news item" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/93e8b7848b3d.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-04-21">2025-04-21</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">PIPS workshop on Hansard reporting and AI</h3>
         <p class="update-text">The Pakistan Institute for Parliamentary Services held a three-day workshop on Hansard and verbatim reporting for 26 officers of the National Assembly, from 2025-04-21 to 2025-04-23, with a session on artificial intelligence in Hansard and verbatim production.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.pips.gov.pk/?p=4345" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PIPS news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-21-pips-workshop-on-hansard-reporting-and-ai" title="Copy link to this update" aria-label="Copy link to the update PIPS workshop on Hansard reporting and AI"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update" id="2025-03-01-national-assembly-streams-its-sittings-as-na-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2025</h2><article class="update topic-video" id="2025-03-01-national-assembly-streams-its-sittings-as-na-tv">
         <div class="update-meta">
           <time datetime="2025-03-01">2025-03-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">National Assembly streams its sittings as NA TV</h3>
         <p class="update-text">The National Assembly Secretariat reported that in the first parliamentary year of the 16th National Assembly (from 2024-02-29) it reactivated its official social media channels and introduced live streaming of the proceedings through NA TV. The Assembly&#39;s YouTube channel describes live broadcasts of the sessions and committee meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.na.gov.pk/en/pressrelease_detail.php?id=6728" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly press release</span></a><a class="btn-link update-source" href="https://www.youtube.com/@NaofPakistan/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly YouTube channel description</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-03-01-national-assembly-streams-its-sittings-as-na-tv" title="Copy link to this update" aria-label="Copy link to the update National Assembly streams its sittings as NA TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update" id="2025-02-06-funds-proposed-for-a-parliament-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2025</h2><article class="update topic-video" id="2025-02-06-funds-proposed-for-a-parliament-tv-channel">
         <div class="update-meta">
           <time datetime="2025-02-06">2025-02-06</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Funds proposed for a Parliament TV channel</h3>
         <p class="update-text">The National Assembly Standing Committee on Information and Broadcasting approved the Ministry of Information&#39;s development proposals for 2025–26, among them a dedicated channel for live coverage of parliamentary proceedings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.na.gov.pk/en/pressrelease_detail.php?id=6654" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-02-06-funds-proposed-for-a-parliament-tv-channel" title="Copy link to this update" aria-label="Copy link to the update Funds proposed for a Parliament TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update" id="2023-01-05-national-assembly-tenders-digitisation-of-its-video-tapes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update topic-record" id="2023-01-05-national-assembly-tenders-digitisation-of-its-video-tapes">
         <div class="update-meta">
           <time datetime="2023-01-05">2023-01-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">National Assembly tenders digitisation of its video tapes</h3>
         <p class="update-text">The National Assembly Secretariat extended the opening date of its tender for the digitisation and archiving of the Assembly&#39;s proceedings stored on VHS, S-VHS and DVCAM video cassettes. On 2023-01-23 its Telecasting Branch postponed the pre-bid meeting until further orders.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.na.gov.pk/en/pressrelease_detail.php?id=5229" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly corrigendum</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-01-05-national-assembly-tenders-digitisation-of-its-video-tapes" title="Copy link to this update" aria-label="Copy link to the update National Assembly tenders digitisation of its video tapes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-27-senate-starts-digitising-analog-video-of-its-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-record" id="2022-12-27-senate-starts-digitising-analog-video-of-its-sittings">
         <div class="update-meta">
           <time datetime="2022-12-27">2022-12-27</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Senate starts digitising analog video of its sittings</h3>
         <p class="update-text">Senate Chairman Sadiq Sanjrani inaugurated the project to digitise the Senate&#39;s analog video record of its proceedings, together with an IT complex with a telecasting cell. The statement does not say which years the recordings cover or whether they will be published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.app.com.pk/national/sanjrani-inaugurates-it-complex-in-parliament-house/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-27-senate-starts-digitising-analog-video-of-its-sittings" title="Copy link to this update" aria-label="Copy link to the update Senate starts digitising analog video of its sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update" id="2022-07-07-prime-minister-asks-for-live-telecast-of-committees">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2022</h2><article class="update topic-video" id="2022-07-07-prime-minister-asks-for-live-telecast-of-committees">
         <div class="update-meta">
           <time datetime="2022-07-07">2022-07-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Prime Minister asks for live telecast of committees</h3>
         <p class="update-text">Prime Minister Shehbaz Sharif asked the Speaker of the National Assembly to set the procedure for the live telecast of the meetings of the standing committees, as the second phase of the PTV Parliament project, which he said the previous government had halted.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.app.com.pk/national/pm-for-live-telecast-of-parliaments-standing-committees-proceedings/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-07-07-prime-minister-asks-for-live-telecast-of-committees" title="Copy link to this update" aria-label="Copy link to the update Prime Minister asks for live telecast of committees"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update" id="2021-10-04-private-channels-to-pay-for-ptv-parliament-feed">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update topic-video" id="2021-10-04-private-channels-to-pay-for-ptv-parliament-feed">
         <div class="update-meta">
           <time datetime="2021-10-04">2021-10-04</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Private channels to pay for PTV Parliament feed</h3>
         <p class="update-text">Information Minister Fawad Chaudhry told the Senate Standing Committee on Information and Broadcasting that a proposal to charge private television channels for showing PTV Parliament&#39;s live coverage was finalised. He said that when both houses sit at the same time, PTV Parliament would show one of them and move the live stream of the other to PTV&#39;s YouTube channel.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.app.com.pk/national/proposal-finalized-to-charge-pvt-tv-channels-for-telecasting-parliament-proceedings-senate-body-told/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-10-04-private-channels-to-pay-for-ptv-parliament-feed" title="Copy link to this update" aria-label="Copy link to the update Private channels to pay for PTV Parliament feed"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update" id="2018-05-30-state-broadcaster-ptv-launches-ptv-parliament-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2018</h2><article class="update topic-video" id="2018-05-30-state-broadcaster-ptv-launches-ptv-parliament-channel">
         <div class="update-meta">
           <time datetime="2018-05-30">2018-05-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">State broadcaster PTV launches PTV Parliament channel</h3>
         <p class="update-text">Pakistan Television started PTV Parliament, a channel that broadcasts the proceedings of both houses and of standing committees live. Its YouTube channel keeps the sitting recordings, from 2021-07 onwards.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.youtube.com/@PTVParliament/about" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">PTV Parliament YouTube channel description</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-05-30-state-broadcaster-ptv-launches-ptv-parliament-channel" title="Copy link to this update" aria-label="Copy link to the update State broadcaster PTV launches PTV Parliament channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2018</h2><article class="update" id="2018-04-14-scrapathon-turns-assembly-website-data-into-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2018</h2><article class="update topic-data" id="2018-04-14-scrapathon-turns-assembly-website-data-into-open-data">
         <div class="update-meta">
           <time datetime="2018-04-14">2018-04-14</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Scrapathon turns assembly website data into open data</h3>
         <p class="update-text">Media Matters for Democracy and Code for Pakistan held an Open Data Scrapathon in Islamabad, at which journalists and coders examined the websites of the national and provincial assemblies to convert information on legislative performance into open data formats.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://cwpakistan.com/open-data-scrapthon-code-for-pakistan" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CW Pakistan announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-04-14-scrapathon-turns-assembly-website-data-into-open-data" title="Copy link to this update" aria-label="Copy link to the update Scrapathon turns assembly website data into open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update" id="2017-08-07-ptv-to-broadcast-entire-national-assembly-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update topic-video" id="2017-08-07-ptv-to-broadcast-entire-national-assembly-sittings-live">
         <div class="update-meta">
           <time datetime="2017-08-07">2017-08-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">PTV to broadcast entire National Assembly sittings live</h3>
         <p class="update-text">Prime Minister Shahid Khaqan Abbasi directed the state broadcaster PTV to broadcast the proceedings of the National Assembly live, including the speeches of the opposition. Until then PTV had covered the House only on special occasions such as the budget and the addresses of the President and the Prime Minister.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://tribune.com.pk/story/1476267/ptv-telecast-na-proceedings" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Express Tribune article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-08-07-ptv-to-broadcast-entire-national-assembly-sittings-live" title="Copy link to this update" aria-label="Copy link to the update PTV to broadcast entire National Assembly sittings live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update" id="2017-06-03-government-announces-tv-channel-for-parliamentary-proceedings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update topic-video" id="2017-06-03-government-announces-tv-channel-for-parliamentary-proceedings">
         <div class="update-meta">
           <time datetime="2017-06-03">2017-06-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Government announces TV channel for parliamentary proceedings</h3>
         <p class="update-text">Minister of State for Information Marriyum Aurangzeb announced a dedicated television channel for the coverage of parliamentary proceedings, on directives of Prime Minister Nawaz Sharif. In 2018-01 the ministry told the Public Accounts Committee that the channel, Pakistan Television Parliament, would carry the sittings and the standing committees live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arynews.tv/govt-to-launch-tv-channel-for-parliamentary-proceedings-marriyum" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ARY News article</span></a><a class="btn-link update-source" href="https://www.app.com.pk/national/ptv-parliament-channel-launched-soon-pac-informed/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APP report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-06-03-government-announces-tv-channel-for-parliamentary-proceedings" title="Copy link to this update" aria-label="Copy link to the update Government announces TV channel for parliamentary proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update" id="2015-03-19-ptv-starts-live-broadcasts-of-question-hour">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2015</h2><article class="update topic-video" id="2015-03-19-ptv-starts-live-broadcasts-of-question-hour">
         <div class="update-meta">
           <time datetime="2015-03-19">2015-03-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">PTV starts live broadcasts of Question Hour</h3>
         <p class="update-text">Pakistan Television started live broadcasts of Question Hour in the National Assembly and the Senate, after Speaker Ayaz Sadiq asked it to ensure live coverage. PTV was considering live coverage of the standing committees as well.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.journalismpakistan.com/PTV-starts-live-broadcast-of-Question-Hour" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">JournalismPakistan report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-03-19-ptv-starts-live-broadcasts-of-question-hour" title="Copy link to this update" aria-label="Copy link to the update PTV starts live broadcasts of Question Hour"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update" id="2015-02-25-fafen-opens-parliament-monitoring-portal-openparliament-pk">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2015</h2><article class="update topic-data" id="2015-02-25-fafen-opens-parliament-monitoring-portal-openparliament-pk">
         <div class="update-meta">
           <time datetime="2015-02-25">2015-02-25</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">FAFEN opens parliament monitoring portal OpenParliament.pk</h3>
         <p class="update-text">The Free and Fair Election Network launched a portal on the debates and decisions of the National Assembly, the Senate and the provincial assemblies. It lists the interventions of each member on the floor and holds FAFEN&#39;s daily factsheets and session reports.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.dawn.com/news/1165758" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dawn article</span></a><a class="btn-link update-source" href="https://propakistani.pk/2015/08/20/openparliament-pk-making-parliament-transparent-and-accessible/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ProPakistani article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-02-25-fafen-opens-parliament-monitoring-portal-openparliament-pk" title="Copy link to this update" aria-label="Copy link to the update FAFEN opens parliament monitoring portal OpenParliament.pk"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-21-senate-plans-webcasts-of-sittings-and-committees">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-video" id="2015-01-21-senate-plans-webcasts-of-sittings-and-committees">
         <div class="update-meta">
           <time datetime="2015-01-21">2015-01-21</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><span class="update-parliament">Parliament of Pakistan</span></span>
         </div>
         <h3 class="update-title">Senate plans webcasts of sittings and committees</h3>
@@ -346,7 +372,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

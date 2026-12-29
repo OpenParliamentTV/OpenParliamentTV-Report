@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: United States Congress">
   <meta property="og:description" content="61 updates on video technology, transcripts and open data of the United States Congress: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/US/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-US.jpg?v=447afbf58a">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-US.jpg?v=9653d0b74f">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the United States Congress, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: United States Congress">
   <meta name="twitter:description" content="61 updates on video technology, transcripts and open data of the United States Congress: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-US.jpg?v=447afbf58a">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-US.jpg?v=9653d0b74f">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,558 +198,619 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update has-image" id="2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-data has-image" id="2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/" target="_blank" rel="noopener" title="Congressional Data Coalition post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/4920f82e48ef.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-12-15">2026-12-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Dataset links House hearings to committee YouTube videos</h3>
         <p class="update-text">The American Governance Institute released house-hearing-videos, an open-source pipeline and dataset (CC0) that matches the House committee hearings of the 111th to 119th Congresses on Congress.gov with the videos on the committees&#39; YouTube channels. Its crosswalk holds 7,365 hearing-to-video links from matching methods with at least 95% measured precision, 3,527 of which Congress.gov does not link, and keeps the matches of lower precision in a separate review list.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/exploring-new-ways-to-solve-vexing-problems-in-congressional-data/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition post</span></a><a class="btn-link update-source" href="https://github.com/tandemgov/house-hearing-videos" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">house-hearing-videos repository</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-15-dataset-links-house-hearings-to-committee-youtube-videos" title="Copy link to this update" aria-label="Copy link to the update Dataset links House hearings to committee YouTube videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-12-09-c-span-to-modernise-its-video-library">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-12-09-c-span-to-modernise-its-video-library">
         <div class="update-meta">
           <time datetime="2026-12-09">2026-12-09</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">C-SPAN to modernise its Video Library</h3>
         <p class="update-text">A grant of the Lilly Endowment funds a modernisation of the C-SPAN Video Library, which holds C-SPAN&#39;s floor coverage of both chambers: a redesigned website, AI-assisted search with questions in everyday language, more transcripts, and content authentication tools. The work is to be carried out in phases from 2027.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.newscaststudio.com/2026/12/10/c-span-lilly-grant/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">NewscastStudio report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-09-c-span-to-modernise-its-video-library" title="Copy link to this update" aria-label="Copy link to the update C-SPAN to modernise its Video Library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update has-image" id="2026-10-29-senate-website-update-links-live-floor-video" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-video has-image" id="2026-10-29-senate-website-update-links-live-floor-video" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/" target="_blank" rel="noopener" title="Congressional Data Coalition meeting recap" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/651bc6d36f9e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-10-29">2026-10-29</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Senate website update links live floor video</h3>
         <p class="update-text">The Office of the Secretary of the Senate put an updated senate.gov online, which its webmaster had previewed at the Congressional Data Task Force meeting of 2026-09-10. The update reorganises the navigation for accessibility and shows an alert with a link to the live floor video while the Senate is in session.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-data-task-force-recap-september-10-2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition meeting recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-29-senate-website-update-links-live-floor-video" title="Copy link to this update" aria-label="Copy link to the update Senate website update links live floor video"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update has-image" id="2026-09-24-congress-gov-public-forum-2026" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2026</h2><article class="update topic-data has-image" id="2026-09-24-congress-gov-public-forum-2026" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/" target="_blank" rel="noopener" title="Congressional Data Coalition report" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6a77c8a66016.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-09-24">2026-09-24</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov Public Forum 2026</h3>
         <p class="update-text">The Library of Congress held its annual Congress.gov Public Forum on 2026-09-24, in Washington and online, for users to give feedback on the site. Staff reported enrolled bill text in USLM format in beta, a fourth version of the Congress.gov API without a release date, and work on passing the Senate&#39;s Capitol Bells floor signals to a Library API or database.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2026/09/join-us-on-september-24-for-the-2026-congress-gov-public-forum/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress blog announcement</span></a><a class="btn-link update-source" href="https://congressionaldata.org/report-from-the-2026-congress-gov-public-forum/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-09-24-congress-gov-public-forum-2026" title="Copy link to this update" aria-label="Copy link to the update Congress.gov Public Forum 2026"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update has-image" id="2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update topic-ai has-image" id="2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.felixhaba.com/writing/firstbranch-conversational-intelligence-for-congress/" target="_blank" rel="noopener" title="Felix Haba blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/fbdddc2eedb4.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-08-08">2026-08-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">FirstBranch.ai makes congressional hearing videos searchable</h3>
         <p class="update-text">Felix Haba presented FirstBranch.ai, a free web app with the video of about 2,000 committee hearings of the 119th Congress, their transcripts from the captions of the YouTube and Senate players, AI-written summaries that link each statement to a moment in the video, search and a topic map. Each hearing has a page with its full transcript and summary.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.felixhaba.com/writing/firstbranch-conversational-intelligence-for-congress/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Felix Haba blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable" title="Copy link to this update" aria-label="Copy link to the update FirstBranch.ai makes congressional hearing videos searchable"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update" id="2026-03-24-congressgov-mcp-server-reads-the-congressional-record">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-ai" id="2026-03-24-congressgov-mcp-server-reads-the-congressional-record">
         <div class="update-meta">
           <time datetime="2026-03-24">2026-03-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">congressgov-mcp-server reads the Congressional Record</h3>
         <p class="update-text">congressgov-mcp-server (Apache-2.0) was published on npm and GitHub: an unofficial MCP server over the Congress.gov API, with the user&#39;s own API key, for bills, laws, members, committees, roll-call votes and the daily Congressional Record with its floor speeches and debates. Version 0.11.0 (2026-12-10) added the printed committee hearings and a search of their transcripts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/cyanheads/congressgov-mcp-server/blob/main/CHANGELOG.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub changelog</span></a><a class="btn-link update-source" href="https://registry.npmjs.org/@cyanheads%2Fcongressgov-mcp-server" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm registry record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-24-congressgov-mcp-server-reads-the-congressional-record" title="Copy link to this update" aria-label="Copy link to the update congressgov-mcp-server reads the Congressional Record"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-03-20-house-committee-videos-move-to-the-cao-studio">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-03-20-house-committee-videos-move-to-the-cao-studio">
         <div class="update-meta">
           <time datetime="2026-03-20">2026-03-20</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">House committee videos move to the CAO studio</h3>
         <p class="update-text">The House Chief Administrative Officer told the Congressional Data Task Force that its in-house studio had taken custody of all House committee videos and would supply them to Congress.gov, matched to the hearing ID. The CAO does not plan to match earlier recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-data-task-force-recap-march-20-2026/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition recap of the meeting</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-20-house-committee-videos-move-to-the-cao-studio" title="Copy link to this update" aria-label="Copy link to the update House committee videos move to the CAO studio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update has-image" id="2026-01-22-govinfo-mcp-server-in-public-preview" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2026</h2><article class="update topic-ai has-image" id="2026-01-22-govinfo-mcp-server-in-public-preview" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.govinfo.gov/features/mcp-public-preview" target="_blank" rel="noopener" title="GovInfo feature article" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/3ac68e2d51d7.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-01-22">2026-01-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GovInfo MCP server in public preview</h3>
         <p class="update-text">The Government Publishing Office opened a public preview of a Model Context Protocol server that gives language models search and retrieval of GovInfo content, including the Congressional Record. The GovInfo website and API are unchanged.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/mcp-public-preview" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-22-govinfo-mcp-server-in-public-preview" title="Copy link to this update" aria-label="Copy link to the update GovInfo MCP server in public preview"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-01-house-floor-captions-switch-to-ai-speech-to-text">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-01-house-floor-captions-switch-to-ai-speech-to-text">
         <div class="update-meta">
           <time datetime="2026-01">2026-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">House floor captions switch to AI speech-to-text</h3>
         <p class="update-text">The Office of the Clerk and the Chief Administrative Officer replaced the manual closed captioning of House floor proceedings with an AI-based speech-to-text application. It also captions the proceedings in Spanish.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://docs.house.gov/meetings/AP/AP24/20260317/119054/HHRG-119-AP24-Wstate-McCumberK-20260317.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the House budget testimony 2026</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-01-house-floor-captions-switch-to-ai-speech-to-text" title="Copy link to this update" aria-label="Copy link to the update House floor captions switch to AI speech-to-text"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update has-image" id="2025-09-17-congressional-hackathon-7-0-on-constitution-day" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-general has-image" id="2025-09-17-congressional-hackathon-7-0-on-constitution-day" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://congressionaldata.org/congressional-hackathon-7-0-coding-collaboration-and-culture-change-on-constitution-day/" target="_blank" rel="noopener" title="Congressional Data Coalition recap" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/caa67d7b6745.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-09-17">2025-09-17</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Hackathon 7.0 on Constitution Day</h3>
         <p class="update-text">Congressional staff and members of the public held a day-long discussion in the Capitol on improving the technology of Congress, at the seventh Congressional Hackathon.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-hackathon-7-0-coding-collaboration-and-culture-change-on-constitution-day/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-17-congressional-hackathon-7-0-on-constitution-day" title="Copy link to this update" aria-label="Copy link to the update Congressional Hackathon 7.0 on Constitution Day"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update has-image" id="2025-06-11-congressmcp-server-for-the-congress-gov-api" style="--image-width:800;--image-height:400">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-ai has-image" id="2025-06-11-congressmcp-server-for-the-congress-gov-api" style="--image-width:800;--image-height:400">
         <a class="update-image" href="https://github.com/amurshak/congressMCP/releases/tag/v2.0.0" target="_blank" rel="noopener" title="GitHub release v2.0.0" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/64e9e8620227.webp" width="800" height="400" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-06-11">2025-06-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">CongressMCP server for the Congress.gov API</h3>
         <p class="update-text">Lawgiver released CongressMCP, an MCP server that gives AI assistants access to the Congress.gov API (bills, amendments, votes, committee actions, members), self-hosted or through a free hosted server. Version 2.0.0 (2026-03-13) dropped the hosted server: it runs locally with the user&#39;s own Congress.gov API key and also reads the Congressional Record and committee hearings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://news.ycombinator.com/item?id=44248457" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Show HN post</span></a><a class="btn-link update-source" href="https://github.com/amurshak/congressMCP/releases/tag/v2.0.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GitHub release v2.0.0</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-11-congressmcp-server-for-the-congress-gov-api" title="Copy link to this update" aria-label="Copy link to the update CongressMCP server for the Congress.gov API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update" id="2025-04-15-conspeak-speaker-aligned-congressional-record-corpus">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2025</h2><article class="update topic-data" id="2025-04-15-conspeak-speaker-aligned-congressional-record-corpus">
         <div class="update-meta">
           <time datetime="2025-04-15">2025-04-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">ConSpeak speaker-aligned Congressional Record corpus</h3>
         <p class="update-text">Jennifer Bochenek and Jake Ryland Williams (Drexel University) released ConSpeak on Harvard Dataverse under CC0: Congressional Record speeches, retrieved through the Congress.gov API and by scraping, grouped into one JSON file per speaker with party, years active and state or district. Their ICWSM paper of 2025-06-07 presents it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/5BYHIV" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Harvard Dataverse record</span></a><a class="btn-link update-source" href="https://researchdiscovery.drexel.edu/esploro/outputs/journalArticle/You-Have-the-Floor-A-Speaker-Aligned/991022061654004721" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Drexel University publication record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-04-15-conspeak-speaker-aligned-congressional-record-corpus" title="Copy link to this update" aria-label="Copy link to the update ConSpeak speaker-aligned Congressional Record corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-04-cocohd-corpus-of-committee-hearing-transcripts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-data" id="2024-10-04-cocohd-corpus-of-committee-hearing-transcripts">
         <div class="update-meta">
           <time datetime="2024-10-04">2024-10-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">CoCoHD corpus of committee hearing transcripts</h3>
         <p class="update-text">Arnav Hiray, Sudheer Chava and co-authors presented the Congress Committee Hearing Dataset (CoCoHD) at EMNLP 2024: 32,697 records of congressional hearings of 86 committees from 1997 to 2024.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2410.03099" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CoCoHD paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-04-cocohd-corpus-of-committee-hearing-transcripts" title="Copy link to this update" aria-label="Copy link to the update CoCoHD corpus of committee hearing transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update" id="2024-09-19-congressional-hackathon-6-0-in-the-capitol">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2024</h2><article class="update topic-general" id="2024-09-19-congressional-hackathon-6-0-in-the-capitol">
         <div class="update-meta">
           <time datetime="2024-09-19">2024-09-19</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Hackathon 6.0 in the Capitol</h3>
         <p class="update-text">Speaker Mike Johnson, Leader Hakeem Jeffries and the Chief Administrative Officer co-hosted the sixth Congressional Hackathon, on the role of digital platforms in the legislative process.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-hackathon-6-0/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-09-19-congressional-hackathon-6-0-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update Congressional Hackathon 6.0 in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-08-closed-captions-on-all-senate-committee-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-video" id="2024-05-08-closed-captions-on-all-senate-committee-broadcasts">
         <div class="update-meta">
           <time datetime="2024-05-08">2024-05-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Closed captions on all Senate committee broadcasts</h3>
         <p class="update-text">The Senate Sergeant at Arms reported that the Senate Recording Studio had implemented closed captioning for all committee broadcasts in Washington and for some field hearings, for which it had requested funds in 2023-03.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/content/pkg/CHRG-118shrg55311/html/CHRG-118shrg55311.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate Legislative Branch appropriations hearing record 2024</span></a><a class="btn-link update-source" href="https://www.govinfo.gov/content/pkg/CHRG-118shrg50527/html/CHRG-118shrg50527.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate Legislative Branch appropriations hearing record 2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-08-closed-captions-on-all-senate-committee-broadcasts" title="Copy link to this update" aria-label="Copy link to the update Closed captions on all Senate committee broadcasts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update" id="2024-03-congress-gov-api-limit-set-to-5-000-requests-hourly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-data" id="2024-03-congress-gov-api-limit-set-to-5-000-requests-hourly">
         <div class="update-meta">
           <time datetime="2024-03">2024-03</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov API limit set to 5,000 requests hourly</h3>
         <p class="update-text">The Congress.gov API rate limit was set to 5,000 requests per hour.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/LibraryOfCongress/api.congress.gov/blob/main/ChangeLog.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress.gov API changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-congress-gov-api-limit-set-to-5-000-requests-hourly" title="Copy link to this update" aria-label="Copy link to the update Congress.gov API limit set to 5,000 requests hourly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update" id="2023-09-18-congress-gov-api-leaves-beta-with-record-endpoints">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2023</h2><article class="update topic-data" id="2023-09-18-congress-gov-api-leaves-beta-with-record-endpoints">
         <div class="update-meta">
           <time datetime="2023-09-18">2023-09-18</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov API leaves beta with Record endpoints</h3>
         <p class="update-text">The Library of Congress removed the beta label from the Congress.gov API. In 2023-07 and 2023-08 it had added endpoints for the daily Congressional Record (issues and their sections with links to the text) and for the bound Congressional Record.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2023/09/an-update-on-the-congress-gov-api/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis guest post</span></a><a class="btn-link update-source" href="https://github.com/LibraryOfCongress/api.congress.gov/blob/main/ChangeLog.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress.gov API changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-09-18-congress-gov-api-leaves-beta-with-record-endpoints" title="Copy link to this update" aria-label="Copy link to the update Congress.gov API leaves beta with Record endpoints"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2023-09-14-congressional-hackathon-5-0-in-the-capitol">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2023-09-14-congressional-hackathon-5-0-in-the-capitol">
         <div class="update-meta">
           <time datetime="2023-09-14">2023-09-14</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Hackathon 5.0 in the Capitol</h3>
         <p class="update-text">The Speaker, the Minority Leader and the Chief Administrative Officer of the House co-hosted the fifth Congressional Hackathon and published an official report afterwards.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-hackathon-5-0-september-14-2023/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-09-14-congressional-hackathon-5-0-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update Congressional Hackathon 5.0 in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update" id="2023-08-15-govinfo-api-adds-a-search-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2023</h2><article class="update topic-data" id="2023-08-15-govinfo-api-adds-a-search-service">
         <div class="update-meta">
           <time datetime="2023-08-15">2023-08-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GovInfo API adds a search service</h3>
         <p class="update-text">GPO added a search service to the GovInfo API as a public preview: POST requests to api.govinfo.gov/search take the same search terms as the website, for queries on content and metadata.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/search-service-overview" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-08-15-govinfo-api-adds-a-search-service" title="Copy link to this update" aria-label="Copy link to the update GovInfo API adds a search service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update" id="2023-04-congress-gov-api-adds-hearings-and-committee-meetings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2023</h2><article class="update topic-data" id="2023-04-congress-gov-api-adds-hearings-and-committee-meetings">
         <div class="update-meta">
           <time datetime="2023-04">2023-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov API adds hearings and committee meetings</h3>
         <p class="update-text">The Congress.gov API added endpoints for published hearings in 2023-04 and for committee meetings in 2023-05. From 2024-03 a committee meeting record gives the video URLs: YouTube for the House, senate.gov for the Senate, and the Congress.gov page.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/LibraryOfCongress/api.congress.gov/blob/main/ChangeLog.md" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congress.gov API changelog</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-04-congress-gov-api-adds-hearings-and-committee-meetings" title="Copy link to this update" aria-label="Copy link to the update Congress.gov API adds hearings and committee meetings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update" id="2023-02-13-congressional-record-app-retired">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2023</h2><article class="update topic-record" id="2023-02-13-congressional-record-app-retired">
         <div class="update-meta">
           <time datetime="2023-02-13">2023-02-13</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Record app retired</h3>
         <p class="update-text">The Library of Congress announced the retirement of its Congressional Record app on 2023-02-28, because of low use since Congress.gov works on mobile devices.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2023/02/time-to-retire-the-congressional-record-app/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-13-congressional-record-app-retired" title="Copy link to this update" aria-label="Copy link to the update Congressional Record app retired"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2023-02-09-century-of-lawmaking-debates-move-to-congress-gov">
+      </article></div><div class="updates-cell"><article class="update topic-record" id="2023-02-09-century-of-lawmaking-debates-move-to-congress-gov">
         <div class="update-meta">
           <time datetime="2023-02-09">2023-02-09</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Century of Lawmaking debates move to Congress.gov</h3>
         <p class="update-text">The Library of Congress began moving A Century of Lawmaking for a New Nation (1774–1875), whose platform could not be upgraded, to Congress.gov and its collection platform. The Annals of Congress followed in 2024-02, the Congressional Globe in 2025-02, and the Register of Debates, the last collection, on 2025-11-24.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2023/02/century-of-lawmaking-new-look-new-location/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2025/11/register-of-debates-from-century-of-lawmaking-added-to-congress-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-02-09-century-of-lawmaking-debates-move-to-congress-gov" title="Copy link to this update" aria-label="Copy link to the update Century of Lawmaking debates move to Congress.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update" id="2022-11-29-fiscalnote-plans-congressional-transcripts-and-video-in-fireside">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2022</h2><article class="update topic-ai" id="2022-11-29-fiscalnote-plans-congressional-transcripts-and-video-in-fireside">
         <div class="update-meta">
           <time datetime="2022-11-29">2022-11-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">FiscalNote plans congressional transcripts and video in Fireside</h3>
         <p class="update-text">FiscalNote announced that Fireside, its constituent relationship management platform for government offices, would add AI-generated transcripts and video clips of the floor speeches, debates and committee hearing remarks of members of Congress, delivered within an hour and kept in a searchable archive, for its customers from early 2023.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://fiscalnote.com/newsroom/fiscalnote-announces-plans-to-integrate-ai-powered-congressional-transcripts-into-fireside-saas-platform" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">FiscalNote press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-11-29-fiscalnote-plans-congressional-transcripts-and-video-in-fireside" title="Copy link to this update" aria-label="Copy link to the update FiscalNote plans congressional transcripts and video in Fireside"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update" id="2022-09-06-congress-gov-api-opens-in-beta">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update topic-data" id="2022-09-06-congress-gov-api-opens-in-beta">
         <div class="update-meta">
           <time datetime="2022-09-06">2022-09-06</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov API opens in beta</h3>
         <p class="update-text">The Library of Congress opened the beta Congress.gov API, a REST API with XML (default) or JSON responses, for bills, amendments, members, the Congressional Record, committee reports, nominations, treaties and other collections; hearing transcripts were to follow.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2022/09/introducing-the-congress-gov-api/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-09-06-congress-gov-api-opens-in-beta" title="Copy link to this update" aria-label="Copy link to the update Congress.gov API opens in beta"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update" id="2022-04-06-fourth-congressional-hackathon-in-the-capitol">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update topic-general" id="2022-04-06-fourth-congressional-hackathon-in-the-capitol">
         <div class="update-meta">
           <time datetime="2022-04-06">2022-04-06</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Fourth Congressional Hackathon in the Capitol</h3>
         <p class="update-text">Majority Leader Steny Hoyer and Minority Leader Kevin McCarthy co-hosted the fourth Congressional Hackathon, with presentations, lightning talks and working groups that reported recommendations.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-hackathon-4-0/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-04-06-fourth-congressional-hackathon-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update Fourth Congressional Hackathon in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-govinfo-hearings-carry-house-and-senate-event-ids">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-data" id="2021-12-govinfo-hearings-carry-house-and-senate-event-ids">
         <div class="update-meta">
           <time datetime="2021-12">2021-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GovInfo hearings carry House and Senate event IDs</h3>
         <p class="update-text">GPO began to include the House and Senate committee event IDs in the MODS metadata of select hearings in the Congressional Hearings collection published from 2022-01, which links a printed hearing to its committee meeting record.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/december-2021-release-notes" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo December 2021 release notes</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-govinfo-hearings-carry-house-and-senate-event-ids" title="Copy link to this update" aria-label="Copy link to the update GovInfo hearings carry House and Senate event IDs"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update" id="2020-09-10-committee-hearing-transcripts-added-to-congress-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2020</h2><article class="update topic-record" id="2020-09-10-committee-hearing-transcripts-added-to-congress-gov">
         <div class="update-meta">
           <time datetime="2020-09-10">2020-09-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Committee hearing transcripts added to Congress.gov</h3>
         <p class="update-text">Congress.gov began to add the full text of printed committee hearing transcripts to its committee meeting pages, starting with the 115th and 116th Congresses; by 2022-01 they went back to the 103rd Congress (1993).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2020/09/new-committee-hearing-transcripts-on-congress-gov-new-tip-and-top-for-september-2020/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2022/01/congress-gov-january-2022-new-tip-and-top/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-09-10-committee-hearing-transcripts-added-to-congress-gov" title="Copy link to this update" aria-label="Copy link to the update Committee hearing transcripts added to Congress.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2020</h2><article class="update" id="2020-07-07-clerk-relaunches-its-website-with-live-house-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2020</h2><article class="update topic-video" id="2020-07-07-clerk-relaunches-its-website-with-live-house-gov">
         <div class="update-meta">
           <time datetime="2020-07-07">2020-07-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Clerk relaunches its website with live.house.gov</h3>
         <p class="update-text">The Office of the Clerk launched its redesigned website clerk.house.gov together with live.house.gov, which streams the House floor with real-time information on legislative activity. The Clerk&#39;s 2019 budget testimony had described live.house.gov with a rewindable live stream and a search of the closed captions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://docs.house.gov/meetings/AP/AP24/20210310/111292/HHRG-117-AP24-Wstate-JohnsonC-20210310.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the House budget testimony 2021</span></a><a class="btn-link update-source" href="https://docs.house.gov/meetings/AP/AP24/20190312/109069/HHRG-116-AP24-Wstate-JohnsonC-20190312.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the House budget testimony 2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-07-07-clerk-relaunches-its-website-with-live-house-gov" title="Copy link to this update" aria-label="Copy link to the update Clerk relaunches its website with live.house.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update" id="2020-06-22-bound-congressional-record-added-to-congress-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update topic-record" id="2020-06-22-bound-congressional-record-added-to-congress-gov">
         <div class="update-meta">
           <time datetime="2020-06-22">2020-06-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Bound Congressional Record added to Congress.gov</h3>
         <p class="update-text">Congress.gov added the bound edition of the Congressional Record, starting with the 103rd Congress (1993–1994). Further Congresses followed in batches; by 2023-05 it covered 1873 to 1994, next to the daily edition from 1995.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2020/06/the-bound-edition-of-the-congressional-record-for-the-103rd-congress-is-now-available-on-congress-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2023/05/bound-congressional-record-now-back-to-1873-in-congress-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-06-22-bound-congressional-record-added-to-congress-gov" title="Copy link to this update" aria-label="Copy link to the update Bound Congressional Record added to Congress.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update" id="2019-10-17-seventh-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2019</h2><article class="update topic-data" id="2019-10-17-seventh-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2019-10-17">2019-10-17</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Seventh House Legislative Data and Transparency Conference</h3>
         <p class="update-text">At the seventh conference, the Clerk demonstrated a tool that shows how amendments change the law and said it intends to make the API behind its new website public, and GPO presented a roadmap for publishing bills and other documents as XML.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/7th-annual-house-legislative-data-and-transparency-conference-announced/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a><a class="btn-link update-source" href="https://firstbranchforecast.com/2019/10/25/recap-of-the-2019-legislative-data-and-transparency-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">First Branch Forecast recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-10-17-seventh-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update Seventh House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update" id="2018-12-14-fdsys-retired-in-favour-of-govinfo">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2018</h2><article class="update topic-websites" id="2018-12-14-fdsys-retired-in-favour-of-govinfo">
         <div class="update-meta">
           <time datetime="2018-12-14">2018-12-14</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">FDsys retired in favour of govinfo</h3>
         <p class="update-text">GPO retired the FDsys website, a year after govinfo left beta in 2017-12; FDsys links redirect to govinfo.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/december-2018-release" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo December 2018 release notes</span></a><a class="btn-link update-source" href="https://www.govinfo.gov/features/december-2017-release" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo December 2017 release notes</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-12-14-fdsys-retired-in-favour-of-govinfo" title="Copy link to this update" aria-label="Copy link to the update FDsys retired in favour of govinfo"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update" id="2018-10-22-gpo-releases-the-govinfo-api">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2018</h2><article class="update topic-data" id="2018-10-22-gpo-releases-the-govinfo-api">
         <div class="update-meta">
           <time datetime="2018-10-22">2018-10-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GPO releases the govinfo API</h3>
         <p class="update-text">GPO released the govinfo API with an api.data.gov key: a collections service that lists new and updated packages, including Congressional Record issues, and JSON summaries of packages and granules with links to their content and metadata files.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/api" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-10-22-gpo-releases-the-govinfo-api" title="Copy link to this update" aria-label="Copy link to the update GPO releases the govinfo API"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2018</h2><article class="update" id="2018-07-12-2018-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2018</h2><article class="update topic-data" id="2018-07-12-2018-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2018-07-12">2018-07-12</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">2018 House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The Committee on House Administration held the conference on the use of legislative data. GPO presented its GovInfo API and a Legislative Branch innovation hub on GitHub, and the Clerk a preview of its new website and the draft USLM 2.0 schema.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://usgpo.github.io/innovation/events/2018-07-12-LDTC/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GPO innovation hub event page</span></a><a class="btn-link update-source" href="https://congressionaldata.org/recap-of-the-2018-legislative-data-and-transparency-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition recap</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-07-12-2018-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update 2018 House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update" id="2018-01-16-stanford-corpus-of-congressional-record-speeches-1873-2017">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update topic-data" id="2018-01-16-stanford-corpus-of-congressional-record-speeches-1873-2017">
         <div class="update-meta">
           <time datetime="2018-01-16">2018-01-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Stanford corpus of Congressional Record speeches 1873–2017</h3>
         <p class="update-text">Matthew Gentzkow, Jesse Shapiro and Matt Taddy released, through Stanford Libraries under ODC-By 1.0, the parsed floor speeches of the House and Senate from HeinOnline scans: the bound edition of the 43rd–111th Congresses and the daily edition of the 97th–114th, with speaker metadata and phrase counts.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.stanford.edu/congress_text" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Stanford Libraries dataset page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-01-16-stanford-corpus-of-congressional-record-speeches-1873-2017" title="Copy link to this update" aria-label="Copy link to the update Stanford corpus of Congressional Record speeches 1873–2017"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update" id="2017-11-30-third-congressional-hackathon-in-the-capitol">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2017</h2><article class="update topic-general" id="2017-11-30-third-congressional-hackathon-in-the-capitol">
         <div class="update-meta">
           <time datetime="2017-11-30">2017-11-30</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Third Congressional Hackathon in the Capitol</h3>
         <p class="update-text">Majority Leader Kevin McCarthy and Democratic Whip Steny Hoyer hosted the third Congressional Hackathon with members, congressional and Legislative Branch agency staff, transparency advocates and civic developers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/congressional-hackathon-set-for-nov-30/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-11-30-third-congressional-hackathon-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update Third Congressional Hackathon in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update" id="2017-10-19-library-of-congress-congressional-data-challenge">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2017</h2><article class="update topic-data" id="2017-10-19-library-of-congress-congressional-data-challenge">
         <div class="update-meta">
           <time datetime="2017-10-19">2017-10-19</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Library of Congress Congressional Data Challenge</h3>
         <p class="update-text">The Library of Congress invited entries until 2018-04-02 for its Congressional Data Challenge: visualisations, applications or websites built on the congressional publications and data sets of Congress.gov.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/congressional-data-challenge" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-10-19-library-of-congress-congressional-data-challenge" title="Copy link to this update" aria-label="Copy link to the update Library of Congress Congressional Data Challenge"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update" id="2017-06-27-2017-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2017</h2><article class="update topic-data" id="2017-06-27-2017-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2017-06-27">2017-06-27</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">2017 House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The House held its all-day Legislative Data and Transparency Conference at the Capitol Visitor Center, bringing Legislative Branch staff together with the public on how technology can make Congress more efficient and transparent.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/joinwatch-the-house-of-representatives-2017-legislative-data-and-transparency-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-06-27-2017-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update 2017 House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-20-digitised-bound-congressional-record-on-govinfo">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-record" id="2016-09-20-digitised-bound-congressional-record-on-govinfo">
         <div class="update-meta">
           <time datetime="2016-09-20">2016-09-20</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Digitised bound Congressional Record on govinfo</h3>
         <p class="update-text">GPO and the Library of Congress put digitised volumes of the bound edition of the Congressional Record for 1991–1998 on govinfo, the first of a series of releases that reached the first volume of 1873 on 2018-01-03.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/CRECB-1991-1998-now-available" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a><a class="btn-link update-source" href="https://www.govinfo.gov/features/crecb-1873-1890" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-09-20-digitised-bound-congressional-record-on-govinfo" title="Copy link to this update" aria-label="Copy link to the update Digitised bound Congressional Record on govinfo"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2016</h2><article class="update" id="2016-07-05-thomas-retired-in-favour-of-congress-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2016</h2><article class="update topic-websites" id="2016-07-05-thomas-retired-in-favour-of-congress-gov">
         <div class="update-meta">
           <time datetime="2016-07-05">2016-07-05</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">THOMAS retired in favour of Congress.gov</h3>
         <p class="update-text">The Library of Congress shut down THOMAS, its legacy legislative information site, as announced in April; Congress.gov replaces it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2017/01/the-congress-gov-top-16-in-2016/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-07-05-thomas-retired-in-favour-of-congress-gov" title="Copy link to this update" aria-label="Copy link to the update THOMAS retired in favour of Congress.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update" id="2016-06-21-fifth-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2016</h2><article class="update topic-data" id="2016-06-21-fifth-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2016-06-21">2016-06-21</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Fifth House Legislative Data and Transparency Conference</h3>
         <p class="update-text">At the fifth conference, Speaker Paul Ryan announced that enrolled bills from 2013 and the Statutes at Large from 2003 would be published in the United States Legislative Markup XML format. The Library of Congress announced bulk data updates of Congress.gov every four hours and the retirement of THOMAS on 2016-07-05.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/2016-legislative-data-and-transparency-conference-is-this-tuesday-june-21/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a><a class="btn-link update-source" href="https://congressionaldata.org/report-from-the-2016-legislative-data-transparency-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-06-21-fifth-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update Fifth House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2016</h2><article class="update" id="2016-02-03-gpo-launches-govinfo-beta-as-fdsys-successor">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2016</h2><article class="update topic-websites" id="2016-02-03-gpo-launches-govinfo-beta-as-fdsys-successor">
         <div class="update-meta">
           <time datetime="2016-02-03">2016-02-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GPO launches govinfo beta as FDsys successor</h3>
         <p class="update-text">The Government Publishing Office launched govinfo.gov in beta as the front end that would replace the Federal Digital System (FDsys), with the same content, metadata and PDF, XML and text files.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.govinfo.gov/features/news/meet-govinfo" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GovInfo feature article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-02-03-gpo-launches-govinfo-beta-as-fdsys-successor" title="Copy link to this update" aria-label="Copy link to the update GPO launches govinfo beta as FDsys successor"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update" id="2015-10-23-second-congressional-hackathon-in-the-capitol">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2015</h2><article class="update topic-general" id="2015-10-23-second-congressional-hackathon-in-the-capitol">
         <div class="update-meta">
           <time datetime="2015-10-23">2015-10-23</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Second Congressional Hackathon in the Capitol</h3>
         <p class="update-text">Majority Leader Kevin McCarthy and Democratic Whip Steny Hoyer hosted the second Congressional Hackathon on modernising Congress, from open data to constituent engagement.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/save-the-date-second-congressional-hackathon-oct-23/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-10-23-second-congressional-hackathon-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update Second Congressional Hackathon in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update" id="2015-04-29-fourth-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2015</h2><article class="update topic-data" id="2015-04-29-fourth-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2015-04-29">2015-04-29</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Fourth House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The House held its 2015 Legislative Data and Transparency Conference, open to the public, at the Capitol Visitor Center; the OpenGov Foundation ran a legislative data hackathon in Washington from the same day to 1 May.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/save-the-date-house-legislative-data-and-transparency-conference-april-29/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition announcement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-04-29-fourth-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update Fourth House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2014</h2><article class="update" id="2014-05-29-third-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2014</h2><article class="update topic-data" id="2014-05-29-third-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2014-05-29">2014-05-29</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Third House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The Committee on House Administration held its third Legislative Data and Transparency Conference in the Capitol, on making legislative information available in machine-readable formats, with speakers from the Clerk, GPO, the Library of Congress, the legislative counsel offices and the Congressional Data Coalition.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://congressionaldata.org/657/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Congressional Data Coalition blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2014/06/legislative-systems-at-the-sixth-world-e-parliament-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis guest post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-05-29-third-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update Third House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update" id="2014-01-23-c-span-tests-a-site-merging-its-video-library">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2014</h2><article class="update topic-video" id="2014-01-23-c-span-tests-a-site-merging-its-video-library">
         <div class="update-meta">
           <time datetime="2014-01-23">2014-01-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">C-SPAN tests a site merging its Video Library</h3>
         <p class="update-text">C-SPAN put a beta of its redesigned website online at beta.c-span.org, which merges c-span.org with the separate Video Library site of its archive; the launch was set for the near future, after feedback from users.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.nexttv.com/news/c-span-tees-web-site-redesign-262455" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Multichannel News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-01-23-c-span-tests-a-site-merging-its-video-library" title="Copy link to this update" aria-label="Copy link to the update C-SPAN tests a site merging its Video Library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2013</h2><article class="update" id="2013-07-16-library-of-congress-legislative-data-challenges">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2013</h2><article class="update topic-data" id="2013-07-16-library-of-congress-legislative-data-challenges">
         <div class="update-meta">
           <time datetime="2013-07-16">2013-07-16</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Library of Congress legislative data challenges</h3>
         <p class="update-text">The Library of Congress opened the first of two legislative data challenges on the Akoma Ntoso XML schema, the markup of four US bills; the second, from 2013-09-10, asked for a mapping of US and UK bill XML to Akoma Ntoso.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2013/07/library-of-congress-announces-first-legislative-data-challenge/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2013/09/second-library-of-congress-legislative-data-challenge-launched/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-07-16-library-of-congress-legislative-data-challenges" title="Copy link to this update" aria-label="Copy link to the update Library of Congress legislative data challenges"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update" id="2013-05-22-second-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2013</h2><article class="update topic-data" id="2013-05-22-second-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2013-05-22">2013-05-22</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Second House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The Committee on House Administration held its second Legislative Data and Transparency Conference, also webcast, at which the Library of Congress reported on progress and coming updates of Congress.gov.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2013/05/the-state-of-congress-gov-at-the-2013-legislative-data-conference/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis guest post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-05-22-second-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update Second House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update" id="2013-01-23-congressional-record-added-to-congress-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2013</h2><article class="update topic-record" id="2013-01-23-congressional-record-added-to-congress-gov">
         <div class="update-meta">
           <time datetime="2013-01-23">2013-01-23</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Record added to Congress.gov</h3>
         <p class="update-text">Congress.gov added the Congressional Record: each daily issue with tabs for the Daily Digest and the Senate, House and Extensions of Remarks sections, searchable and included in the site-wide search with legislation and members.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2013/01/congressional-record-added-to-congress-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-01-23-congressional-record-added-to-congress-gov" title="Copy link to this update" aria-label="Copy link to the update Congressional Record added to Congress.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2013-01-08-house-floor-summaries-offered-as-bulk-xml">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2013-01-08-house-floor-summaries-offered-as-bulk-xml">
         <div class="update-meta">
           <time datetime="2013-01-08">2013-01-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">House floor summaries offered as bulk XML</h3>
         <p class="update-text">The Office of the House Clerk made its floor summaries available for bulk download in XML, one file per House session back to the 109th Congress (2005), the first project of the Legislative Branch Bulk Data Task Force. The Clerk had offered real-time XML updates of the floor proceedings since 2011.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://web.archive.org/web/20181225072316/https://www.speaker.gov/general/opengov-xml-house-floor-summaries-now-available-bulk" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Speaker of the House blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-01-08-house-floor-summaries-offered-as-bulk-xml" title="Copy link to this update" aria-label="Copy link to the update House floor summaries offered as bulk XML"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update" id="2013-houselive-archive-searchable-for-members-floor-statements">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2013</h2><article class="update topic-video" id="2013-houselive-archive-searchable-for-members-floor-statements">
         <div class="update-meta">
           <time datetime="2013">2013</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">HouseLive archive searchable for members&#39; floor statements</h3>
         <p class="update-text">The Office of the Clerk added a search for the floor statements of individual members to the HouseLive.gov archive, based on the closed captions of the webcasts. The Clerk&#39;s budget testimony of 2013-03 announced it for later that year; that of 2014-03 reported it done.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/migrated/UploadedFiles/HHRG-113-AP24-Wstate-HaasK-20130319.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the House budget testimony 2013</span></a><a class="btn-link update-source" href="https://docs.house.gov/meetings/AP/AP24/20140306/101803/HHRG-113-AP24-Wstate-HaasK-20140306.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Clerk of the House budget testimony 2014</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-houselive-archive-searchable-for-members-floor-statements" title="Copy link to this update" aria-label="Copy link to the update HouseLive archive searchable for members&#39; floor statements"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update" id="2012-09-19-congress-gov-launched-in-beta-to-replace-thomas">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update topic-websites" id="2012-09-19-congress-gov-launched-in-beta-to-replace-thomas">
         <div class="update-meta">
           <time datetime="2012-09-19">2012-09-19</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congress.gov launched in beta to replace THOMAS</h3>
         <p class="update-text">The Library of Congress launched Congress.gov in public beta, with bill text, summaries and status and member profiles. The Congressional Record was to follow, and THOMAS was to be retired once its content had moved.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2012/09/introducing-congress-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-09-19-congress-gov-launched-in-beta-to-replace-thomas" title="Copy link to this update" aria-label="Copy link to the update Congress.gov launched in beta to replace THOMAS"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update" id="2012-03-16-gpo-access-shut-down-in-favour-of-fdsys">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update topic-websites" id="2012-03-16-gpo-access-shut-down-in-favour-of-fdsys">
         <div class="update-meta">
           <time datetime="2012-03-16">2012-03-16</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">GPO Access shut down in favour of FDsys</h3>
         <p class="update-text">GPO shut down GPO Access, its online publications site since 1994, which had been an archive only since 2011-11. FDsys, GPO&#39;s official system of record since 2010-12-20, remained its only site for updated publications.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://govbooktalk.gpo.gov/2012/03/16/goodbye-gpo-access-hello-fdsys/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">GPO Government Book Talk blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-03-16-gpo-access-shut-down-in-favour-of-fdsys" title="Copy link to this update" aria-label="Copy link to the update GPO Access shut down in favour of FDsys"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2012</h2><article class="update" id="2012-02-15-senate-floor-webcast-archive-on-senate-gov">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2012</h2><article class="update topic-video" id="2012-02-15-senate-floor-webcast-archive-on-senate-gov">
         <div class="update-meta">
           <time datetime="2012-02-15">2012-02-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Senate floor webcast archive on senate.gov</h3>
         <p class="update-text">The Senate website added a Floor Webcast section with the live floor proceedings and an archive that can be browsed by date and searched by caption text, starting with the 2nd session of the 112th Congress (2012-01). THOMAS moved its Senate video link from C-SPAN2 to this page.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2012/02/watch-senate-floor-video-on-senate-gov/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://www.govinfo.gov/content/pkg/CHRG-112shrg29104518/html/CHRG-112shrg29104518.htm" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate Legislative Branch appropriations hearing record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-02-15-senate-floor-webcast-archive-on-senate-gov" title="Copy link to this update" aria-label="Copy link to the update Senate floor webcast archive on senate.gov"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2012-02-02-house-committee-hearing-video-on-thomas">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2012-02-02-house-committee-hearing-video-on-thomas">
         <div class="update-meta">
           <time datetime="2012-02-02">2012-02-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">House committee hearing video on THOMAS</h3>
         <p class="update-text">THOMAS added a House Committee Video page, an initiative of the House leadership, with the live stream and the archived hearings of each House committee, also on mobile devices. By 2012-03 almost every committee page had archived hearing videos.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2012/02/watch-house-committee-hearings-on-thomas/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a><a class="btn-link update-source" href="https://blogs.loc.gov/law/2012/03/thomas-house-committee-hearing-video-update/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis guest post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-02-02-house-committee-hearing-video-on-thomas" title="Copy link to this update" aria-label="Copy link to the update House committee hearing video on THOMAS"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2012-02-02-first-house-legislative-data-and-transparency-conference">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2012-02-02-first-house-legislative-data-and-transparency-conference">
         <div class="update-meta">
           <time datetime="2012-02-02">2012-02-02</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">First House Legislative Data and Transparency Conference</h3>
         <p class="update-text">The Committee on House Administration held its first Legislative Data and Transparency Conference, streamed live, on the state of legislative data published by Congress and its support agencies. Civil society speakers pressed for bulk data.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blog.linkedlegislation.org/2012-02-02-roundup-house-legislative-data-and/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Linked Legislation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-02-02-first-house-legislative-data-and-transparency-conference" title="Copy link to this update" aria-label="Copy link to the update First House Legislative Data and Transparency Conference"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update" id="2012-01-18-congressional-record-app-for-the-ipad">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2012</h2><article class="update topic-record" id="2012-01-18-congressional-record-app-for-the-ipad">
         <div class="update-meta">
           <time datetime="2012-01-18">2012-01-18</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Congressional Record app for the iPad</h3>
         <p class="update-text">The Library of Congress released a free iPad app, an initiative of the House leadership, for reading the daily edition of the Congressional Record with data from the House Clerk, the Secretary of the Senate and GPO; an iPhone version followed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://blogs.loc.gov/law/2012/01/now-theres-a-congressional-record-app-for-that/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Library of Congress In Custodia Legis blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-01-18-congressional-record-app-for-the-ipad" title="Copy link to this update" aria-label="Copy link to the update Congressional Record app for the iPad"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2011</h2><article class="update" id="2011-12-12-sunlight-relaunches-capitol-words-with-record-since-1996">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2011</h2><article class="update topic-data" id="2011-12-12-sunlight-relaunches-capitol-words-with-record-since-1996">
         <div class="update-meta">
           <time datetime="2011-12-12">2011-12-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">Sunlight relaunches Capitol Words with Record since 1996</h3>
         <p class="update-text">The Sunlight Foundation relaunched Capitol Words in a rewritten version that holds every word and legislator in the Congressional Record from 1996-01, built from GPO bulk data, searchable by legislator, state or date and open to developers through an API.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://sunlightfoundation.com/2011/12/12/announcing-the-return-of-capitol-words/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Sunlight Foundation blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-12-12-sunlight-relaunches-capitol-words-with-record-since-1996" title="Copy link to this update" aria-label="Copy link to the update Sunlight relaunches Capitol Words with Record since 1996"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2011-12-first-congressional-hackathon-in-the-capitol">
+      </article></div><div class="updates-cell"><article class="update topic-general" id="2011-12-first-congressional-hackathon-in-the-capitol">
         <div class="update-meta">
           <time datetime="2011-12">2011-12</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">First Congressional Hackathon in the Capitol</h3>
         <p class="update-text">Majority Leader Eric Cantor and Democratic Whip Steny Hoyer held the first Congressional Hackathon with Facebook, on how technology could improve the legislative process. Its report recommended releasing structured, machine-readable legislative data in bulk and a more stable, standardised platform for streaming committee video.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.house.gov/sites/default/files/2024-09/HACKATHON_DEC192011.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">House summary report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-12-first-congressional-hackathon-in-the-capitol" title="Copy link to this update" aria-label="Copy link to the update First Congressional Hackathon in the Capitol"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update" id="2010-04-26-house-clerk-launches-houselive-floor-video-site">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2010</h2><article class="update topic-video" id="2010-04-26-house-clerk-launches-houselive-floor-video-site">
         <div class="update-meta">
           <time datetime="2010-04-26">2010-04-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">House Clerk launches HouseLive floor video site</h3>
         <p class="update-text">The Office of the Clerk launched HouseLive.gov in beta, a live stream of the House floor with searchable and downloadable video archives back to the start of the 111th Congress (2009-01).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://speakeremeritapelosi.house.gov/newsroom/houselivegov" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Speaker of the House blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-04-26-house-clerk-launches-houselive-floor-video-site" title="Copy link to this update" aria-label="Copy link to the update House Clerk launches HouseLive floor video site"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update" id="2010-03-17-c-span-video-library-puts-floor-coverage-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2010</h2><article class="update topic-video" id="2010-03-17-c-span-video-library-puts-floor-coverage-online">
         <div class="update-meta">
           <time datetime="2010-03-17">2010-03-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><span class="update-parliament">United States Congress</span></span>
         </div>
         <h3 class="update-title">C-SPAN Video Library puts floor coverage online</h3>
@@ -757,7 +828,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

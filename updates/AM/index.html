@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of Armenia">
   <meta property="og:description" content="8 updates on video technology, transcripts and open data of the National Assembly of Armenia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/AM/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AM.jpg?v=0ced901eb2">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AM.jpg?v=62d0267717">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of Armenia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of Armenia">
   <meta name="twitter:description" content="8 updates on video technology, transcripts and open data of the National Assembly of Armenia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AM.jpg?v=0ced901eb2">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AM.jpg?v=62d0267717">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,75 +198,83 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech" style="--image-width:800;--image-height:420">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-data has-image" id="2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech" style="--image-width:800;--image-height:420">
         <a class="update-image" href="https://how2b.am/parlour-copa/" target="_blank" rel="noopener" title="How2B article" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/c8573c8b6d5b.webp" width="800" height="420" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-04">2026-11-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">COPA&#39;s Parlour shows Armenian sittings speech by speech</h3>
         <p class="update-text">The Armenian company COPA presented Parlour (parlour.copa.team), an AI-based monitoring platform for the National Assembly. It shows the sittings of the eighth convocation speech by speech, with speaker, faction and topics and a link to parliament.am, together with bills, votes and members&#39; trips; the full archive needs an account, and an AI assistant answers questions on the members&#39; positions.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://how2b.am/parlour-copa/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">How2B article</span></a><a class="btn-link update-source" href="https://parlour.copa.team/transcripts" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parlour sittings page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-04-copas-parlour-shows-armenian-sittings-speech-by-speech" title="Copy link to this update" aria-label="Copy link to the update COPA&#39;s Parlour shows Armenian sittings speech by speech"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-27-new-website-previous-site-kept-at-old-parliament-am">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-websites" id="2026-07-27-new-website-previous-site-kept-at-old-parliament-am">
         <div class="update-meta">
           <time datetime="2026-07-27">2026-07-27</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">New website, previous site kept at old.parliament.am</h3>
         <p class="update-text">The National Assembly replaced parliament.am with a new platform. From the ninth convocation (2026-08), the stenograms, agendas, minutes and YouTube recordings of the sittings are on the new site, which loads them as JSON. The previous site, with the stenograms from 2000 to 2026-07, stays online at old.parliament.am in its state of 2026-07-27.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://armenpress.am/en/article/1256540" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Armenpress article</span></a><a class="btn-link update-source" href="https://www.parliament.am/hy/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parliament.am notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-27-new-website-previous-site-kept-at-old-parliament-am" title="Copy link to this update" aria-label="Copy link to the update New website, previous site kept at old.parliament.am"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2022</h2><article class="update" id="2022-10-26-sign-language-required-in-hearing-and-special-sitting-streams">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2022</h2><article class="update topic-video" id="2022-10-26-sign-language-required-in-hearing-and-special-sitting-streams">
         <div class="update-meta">
           <time datetime="2022-10-26">2022-10-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">Sign language required in hearing and special-sitting streams</h3>
         <p class="update-text">The National Assembly amended Article 165 of its Rules of Procedure (HO-405-N): from 2023-01-01, the online broadcasts of special sittings and parliamentary hearings on the official website carry Armenian sign-language interpretation. Regular sittings and committee sittings are not covered.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.am/hy/legislations/3/8340/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Constitutional Law HO-405-N on parliament.am</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-10-26-sign-language-required-in-hearing-and-special-sitting-streams" title="Copy link to this update" aria-label="Copy link to the update Sign language required in hearing and special-sitting streams"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-17-undp-project-builds-a-new-parliament-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-websites" id="2022-05-17-undp-project-builds-a-new-parliament-website">
         <div class="update-meta">
           <time datetime="2022-05-17">2022-05-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">UNDP project builds a new parliament website</h3>
         <p class="update-text">At a meeting of the National Assembly staff with its international partners, UNDP&#39;s Modern Parliament for a Modern Armenia project, funded by Sweden, reported its work on a new website of the National Assembly. The project&#39;s final evaluation of 2023-07 describes the aim as a data-driven resource portal with new data management software for the web portal, still in progress.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.am/hy/news/news/16670/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parliament.am news item</span></a><a class="btn-link update-source" href="https://erc.undp.org/evaluation/documents/download/22521" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP final evaluation of the project</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-17-undp-project-builds-a-new-parliament-website" title="Copy link to this update" aria-label="Copy link to the update UNDP project builds a new parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-speech-to-text-system-for-the-sitting-stenograms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-ai" id="2022-speech-to-text-system-for-the-sitting-stenograms">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">Speech-to-text system for the sitting stenograms</h3>
         <p class="update-text">The National Assembly staff counted a digital stenography system for the sittings among the 2022 results of the EU Twinning project and UNDP&#39;s Modern Parliament for a Modern Armenia project. UNDP&#39;s final evaluation of 2023-07 describes it as speech-to-text software bought to turn the sound of the sittings into text, and lists the stenography system among the deliverables still being completed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.am/hy/news/news/18636/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">parliament.am news item</span></a><a class="btn-link update-source" href="https://erc.undp.org/evaluation/documents/download/22521" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP final evaluation of the project</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-speech-to-text-system-for-the-sitting-stenograms" title="Copy link to this update" aria-label="Copy link to the update Speech-to-text system for the sitting stenograms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-16-rules-of-procedure-require-web-streams-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-video" id="2016-12-16-rules-of-procedure-require-web-streams-of-sittings">
         <div class="update-meta">
           <time datetime="2016-12-16">2016-12-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">Rules of Procedure require web streams of sittings</h3>
         <p class="update-text">The new Constitutional Law on the Rules of Procedure, adopted on 2016-12-16 and in force from the first session of the next convocation, requires that the public sittings of the National Assembly and its committees and the parliamentary hearings are broadcast online on the official website (Article 165). Recordings of the deputies&#39; statements and of the Government question time are shown in full on television the next day.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.am/hy/legislations/3/5711/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Constitutional Law on the Rules of Procedure on parliament.am</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-16-rules-of-procedure-require-web-streams-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Rules of Procedure require web streams of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update" id="2012-09-25-national-archive-digitises-parliament-session-recordings-1989-1997">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2012</h2><article class="update topic-record" id="2012-09-25-national-archive-digitises-parliament-session-recordings-1989-1997">
         <div class="update-meta">
           <time datetime="2012-09-25">2012-09-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><span class="update-parliament">National Assembly of Armenia</span></span>
         </div>
         <h3 class="update-title">National Archive digitises parliament session recordings 1989–1997</h3>
@@ -274,7 +292,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

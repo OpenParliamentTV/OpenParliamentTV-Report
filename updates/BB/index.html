@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Barbados">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of Barbados: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BB/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BB.jpg?v=a8fcc25168">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BB.jpg?v=82f1902309">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Barbados, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Barbados">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of Barbados: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BB.jpg?v=a8fcc25168">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BB.jpg?v=82f1902309">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update" id="2025-09-09-ai-drafts-the-hansard-parliament-tv-shows-transcripts">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">September 2025</h2><article class="update topic-ai" id="2025-09-09-ai-drafts-the-hansard-parliament-tv-shows-transcripts">
         <div class="update-meta">
           <time datetime="2025-09-09">2025-09-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BB/" data-code="BB" title="Show only the updates concerning Parliament of Barbados">BB</a><span class="update-parliament">Parliament of Barbados</span></span>
         </div>
         <h3 class="update-title">AI drafts the Hansard; Parliament TV shows transcripts</h3>
         <p class="update-text">At an IPU webinar, the Parliament&#39;s IT manager and its technology provider Winzech presented an AI transcription system: speech recognition drafts the Hansard of each sitting, editors proofread it, and the public Parliament TV archive shows each recording with its transcript, a PDF and a word search. Live streams moved from outside platforms onto the parliament&#39;s website, with a real-time transcript, and the provider said the backlog of sittings without a transcript since 2010 was almost cleared within ten months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.youtube.com/watch?v=FCkQ6sTHwUc" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IPU webinar recording</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-09-09-ai-drafts-the-hansard-parliament-tv-shows-transcripts" title="Copy link to this update" aria-label="Copy link to the update AI drafts the Hansard; Parliament TV shows transcripts"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-15-yuh-hear-dem-makes-parliament-videos-searchable">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-ai" id="2025-06-15-yuh-hear-dem-makes-parliament-videos-searchable">
         <div class="update-meta">
           <time datetime="2025-06-15">2025-06-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BB/" data-code="BB" title="Show only the updates concerning Parliament of Barbados">BB</a><span class="update-parliament">Parliament of Barbados</span></span>
         </div>
         <h3 class="update-title">Yuh Hear Dem makes Parliament videos searchable</h3>
         <p class="update-text">Yuh Hear Dem, built by a father–daughter team and presented as a submission to the AI in Action hackathon, transcribes the recordings of Barbados Parliament sittings into a knowledge graph that users query in a chat, with timestamped answers. It runs at yuhheardem.com.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.youtube.com/watch?v=kLPxpGwY6HQ" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Yuh Hear Dem hackathon submission video</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-15-yuh-hear-dem-makes-parliament-videos-searchable" title="Copy link to this update" aria-label="Copy link to the update Yuh Hear Dem makes Parliament videos searchable"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2013</h2><article class="update" id="2013-06-05-public-accounts-committee-hearing-streamed-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2013</h2><article class="update topic-video" id="2013-06-05-public-accounts-committee-hearing-streamed-live">
         <div class="update-meta">
           <time datetime="2013-06-05">2013-06-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BB/" data-code="BB" title="Show only the updates concerning Parliament of Barbados">BB</a><span class="update-parliament">Parliament of Barbados</span></span>
         </div>
         <h3 class="update-title">Public Accounts Committee hearing streamed live</h3>
         <p class="update-text">The Nation reported that a meeting of the Public Accounts Committee in the Senate Chamber, which questioned officials of the Inland Revenue Department, was streamed live on the internet. Its editorial of 2013-06-09 asked that the live streaming of the committee&#39;s work continue.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nationnews.com/2013/06/08/239m-owed/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nation News article</span></a><a class="btn-link update-source" href="https://nationnews.com/2013/06/09/editorial-hearings-of-pac-will-open-eyes/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nation News editorial</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-06-05-public-accounts-committee-hearing-streamed-live" title="Copy link to this update" aria-label="Copy link to the update Public Accounts Committee hearing streamed live"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update" id="2012-05-29-ict-plan-promises-hansard-within-24-hours">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update topic-record" id="2012-05-29-ict-plan-promises-hansard-within-24-hours">
         <div class="update-meta">
           <time datetime="2012-05-29">2012-05-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BB/" data-code="BB" title="Show only the updates concerning Parliament of Barbados">BB</a><span class="update-parliament">Parliament of Barbados</span></span>
         </div>
         <h3 class="update-title">ICT plan promises Hansard within 24 hours</h3>
         <p class="update-text">The Nation reported a three-year ICT strategic plan for the Parliament: the edited Hansard was to be available within 24 hours by 2013-06, the backlog of the official record cleared by 2013-03, and a digital repository for all official documents set up by 2012-09.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nationnews.com/2012/05/29/house-fix/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nation News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-05-29-ict-plan-promises-hansard-within-24-hours" title="Copy link to this update" aria-label="Copy link to the update ICT plan promises Hansard within 24 hours"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update" id="2010-11-24-house-sittings-streamed-live-on-the-parliament-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2010</h2><article class="update topic-video" id="2010-11-24-house-sittings-streamed-live-on-the-parliament-website">
         <div class="update-meta">
           <time datetime="2010-11-24">2010-11-24</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BB/" data-code="BB" title="Show only the updates concerning Parliament of Barbados">BB</a><span class="update-parliament">Parliament of Barbados</span></span>
         </div>
         <h3 class="update-title">House sittings streamed live on the parliament website</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

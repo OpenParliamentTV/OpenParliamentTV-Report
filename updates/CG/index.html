@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of the Republic of the Congo">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of the Republic of the Congo: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/CG/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CG.jpg?v=d4c5765377">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CG.jpg?v=4788d755fc">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of the Republic of the Congo, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of the Republic of the Congo">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of the Republic of the Congo: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CG.jpg?v=d4c5765377">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CG.jpg?v=4788d755fc">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update" id="2024-03-28-french-senate-to-help-set-up-parliamentary-channel">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">March 2024</h2><article class="update topic-video" id="2024-03-28-french-senate-to-help-set-up-parliamentary-channel">
         <div class="update-meta">
           <time datetime="2024-03-28">2024-03-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CG/" data-code="CG" title="Show only the updates concerning Parliament of the Republic of the Congo">CG</a><span class="update-parliament">Parliament of the Republic of the Congo</span></span>
         </div>
         <h3 class="update-title">French Senate to help set up parliamentary channel</h3>
         <p class="update-text">Speaking to the Senate in Brazzaville, the President of the French Senate pledged support in setting up a parliamentary television channel. The cooperation agreement the two Senates signed in 2023-12 also covers a library and archives service for the parliament.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.adiac-congo.com/content/decentralisation-gerard-larcher-partage-lexperience-francaise-aux-congolais-156119" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Les Dépêches de Brazzaville (ADIAC) report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-03-28-french-senate-to-help-set-up-parliamentary-channel" title="Copy link to this update" aria-label="Copy link to the update French Senate to help set up parliamentary channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-12-national-assembly-launches-website-and-youtube-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-websites" id="2023-07-12-national-assembly-launches-website-and-youtube-channel">
         <div class="update-meta">
           <time datetime="2023-07-12">2023-07-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CG/" data-code="CG" title="Show only the updates concerning Parliament of the Republic of the Congo">CG</a><span class="update-parliament">Parliament of the Republic of the Congo</span></span>
         </div>
         <h3 class="update-title">National Assembly launches website and YouTube channel</h3>
         <p class="update-text">The National Assembly launched its website assemblee-nationale.cg and its YouTube channel, both developed by the postal and telecommunications regulator ARPCE. The website has sections for the session calendar, plenary sittings, minutes (comptes rendus), laws and inquiry reports; the YouTube channel carries reports on plenary sittings, oral and topical questions to the government and inquiries.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20240223213726/https://www.assemblee-nationale.cg/2023/07/14/journee-du-numerique-de-lassemblee-nationale/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item (Wayback copy)</span></a><a class="btn-link update-source" href="https://www.adiac-congo.com/content/technologies-de-linformation-et-de-la-communication-lassemblee-nationale-dotee-dun-portail" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Les Dépêches de Brazzaville (ADIAC) report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-12-national-assembly-launches-website-and-youtube-channel" title="Copy link to this update" aria-label="Copy link to the update National Assembly launches website and YouTube channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update" id="2021-10-13-unesco-to-support-parliamentary-channel-and-digital-library">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2021</h2><article class="update topic-video" id="2021-10-13-unesco-to-support-parliamentary-channel-and-digital-library">
         <div class="update-meta">
           <time datetime="2021-10-13">2021-10-13</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CG/" data-code="CG" title="Show only the updates concerning Parliament of the Republic of the Congo">CG</a><span class="update-parliament">Parliament of the Republic of the Congo</span></span>
         </div>
         <h3 class="update-title">UNESCO to support parliamentary channel and digital library</h3>
         <p class="update-text">The President of the National Assembly said that UNESCO had agreed to help the Assembly set up a digital library and make its parliamentary television channel operational, so that the channel could broadcast nationwide.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.adiac-congo.com/content/medias-lassemblee-nationale-semploie-rendre-operationnelle-la-chaine-parlementaire-131491" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Les Dépêches de Brazzaville (ADIAC) report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-10-13-unesco-to-support-parliamentary-channel-and-digital-library" title="Copy link to this update" aria-label="Copy link to the update UNESCO to support parliamentary channel and digital library"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2018</h2><article class="update" id="2018-02-22-parliament-radio-and-tv-to-lose-analogue-frequencies">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2018</h2><article class="update topic-video" id="2018-02-22-parliament-radio-and-tv-to-lose-analogue-frequencies">
         <div class="update-meta">
           <time datetime="2018-02-22">2018-02-22</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CG/" data-code="CG" title="Show only the updates concerning Parliament of the Republic of the Congo">CG</a><span class="update-parliament">Parliament of the Republic of the Congo</span></span>
         </div>
         <h3 class="update-title">Parliament radio and TV to lose analogue frequencies</h3>
         <p class="update-text">After meeting the President of the Senate, the president of the media regulator CSLC said that the parliament&#39;s radio and television could not be received beyond the parliament building, and that their frequencies would be withdrawn with all analogue frequencies at the switch to digital broadcasting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.vox.cg/ngolo-mvouo-echangent-radio-tele-parlement/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Vox.cg report</span></a><a class="btn-link update-source" href="https://www.adiac-congo.com/content/medias-le-cslc-preoccupe-par-la-place-de-la-radio-et-television-parlementaires-dans-les" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Les Dépêches de Brazzaville (ADIAC) report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-02-22-parliament-radio-and-tv-to-lose-analogue-frequencies" title="Copy link to this update" aria-label="Copy link to the update Parliament radio and TV to lose analogue frequencies"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2016</h2><article class="update" id="2016-01-29-parliamentary-channel-promised-a-place-on-digital-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2016</h2><article class="update topic-video" id="2016-01-29-parliamentary-channel-promised-a-place-on-digital-tv">
         <div class="update-meta">
           <time datetime="2016-01-29">2016-01-29</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CG/" data-code="CG" title="Show only the updates concerning Parliament of the Republic of the Congo">CG</a><span class="update-parliament">Parliament of the Republic of the Congo</span></span>
         </div>
         <h3 class="update-title">Parliamentary channel promised a place on digital TV</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

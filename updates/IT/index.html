@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Italian Parliament">
   <meta property="og:description" content="30 updates on video technology, transcripts and open data of the Italian Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/IT/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-IT.jpg?v=65bb7de93a">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-IT.jpg?v=6eb8ecf7d0">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Italian Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Italian Parliament">
   <meta name="twitter:description" content="30 updates on video technology, transcripts and open data of the Italian Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-IT.jpg?v=65bb7de93a">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-IT.jpg?v=6eb8ecf7d0">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,274 +198,304 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-30-mcp-servers-for-records-of-six-parliaments" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-ai has-image" id="2026-11-30-mcp-servers-for-records-of-six-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener" title="Austria server release" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/01e07f6bc904.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-30">2026-11-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../JP/" data-code="JP" title="Show only the updates concerning National Diet of Japan">JP</a></span>
         </div>
         <h3 class="update-title">MCP servers for records of six parliaments</h3>
         <p class="update-text">Unofficial MCP servers for six parliaments (Apache-2.0) were published on npm and GitHub on 2026-11-30 and 2026-12-02, for bills, members and the record. They search Japanese Diet minutes since 1947, Australian Hansard since 2006 (from OpenAustralia) and Brazilian speeches of both chambers, and read Bundestag plenary protocols from DIP and Austrian protocols with video links per speaker turn. The Italian server finds Chamber debates and Senate interventions, with links to the stenographic records.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/cyanheads/austria-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Austria server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/australia-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Australia server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/brazil-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Brazil server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/germany-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Germany server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/italy-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Italy server release</span></a><a class="btn-link update-source" href="https://github.com/cyanheads/japan-parliament-mcp-server/releases/tag/v0.1.1" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Japan server release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-30-mcp-servers-for-records-of-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update MCP servers for records of six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update" id="2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2026</h2><article class="update topic-ai" id="2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers">
         <div class="update-meta">
           <time datetime="2026-10-28">2026-10-28</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">ParliamentRAG sites and open database for both chambers</h3>
         <p class="update-text">The University of Milano-Bicocca presented ParliamentRAG, with three free sites (Stenografo, Fascicoli, Scranno) built on an open-source database that links the official data of the Chamber and the Senate for the XIX legislature: about 1,200 sittings, 66,000 Assembly speeches, 52,000 acts and 26,000 votes, updated after each sitting. A quotation appears in an answer only if it matches the official record word for word, with a link to the speech on the chamber&#39;s website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.unimib.it/comunicati/e-online-parliamentrag-atti-parlamentari-e-partiti-al-microscopio-grazie-allia-affidabile" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">University of Milano-Bicocca press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-10-28-parliamentrag-sites-and-open-database-for-both-chambers" title="Copy link to this update" aria-label="Copy link to the update ParliamentRAG sites and open database for both chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-28-italianparliament-mcp-server-for-both-chambers-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-ai" id="2026-06-28-italianparliament-mcp-server-for-both-chambers-open-data">
         <div class="update-meta">
           <time datetime="2026-06-28">2026-06-28</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">italianparliament-mcp server for both chambers&#39; open data</h3>
         <p class="update-text">italianparliament-mcp, a command-line tool and MCP server for the SPARQL endpoints of the Chamber and the Senate, had its first release on GitHub, in a repository held by onData, and on npm, with a hosted MCP endpoint and a documentation site. Its tools include the Assembly speeches by legislature and deputy.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://github.com/ondata/italianparliament-mcp/releases/tag/v0.1.0" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">italianparliament-mcp release v0.1.0</span></a><a class="btn-link update-source" href="https://www.npmjs.com/package/@aborruso/italianparliament-mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm package</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-28-italianparliament-mcp-server-for-both-chambers-open-data" title="Copy link to this update" aria-label="Copy link to the update italianparliament-mcp server for both chambers&#39; open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-06-08-republicmcp-server-for-both-chambers-sparql-data">
+      </article></div><div class="updates-cell"><article class="update topic-ai" id="2026-06-08-republicmcp-server-for-both-chambers-sparql-data">
         <div class="update-meta">
           <time datetime="2026-06-08">2026-06-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">RepublicMCP server for both chambers&#39; SPARQL data</h3>
         <p class="update-text">The MCP server RepublicMCP was published on npm, with tools over the SPARQL endpoints and ontologies of the Chamber and the Senate (deputies, senators, bills, votes, floor speeches) and curated Openpolis data. Version 0.3.3 of 2026-09-10 has 53 tools.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.npmjs.com/package/republic-mcp" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">npm package</span></a><a class="btn-link update-source" href="https://github.com/giuliogarofalo/RepublicMCP" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RepublicMCP README</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-08-republicmcp-server-for-both-chambers-sparql-data" title="Copy link to this update" aria-label="Copy link to the update RepublicMCP server for both chambers&#39; SPARQL data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update has-image" id="2025-12-senate-tests-ai-subtitles-and-video-text-synchronisation" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-video has-image" id="2025-12-senate-tests-ai-subtitles-and-video-text-synchronisation" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://www.astrid-online.it/static/upload/da_3/da_34_l_ia_in_senato.pdf" target="_blank" rel="noopener" title="Senate analysis paper no. 34 (copy on Astrid)" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/10cacb7844b7.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-12">2025-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate tests AI subtitles and video-text synchronisation</h3>
         <p class="update-text">The Senate&#39;s analysis paper on AI reports that the Assembly record is moving from the Michela stenotype to machine-learning speech recognition, with publication online within 40 minutes of a speech. The Senate is testing automatic subtitles of the Assembly with real-time human review and, with Roma Tre University, a system that aligns the stenographic record with the automatic transcript to link each phrase to its point in the sitting&#39;s video.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.astrid-online.it/static/upload/da_3/da_34_l_ia_in_senato.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate analysis paper no. 34 (copy on Astrid)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-senate-tests-ai-subtitles-and-video-text-synchronisation" title="Copy link to this update" aria-label="Copy link to the update Senate tests AI subtitles and video-text synchronisation"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update" id="2025-11-17-senate-tenders-its-webtv-streaming-service">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2025</h2><article class="update topic-video" id="2025-11-17-senate-tenders-its-webtv-streaming-service">
         <div class="update-meta">
           <time datetime="2025-11-17">2025-11-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate tenders its WebTV streaming service</h3>
         <p class="update-text">The Senate put out to tender the streaming of its parliamentary activity and events (WebTV), with offers due on 2025-12-18.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/760808-2025" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-11-17-senate-tenders-its-webtv-streaming-service" title="Copy link to this update" aria-label="Copy link to the update Senate tenders its WebTV streaming service"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update" id="2024-08-15-itaparlcorpus-of-chamber-of-deputies-speeches-1948-2022">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2024</h2><article class="update topic-data" id="2024-08-15-itaparlcorpus-of-chamber-of-deputies-speeches-1948-2022">
         <div class="update-meta">
           <time datetime="2024-08-15">2024-08-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">ItaParlCorpus of Chamber of Deputies speeches, 1948–2022</h3>
         <p class="update-text">Joshua Cova published ItaParlCorpus on Harvard Dataverse: all parliamentary speeches of the Chamber of Deputies of the republican period from 1948 to 2022, machine-readable and annotated.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/KUARWD" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-08-15-itaparlcorpus-of-chamber-of-deputies-speeches-1948-2022" title="Copy link to this update" aria-label="Copy link to the update ItaParlCorpus of Chamber of Deputies speeches, 1948–2022"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2024</h2><article class="update" id="2024-07-15-senate-webtv-relaunched-with-archive-search">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2024</h2><article class="update topic-video" id="2024-07-15-senate-webtv-relaunched-with-archive-search">
         <div class="update-meta">
           <time datetime="2024-07-15">2024-07-15</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate WebTV relaunched with archive search</h3>
         <p class="update-text">The Senate relaunched its WebTV without the numbered channels: a daily schedule shows the status of each event, and the archived Assembly and committee sittings can be filtered by legislature, committee and year and searched by title and description. Assembly videos keep the index of the stenographic record with the matching text, and the eight YouTube live channels keep the last ten hours.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senato.it/4316" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate WebTV guide</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-07-15-senate-webtv-relaunched-with-archive-search" title="Copy link to this update" aria-label="Copy link to the update Senate WebTV relaunched with archive search"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2024-07-chamber-of-deputies-relaunches-dati-camera-it">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2024-07-chamber-of-deputies-relaunches-dati-camera-it">
         <div class="update-meta">
           <time datetime="2024-07">2024-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber of Deputies relaunches dati.camera.it</h3>
         <p class="update-text">The Chamber of Deputies released a new version of its open data portal dati.camera.it, with tools to browse, explore and visually query the data. The OCD data stay available through the SPARQL endpoint and as RDF downloads per dataset.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dati.camera.it/node/25" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dati.camera.it news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-07-chamber-of-deputies-relaunches-dati-camera-it" title="Copy link to this update" aria-label="Copy link to the update Chamber of Deputies relaunches dati.camera.it"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update" id="2024-05-ipsa-corpus-tags-speakers-in-debates-since-1848">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2024</h2><article class="update topic-data" id="2024-05-ipsa-corpus-tags-speakers-in-debates-since-1848">
         <div class="update-meta">
           <time datetime="2024-05">2024-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">IPSA corpus tags speakers in debates since 1848</h3>
         <p class="update-text">Valentino Frasnelli and Alessio Palmero Aprosio (FBK) presented IPSA at LREC-COLING 2024: the OCR text of the speeches, committee reports and bills of both chambers since 1848, with the speeches in XML tagged by speaker and RDF triples that link them to the politicians&#39; OCD URIs, under CC BY 3.0. The data are in a shared folder, the code on GitHub.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://aclanthology.org/2024.lrec-main.1394/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">LREC-COLING 2024 paper</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-05-ipsa-corpus-tags-speakers-in-debates-since-1848" title="Copy link to this update" aria-label="Copy link to the update IPSA corpus tags speakers in debates since 1848"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update" id="2023-11-italian-parliamentary-corpus-of-debates-1848-2018">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update topic-data" id="2023-11-italian-parliamentary-corpus-of-debates-1848-2018">
         <div class="update-meta">
           <time datetime="2023-11">2023-11</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Italian Parliamentary Corpus of debates 1848–2018</h3>
         <p class="update-text">Valentino Frasnelli (University of Trento) and Alessio Palmero Aprosio (FBK) released a preliminary version of the Italian Parliamentary Corpus at CLiC-it 2023: about 1.2 billion words of the debates of the Chamber and the Senate from 1848 to 2018, extracted by OCR from the PDF records on the chambers&#39; websites, with data and scripts on GitHub under CC BY 3.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://aclanthology.org/2023.clicit-1.67/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLiC-it 2023 paper</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-11-italian-parliamentary-corpus-of-debates-1848-2018" title="Copy link to this update" aria-label="Copy link to the update Italian Parliamentary Corpus of debates 1848–2018"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2023</h2><article class="update topic-data" id="2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments">
         <div class="update-meta">
           <time datetime="2023-05-05">2023-05-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches V3 adds six parliaments</h3>
         <p class="update-text">ParlEE Plenary Speeches V3 on Harvard Dataverse adds the plenary speeches of Cyprus, Czechia, Italy, Slovenia, Spain and Sweden from 2009 to 2019, split into sentences, bringing the dataset to 20 parliaments.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/IETNNB" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-05-05-parlee-plenary-speeches-v3-adds-six-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches V3 adds six parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-15-chamber-trials-automatic-live-subtitles-of-the-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-video" id="2021-12-15-chamber-trials-automatic-live-subtitles-of-the-assembly">
         <div class="update-meta">
           <time datetime="2021-12-15">2021-12-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber trials automatic live subtitles of the Assembly</h3>
         <p class="update-text">The Chamber started a six-month trial of automatic real-time subtitles of the speeches in the Assembly (general debates, explanations of vote, questions and motions), switched on with a button on the WebTV page and also available on its YouTube channel, where a selection of committee sittings is subtitled as well.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://comunicazione.camera.it/comunicati-stampa/18-4784" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a><a class="btn-link update-source" href="https://comunicazione.camera.it/archivio-prima-pagina/18-24895" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber front-page news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-15-chamber-trials-automatic-live-subtitles-of-the-assembly" title="Copy link to this update" aria-label="Copy link to the update Chamber trials automatic live subtitles of the Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
         <div class="update-meta">
           <time datetime="2021-05-10">2021-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><button type="button" class="type-badge update-more" aria-expanded="false">+7 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 2.0 adds twelve parliaments</h3>
         <p class="update-text">ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers&#39; Wikipedia articles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1388" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-10-parlamint-2-0-adds-twelve-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 2.0 adds twelve parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-25-tender-to-run-the-chambers-tv-centre">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-video" id="2020-11-25-tender-to-run-the-chambers-tv-centre">
         <div class="update-meta">
           <time datetime="2020-11-25">2020-11-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Tender to run the Chamber&#39;s TV centre</h3>
         <p class="update-text">The Chamber put out to tender, for four years, the staffed operation of its TV centre: the daily programming of the satellite channel and the WebTV channels, the recording of the signals from the Assembly and committee rooms, and their digital archiving. The contract went to Euroscena on 2022-04-01.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/567157-2020" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/190046-2022" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-25-tender-to-run-the-chambers-tv-centre" title="Copy link to this update" aria-label="Copy link to the update Tender to run the Chamber&#39;s TV centre"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><button type="button" class="type-badge update-more" aria-expanded="false">+8 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint grants for thirteen more parliaments</h3>
         <p class="update-text">ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/content/parlamint-call-new-languages" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN call page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-parlamint-grants-for-thirteen-more-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint grants for thirteen more parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update" id="2019-01-31-chamber-tv-channel-on-free-satellite-platform-tivusat">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-video" id="2019-01-31-chamber-tv-channel-on-free-satellite-platform-tivusat">
         <div class="update-meta">
           <time datetime="2019-01-31">2019-01-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber TV channel on free satellite platform Tivùsat</h3>
         <p class="update-text">The Chamber&#39;s satellite channel, until then on Sky channel 524, became available on the free satellite platform Tivùsat. It carries the Assembly sittings, committee hearings and institutional events, which the WebTV also streams live.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://comunicazione.camera.it/comunicati-stampa/18-717" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-31-chamber-tv-channel-on-free-satellite-platform-tivusat" title="Copy link to this update" aria-label="Copy link to the update Chamber TV channel on free satellite platform Tivùsat"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update" id="2018-03-28-senate-tenders-streaming-and-on-demand-video-archive">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2018</h2><article class="update topic-video" id="2018-03-28-senate-tenders-streaming-and-on-demand-video-archive">
         <div class="update-meta">
           <time datetime="2018-03-28">2018-03-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate tenders streaming and on-demand video archive</h3>
         <p class="update-text">The Senate put out to tender, for five years, the internet streaming of the Assembly, committee sittings and other events, live on eight simultaneous channels on its WebTV and on YouTube, with an on-demand archive of 2,500 hours a year and indexing of the footage. The contract went to Telecom Italia on 2019-03-18.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/134826-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/204111-2019" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-03-28-senate-tenders-streaming-and-on-demand-video-archive" title="Copy link to this update" aria-label="Copy link to the update Senate tenders streaming and on-demand video archive"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update" id="2018-01-03-senate-tenders-replacement-of-its-chamber-video-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2018</h2><article class="update topic-video" id="2018-01-03-senate-tenders-replacement-of-its-chamber-video-system">
         <div class="update-meta">
           <time datetime="2018-01-03">2018-01-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate tenders replacement of its chamber video system</h3>
         <p class="update-text">The Senate put out to tender the replacement of the video recording and processing system of its Assembly hall, with an added medium-shot recording system. The contract went to Video Progetti on 2018-06-08.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/165-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/259236-2018" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-01-03-senate-tenders-replacement-of-its-chamber-video-system" title="Copy link to this update" aria-label="Copy link to the update Senate tenders replacement of its chamber video system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update" id="2016-09-29-senate-akoma-ntoso-bulk-data-on-github">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2016</h2><article class="update topic-data" id="2016-09-29-senate-akoma-ntoso-bulk-data-on-github">
         <div class="update-meta">
           <time datetime="2016-09-29">2016-09-29</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate Akoma Ntoso bulk data on GitHub</h3>
         <p class="update-text">The Senate published, as an experiment and subject to change, its legislative documents as Akoma Ntoso XML in a GitHub repository, organised like the bill pages of senato.it. The bill folders also hold the stenographic records of the Assembly sittings that discussed them.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://dati.senato.it/sito/home" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">dati.senato.it news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-09-29-senate-akoma-ntoso-bulk-data-on-github" title="Copy link to this update" aria-label="Copy link to the update Senate Akoma Ntoso bulk data on GitHub"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2015</h2><article class="update" id="2015-05-28-parliamentary-open-data-study-presented-at-forum-pa">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2015</h2><article class="update topic-data" id="2015-05-28-parliamentary-open-data-study-presented-at-forum-pa">
         <div class="update-meta">
           <time datetime="2015-05-28">2015-05-28</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Parliamentary open data study presented at Forum PA</h3>
         <p class="update-text">At Forum PA in Rome, the Chamber and the Senate presented the dossier on open data in Parliament (Gli Open Data in ambito parlamentare), a study by the Nexa Center of the Politecnico di Torino with the IT services of both chambers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.camera.it/leg17/1131?shadow_comunicatostampa=9133" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-05-28-parliamentary-open-data-study-presented-at-forum-pa" title="Copy link to this update" aria-label="Copy link to the update Parliamentary open data study presented at Forum PA"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2014</h2><article class="update" id="2014-05-16-first-chamber-hackathon-code4italy-montecitorio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2014</h2><article class="update topic-data" id="2014-05-16-first-chamber-hackathon-code4italy-montecitorio">
         <div class="update-meta">
           <time datetime="2014-05-16">2014-05-16</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">First Chamber hackathon Code4Italy @Montecitorio</h3>
         <p class="update-text">The Chamber held its first hackathon, Code4Italy @Montecitorio, from 16 to 18 May, in which about 150 developers built applications on the Chamber&#39;s open data on the institution and parliamentary activity. The jury awarded three projects on 2014-07-24.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.camera.it/leg17/1131?shadow_comunicatostampa=8046" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a><a class="btn-link update-source" href="https://www.camera.it/leg17/537?shadow_mostra=23973" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber news item on the awards</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-05-16-first-chamber-hackathon-code4italy-montecitorio" title="Copy link to this update" aria-label="Copy link to the update First Chamber hackathon Code4Italy @Montecitorio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update" id="2014-senate-webtv-on-the-more-screens-platform">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update topic-video" id="2014-senate-webtv-on-the-more-screens-platform">
         <div class="update-meta">
           <time datetime="2014">2014</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate WebTV on the More Screens platform</h3>
         <p class="update-text">More Screens has run the Senate&#39;s official OTT platform, with live streams, captions and the video archive, on its Spectar+ software since 2014. The plenary video of the Senate WebTV is HLS from the More Screens CDN.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://morescreens.com" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">More Screens reference page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-senate-webtv-on-the-more-screens-platform" title="Copy link to this update" aria-label="Copy link to the update Senate WebTV on the More Screens platform"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2013</h2><article class="update" id="2013-03-15-senate-streams-the-plenary-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2013</h2><article class="update topic-video" id="2013-03-15-senate-streams-the-plenary-live-on-youtube">
         <div class="update-meta">
           <time datetime="2013-03-15">2013-03-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate streams the plenary live on YouTube</h3>
         <p class="update-text">The Senate launched its YouTube channel with the live stream of the first sitting of the XVII legislature, so that the Assembly could be followed live there as well as on the satellite channel and the WebTV.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senato.it/leg16/2991" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-03-15-senate-streams-the-plenary-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update Senate streams the plenary live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2013-03-dati-camera-it-adds-the-xvii-legislature-with-daily-updates">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2013-03-dati-camera-it-adds-the-xvii-legislature-with-daily-updates">
         <div class="update-meta">
           <time datetime="2013-03">2013-03</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">dati.camera.it adds the XVII legislature with daily updates</h3>
         <p class="update-text">With the XVII legislature, dati.camera.it extended its linked open data from the historical legislatures (1848–2008) to the legislature in progress, updated daily, including sittings, debates and interventions, and moved from CC BY-SA 3.0 to CC BY 3.0.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.camera.it/leg17/1131?shadow_comunicatostampa=7809" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a><a class="btn-link update-source" href="https://nexa.polito.it/wp-content/uploads/2015/05/report_open-data-parlamentari.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nexa Center report with the chambers&#39; IT services</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-03-dati-camera-it-adds-the-xvii-legislature-with-daily-updates" title="Copy link to this update" aria-label="Copy link to the update dati.camera.it adds the XVII legislature with daily updates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2013-03-senate-opens-dati-senato-it-linked-open-data-portal">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2013-03-senate-opens-dati-senato-it-linked-open-data-portal">
         <div class="update-meta">
           <time datetime="2013-03">2013-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Senate opens dati.senato.it linked open data portal</h3>
         <p class="update-text">The Senate opened dati.senato.it in an experimental version: its linked open data from the XIII legislature on, in its own OSR ontology aligned with the Chamber&#39;s OCD, updated daily, with downloadable datasets and queries over all the data. The definitive version followed in 2014.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://nexa.polito.it/wp-content/uploads/2015/05/report_open-data-parlamentari.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nexa Center report with the chambers&#39; IT services</span></a></div><a class="findings-copy-link update-copy-link" href="../#2013-03-senate-opens-dati-senato-it-linked-open-data-portal" title="Copy link to this update" aria-label="Copy link to the update Senate opens dati.senato.it linked open data portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update" id="2012-03-01-chamber-streams-the-plenary-live-on-youtube">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2012</h2><article class="update topic-video" id="2012-03-01-chamber-streams-the-plenary-live-on-youtube">
         <div class="update-meta">
           <time datetime="2012-03-01">2012-03-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber streams the plenary live on YouTube</h3>
         <p class="update-text">On the third anniversary of its YouTube channel, the Chamber started streaming its TV channel live there, with all live coverage of the Assembly, until then only on satellite and Sky channel 524. The WebTV kept streaming the Assembly, the main committee hearings and events, with an archive.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.camera.it/leg17/1131?shadow_comunicatostampa=6377" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber press release</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-03-01-chamber-streams-the-plenary-live-on-youtube" title="Copy link to this update" aria-label="Copy link to the update Chamber streams the plenary live on YouTube"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2011</h2><article class="update" id="2011-12-22-chamber-opens-dati-camera-it-and-historical-portal">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2011</h2><article class="update topic-data" id="2011-12-22-chamber-opens-dati-camera-it-and-historical-portal">
         <div class="update-meta">
           <time datetime="2011-12-22">2011-12-22</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber opens dati.camera.it and historical portal</h3>
         <p class="update-text">The Chamber opened dati.camera.it, a linked open data platform (RDF, CC BY-SA 3.0) with data on deputies, bodies and parliamentary activity from 1848 to the XV legislature, together with the historical portal storia.camera.it, which holds 60,000 records and bulletins of the Assembly and committees as PDF.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.punto-informatico.it/italia-parlamento-a-dati-aperti/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Punto Informatico report</span></a><a class="btn-link update-source" href="https://server-nexa.polito.it/hyperkitty/list/nexa@server-nexa.polito.it/thread/KC55OXNJXZPGVYGAXD7FJDB4R6AV2E6O/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nexa mailing list post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2011-12-22-chamber-opens-dati-camera-it-and-historical-portal" title="Copy link to this update" aria-label="Copy link to the update Chamber opens dati.camera.it and historical portal"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2011</h2><article class="update" id="2011-07-04-chamber-satellite-channel-moves-to-sky-524">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2011</h2><article class="update topic-video" id="2011-07-04-chamber-satellite-channel-moves-to-sky-524">
         <div class="update-meta">
           <time datetime="2011-07-04">2011-07-04</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><span class="update-parliament">Italian Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber satellite channel moves to Sky 524</h3>
@@ -473,7 +513,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

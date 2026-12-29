@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of The Bahamas">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the Parliament of The Bahamas: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BS/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BS.jpg?v=e63e766d60">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BS.jpg?v=698073e0ff">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of The Bahamas, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of The Bahamas">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the Parliament of The Bahamas: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BS.jpg?v=e63e766d60">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BS.jpg?v=698073e0ff">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update" id="2023-07-26-parliamentary-service-bill-promises-verbatim-transcripts-online">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-record" id="2023-07-26-parliamentary-service-bill-promises-verbatim-transcripts-online">
         <div class="update-meta">
           <time datetime="2023-07-26">2023-07-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BS/" data-code="BS" title="Show only the updates concerning Parliament of The Bahamas">BS</a><span class="update-parliament">Parliament of The Bahamas</span></span>
         </div>
         <h3 class="update-title">Parliamentary Service Bill promises verbatim transcripts online</h3>
         <p class="update-text">The House of Assembly passed the Parliamentary Service Bill, which creates a Parliamentary Service under its own commission, with a parliamentary reporting division made up of the Hansard and the Parliamentary Channel. Opening the debate, the Prime Minister said that every debate will be recorded and published verbatim, that recordings will be available within two hours of adjournment, and that the public will get digital copies of the transcripts and recordings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://opm.gov.bs/prime-minister-davis-remarks-parliamentary-service-bill/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Office of the Prime Minister speech</span></a><a class="btn-link update-source" href="https://www.tribune242.com/news/2023/jul/27/davis-calls-parliamentary-service-bill-being-passe/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Tribune article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-26-parliamentary-service-bill-promises-verbatim-transcripts-online" title="Copy link to this update" aria-label="Copy link to the update Parliamentary Service Bill promises verbatim transcripts online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update" id="2020-02-13-speaker-limits-house-live-streams-to-zns">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update topic-video" id="2020-02-13-speaker-limits-house-live-streams-to-zns">
         <div class="update-meta">
           <time datetime="2020-02-13">2020-02-13</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BS/" data-code="BS" title="Show only the updates concerning Parliament of The Bahamas">BS</a><span class="update-parliament">Parliament of The Bahamas</span></span>
         </div>
         <h3 class="update-title">Speaker limits House live streams to ZNS</h3>
         <p class="update-text">Speaker Halson Moultrie restricted all live streaming of House of Assembly proceedings to the Parliamentary Channel of the Broadcasting Corporation of The Bahamas (ZNS), whose live stream runs on the ZNS News Facebook page, after manipulated footage of sittings had circulated. Members may no longer stream their own contributions, and photographers admitted to the chamber may not film.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ewnews.com/new-house-rules-no-live-stream-broadcasts/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Eyewitness News article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-02-13-speaker-limits-house-live-streams-to-zns" title="Copy link to this update" aria-label="Copy link to the update Speaker limits House live streams to ZNS"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2019</h2><article class="update" id="2019-06-12-budget-to-move-hansard-recording-to-digital">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2019</h2><article class="update topic-record" id="2019-06-12-budget-to-move-hansard-recording-to-digital">
         <div class="update-meta">
           <time datetime="2019-06-12">2019-06-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BS/" data-code="BS" title="Show only the updates concerning Parliament of The Bahamas">BS</a><span class="update-parliament">Parliament of The Bahamas</span></span>
         </div>
         <h3 class="update-title">Budget to move Hansard recording to digital</h3>
         <p class="update-text">The 2019/2020 budget raised the House of Assembly&#39;s allocation, partly to replace its analogue Hansard recording equipment with a digital system that can replay statements during sittings; until then a disputed statement had to be transcribed from the Hansard record, which took days. The Speaker also planned 24-hour programming on the Parliamentary Channel, and later said that the digital Hansard and the chamber screens were subject to Cabinet approval.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.tribune242.com/news/2019/jun/12/expanded-budget-renovations-house-assembly/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Tribune article</span></a><a class="btn-link update-source" href="https://www.tribune242.com/news/2019/aug/30/1m-price-tag-to-renovate-senate-building/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Tribune article on the cost</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-06-12-budget-to-move-hansard-recording-to-digital" title="Copy link to this update" aria-label="Copy link to the update Budget to move Hansard recording to digital"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2017</h2><article class="update" id="2017-04-24-parliamentary-channel-goes-free-to-air">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2017</h2><article class="update topic-video" id="2017-04-24-parliamentary-channel-goes-free-to-air">
         <div class="update-meta">
           <time datetime="2017-04-24">2017-04-24</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BS/" data-code="BS" title="Show only the updates concerning Parliament of The Bahamas">BS</a><span class="update-parliament">Parliament of The Bahamas</span></span>
         </div>
         <h3 class="update-title">Parliamentary Channel goes free-to-air</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

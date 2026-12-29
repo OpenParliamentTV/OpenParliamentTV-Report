@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: National Assembly of São Tomé and Príncipe">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the National Assembly of São Tomé and Príncipe: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/ST/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ST.jpg?v=ff64c11e14">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-ST.jpg?v=99e1660f88">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the National Assembly of São Tomé and Príncipe, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: National Assembly of São Tomé and Príncipe">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the National Assembly of São Tomé and Príncipe: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ST.jpg?v=ff64c11e14">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-ST.jpg?v=99e1660f88">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update" id="2024-02-19-assembly-hosts-asg-plp-seminar-on-transcription-techniques">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2024</h2><article class="update topic-record" id="2024-02-19-assembly-hosts-asg-plp-seminar-on-transcription-techniques">
         <div class="update-meta">
           <time datetime="2024-02-19">2024-02-19</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ST/" data-code="ST" title="Show only the updates concerning National Assembly of São Tomé and Príncipe">ST</a><span class="update-parliament">National Assembly of São Tomé and Príncipe</span></span>
         </div>
         <h3 class="update-title">Assembly hosts ASG-PLP seminar on transcription techniques</h3>
         <p class="update-text">The National Assembly hosted a seminar of the Association of Secretaries-General of Portuguese-Language Parliaments (ASG-PLP) on new transcription techniques for the transcription staff (Redacção) of the parliaments of Cabo Verde, Equatorial Guinea, Portugal, Timor-Leste and São Tomé and Príncipe. At its close, the Assembly&#39;s director of parliamentary support credited Portuguese support for the progress of its Redacção.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www2.camara.leg.br/saotomeeprincipe/noticias/ASSEMBLEIA-NACIONAL-PROMOVE-SEMINARIO-SOBRE-NOVAS" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item on the opening</span></a><a class="btn-link update-source" href="https://www2.camara.leg.br/saotomeeprincipe/noticias/parlamento-sao-tomense-acolheu-o-seminario-sobre" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item on the close</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-02-19-assembly-hosts-asg-plp-seminar-on-transcription-techniques" title="Copy link to this update" aria-label="Copy link to the update Assembly hosts ASG-PLP seminar on transcription techniques"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update" id="2019-01-28-organic-law-provides-for-an-assembly-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2019</h2><article class="update topic-video" id="2019-01-28-organic-law-provides-for-an-assembly-tv-channel">
         <div class="update-meta">
           <time datetime="2019-01-28">2019-01-28</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ST/" data-code="ST" title="Show only the updates concerning National Assembly of São Tomé and Príncipe">ST</a><span class="update-parliament">National Assembly of São Tomé and Príncipe</span></span>
         </div>
         <h3 class="update-title">Organic law provides for an Assembly TV channel</h3>
         <p class="update-text">Law 3/2019, an amendment of the National Assembly&#39;s organic law, creates a communication office with a parliamentary radio and television department. The office is to run the Assembly&#39;s television channel, keep the channel&#39;s audiovisual archive and record all plenary and committee meetings in full for the channel and the Assembly&#39;s other platforms.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www2.camara.leg.br/saotomeeprincipe/legislacao/legislacao-parlamentar/lei-organica/LE2019003.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Diário da República publication of Law 3/2019</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-01-28-organic-law-provides-for-an-assembly-tv-channel" title="Copy link to this update" aria-label="Copy link to the update Organic law provides for an Assembly TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update" id="2014-undp-plan-funds-committee-recordings-and-parliamentary-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2014</h2><article class="update topic-video" id="2014-undp-plan-funds-committee-recordings-and-parliamentary-tv">
         <div class="update-meta">
           <time datetime="2014">2014</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ST/" data-code="ST" title="Show only the updates concerning National Assembly of São Tomé and Príncipe">ST</a><span class="update-parliament">National Assembly of São Tomé and Príncipe</span></span>
         </div>
         <h3 class="update-title">UNDP plan funds committee recordings and parliamentary TV</h3>
         <p class="update-text">The 2014 work plan of Pro PALOP-TL ISC, an EU-funded UNDP project, budgets sound equipment for the five committee rooms of the National Assembly, with public recordings of committee meetings as an expected product, and the design of a parliamentary radio and TV programme. The 2015 plan budgets the purchase of the equipment and the implementation of the audiovisual programme.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://agora-parl.org/sites/default/files/agora-documents/pta_sao_tome_principe_ano1.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Pro PALOP-TL ISC work plan 2014</span></a><a class="btn-link update-source" href="https://agora-parl.org/sites/default/files/agora-documents/pta_sao_tome_principe_ano2.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Pro PALOP-TL ISC work plan 2015</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-undp-plan-funds-committee-recordings-and-parliamentary-tv" title="Copy link to this update" aria-label="Copy link to the update UNDP plan funds committee recordings and parliamentary TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update" id="2012-05-24-assembly-orders-live-tv-broadcasts-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2012</h2><article class="update topic-video" id="2012-05-24-assembly-orders-live-tv-broadcasts-of-sittings">
         <div class="update-meta">
           <time datetime="2012-05-24">2012-05-24</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../ST/" data-code="ST" title="Show only the updates concerning National Assembly of São Tomé and Príncipe">ST</a><span class="update-parliament">National Assembly of São Tomé and Príncipe</span></span>
         </div>
         <h3 class="update-title">Assembly orders live TV broadcasts of sittings</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

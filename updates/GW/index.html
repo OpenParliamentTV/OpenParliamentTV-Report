@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Transitional National Council of Guinea-Bissau">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Transitional National Council of Guinea-Bissau: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/GW/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GW.jpg?v=a21fa10fd8">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-GW.jpg?v=55a65f9671">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Transitional National Council of Guinea-Bissau, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Transitional National Council of Guinea-Bissau">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Transitional National Council of Guinea-Bissau: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GW.jpg?v=a21fa10fd8">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-GW.jpg?v=55a65f9671">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update" id="2023-10-19-undp-equipment-for-live-streams-of-sittings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">October 2023</h2><article class="update topic-video" id="2023-10-19-undp-equipment-for-live-streams-of-sittings">
         <div class="update-meta">
           <time datetime="2023-10-19">2023-10-19</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GW/" data-code="GW" title="Show only the updates concerning Transitional National Council of Guinea-Bissau">GW</a><span class="update-parliament">Transitional National Council of Guinea-Bissau</span></span>
         </div>
         <h3 class="update-title">UNDP equipment for live streams of sittings</h3>
         <p class="update-text">UNDP handed over 15 laptops, printers and equipment for the plenary hall, funded by Japan, so that the National People&#39;s Assembly can stream its sittings live on Facebook and other social networks.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://jornalnopintcha.gw/2023/10/19/pnud-doa-materiais-informaticos-a-anp/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Nô Pintcha article</span></a><a class="btn-link update-source" href="https://anp.gw/index.php/2023/10/21/pnud-reforca-capacidade-institucional-da-assembleia-nacional-popular/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National People&#39;s Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-10-19-undp-equipment-for-live-streams-of-sittings" title="Copy link to this update" aria-label="Copy link to the update UNDP equipment for live streams of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update" id="2022-02-22-interlegis-portal-modelo-workshop-for-assembly-staff">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2022</h2><article class="update topic-websites" id="2022-02-22-interlegis-portal-modelo-workshop-for-assembly-staff">
         <div class="update-meta">
           <time datetime="2022-02-22">2022-02-22</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GW/" data-code="GW" title="Show only the updates concerning Transitional National Council of Guinea-Bissau">GW</a><span class="update-parliament">Transitional National Council of Guinea-Bissau</span></span>
         </div>
         <h3 class="update-title">Interlegis Portal Modelo workshop for Assembly staff</h3>
         <p class="update-text">Interlegis held a three-day online workshop for staff of the National People&#39;s Assembly on Portal Modelo, its website platform for legislatures, on which the parliament&#39;s website parlamento.gw runs.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www12.senado.leg.br/interlegis/eventos/2022/oficina-interlegis-de-portal-modelo-assembleia-nacional-popular-da-guine-bissau-africa-ocidental" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Interlegis event page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-02-22-interlegis-portal-modelo-workshop-for-assembly-staff" title="Copy link to this update" aria-label="Copy link to the update Interlegis Portal Modelo workshop for Assembly staff"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update" id="2021-12-20-interlegis-trains-assembly-staff-on-sapl">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2021</h2><article class="update topic-record" id="2021-12-20-interlegis-trains-assembly-staff-on-sapl">
         <div class="update-meta">
           <time datetime="2021-12-20">2021-12-20</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GW/" data-code="GW" title="Show only the updates concerning Transitional National Council of Guinea-Bissau">GW</a><span class="update-parliament">Transitional National Council of Guinea-Bissau</span></span>
         </div>
         <h3 class="update-title">Interlegis trains Assembly staff on SAPL</h3>
         <p class="update-text">Interlegis gave five staff of the National People&#39;s Assembly four online classes on SAPL, from data entry to the modules for plenary sittings and votes; the last class was on 2022-01-07. The staff expected SAPL to let them deliver the minutes of a sitting on the next day instead of one or two weeks later.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www12.senado.leg.br/interlegis/eventos/2021/oficina-interlegis-de-sapl-3.1-assembleia-nacional-popular-da-guine-bissau" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Interlegis event page</span></a><a class="btn-link update-source" href="https://www12.senado.leg.br/interlegis/noticias/2022/servidores-da-guine-bissau-realizam-treinamento-do-sistema-de-apoio-ao-processo-legislativo-sapl-com-o-interlegis" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Interlegis news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-12-20-interlegis-trains-assembly-staff-on-sapl" title="Copy link to this update" aria-label="Copy link to the update Interlegis trains Assembly staff on SAPL"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update" id="2021-03-25-interlegis-partnership-to-bring-sapl-legislative-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update topic-general" id="2021-03-25-interlegis-partnership-to-bring-sapl-legislative-system">
         <div class="update-meta">
           <time datetime="2021-03-25">2021-03-25</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-general">General</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GW/" data-code="GW" title="Show only the updates concerning Transitional National Council of Guinea-Bissau">GW</a><span class="update-parliament">Transitional National Council of Guinea-Bissau</span></span>
         </div>
         <h3 class="update-title">Interlegis partnership to bring SAPL legislative system</h3>
         <p class="update-text">In a video meeting, the National People&#39;s Assembly and Interlegis, the modernisation programme of the Brazilian Senate, agreed to implement SAPL, Interlegis&#39;s free legislative system with modules for plenary sittings, agendas, registered speakers and votes. The technical cooperation agreement between the Assembly and the Senate&#39;s Instituto Legislativo Brasileiro runs for 60 months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www12.senado.leg.br/interlegis/noticias/2021/parlamento-de-guine-bissau-firma-parceria-com-o-interlegis" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Interlegis news item</span></a><a class="btn-link update-source" href="https://www6g.senado.gov.br/transparencia/licitacoes-e-contratos/contratos/download/279563" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate technical cooperation agreement</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-25-interlegis-partnership-to-bring-sapl-legislative-system" title="Copy link to this update" aria-label="Copy link to the update Interlegis partnership to bring SAPL legislative system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update" id="2010-strategic-plan-2010-2015-schedules-debate-transcription-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2010</h2><article class="update topic-record" id="2010-strategic-plan-2010-2015-schedules-debate-transcription-system">
         <div class="update-meta">
           <time datetime="2010">2010</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../GW/" data-code="GW" title="Show only the updates concerning Transitional National Council of Guinea-Bissau">GW</a><span class="update-parliament">Transitional National Council of Guinea-Bissau</span></span>
         </div>
         <h3 class="update-title">Strategic plan 2010–2015 schedules debate transcription system</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

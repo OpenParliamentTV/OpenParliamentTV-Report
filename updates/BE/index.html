@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Belgian Federal Parliament">
   <meta property="og:description" content="18 updates on video technology, transcripts and open data of the Belgian Federal Parliament: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BE/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BE.jpg?v=835db71872">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BE.jpg?v=16a6794282">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Belgian Federal Parliament, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Belgian Federal Parliament">
   <meta name="twitter:description" content="18 updates on video technology, transcripts and open data of the Belgian Federal Parliament: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BE.jpg?v=835db71872">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BE.jpg?v=16a6794282">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,164 +198,182 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update has-image" id="2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-ai has-image" id="2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.dekamer-better.be/en/release-notes" target="_blank" rel="noopener" title="The Chamber Better release notes" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/50b54ebd8373.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-11-15">2026-11-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">The Chamber Better transcribes Chamber meetings automatically</h3>
         <p class="update-text">The Chamber Better, an independent commercial platform, released its first version with the recordings of the Chamber&#39;s plenary and committee meetings since 2025-02-03, the live streams, the agenda and the documents. Automatic transcripts are linked to the video with speaker and time; without an account only the first five minutes of a transcript are shown, and full transcripts, downloads and subtitle files need a subscription.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.dekamer-better.be/en/release-notes" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Chamber Better release notes</span></a><a class="btn-link update-source" href="https://www.dekamer-better.be/en/faq" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Chamber Better FAQ</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-15-the-chamber-better-transcribes-chamber-meetings-automatically" title="Copy link to this update" aria-label="Copy link to the update The Chamber Better transcribes Chamber meetings automatically"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-16-chamber-ends-its-analytical-record">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-record" id="2026-07-16-chamber-ends-its-analytical-record">
         <div class="update-meta">
           <time datetime="2026-07-16">2026-07-16</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber ends its analytical record</h3>
         <p class="update-text">The Chamber adopted a reform of its records: once the rule change is in force, the analytical record (Compte rendu analytique / Beknopt Verslag), its translated summary of the debates, is no longer distributed, and translations of speeches exist only as simultaneous interpretation in the digital record. A provisional record in the speakers&#39; languages follows each sitting; the final full record will be bilingual, translated with AI, once a new application for it is operational.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;language=fr&amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?legislist=legisnr&amp;dossierID=1634" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber file 56K1634</span></a><a class="btn-link update-source" href="https://www.dekamer.be/flwb/pdf/56/1634/56K1634001.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Proposal DOC 56 1634/001</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-16-chamber-ends-its-analytical-record" title="Copy link to this update" aria-label="Copy link to the update Chamber ends its analytical record"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-zijwerkenvooru-be-shows-plenary-questions-and-votes">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-data" id="2025-05-zijwerkenvooru-be-shows-plenary-questions-and-votes">
         <div class="update-meta">
           <time datetime="2025-05">2025-05</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">zijwerkenvooru.be shows plenary questions and votes</h3>
         <p class="update-text">Alexander Ameye presented zijwerkenvooru.be, a Dutch-language site built by a scraper of the Chamber&#39;s HTML plenary records that shows the oral questions with their discussion, the votes of each member and the bills, by member, party, meeting and topic, and is to be updated each week with the new record. Members&#39; declared incomes come from public.regimand.be.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://web.archive.org/web/20250502144551/https://ameye.dev/notes/zij-werken-voor-u/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Alexander Ameye blog post (archived copy)</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-zijwerkenvooru-be-shows-plenary-questions-and-votes" title="Copy link to this update" aria-label="Copy link to the update zijwerkenvooru.be shows plenary questions and votes"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update" id="2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2022</h2><article class="update topic-data" id="2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers">
         <div class="update-meta">
           <time datetime="2022-09-09">2022-09-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><button type="button" class="type-badge update-more" aria-expanded="false">+3 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a></span></span>
         </div>
         <h3 class="update-title">ParlEE plenary speeches dataset of eight chambers</h3>
         <p class="update-text">Christine Sylvester, Zachary Greene and Benedikt Ebing published ParlEE Plenary Speeches on Harvard Dataverse: the plenary speeches of the legislative chambers of Austria, Belgium, France, Germany, Hungary, Ireland, Portugal and the United Kingdom from 2009 to 2019, split into sentences with date, speaker and party.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.7910/DVN/ZY3RV7" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Dataverse record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-09-09-parlee-plenary-speeches-dataset-of-eight-chambers" title="Copy link to this update" aria-label="Copy link to the update ParlEE plenary speeches dataset of eight chambers"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-plenum-be-archive-of-chamber-debates-rebuilt">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-data" id="2022-plenum-be-archive-of-chamber-debates-rebuilt">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Plenum.be archive of Chamber debates rebuilt</h3>
         <p class="update-text">Textgain rebuilt Plenum.be for the history department of the University of Antwerp: the full-text archive of the Chamber&#39;s plenary and committee debates since 1830, made by OCR of the printed proceedings (183 million words, Dutch and French). The rebuilt site adds a search and speaker and intervention-type metadata, and serves the texts from a database through an API.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.textgain.com/projects/making-parliamentary-proceedings-more-accessible/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Textgain project page</span></a><a class="btn-link update-source" href="https://plenum.be/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Plenum.be home page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-plenum-be-archive-of-chamber-debates-rebuilt" title="Copy link to this update" aria-label="Copy link to the update Plenum.be archive of Chamber debates rebuilt"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2021</h2><article class="update topic-data" id="2021-05-10-parlamint-2-0-adds-twelve-parliaments">
         <div class="update-meta">
           <time datetime="2021-05-10">2021-05-10</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><button type="button" class="type-badge update-more" aria-expanded="false">+7 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 2.0 adds twelve parliaments</h3>
         <p class="update-text">ParlaMint 2.0 at CLARIN.SI holds the debates of 16 parliaments, mostly from 2015 to mid-2020: it adds Belgium, Czechia, Denmark, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Spain, Türkiye and the UK to the four of version 1.0. The speaker metadata add coalition or opposition status, some corpora also links to the speakers&#39; Wikipedia articles.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1388" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-10-parlamint-2-0-adds-twelve-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 2.0 adds twelve parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2021-05-07-federal-parliament-api-built-from-plenary-records">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2021-05-07-federal-parliament-api-built-from-plenary-records">
         <div class="update-meta">
           <time datetime="2021-05-07">2021-05-07</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Federal Parliament API built from plenary records</h3>
         <p class="update-text">Laurens Debackere and four other Ghent University computer science students published the Federal Parliament API (parlement.thundr.be), built by an open-source scraper of the Chamber&#39;s HTML plenary records: per legislature from 52 (2007), the members and the plenary meetings with their votes, rebuilt every weekday. Visualisations of the data are at parlement-in-data.thundr.be.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.thundr.be/blog/2021-05-07-parliament/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Thundr blog post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-05-07-federal-parliament-api-built-from-plenary-records" title="Copy link to this update" aria-label="Copy link to the update Federal Parliament API built from plenary records"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update" id="2021-03-sign-language-interpretation-of-plenary-question-time">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2021</h2><article class="update topic-video" id="2021-03-sign-language-interpretation-of-plenary-question-time">
         <div class="update-meta">
           <time datetime="2021-03">2021-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of plenary question time</h3>
         <p class="update-text">From the start of 2021-03, two interpreters, for French Belgian Sign Language (LSFB) and Flemish Sign Language (VGT), appear in the picture of the oral questions to the government at the start of each Thursday plenary sitting.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/pdf_sections/pri/magazine/027_Magazine_FR_WEB.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber magazine 27</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-03-sign-language-interpretation-of-plenary-question-time" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of plenary question time"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2020</h2><article class="update topic-data" id="2020-11-20-parlamint-grants-for-thirteen-more-parliaments">
         <div class="update-meta">
           <time datetime="2020-11-20">2020-11-20</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><button type="button" class="type-badge update-more" aria-expanded="false">+8 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint grants for thirteen more parliaments</h3>
         <p class="update-text">ParlaMint approved 13 proposals from its call of 2020-10-26 to add corpora to the collection, for the parliaments of Belgium, Czechia, Denmark, France, Hungary, Iceland, Italy, Latvia, Lithuania, the Netherlands, Romania, Türkiye and the UK, with delivery due on 2021-03-30.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.clarin.eu/content/parlamint-call-new-languages" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN call page</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-11-20-parlamint-grants-for-thirteen-more-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint grants for thirteen more parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update" id="2020-04-10-tender-for-a-media-asset-management-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2020</h2><article class="update topic-video" id="2020-04-10-tender-for-a-media-asset-management-system">
         <div class="update-meta">
           <time datetime="2020-04-10">2020-04-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Tender for a media asset management system</h3>
         <p class="update-text">The Chamber tendered a four-year framework agreement with one supplier for a professional audiovisual media asset management (MAM) solution and related services. It awarded the contract to Videohouse on 2021-10-19, out of five offers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/170783-2020" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED contract notice</span></a><a class="btn-link update-source" href="https://ted.europa.eu/en/notice/-/detail/541504-2021" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">TED award notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-04-10-tender-for-a-media-asset-management-system" title="Copy link to this update" aria-label="Copy link to the update Tender for a media asset management system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2018</h2><article class="update" id="2018-07-19-rules-make-committee-streaming-and-video-mandatory">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2018</h2><article class="update topic-video" id="2018-07-19-rules-make-committee-streaming-and-video-mandatory">
         <div class="update-meta">
           <time datetime="2018-07-19">2018-07-19</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Rules make committee streaming and video mandatory</h3>
         <p class="update-text">The plenary adopted a change to the Rules under which a digital record, an audio and video recording, of the public meetings of the standing and temporary committees is published on the internet next to the verbatim and summary records. Streaming and recording, until then optional for the Chamber, became mandatory; the proposal foresaw a free audio and video archive with references to agenda items and speakers.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/showpage.cfm?section=/flwb&amp;language=fr&amp;cfm=/site/wwwcfm/flwb/flwbn.cfm?lang=F&amp;legislat=54&amp;dossierID=2805" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber dossier 54K2805</span></a><a class="btn-link update-source" href="https://www.dekamer.be/FLWB/PDF/54/2805/54K2805001.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber proposal DOC 54 2805/001</span></a><a class="btn-link update-source" href="https://www.lachambre.be/FLWB/PDF/54/2805/54K2805002.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber committee report DOC 54 2805/002</span></a></div><a class="findings-copy-link update-copy-link" href="../#2018-07-19-rules-make-committee-streaming-and-video-mandatory" title="Copy link to this update" aria-label="Copy link to the update Rules make committee streaming and video mandatory"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update" id="2017-07-18-working-group-backs-committee-streaming-and-open-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2017</h2><article class="update topic-video" id="2017-07-18-working-group-backs-committee-streaming-and-open-data">
         <div class="update-meta">
           <time datetime="2017-07-18">2017-07-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Working group backs committee streaming and open data</h3>
         <p class="update-text">The Chamber&#39;s working group on political renewal (politieke vernieuwing, renouveau politique) reported its conclusions: audio and video streaming of committee work, an agreement in principle on a video archive to complement the verbatim records of committees, an improved website, an app like the Dutch House&#39;s, and access to the Chamber&#39;s data for external users (open data).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.dekamer.be/FLWB/PDF/54/2584/54K2584001.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber working group report DOC 54 2584/001</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-07-18-working-group-backs-committee-streaming-and-open-data" title="Copy link to this update" aria-label="Copy link to the update Working group backs committee streaming and open data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update" id="2016-12-committee-streaming-planned-in-the-forum-rooms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2016</h2><article class="update topic-video" id="2016-12-committee-streaming-planned-in-the-forum-rooms">
         <div class="update-meta">
           <time datetime="2016-12">2016-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Committee streaming planned in the Forum rooms</h3>
         <p class="update-text">In 2016-10 the Chamber moved into the new Forum building, whose six committee rooms have multimedia equipment; until then committee meetings could be streamed from one room only. Live streaming was to become possible from several rooms in the following months.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/pdf_sections/pri/magazine/018_Magazine_FR.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber magazine 18</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-12-committee-streaming-planned-in-the-forum-rooms" title="Copy link to this update" aria-label="Copy link to the update Committee streaming planned in the Forum rooms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update" id="2016-11-30-enriched-chamber-proceedings-1848-1914-at-dans">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update topic-data" id="2016-11-30-enriched-chamber-proceedings-1848-1914-at-dans">
         <div class="update-meta">
           <time datetime="2016-11-30">2016-11-30</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Enriched Chamber proceedings 1848–1914 at DANS</h3>
         <p class="update-text">K. Beelen, M. Marx and J. Lemmers (University of Amsterdam) published the enriched proceedings of the Belgian Chamber of Representatives from 1848 to 1914 at DANS, as XML files of the proceedings and of the members with an RNC schema. The data files are restricted and released on request.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://doi.org/10.17026/dans-27p-v4vk" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">DANS dataset record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-11-30-enriched-chamber-proceedings-1848-1914-at-dans" title="Copy link to this update" aria-label="Copy link to the update Enriched Chamber proceedings 1848–1914 at DANS"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2016-11-08-open-data-beta-site-with-test-data">
+      </article></div><div class="updates-cell"><article class="update topic-data" id="2016-11-08-open-data-beta-site-with-test-data">
         <div class="update-meta">
           <time datetime="2016-11-08">2016-11-08</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Open data beta site with test data</h3>
         <p class="update-text">The Chamber opened data.lachambre.be as part of its open data strategy: a beta REST API (XML and JSON) in a conceptual phase, aimed at developers and serving test data, in version 0.0.6 of 2016-11-08. The datasets planned first were written questions, legislative files, interpellations and oral questions, political actors and bodies, and the reports and agendas of meetings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://data.lachambre.be" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">data.lachambre.be notice</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-11-08-open-data-beta-site-with-test-data" title="Copy link to this update" aria-label="Copy link to the update Open data beta site with test data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update" id="2012-chamber-ends-its-videohouse-filming-contract">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2012</h2><article class="update topic-video" id="2012-chamber-ends-its-videohouse-filming-contract">
         <div class="update-meta">
           <time datetime="2012">2012</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Chamber ends its Videohouse filming contract</h3>
         <p class="update-text">Among its cost-saving measures for 2012 and 2013, the College of Quaestors ended the contract with Videohouse for filming the debates of plenary sittings and committee meetings. The plenary sittings had been recorded since 2002-01 by a six-camera system whose images a private company produced and television channels could take free of charge.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/pdf_sections/publications/annualreport/RAPPORT_ANNUEL_2012_FR.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber annual report 2010–2012</span></a><a class="btn-link update-source" href="https://www.lachambre.be/kvvcr/pdf_sections/publications/annualreport/La%20Chambre%20et%20la%20presse.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Chamber annual report 2010–2012, chapter on the press</span></a></div><a class="findings-copy-link update-copy-link" href="../#2012-chamber-ends-its-videohouse-filming-contract" title="Copy link to this update" aria-label="Copy link to the update Chamber ends its Videohouse filming contract"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2010</h2><article class="update" id="2010-07-16-senate-prepares-a-new-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2010</h2><article class="update topic-websites" id="2010-07-16-senate-prepares-a-new-website">
         <div class="update-meta">
           <time datetime="2010-07-16">2010-07-16</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Senate prepares a new website</h3>
         <p class="update-text">The Senate&#39;s communication service reported that, after improvements to the existing website (search function, news items, photos), a new, more attractive and easier to use website was in preparation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.senate.be/zoek/statistieken/2009-2010-fr.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Senate activity statistics 2009–2010</span></a></div><a class="findings-copy-link update-copy-link" href="../#2010-07-16-senate-prepares-a-new-website" title="Copy link to this update" aria-label="Copy link to the update Senate prepares a new website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2010-07-16-senate-plenary-video-clipped-by-speaker">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2010-07-16-senate-plenary-video-clipped-by-speaker">
         <div class="update-meta">
           <time datetime="2010-07-16">2010-07-16</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BE/" data-code="BE" title="Show only the updates concerning Belgian Federal Parliament">BE</a><span class="update-parliament">Belgian Federal Parliament</span></span>
         </div>
         <h3 class="update-title">Senate plenary video clipped by speaker</h3>
@@ -363,7 +391,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

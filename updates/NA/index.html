@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Namibia">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the Parliament of Namibia: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/NA/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NA.jpg?v=13d7b03058">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-NA.jpg?v=8c7ef843b1">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Namibia, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Namibia">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the Parliament of Namibia: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NA.jpg?v=13d7b03058">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-NA.jpg?v=8c7ef843b1">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,83 +198,92 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update" id="2026-11-03-sign-language-interpretation-of-national-assembly-sittings">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2026</h2><article class="update topic-video" id="2026-11-03-sign-language-interpretation-of-national-assembly-sittings">
         <div class="update-meta">
           <time datetime="2026-11-03">2026-11-03</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Subtitles &amp; Sign Language</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">Sign language interpretation of National Assembly sittings</h3>
         <p class="update-text">The National Assembly began broadcasting its regular sittings with simultaneous sign language interpretation; before, interpreters were provided only at major events such as the opening of Parliament and the State of the Nation Address.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.namibian.com.na/parliament-gets-sign-language-interpreters/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Namibian report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-11-03-sign-language-interpretation-of-national-assembly-sittings" title="Copy link to this update" aria-label="Copy link to the update Sign language interpretation of National Assembly sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-17-parliamentary-library-plans-dspace-archive-of-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-record" id="2025-06-17-parliamentary-library-plans-dspace-archive-of-debates">
         <div class="update-meta">
           <time datetime="2025-06-17">2025-06-17</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">Parliamentary Library plans DSpace archive of debates</h3>
         <p class="update-text">Opening the conference of the Association of Parliamentary Libraries of Eastern and Southern Africa (APLESA) in Swakopmund, the Speaker named the digitisation of historical records, committee reports and debates on a DSpace platform among the Parliamentary Library&#39;s initiatives. The Brief reported it as a planned central digital archive under the National Assembly Strategic Plan 2023–2027 and the e-Parliament Strategy, without a timeline.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://thebrief.com.na/2025/06/namibia-to-digitise-parliamentary-records/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">The Brief article</span></a><a class="btn-link update-source" href="https://neweralive.na/african-parliaments-urged-to-embrace-digital-shift/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Era article of 2025-06-18</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-17-parliamentary-library-plans-dspace-archive-of-debates" title="Copy link to this update" aria-label="Copy link to the update Parliamentary Library plans DSpace archive of debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update has-image" id="2025-05-07-nbc-plans-a-dedicated-parliamentary-television-channel" style="--image-width:800;--image-height:600">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-video has-image" id="2025-05-07-nbc-plans-a-dedicated-parliamentary-television-channel" style="--image-width:800;--image-height:600">
         <a class="update-image" href="https://www.parliament.na/wp-content/uploads/2025/05/Vote-29-Information.pdf" target="_blank" rel="noopener" title="ICT ministry budget motivation" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/1ad2241f5271.webp" width="800" height="600" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-05-07">2025-05-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">NBC plans a dedicated parliamentary television channel</h3>
         <p class="update-text">In its budget motivation for 2025/2026, the Ministry of Information and Communication Technology announced that the Namibian Broadcasting Corporation (NBC) would introduce a television channel for the proceedings of the National Assembly and the National Council and would look at broadcasting the proceedings on radio. The Windhoek Express reported a launch of the channels by 2026-03-31.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.na/wp-content/uploads/2025/05/Vote-29-Information.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ICT ministry budget motivation</span></a><a class="btn-link update-source" href="https://www.we.com.na/government-we/big-bucks-for-state-media2025-05-09" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Windhoek Express article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-07-nbc-plans-a-dedicated-parliamentary-television-channel" title="Copy link to this update" aria-label="Copy link to the update NBC plans a dedicated parliamentary television channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-15-e-parliament-strategy-plans-live-streaming-and-parliament-radio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-video" id="2022-12-15-e-parliament-strategy-plans-live-streaming-and-parliament-radio">
         <div class="update-meta">
           <time datetime="2022-12-15">2022-12-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">e-Parliament Strategy plans live streaming and Parliament Radio</h3>
         <p class="update-text">The Speaker launched the Namibia e-Parliament Strategy 2022–2027, prepared with the World Bank. It plans chamber systems in both Houses for virtual sittings and live streaming, the digitisation of library holdings and parliamentary documents onto a searchable portal, and a Parliament Radio linked to rural radio stations.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.na/namibias-e-parliament-strategy-launched/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a><a class="btn-link update-source" href="https://www.parliament.na/wp-content/uploads/2022/12/Namibia-e-Parliament-Strategy-04-Dec-2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Namibia e-Parliament Strategy 2022–2027</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-15-e-parliament-strategy-plans-live-streaming-and-parliament-radio" title="Copy link to this update" aria-label="Copy link to the update e-Parliament Strategy plans live streaming and Parliament Radio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update" id="2021-07-22-revamped-parliament-website-adds-live-streams-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2021</h2><article class="update topic-video" id="2021-07-22-revamped-parliament-website-adds-live-streams-of-sittings">
         <div class="update-meta">
           <time datetime="2021-07-22">2021-07-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">Revamped parliament website adds live streams of sittings</h3>
         <p class="update-text">The Speaker launched the revamped parliament website, built with support from the Konrad Adenauer Stiftung and hosted by the Office of the Prime Minister. It offers bills and a bill tracker, and the Secretariat announced live streams of the sittings directly on the website.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parliament.na/revamped-parliament-website-launched-22-july-2021/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliament news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-07-22-revamped-parliament-website-adds-live-streams-of-sittings" title="Copy link to this update" aria-label="Copy link to the update Revamped parliament website adds live streams of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update" id="2020-all-sittings-streamed-live-on-youtube-and-facebook">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2020</h2><article class="update topic-video" id="2020-all-sittings-streamed-live-on-youtube-and-facebook">
         <div class="update-meta">
           <time datetime="2020">2020</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">All sittings streamed live on YouTube and Facebook</h3>
         <p class="update-text">With the digital conference system installed in the chamber in 2020, the Parliament streams every sitting live and in full on Facebook and YouTube. TV channels, which earlier recorded and broadcast only parts of sittings, take its HD feed.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.ipu.org/innovation-tracker/story/digital-first-chamber-more-open-greener-parliament-in-namibia" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">IPU Innovation Tracker interview</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-all-sittings-streamed-live-on-youtube-and-facebook" title="Copy link to this update" aria-label="Copy link to the update All sittings streamed live on YouTube and Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update" id="2019-09-10-nbc-ends-live-broadcasts-of-parliamentary-proceedings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">September 2019</h2><article class="update topic-video" id="2019-09-10-nbc-ends-live-broadcasts-of-parliamentary-proceedings">
         <div class="update-meta">
           <time datetime="2019-09-10">2019-09-10</time>
           <span class="update-type update-type-discontinued">Discontinued</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">NBC ends live broadcasts of parliamentary proceedings</h3>
         <p class="update-text">Citing its finances, the Namibian Broadcasting Corporation (NBC) switched off its live cameras in parliament and ended the live broadcast of the proceedings on NBC 2. It announced a condensed edition of the proceedings on the following day instead and closed four of its other TV channels.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://neweralive.na/nbc-announces-sweeping-austerity/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Era article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-09-10-nbc-ends-live-broadcasts-of-parliamentary-proceedings" title="Copy link to this update" aria-label="Copy link to the update NBC ends live broadcasts of parliamentary proceedings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update" id="2017-05-19-parliament-website-relaunched-with-annotated-laws-database">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2017</h2><article class="update topic-websites" id="2017-05-19-parliament-website-relaunched-with-annotated-laws-database">
         <div class="update-meta">
           <time datetime="2017-05-19">2017-05-19</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">Parliament website relaunched with annotated laws database</h3>
         <p class="update-text">The Speaker launched a redesigned parliament website with a database of all annotated laws and regulations in force, prepared under the EU-funded Parliamentary Support Programme (2012–2017) with the Legal Assistance Centre and LexisNexis.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://neweralive.na/parliament-launches-user-friendly-website/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">New Era article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-05-19-parliament-website-relaunched-with-annotated-laws-database" title="Copy link to this update" aria-label="Copy link to the update Parliament website relaunched with annotated laws database"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update" id="2013-10-15-nbc-2-broadcasts-national-assembly-sittings-live">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2013</h2><article class="update topic-video" id="2013-10-15-nbc-2-broadcasts-national-assembly-sittings-live">
         <div class="update-meta">
           <time datetime="2013-10-15">2013-10-15</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../NA/" data-code="NA" title="Show only the updates concerning Parliament of Namibia">NA</a><span class="update-parliament">Parliament of Namibia</span></span>
         </div>
         <h3 class="update-title">NBC 2 broadcasts National Assembly sittings live</h3>
@@ -282,7 +301,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

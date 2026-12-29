@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: General Council of Andorra">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the General Council of Andorra: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/AD/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AD.jpg?v=ccea911471">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-AD.jpg?v=64634edce8">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the General Council of Andorra, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: General Council of Andorra">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the General Council of Andorra: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AD.jpg?v=ccea911471">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-AD.jpg?v=64634edce8">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,82 +198,91 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update" id="2026-02-09-rtva-opens-a-section-for-the-consell-general">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-video" id="2026-02-09-rtva-opens-a-section-for-the-consell-general">
         <div class="update-meta">
           <time datetime="2026-02-09">2026-02-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">RTVA opens a section for the Consell General</h3>
         <p class="update-text">The public broadcaster RTVA opened Canal Consell (rtva.ad/canalconsell), a section that collects the recordings of the plenary sittings with news, press conferences and reports on the Consell General. The sitting recordings are the same as in the Consell General&#39;s own video archive.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rtva.ad/noticies/politica/rtva-estrena-un-espai-dedicat-integrament-al-consell-general" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RTVA news article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-02-09-rtva-opens-a-section-for-the-consell-general" title="Copy link to this update" aria-label="Copy link to the update RTVA opens a section for the Consell General"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-08-electronic-office-relaunched-with-a-new-design">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-websites" id="2024-10-08-electronic-office-relaunched-with-a-new-design">
         <div class="update-meta">
           <time datetime="2024-10-08">2024-10-08</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Electronic office relaunched with a new design</h3>
         <p class="update-text">The Consell General put a redesigned electronic office (seu.consellgeneral.ad) online, with its contents reorganised. The office publishes the parliament&#39;s official notices; as of 2026-11 these include the Butlletí del Consell General and the minutes (actes) of the plenary sittings from 2023.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/ca/noticies/acords-de-la-junta-de-presidents-7oct2024" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Consell General news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-08-electronic-office-relaunched-with-a-new-design" title="Copy link to this update" aria-label="Copy link to the update Electronic office relaunched with a new design"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update" id="2023-12-21-transcribed-historical-minutes-from-1289-go-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2023</h2><article class="update topic-record" id="2023-12-21-transcribed-historical-minutes-from-1289-go-online">
         <div class="update-meta">
           <time datetime="2023-12-21">2023-12-21</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Transcribed historical minutes from 1289 go online</h3>
         <p class="update-text">The Consell General started a project to transcribe its handwritten historical minutes (actes) and related documents and publish them online, beginning with nineteen documents from 1289 to 1419 in its section consellgeneral.ad/actes-historiques. A team of paleographers led by the historian Jordi Guillamet works through the archive funds over several years.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/ca/noticies/el-consell-general-inicia-la-transcripcio-de-les-actes-historiques" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Consell General news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-12-21-transcribed-historical-minutes-from-1289-go-online" title="Copy link to this update" aria-label="Copy link to the update Transcribed historical minutes from 1289 go online"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update" id="2023-01-18-context-contracted-to-transcribe-sitting-audio-in-2023">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2023</h2><article class="update topic-record" id="2023-01-18-context-contracted-to-transcribe-sitting-audio-in-2023">
         <div class="update-meta">
           <time datetime="2023-01-18">2023-01-18</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Context contracted to transcribe sitting audio in 2023</h3>
         <p class="update-text">The Sindicatura awarded the transcription of the audio of the Consell General&#39;s sittings for 2023 to Context, as an urgent direct award at the hourly rate of the 2022 contract with Bornal.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/fitxers/documents/bcg-2023/but011-2023.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Butlletí del Consell General 11/2023</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-01-18-context-contracted-to-transcribe-sitting-audio-in-2023" title="Copy link to this update" aria-label="Copy link to the update Context contracted to transcribe sitting audio in 2023"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update" id="2022-12-22-minutes-of-recorded-sittings-may-omit-the-debates">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2022</h2><article class="update topic-record" id="2022-12-22-minutes-of-recorded-sittings-may-omit-the-debates">
         <div class="update-meta">
           <time datetime="2022-12-22">2022-12-22</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Minutes of recorded sittings may omit the debates</h3>
         <p class="update-text">The Consell General approved rules on its electronic administration. Public sittings are recorded and the recording is attached to the minutes (acta), which may leave out the transcription of the debates and refer to the recording instead. The rules also set up the electronic office (seu electrònica) that publishes the official publications.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/fitxers/documents/bcg-2022/but159-2022%20Bases%20reguladores%20de%20l2019Administracio%20electronica%20del%20Consell%20General.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Butlletí del Consell General 159/2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-12-22-minutes-of-recorded-sittings-may-omit-the-debates" title="Copy link to this update" aria-label="Copy link to the update Minutes of recorded sittings may omit the debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update" id="2022-04-07-bornal-contracted-to-transcribe-the-sitting-audio">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2022</h2><article class="update topic-record" id="2022-04-07-bornal-contracted-to-transcribe-the-sitting-audio">
         <div class="update-meta">
           <time datetime="2022-04-07">2022-04-07</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Transcripts &amp; Minutes</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Bornal contracted to transcribe the sitting audio</h3>
         <p class="update-text">After a national tender called on 2022-02-16, the Sindicatura awarded the transcription of the audio of the Consell General&#39;s sittings to Bornal for one year, renewable yearly, paid per transcribed hour of audio.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/fitxers/documents/bcg-2022/but046-2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Butlletí del Consell General 46/2022</span></a><a class="btn-link update-source" href="https://www.consellgeneral.ad/fitxers/documents/bcg-2022/but023-2022.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Butlletí del Consell General 23/2022</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-04-07-bornal-contracted-to-transcribe-the-sitting-audio" title="Copy link to this update" aria-label="Copy link to the update Bornal contracted to transcribe the sitting audio"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update" id="2019-02-07-rules-of-procedure-allow-reuse-of-parliamentary-information">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2019</h2><article class="update topic-data" id="2019-02-07-rules-of-procedure-allow-reuse-of-parliamentary-information">
         <div class="update-meta">
           <time datetime="2019-02-07">2019-02-07</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Rules of Procedure allow reuse of parliamentary information</h3>
         <p class="update-text">The Consell General adopted new Rules of Procedure (Reglament del Consell General) with a title on transparency: the Consell publishes information on its organisation and activities in formats that allow data processing, and anyone may reuse it for any lawful purpose without altering its meaning, citing the source and the date of the last update. The Rules took effect after their publication in the BOPA of 2019-02-27; the Rules of 2026-06-04 keep the clause.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.consellgeneral.ad/fitxers/documents/lleis-2019/reglament-del-consell-general" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BOPA 22/2019, Reglament del Consell General</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-02-07-rules-of-procedure-allow-reuse-of-parliamentary-information" title="Copy link to this update" aria-label="Copy link to the update Rules of Procedure allow reuse of parliamentary information"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update" id="2014-03-04-website-relaunch-adds-on-demand-sitting-videos">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update topic-video" id="2014-03-04-website-relaunch-adds-on-demand-sitting-videos">
         <div class="update-meta">
           <time datetime="2014-03-04">2014-03-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">Website relaunch adds on-demand sitting videos</h3>
         <p class="update-text">The Consell General presented its rebuilt website (consellgeneral.ad). Among its new features are an on-demand television channel with the recordings of the sittings, a search of the online information and the PDFs, a newsletter and requests for information. The site runs on free software and is maintained by the Consell&#39;s own staff.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://elperiodic.ad/uncategorized/el-consell-general-destina-32715-per-a-la-renovaci-del-seu-web/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">El Periòdic d&#39;Andorra article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2014-03-04-website-relaunch-adds-on-demand-sitting-videos" title="Copy link to this update" aria-label="Copy link to the update Website relaunch adds on-demand sitting videos"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update" id="2011-10-12-rtva-takes-over-production-of-sitting-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2011</h2><article class="update topic-video" id="2011-10-12-rtva-takes-over-production-of-sitting-broadcasts">
         <div class="update-meta">
           <time datetime="2011-10-12">2011-10-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../AD/" data-code="AD" title="Show only the updates concerning General Council of Andorra">AD</a><span class="update-parliament">General Council of Andorra</span></span>
         </div>
         <h3 class="update-title">RTVA takes over production of sitting broadcasts</h3>
@@ -281,7 +300,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

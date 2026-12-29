@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Tuvalu">
   <meta property="og:description" content="2 updates on video technology, transcripts and open data of the Parliament of Tuvalu: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/TV/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TV.jpg?v=f59fa77e0d">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-TV.jpg?v=2cfc6ff77a">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Tuvalu, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Tuvalu">
   <meta name="twitter:description" content="2 updates on video technology, transcripts and open data of the Parliament of Tuvalu: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TV.jpg?v=f59fa77e0d">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-TV.jpg?v=2cfc6ff77a">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,19 +198,21 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update" id="2019-11-27-tuvalu-tv-streams-parliament-live-on-facebook">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">November 2019</h2><article class="update topic-video" id="2019-11-27-tuvalu-tv-streams-parliament-live-on-facebook">
         <div class="update-meta">
           <time datetime="2019-11-27">2019-11-27</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TV/" data-code="TV" title="Show only the updates concerning Parliament of Tuvalu">TV</a><span class="update-parliament">Parliament of Tuvalu</span></span>
         </div>
         <h3 class="update-title">Tuvalu.TV streams Parliament live on Facebook</h3>
         <p class="update-text">The proceedings of Tuvalu&#39;s Parliament were streamed live for the first time, on the Facebook page Tuvalu.TV, by staff of the Tuvalu Broadcasting Corporation (TVBC) after two months of training. The livestream preceded the launch of TVBC&#39;s digital TV platform in 2019-12.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.rnz.co.nz/international/pacific-news/404419/tuvalu-parliament-sessions-go-live" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">RNZ Pacific report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-11-27-tuvalu-tv-streams-parliament-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update Tuvalu.TV streams Parliament live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update" id="2015-01-01-broadcasting-act-requires-tvbc-coverage-of-parliament">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2015</h2><article class="update topic-video" id="2015-01-01-broadcasting-act-requires-tvbc-coverage-of-parliament">
         <div class="update-meta">
           <time datetime="2015-01-01">2015-01-01</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../TV/" data-code="TV" title="Show only the updates concerning Parliament of Tuvalu">TV</a><span class="update-parliament">Parliament of Tuvalu</span></span>
         </div>
         <h3 class="update-title">Broadcasting Act requires TVBC coverage of Parliament</h3>
@@ -218,7 +230,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

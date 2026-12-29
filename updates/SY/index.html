@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: People&#x27;s Assembly of Syria">
   <meta property="og:description" content="4 updates on video technology, transcripts and open data of the People&#x27;s Assembly of Syria: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/SY/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SY.jpg?v=7e91770092">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-SY.jpg?v=7adacb029d">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the People&#x27;s Assembly of Syria, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: People&#x27;s Assembly of Syria">
   <meta name="twitter:description" content="4 updates on video technology, transcripts and open data of the People&#x27;s Assembly of Syria: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SY.jpg?v=7e91770092">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-SY.jpg?v=7adacb029d">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,37 +198,41 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update" id="2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">July 2026</h2><article class="update topic-video" id="2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast">
         <div class="update-meta">
           <time datetime="2026-07-30">2026-07-30</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SY/" data-code="SY" title="Show only the updates concerning People&#39;s Assembly of Syria">SY</a><span class="update-parliament">People&#39;s Assembly of Syria</span></span>
         </div>
         <h3 class="update-title">Rules of procedure make sittings public and broadcast</h3>
         <p class="update-text">The People&#39;s Assembly adopted its rules of procedure of 231 articles. Sittings are public and are broadcast by the means the Assembly&#39;s bureau decides; a broadcast can be stopped on a reasoned request, and a secret sitting can be held for reasons of national security. A member said that the rules oblige the Assembly to broadcast all sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://aawsat.com/node/5301670" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Asharq Al-Awsat report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-30-rules-of-procedure-make-sittings-public-and-broadcast" title="Copy link to this update" aria-label="Copy link to the update Rules of procedure make sittings public and broadcast"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><article class="update" id="2026-07-12-assembly-streams-its-sittings-live-on-facebook">
+      </article></div><div class="updates-cell"><article class="update topic-video" id="2026-07-12-assembly-streams-its-sittings-live-on-facebook">
         <div class="update-meta">
           <time datetime="2026-07-12">2026-07-12</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SY/" data-code="SY" title="Show only the updates concerning People&#39;s Assembly of Syria">SY</a><span class="update-parliament">People&#39;s Assembly of Syria</span></span>
         </div>
         <h3 class="update-title">Assembly streams its sittings live on Facebook</h3>
         <p class="update-text">The People&#39;s Assembly streamed its first sitting live on its official Facebook page and posted the link in its Telegram channel; it streamed the legislative sitting of 2026-11-09 the same way. The Facebook page shows the recordings only after login, so they cannot be retrieved without an account.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://t.me/syriapam/8838" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly Telegram post</span></a><a class="btn-link update-source" href="https://t.me/syriapam/9410" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Assembly Telegram post of 2026-11-09</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-07-12-assembly-streams-its-sittings-live-on-facebook" title="Copy link to this update" aria-label="Copy link to the update Assembly streams its sittings live on Facebook"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update" id="2026-06-08-assembly-digitises-laws-and-minutes-since-1919">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2026</h2><article class="update topic-record" id="2026-06-08-assembly-digitises-laws-and-minutes-since-1919">
         <div class="update-meta">
           <time datetime="2026-06-08">2026-06-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SY/" data-code="SY" title="Show only the updates concerning People&#39;s Assembly of Syria">SY</a><span class="update-parliament">People&#39;s Assembly of Syria</span></span>
         </div>
         <h3 class="update-title">Assembly digitises laws and minutes since 1919</h3>
         <p class="update-text">A source in the People&#39;s Assembly told Enab Baladi that the Assembly is archiving the laws, the minutes of sittings and the deliberations since 1919 in digital form. Staff moved to the documentation department re-type minutes, because parts of the earlier paper and electronic archive are missing. The article does not say whether the records will be published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.enabbaladi.net/811661/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Enab Baladi article</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-06-08-assembly-digitises-laws-and-minutes-since-1919" title="Copy link to this update" aria-label="Copy link to the update Assembly digitises laws and minutes since 1919"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2024</h2><article class="update" id="2024-07-17-syria-report-database-holds-assembly-minutes-2014-2019">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2024</h2><article class="update topic-data" id="2024-07-17-syria-report-database-holds-assembly-minutes-2014-2019">
         <div class="update-meta">
           <time datetime="2024-07-17">2024-07-17</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../SY/" data-code="SY" title="Show only the updates concerning People&#39;s Assembly of Syria">SY</a><span class="update-parliament">People&#39;s Assembly of Syria</span></span>
         </div>
         <h3 class="update-title">Syria Report database holds Assembly minutes 2014–2019</h3>
@@ -236,7 +250,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

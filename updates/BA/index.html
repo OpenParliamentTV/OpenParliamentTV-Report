@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliamentary Assembly of Bosnia and Herzegovina">
   <meta property="og:description" content="11 updates on video technology, transcripts and open data of the Parliamentary Assembly of Bosnia and Herzegovina: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/BA/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BA.jpg?v=c4c833f2c5">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-BA.jpg?v=ba19d5687b">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliamentary Assembly of Bosnia and Herzegovina, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliamentary Assembly of Bosnia and Herzegovina">
   <meta name="twitter:description" content="11 updates on video technology, transcripts and open data of the Parliamentary Assembly of Bosnia and Herzegovina: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BA.jpg?v=c4c833f2c5">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-BA.jpg?v=ba19d5687b">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,103 +198,114 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update" id="2026-12-10-contract-awarded-for-a-new-parliament-website">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2026</h2><article class="update topic-websites" id="2026-12-10-contract-awarded-for-a-new-parliament-website">
         <div class="update-meta">
           <time datetime="2026-12-10">2026-12-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Contract awarded for a new parliament website</h3>
         <p class="update-text">The Secretariat awarded IT Odjel d.o.o. of Mostar the contract for building a new website of the Parliamentary Assembly, after an open tender published on 2026-11-03. The website parlament.ba holds the stenogram PDFs and the audio recordings of the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.ba/data/dokumenti/javne-nabavke/101226%20odluka%20o%20izboru%20-%20web%20stranica%20psbih.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Secretariat award decision</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-12-10-contract-awarded-for-a-new-parliament-website" title="Copy link to this update" aria-label="Copy link to the update Contract awarded for a new parliament website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update" id="2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2026</h2><article class="update topic-ai" id="2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings">
         <div class="update-meta">
           <time datetime="2026-08-05">2026-08-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">AI roadmap plans AI transcription of sittings</h3>
         <p class="update-text">The Parliamentary Assembly adopted a roadmap for the use of artificial intelligence, prepared with the support of UNDP. Its first pilot projects are to cover AI-supported transcription of the sittings, media analysis, language and editorial support, and assistants for the Secretariat.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.undp.org/bosnia-herzegovina/news/parliamentary-assembly-bosnia-and-herzegovina-lays-foundation-responsible-use-artificial-intelligence" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-08-05-ai-roadmap-plans-ai-transcription-of-sittings" title="Copy link to this update" aria-label="Copy link to the update AI roadmap plans AI transcription of sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2025</h2><article class="update topic-data has-image" id="2025-10-01-eurospeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/bb63b357070e.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2025-10-01">2025-10-01</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../BG/" data-code="BG" title="Show only the updates concerning Bulgarian National Assembly">BG</a><a class="type-badge update-code" href="../DE/" data-code="DE" title="Show only the updates concerning German Bundestag">DE</a><a class="type-badge update-code" href="../DK/" data-code="DK" title="Show only the updates concerning Danish Parliament">DK</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><button type="button" class="type-badge update-more" aria-expanded="false">+17 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../FI/" data-code="FI" title="Show only the updates concerning Parliament of Finland">FI</a><a class="type-badge update-code" href="../FR/" data-code="FR" title="Show only the updates concerning Parliament of France">FR</a><a class="type-badge update-code" href="../GB/" data-code="GB" title="Show only the updates concerning UK Parliament">GB</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../IS/" data-code="IS" title="Show only the updates concerning Icelandic Parliament">IS</a><a class="type-badge update-code" href="../IT/" data-code="IT" title="Show only the updates concerning Italian Parliament">IT</a><a class="type-badge update-code" href="../LT/" data-code="LT" title="Show only the updates concerning Seimas of Lithuania">LT</a><a class="type-badge update-code" href="../LV/" data-code="LV" title="Show only the updates concerning Saeima of Latvia">LV</a><a class="type-badge update-code" href="../MT/" data-code="MT" title="Show only the updates concerning House of Representatives of Malta">MT</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../SI/" data-code="SI" title="Show only the updates concerning National Assembly of Slovenia">SI</a><a class="type-badge update-code" href="../SK/" data-code="SK" title="Show only the updates concerning National Council of Slovakia">SK</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">EuroSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published EuroSpeech on Hugging Face: recordings of 22 European parliaments cut into utterances of 3–20 seconds and aligned with the transcripts, each with the source recording and its start and end time. For bicameral parliaments it covers one chamber: the House of Representatives (BA), the Bundestag with its committees (DE), the Sénat (FR), the House of Commons with Westminster Hall (GB), the Senate (IT) and the National Assembly (SI).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2510.00514" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-10-01-eurospeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update EuroSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update" id="2023-11-08-web-streaming-contract-for-the-great-hall">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2023</h2><article class="update topic-video" id="2023-11-08-web-streaming-contract-for-the-great-hall">
         <div class="update-meta">
           <time datetime="2023-11-08">2023-11-08</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Web streaming contract for the Great Hall</h3>
         <p class="update-text">The Secretariat awarded Audio Video Consulting of Sarajevo the contract for web streaming from the Great Hall (Velika sala) of the parliament building.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.ba/data/dokumenti/javne-nabavke/081123_odluka%20o%20izboru%20najpovoljnijeg%20ponudjaca_web%20streaming%20za%20Veliku%20salu.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Secretariat award decision</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-11-08-web-streaming-contract-for-the-great-hall" title="Copy link to this update" aria-label="Copy link to the update Web streaming contract for the Great Hall"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2023</h2><article class="update topic-data has-image" id="2023-07-04-parlamint-3-0-adds-eleven-parliaments" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener" title="CLARIN.SI news post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/6f021b53c66a.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2023-07-04">2023-07-04</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><a class="type-badge update-code" href="../EE/" data-code="EE" title="Show only the updates concerning Estonian Parliament">EE</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../ES-GA/" data-code="ES-GA" title="Show only the updates concerning Parliament of Galicia, Spain">ES-GA</a><button type="button" class="type-badge update-more" aria-expanded="false">+6 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../NO/" data-code="NO" title="Show only the updates concerning Norwegian Parliament">NO</a><a class="type-badge update-code" href="../PT/" data-code="PT" title="Show only the updates concerning Assembly of the Republic of Portugal">PT</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a><a class="type-badge update-code" href="../SE/" data-code="SE" title="Show only the updates concerning Swedish Riksdag">SE</a><a class="type-badge update-code" href="../UA/" data-code="UA" title="Show only the updates concerning Verkhovna Rada of Ukraine">UA</a></span></span>
         </div>
         <h3 class="update-title">ParlaMint 3.0 adds eleven parliaments</h3>
         <p class="update-text">ParlaMint 3.0 at CLARIN.SI holds 26 corpora, mostly from 2015 to mid-2022: it adds Austria, Bosnia and Herzegovina, Catalonia, Estonia, Galicia, Greece, Norway, Portugal, Serbia, Sweden and Ukraine, and no longer includes Spain and Lithuania. The corpora are also searchable in the CLARIN.SI concordancers (NoSketch Engine, KonText).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="http://hdl.handle.net/11356/1486" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI repository record</span></a><a class="btn-link update-source" href="https://www.clarin.si/info/parlamint-3-0-parliamentary-corpora-release/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CLARIN.SI news post</span></a></div><a class="findings-copy-link update-copy-link" href="../#2023-07-04-parlamint-3-0-adds-eleven-parliaments" title="Copy link to this update" aria-label="Copy link to the update ParlaMint 3.0 adds eleven parliaments"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update has-image" id="2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" style="--image-width:800;--image-height:500">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-data has-image" id="2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://zenodo.org/records/6517698" target="_blank" rel="noopener" title="BiHCorp Zenodo record" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/7203e64a86a2.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2022-05-09">2022-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><a class="type-badge update-code" href="../HR/" data-code="HR" title="Show only the updates concerning Croatian Parliament">HR</a><a class="type-badge update-code" href="../RS/" data-code="RS" title="Show only the updates concerning National Assembly of Serbia">RS</a></span>
         </div>
         <h3 class="update-title">BiHCorp, CROCorp and SRBCorp debate corpora</h3>
         <p class="update-text">Michal Mochtak, Josip Glaurdić and Christophe Lesschaeve published cleaned corpora of parliamentary debates on Zenodo, with metadata on the members and their parties: the Parliamentary Assembly of Bosnia and Herzegovina 1998–2018 (127,000 speeches), the Croatian Parliament 2003–2020 (500,000) and the National Assembly of Serbia 1997–2020 (300,000).</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zenodo.org/records/6517698" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">BiHCorp Zenodo record</span></a><a class="btn-link update-source" href="https://zenodo.org/records/6521373" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">CROCorp Zenodo record</span></a><a class="btn-link update-source" href="https://zenodo.org/records/6521649" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">SRBCorp Zenodo record</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-09-bihcorp-crocorp-and-srbcorp-debate-corpora" title="Copy link to this update" aria-label="Copy link to the update BiHCorp, CROCorp and SRBCorp debate corpora"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update" id="2020-06-18-petition-campaign-for-open-parliamentary-data">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2020</h2><article class="update topic-data" id="2020-06-18-petition-campaign-for-open-parliamentary-data">
         <div class="update-meta">
           <time datetime="2020-06-18">2020-06-18</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Petition campaign for open parliamentary data</h3>
         <p class="update-text">Zašto ne and Javnarasprava.ba started a petition, signed through the Parlametar platform, asking the Parliamentary Assembly and the two entity parliaments to open their data and the documents they withhold. The campaign points out that the parliaments&#39; data cannot be downloaded by machine, so that Parlametar has to check, complete and partly enter it by hand.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zastone.ba/kako-bismo-znali-sta-rade-parlamenti-u-bih-podaci-se-moraju-otvoriti/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Zašto ne news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-06-18-petition-campaign-for-open-parliamentary-data" title="Copy link to this update" aria-label="Copy link to the update Petition campaign for open parliamentary data"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update" id="2019-07-02-parlametar-launched-for-the-parliamentary-assembly">
+      </article></div><div class="updates-cell"><h2 class="updates-group">July 2019</h2><article class="update topic-data" id="2019-07-02-parlametar-launched-for-the-parliamentary-assembly">
         <div class="update-meta">
           <time datetime="2019-07-02">2019-07-02</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Tools &amp; Services</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Parlametar launched for the Parliamentary Assembly</h3>
         <p class="update-text">Javnarasprava.ba and Zašto ne presented Parlametar (parlametar.javnarasprava.ba), built by Danes je nov dan, for the Parliamentary Assembly of Bosnia and Herzegovina. It shows the sittings and each member&#39;s attendance, votes, speeches, questions and initiatives, with analyses of the speeches.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://zastone.ba/javna-rasprava-gradani-sada-na-raspolaganju-imaju-najkompletniji-alat-za-pracenje-rada-parlamenta-bih/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Zašto ne news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2019-07-02-parlametar-launched-for-the-parliamentary-assembly" title="Copy link to this update" aria-label="Copy link to the update Parlametar launched for the Parliamentary Assembly"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update" id="2017-12-12-contracts-for-web-streaming-and-session-recording">
+      </article></div><div class="updates-cell"><h2 class="updates-group">December 2017</h2><article class="update topic-video" id="2017-12-12-contracts-for-web-streaming-and-session-recording">
         <div class="update-meta">
           <time datetime="2017-12-12">2017-12-12</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Contracts for web streaming and session recording</h3>
         <p class="update-text">The Secretariat awarded Audio Video Consulting of Sarajevo two contracts: a web streaming system with hardware and software, and a centralised recording system for the sittings.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.ba/data/dokumenti/javne-nabavke/121217%20odluka%20o%20izboru%20najpovoljnijeg%20ponu%C4%91a%C4%8Da%20-%20web%20streaming%20I.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Secretariat award decision on web streaming</span></a><a class="btn-link update-source" href="https://www.parlament.ba/data/dokumenti/javne-nabavke/121217%20odluka%20o%20izboru%20najpovoljnijeg%20ponu%C4%91a%C4%8Da%20-%20centralizovano%20snim%20sje%20I.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Secretariat award decision on session recording</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-12-12-contracts-for-web-streaming-and-session-recording" title="Copy link to this update" aria-label="Copy link to the update Contracts for web streaming and session recording"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update" id="2016-11-28-relaunched-website-opens-documents-of-all-terms">
+      </article></div><div class="updates-cell"><h2 class="updates-group">November 2016</h2><article class="update topic-websites" id="2016-11-28-relaunched-website-opens-documents-of-all-terms">
         <div class="update-meta">
           <time datetime="2016-11-28">2016-11-28</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Relaunched website opens documents of all terms</h3>
         <p class="update-text">The Parliamentary Assembly opened a redesigned parlament.ba, built with support of the OSCE Mission. Linked to the OWIS document system, it gives access to the documents of the current and all earlier terms; laws, questions and answers and international documents come from the e-Z@k database, and an archive holds biographical data of all members since 1996.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.parlament.ba/Publication/Read/7540" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Parliamentary Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2016-11-28-relaunched-website-opens-documents-of-all-terms" title="Copy link to this update" aria-label="Copy link to the update Relaunched website opens documents of all terms"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2010</h2><article class="update" id="2010-02-03-transcripts-since-1997-to-be-published-online">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2010</h2><article class="update topic-record" id="2010-02-03-transcripts-since-1997-to-be-published-online">
         <div class="update-meta">
           <time datetime="2010-02-03">2010-02-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BA/" data-code="BA" title="Show only the updates concerning Parliamentary Assembly of Bosnia and Herzegovina">BA</a><span class="update-parliament">Parliamentary Assembly of Bosnia and Herzegovina</span></span>
         </div>
         <h3 class="update-title">Transcripts since 1997 to be published online</h3>
@@ -302,7 +323,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

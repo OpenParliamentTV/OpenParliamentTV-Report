@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: House of Assembly of Dominica">
   <meta property="og:description" content="1 update on video technology, transcripts and open data of the House of Assembly of Dominica: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/DM/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DM.jpg?v=f39e1e2c69">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DM.jpg?v=aafdb92b5c">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the House of Assembly of Dominica, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: House of Assembly of Dominica">
   <meta name="twitter:description" content="1 update on video technology, transcripts and open data of the House of Assembly of Dominica: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DM.jpg?v=f39e1e2c69">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DM.jpg?v=aafdb92b5c">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,11 +198,12 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">February 2026</h2><article class="update topic-record has-image" id="2026-02-05-caribbean-parliaments-digitise-records-with-parllink" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://www.popvox.org/blog/digital-parliaments-project-year-one" target="_blank" rel="noopener" title="POPVOX Foundation blog post" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/0ed41dcdce35.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-02-05">2026-02-05</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-record">Digitised Archives</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../BZ/" data-code="BZ" title="Show only the updates concerning National Assembly of Belize">BZ</a><a class="type-badge update-code" href="../DM/" data-code="DM" title="Show only the updates concerning House of Assembly of Dominica">DM</a><a class="type-badge update-code" href="../GD/" data-code="GD" title="Show only the updates concerning Parliament of Grenada">GD</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KN/" data-code="KN" title="Show only the updates concerning National Assembly of Saint Kitts and Nevis">KN</a><a class="type-badge update-code" href="../LC/" data-code="LC" title="Show only the updates concerning Parliament of Saint Lucia">LC</a></span>
         </div>
         <h3 class="update-title">Caribbean parliaments digitise records with ParlLink</h3>
@@ -210,7 +221,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

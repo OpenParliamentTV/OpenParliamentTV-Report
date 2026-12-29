@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Algeria">
   <meta property="og:description" content="9 updates on video technology, transcripts and open data of the Parliament of Algeria: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/DZ/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DZ.jpg?v=c279633357">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-DZ.jpg?v=231cbe46f0">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Algeria, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Algeria">
   <meta name="twitter:description" content="9 updates on video technology, transcripts and open data of the Parliament of Algeria: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DZ.jpg?v=c279633357">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-DZ.jpg?v=231cbe46f0">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,83 +198,92 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">May 2026</h2><article class="update topic-data has-image" id="2026-05-09-worldspeech-aligned-speech-corpus" style="--image-width:800;--image-height:500">
         <a class="update-image" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener" title="ETH Zurich paper on arXiv" aria-hidden="true" tabindex="-1" draggable="false"><img src="../../media/b697777aadfd.webp" width="800" height="500" alt="" loading="lazy"></a>
         <div class="update-meta">
           <time datetime="2026-05-09">2026-05-09</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-data">Open Data &amp; Corpora</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><a class="type-badge update-code" href="../AL/" data-code="AL" title="Show only the updates concerning Parliament of Albania">AL</a><a class="type-badge update-code" href="../AM/" data-code="AM" title="Show only the updates concerning National Assembly of Armenia">AM</a><a class="type-badge update-code" href="../AR/" data-code="AR" title="Show only the updates concerning Argentine National Congress">AR</a><a class="type-badge update-code" href="../AT/" data-code="AT" title="Show only the updates concerning Austrian Parliament">AT</a><button type="button" class="type-badge update-more" aria-expanded="false">+56 more</button><span class="update-codes-rest" hidden><a class="type-badge update-code" href="../AU/" data-code="AU" title="Show only the updates concerning Parliament of Australia">AU</a><a class="type-badge update-code" href="../BH/" data-code="BH" title="Show only the updates concerning National Assembly of Bahrain">BH</a><a class="type-badge update-code" href="../BR/" data-code="BR" title="Show only the updates concerning National Congress of Brazil">BR</a><a class="type-badge update-code" href="../BW/" data-code="BW" title="Show only the updates concerning National Assembly of Botswana">BW</a><a class="type-badge update-code" href="../CL/" data-code="CL" title="Show only the updates concerning National Congress of Chile">CL</a><a class="type-badge update-code" href="../CO/" data-code="CO" title="Show only the updates concerning Congress of Colombia">CO</a><a class="type-badge update-code" href="../CY/" data-code="CY" title="Show only the updates concerning House of Representatives of Cyprus">CY</a><a class="type-badge update-code" href="../CZ/" data-code="CZ" title="Show only the updates concerning Parliament of the Czech Republic">CZ</a><a class="type-badge update-code" href="../EG/" data-code="EG" title="Show only the updates concerning Parliament of Egypt">EG</a><a class="type-badge update-code" href="../ES/" data-code="ES" title="Show only the updates concerning Spanish Parliament">ES</a><a class="type-badge update-code" href="../ES-CT/" data-code="ES-CT" title="Show only the updates concerning Parliament of Catalonia, Spain">ES-CT</a><a class="type-badge update-code" href="../GE/" data-code="GE" title="Show only the updates concerning Parliament of Georgia">GE</a><a class="type-badge update-code" href="../GR/" data-code="GR" title="Show only the updates concerning Hellenic Parliament">GR</a><a class="type-badge update-code" href="../HU/" data-code="HU" title="Show only the updates concerning National Assembly of Hungary">HU</a><a class="type-badge update-code" href="../IE/" data-code="IE" title="Show only the updates concerning Houses of the Oireachtas, Ireland">IE</a><a class="type-badge update-code" href="../IN/" data-code="IN" title="Show only the updates concerning Parliament of India">IN</a><a class="type-badge update-code" href="../IQ/" data-code="IQ" title="Show only the updates concerning Council of Representatives of Iraq">IQ</a><a class="type-badge update-code" href="../JM/" data-code="JM" title="Show only the updates concerning Parliament of Jamaica">JM</a><a class="type-badge update-code" href="../KE/" data-code="KE" title="Show only the updates concerning Parliament of Kenya">KE</a><a class="type-badge update-code" href="../KR/" data-code="KR" title="Show only the updates concerning National Assembly of South Korea">KR</a><a class="type-badge update-code" href="../KW/" data-code="KW" title="Show only the updates concerning National Assembly of Kuwait">KW</a><a class="type-badge update-code" href="../KZ/" data-code="KZ" title="Show only the updates concerning Kurultai of Kazakhstan">KZ</a><a class="type-badge update-code" href="../LI/" data-code="LI" title="Show only the updates concerning Landtag of Liechtenstein">LI</a><a class="type-badge update-code" href="../LK/" data-code="LK" title="Show only the updates concerning Parliament of Sri Lanka">LK</a><a class="type-badge update-code" href="../LU/" data-code="LU" title="Show only the updates concerning Chamber of Deputies of Luxembourg">LU</a><a class="type-badge update-code" href="../MA/" data-code="MA" title="Show only the updates concerning Parliament of Morocco">MA</a><a class="type-badge update-code" href="../MD/" data-code="MD" title="Show only the updates concerning Parliament of Moldova">MD</a><a class="type-badge update-code" href="../ME/" data-code="ME" title="Show only the updates concerning Parliament of Montenegro">ME</a><a class="type-badge update-code" href="../MN/" data-code="MN" title="Show only the updates concerning State Great Hural, Mongolia">MN</a><a class="type-badge update-code" href="../MU/" data-code="MU" title="Show only the updates concerning National Assembly of Mauritius">MU</a><a class="type-badge update-code" href="../MV/" data-code="MV" title="Show only the updates concerning People&#39;s Majlis, Maldives">MV</a><a class="type-badge update-code" href="../MX/" data-code="MX" title="Show only the updates concerning Congress of the Union of Mexico">MX</a><a class="type-badge update-code" href="../MY/" data-code="MY" title="Show only the updates concerning Parliament of Malaysia">MY</a><a class="type-badge update-code" href="../NL/" data-code="NL" title="Show only the updates concerning States General of the Netherlands">NL</a><a class="type-badge update-code" href="../NP/" data-code="NP" title="Show only the updates concerning Federal Parliament of Nepal">NP</a><a class="type-badge update-code" href="../NZ/" data-code="NZ" title="Show only the updates concerning New Zealand Parliament">NZ</a><a class="type-badge update-code" href="../PE/" data-code="PE" title="Show only the updates concerning Congress of the Republic of Peru">PE</a><a class="type-badge update-code" href="../PH/" data-code="PH" title="Show only the updates concerning Congress of the Philippines">PH</a><a class="type-badge update-code" href="../PK/" data-code="PK" title="Show only the updates concerning Parliament of Pakistan">PK</a><a class="type-badge update-code" href="../PL/" data-code="PL" title="Show only the updates concerning Parliament of Poland">PL</a><a class="type-badge update-code" href="../PY/" data-code="PY" title="Show only the updates concerning Congress of Paraguay">PY</a><a class="type-badge update-code" href="../RO/" data-code="RO" title="Show only the updates concerning Parliament of Romania">RO</a><a class="type-badge update-code" href="../RU/" data-code="RU" title="Show only the updates concerning Federal Assembly of Russia">RU</a><a class="type-badge update-code" href="../RW/" data-code="RW" title="Show only the updates concerning Parliament of Rwanda">RW</a><a class="type-badge update-code" href="../SC/" data-code="SC" title="Show only the updates concerning National Assembly of Seychelles">SC</a><a class="type-badge update-code" href="../SL/" data-code="SL" title="Show only the updates concerning Parliament of Sierra Leone">SL</a><a class="type-badge update-code" href="../TH/" data-code="TH" title="Show only the updates concerning National Assembly of Thailand">TH</a><a class="type-badge update-code" href="../TN/" data-code="TN" title="Show only the updates concerning Parliament of Tunisia">TN</a><a class="type-badge update-code" href="../TR/" data-code="TR" title="Show only the updates concerning Grand National Assembly of Türkiye">TR</a><a class="type-badge update-code" href="../TW/" data-code="TW" title="Show only the updates concerning Legislative Yuan, Taiwan">TW</a><a class="type-badge update-code" href="../TZ/" data-code="TZ" title="Show only the updates concerning National Assembly of Tanzania">TZ</a><a class="type-badge update-code" href="../US/" data-code="US" title="Show only the updates concerning United States Congress">US</a><a class="type-badge update-code" href="../UY/" data-code="UY" title="Show only the updates concerning General Assembly of Uruguay">UY</a><a class="type-badge update-code" href="../WS/" data-code="WS" title="Show only the updates concerning Legislative Assembly of Samoa">WS</a><a class="type-badge update-code" href="../ZA/" data-code="ZA" title="Show only the updates concerning Parliament of South Africa">ZA</a><a class="type-badge update-code" href="../ZM/" data-code="ZM" title="Show only the updates concerning National Assembly of Zambia">ZM</a></span></span>
         </div>
         <h3 class="update-title">WorldSpeech aligned speech corpus</h3>
         <p class="update-text">ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://arxiv.org/abs/2605.09167" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">ETH Zurich paper on arXiv</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-05-09-worldspeech-aligned-speech-corpus" title="Copy link to this update" aria-label="Copy link to the update WorldSpeech aligned speech corpus"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update" id="2026-03-15-apn-shown-ai-transcription-of-sitting-recordings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2026</h2><article class="update topic-ai" id="2026-03-15-apn-shown-ai-transcription-of-sitting-recordings">
         <div class="update-meta">
           <time datetime="2026-03-15">2026-03-15</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">APN shown AI transcription of sitting recordings</h3>
         <p class="update-text">The APN Bureau was shown an application by the research centre CERIST that uses artificial intelligence to turn the audio and video recordings of plenary sittings and committee meetings into text, to speed up the preparation of the minutes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.awras.com/%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86-%d9%8a%d8%af%d8%b1%d8%b3-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%b9%d9%84%d9%89-%d8%aa%d9%82%d9%86%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b0/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Awras report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2026-03-15-apn-shown-ai-transcription-of-sitting-recordings" title="Copy link to this update" aria-label="Copy link to the update APN shown AI transcription of sitting recordings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update" id="2025-05-18-council-of-the-nation-relaunches-its-website">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2025</h2><article class="update topic-websites" id="2025-05-18-council-of-the-nation-relaunches-its-website">
         <div class="update-meta">
           <time datetime="2025-05-18">2025-05-18</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">Council of the Nation relaunches its website</h3>
         <p class="update-text">The Council of the Nation put a redesigned version of its website majliselouma.dz online. The site holds the Council&#39;s Journal officiel des débats as PDF files.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.majliselouma.dz/ara/articles/%D8%A7%D9%84%D8%B3%D9%8A%D8%AF-%D8%B5%D8%A7%D9%84%D8%AD-%DA%A8%D9%88%D8%AC%D9%8A%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B5%D8%A8%D9%8A%D8%AD%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-18-%D9%85%D8%A7%D9%8A-2025-%D8%B9%D9%84%D9%89-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D9%88%D9%82%D8%B9-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D9%86%D8%B3%D8%AE%D8%AA%D9%87-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-HRZzfBID" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of the Nation news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-05-18-council-of-the-nation-relaunches-its-website" title="Copy link to this update" aria-label="Copy link to the update Council of the Nation relaunches its website"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update" id="2024-10-apn-plans-ai-transcription-with-research-centre-cerist">
+      </article></div><div class="updates-cell"><h2 class="updates-group">October 2024</h2><article class="update topic-ai" id="2024-10-apn-plans-ai-transcription-with-research-centre-cerist">
         <div class="update-meta">
           <time datetime="2024-10">2024-10</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">APN plans AI transcription with research centre CERIST</h3>
         <p class="update-text">In a contribution to the ASGP session in Geneva, the Secretary General of the APN said the Assembly was negotiating a partnership with the research centre CERIST to develop speech-to-text tools for the national language and its dialects, trained on hundreds of hours of recordings of plenary sittings and committee meetings and run in the Assembly&#39;s own data centre. The APN signed a framework agreement with CERIST on 2025-01-21.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://asgp.co/wp-content/uploads/2024/10/Wed-16-Oct-PM-Algeria-Salim-ENG.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">APN contribution to the ASGP</span></a><a class="btn-link update-source" href="https://www.echoroukonline.com/%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%D9%8A-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%88%D9%82%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A7%D8%AA-%D9%85%D8%B9" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Echorouk report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2024-10-apn-plans-ai-transcription-with-research-centre-cerist" title="Copy link to this update" aria-label="Copy link to the update APN plans AI transcription with research centre CERIST"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update" id="2022-05-26-public-television-launches-its-parliamentary-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">May 2022</h2><article class="update topic-video" id="2022-05-26-public-television-launches-its-parliamentary-channel">
         <div class="update-meta">
           <time datetime="2022-05-26">2022-05-26</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">Public television launches its parliamentary channel</h3>
         <p class="update-text">The public broadcaster EPTV started its ninth channel, the parliamentary channel &quot;Ettassiaa&quot; (التاسعة), which it runs under the supervision of both chambers. Its stated mission is to carry the sittings and other activities of the APN and the Council of the Nation.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://news.radioalgerie.dz/fr/node/9833" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Radio Algérie report (APS)</span></a><a class="btn-link update-source" href="https://www.awras.com/%d8%a7%d9%86%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d8%ab-%d9%82%d9%86%d8%a7%d8%a9-%d8%aa%d9%84%d9%81%d8%b2%d9%8a%d9%88%d9%86%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Awras report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-05-26-public-television-launches-its-parliamentary-channel" title="Copy link to this update" aria-label="Copy link to the update Public television launches its parliamentary channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">April 2021</h2><article class="update" id="2021-04-05-study-day-on-the-planned-parliamentary-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">April 2021</h2><article class="update topic-video" id="2021-04-05-study-day-on-the-planned-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2021-04-05">2021-04-05</time>
           <span class="update-type update-type-event">Event</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">Study day on the planned parliamentary TV channel</h3>
         <p class="update-text">The Council of the Nation held a parliamentary study day on the planned parliamentary channel, with the communication minister, the director general of the public broadcaster EPTV and the head of the audiovisual regulator.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.majliselouma.dz/ara/articles/%D9%8A%D9%88%D9%85-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D8%AD%D9%88%D9%84-%D9%85%D9%88%D8%B6%D9%88%D8%B9-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%AC%D8%B3%D8%B1-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8-%D9%88%D9%85%D9%85%D8%AB%D9%84%D9%8A%D9%87-%D9%88%D8%B1%D9%87%D8%A7%D9%86-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A-%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A-HCzQ5TQP" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Council of the Nation news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2021-04-05-study-day-on-the-planned-parliamentary-tv-channel" title="Copy link to this update" aria-label="Copy link to the update Study day on the planned parliamentary TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update" id="2020-02-23-president-orders-a-parliamentary-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">February 2020</h2><article class="update topic-video" id="2020-02-23-president-orders-a-parliamentary-tv-channel">
         <div class="update-meta">
           <time datetime="2020-02-23">2020-02-23</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">President orders a parliamentary TV channel</h3>
         <p class="update-text">The Council of Ministers communiqué records that President Abdelmadjid Tebboune ordered the immediate launch of a parliamentary television channel, to bring citizens closer to the legislature.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://algerie-eco.com/2020/02/24/communique-du-conseil-des-ministres-texte-integral-2/" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Algérie Eco text of the Council of Ministers communiqué</span></a></div><a class="findings-copy-link update-copy-link" href="../#2020-02-23-president-orders-a-parliamentary-tv-channel" title="Copy link to this update" aria-label="Copy link to the update President orders a parliamentary TV channel"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update" id="2015-undp-project-buys-automatic-debate-transcription-system">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2015</h2><article class="update topic-ai" id="2015-undp-project-buys-automatic-debate-transcription-system">
         <div class="update-meta">
           <time datetime="2015">2015</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">UNDP project buys automatic debate transcription system</h3>
         <p class="update-text">A UNDP evaluation reports that the project Appui au Parlement algérien (2009–2013), run with the Council of the Nation and the APN, bought a system for the automatic transcription of debates, meant to cut the transcription time from several weeks to a few hours. The system was due to work by the end of 2011 but was still experimental at the end of 2013.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://erc.undp.org/evaluation/documents/download/8559" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">UNDP evaluation report</span></a></div><a class="findings-copy-link update-copy-link" href="../#2015-undp-project-buys-automatic-debate-transcription-system" title="Copy link to this update" aria-label="Copy link to the update UNDP project buys automatic debate transcription system"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update" id="2014-03-12-apn-website-relaunched-with-live-plenary-broadcasts">
+      </article></div><div class="updates-cell"><h2 class="updates-group">March 2014</h2><article class="update topic-video" id="2014-03-12-apn-website-relaunched-with-live-plenary-broadcasts">
         <div class="update-meta">
           <time datetime="2014-03-12">2014-03-12</time>
           <span class="update-type update-type-changed">Changed</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span><span class="update-topic topic-websites">Websites</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../DZ/" data-code="DZ" title="Show only the updates concerning Parliament of Algeria">DZ</a><span class="update-parliament">Parliament of Algeria</span></span>
         </div>
         <h3 class="update-title">APN website relaunched with live plenary broadcasts</h3>
@@ -282,7 +301,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>

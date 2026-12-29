@@ -12,7 +12,7 @@
   <meta property="og:title" content="Updates: Parliament of Côte d&#x27;Ivoire">
   <meta property="og:description" content="5 updates on video technology, transcripts and open data of the Parliament of Côte d&#x27;Ivoire: launches, changes, shutdowns, plans and events.">
   <meta property="og:url" content="https://research.openparliament.tv/updates/CI/">
-  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CI.jpg?v=a0885624a6">
+  <meta property="og:image" content="https://research.openparliament.tv/share/updates-CI.jpg?v=a495dba6d7">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Open Parliament TV Research. Updates concerning the Parliament of Côte d&#x27;Ivoire, next to a picture of the Updates page">
@@ -20,7 +20,7 @@
   <meta name="twitter:site" content="@OpenParlTV">
   <meta name="twitter:title" content="Updates: Parliament of Côte d&#x27;Ivoire">
   <meta name="twitter:description" content="5 updates on video technology, transcripts and open data of the Parliament of Côte d&#x27;Ivoire: launches, changes, shutdowns, plans and events.">
-  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CI.jpg?v=a0885624a6">
+  <meta name="twitter:image" content="https://research.openparliament.tv/share/updates-CI.jpg?v=a495dba6d7">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../img/favicon-32x32.png">
@@ -155,6 +155,12 @@
         </div>
         <div class="filter-row updates-type-row">
           <div class="filter-group">
+            <span class="score-slider-label" id="topicLabel">Topic</span>
+            <div class="type-chips" id="topicChips" role="group" aria-labelledby="topicLabel"></div>
+          </div>
+        </div>
+        <div class="filter-row updates-type-row">
+          <div class="filter-group">
             <span class="score-slider-label" id="typeLabel">Type</span>
             <div class="type-chips" id="typeChips" role="group" aria-labelledby="typeLabel"></div>
           </div>
@@ -163,7 +169,7 @@
     </section>
 
     <div class="updates-layout">
-    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates and their types">
+    <aside class="panel updates-sidebar" id="updatesSidebar" aria-label="About the updates, their topics and types">
       <button class="about-toggle" id="aboutToggle" type="button" aria-controls="aboutContent" aria-expanded="false">
         About the updates
         <span class="icon-down-open" aria-hidden="true"></span>
@@ -179,6 +185,10 @@
       </section>
       <hr class="updates-types-rule">
       <section class="sidebar-section updates-types">
+        <h3>Topics</h3>
+        <div class="facet" id="facetTopics" data-await></div>
+      </section>
+      <section class="sidebar-section updates-types">
         <h3>Types</h3>
         <div class="facet" id="facetTypes" data-await></div>
       </section>
@@ -188,46 +198,51 @@
       <p class="updates-count" id="updatesCount" data-await></p>
       <div class="loading" id="loading" hidden></div>
       <div class="empty-state" id="emptyState" hidden>No updates match these filters.</div>
-      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update" id="2025-12-31-ai-gives-instant-transcripts-of-assembly-debates">
+      <div class="updates-list updates-months" id="updatesList" data-await><div class="updates-cell"><h2 class="updates-group">December 2025</h2><article class="update topic-ai" id="2025-12-31-ai-gives-instant-transcripts-of-assembly-debates">
         <div class="update-meta">
           <time datetime="2025-12-31">2025-12-31</time>
           <span class="update-type update-type-new">New</span>
+          <span class="update-topics"><span class="update-topic topic-ai">AI</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CI/" data-code="CI" title="Show only the updates concerning Parliament of Côte d&#39;Ivoire">CI</a><span class="update-parliament">Parliament of Côte d&#39;Ivoire</span></span>
         </div>
         <h3 class="update-title">AI gives instant transcripts of Assembly debates</h3>
         <p class="update-text">In his speech closing the last session of the 2021–2025 legislature, the President of the National Assembly said that artificial intelligence, built into the Assembly&#39;s e-parliament system, gives an instant transcription of the debates and helps to produce the documents of the parliamentary work. The speech does not say whether the transcripts are published.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assnat.ci/?cloture-solennelle-de-la-deuxieme-session-ordinaire-de-l-annee-2025-de-l-assemblee-nationale-de-cote-d-ivoire" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly President&#39;s closing speech</span></a><a class="btn-link update-source" href="https://www.fratmat.info/article/2639165/politique/assemblee-nationale-adama-bictogo-dresse-le-bilan-dune-legislature-riche-en-reformes-et-en-avancees-majeures-" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Fraternité Matin report with the date</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-12-31-ai-gives-instant-transcripts-of-assembly-debates" title="Copy link to this update" aria-label="Copy link to the update AI gives instant transcripts of Assembly debates"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update" id="2025-06-26-open-parliament-plan-promises-parliamentary-web-tv">
+      </article></div><div class="updates-cell"><h2 class="updates-group">June 2025</h2><article class="update topic-video" id="2025-06-26-open-parliament-plan-promises-parliamentary-web-tv">
         <div class="update-meta">
           <time datetime="2025-06-26">2025-06-26</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CI/" data-code="CI" title="Show only the updates concerning Parliament of Côte d&#39;Ivoire">CI</a><span class="update-parliament">Parliament of Côte d&#39;Ivoire</span></span>
         </div>
         <h3 class="update-title">Open parliament plan promises parliamentary web TV</h3>
         <p class="update-text">The National Assembly and the Senate launched their two-year Open Parliament Action Plan, prepared with the Open Government Partnership and Expertise France. Its commitment on communication and transparency includes a parliamentary web TV with live broadcasts of the debates and summaries of the sittings, redesigned websites for both chambers, and an annual transparency report with a database of the members and their votes.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assnat.ci/?parlement-ouvert-les-parlementaires-ivoiriens-s-engagent-pour-plus-de-transparence" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a><a class="btn-link update-source" href="https://www.opengovpartnership.org/wp-content/uploads/2025/06/Cote-dIvoire_Standalone-Parliamentary-Action-Plan_2025_FR.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">Open Parliament Action Plan</span></a></div><a class="findings-copy-link update-copy-link" href="../#2025-06-26-open-parliament-plan-promises-parliamentary-web-tv" title="Copy link to this update" aria-label="Copy link to the update Open parliament plan promises parliamentary web TV"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update" id="2022-assembly-announces-lhemicycle-web-tv-app">
+      </article></div><div class="updates-cell"><h2 class="updates-group">2022</h2><article class="update topic-video" id="2022-assembly-announces-lhemicycle-web-tv-app">
         <div class="update-meta">
           <time datetime="2022">2022</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CI/" data-code="CI" title="Show only the updates concerning Parliament of Côte d&#39;Ivoire">CI</a><span class="update-parliament">Parliament of Côte d&#39;Ivoire</span></span>
         </div>
         <h3 class="update-title">Assembly announces L&#39;Hémicycle Web TV app</h3>
         <p class="update-text">The first issue of the National Assembly&#39;s bulletin L&#39;Hémicycle, for 2022-09 to 2022-11, announced its channel &quot;L&#39;Hémicycle Web TV&quot; as coming soon on the App Store and Google Play. The notice is repeated in the issues up to number 7, for 2025-09 to 2025-11.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assnat.ci/IMG/pdf/hemicycle_mag_2_bon_bon_mini.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">L&#39;Hémicycle no. 1</span></a><a class="btn-link update-source" href="https://assnat.ci/IMG/pdf/hemicycle_mag_7_2_a_m_1_.pdf" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">L&#39;Hémicycle no. 7</span></a></div><a class="findings-copy-link update-copy-link" href="../#2022-assembly-announces-lhemicycle-web-tv-app" title="Copy link to this update" aria-label="Copy link to the update Assembly announces L&#39;Hémicycle Web TV app"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update" id="2017-08-31-usaid-control-room-to-stream-assembly-sittings">
+      </article></div><div class="updates-cell"><h2 class="updates-group">August 2017</h2><article class="update topic-video" id="2017-08-31-usaid-control-room-to-stream-assembly-sittings">
         <div class="update-meta">
           <time datetime="2017-08-31">2017-08-31</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">Streams &amp; Recordings</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CI/" data-code="CI" title="Show only the updates concerning Parliament of Côte d&#39;Ivoire">CI</a><span class="update-parliament">Parliament of Côte d&#39;Ivoire</span></span>
         </div>
         <h3 class="update-title">USAID control room to stream Assembly sittings</h3>
         <p class="update-text">The USAID legislative strengthening programme run by SUNY gave the National Assembly&#39;s information and communication centre (CICAN) a mobile control room, with which the CICAN was to broadcast all of the Assembly&#39;s activities live on television and radio and as a stream on its website. Before the programme ended in 2017-12, SUNY was to digitise the archives and supply equipment to transcribe all debates.</p>
         <div class="update-foot"><div class="update-sources" role="group" aria-label="Sources"><a class="btn-link update-source" href="https://www.assnat.ci/?l-usaid-offre-une-regie-mobile-a-l-assemblee-nationale" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">National Assembly news item</span></a></div><a class="findings-copy-link update-copy-link" href="../#2017-08-31-usaid-control-room-to-stream-assembly-sittings" title="Copy link to this update" aria-label="Copy link to the update USAID control room to stream Assembly sittings"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>
-      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update" id="2017-01-03-assembly-plans-its-own-radio-and-tv-channel">
+      </article></div><div class="updates-cell"><h2 class="updates-group">January 2017</h2><article class="update topic-video" id="2017-01-03-assembly-plans-its-own-radio-and-tv-channel">
         <div class="update-meta">
           <time datetime="2017-01-03">2017-01-03</time>
           <span class="update-type update-type-planned">Planned</span>
+          <span class="update-topics"><span class="update-topic topic-video">TV &amp; Radio</span></span>
           <span class="update-codes"><a class="type-badge update-code" href="../CI/" data-code="CI" title="Show only the updates concerning Parliament of Côte d&#39;Ivoire">CI</a><span class="update-parliament">Parliament of Côte d&#39;Ivoire</span></span>
         </div>
         <h3 class="update-title">Assembly plans its own radio and TV channel</h3>
@@ -245,7 +260,7 @@
       </script>
       <div class="panel table-container" id="updatesTable" hidden>
         <table class="data-table updates-table">
-          <thead><tr><th>Date</th><th>Type</th><th>Parliament</th><th>Update</th></tr></thead>
+          <thead><tr><th>Date</th><th>Type</th><th>Topic</th><th>Parliament</th><th>Update</th></tr></thead>
           <tbody id="updatesRows"></tbody>
         </table>
       </div>
