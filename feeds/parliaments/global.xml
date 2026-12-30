@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, where they concern no single one, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 21:54:03 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:53:53 +0100</lastBuildDate>
+<item>
+<title>DiPaDA 2026 workshop on historical parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2026-09-17-dipada-2026-workshop-on-historical-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-17-dipada-2026-workshop-on-historical-parliamentary-data</guid>
+<pubDate>Wed, 30 Dec 2026 08:53:53 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-17 · Event&lt;/p&gt;&lt;p&gt;The third workshop Digital Parliamentary Data in Action took place in Ljubljana, alongside the conference Language Technologies and Digital Humanities. Its proceedings hold papers on the Belgian parliament from 1880 to 1912, the Carniolan Provincial Assembly from 1861 to 1913 and the Ukrainian parliament from 2002 to 2023.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dipada.org/"&gt;DiPaDA 2026 website&lt;/a&gt;, &lt;a href="https://zenodo.org/records/22250823"&gt;workshop proceedings&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parliament Streams catalogues official parliamentary video worldwide</title>
 <link>https://research.openparliament.tv/updates/#2026-08-15-parliament-streams-catalogues-official-parliamentary-video-worldwide</link>
@@ -79,14 +87,6 @@
 <pubDate>Sun, 01 Nov 2026 19:28:28 +0100</pubDate>
 <category>Event</category>
 <description>&lt;p&gt;2026-05-16 · Event&lt;/p&gt;&lt;p&gt;The fifth ParlaCLARIN workshop, on interoperability, multilinguality and multimodality in parliamentary corpora, took place at LREC 2026 in Palma de Mallorca.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.clarin.eu/ParlaCLARIN-V"&gt;CLARIN event page&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>African Network of Open Parliaments founded in Rabat</title>
-<link>https://research.openparliament.tv/updates/#2026-05-06-african-network-of-open-parliaments-founded-in-rabat</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-05-06-african-network-of-open-parliaments-founded-in-rabat</guid>
-<pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-05-06 · New&lt;/p&gt;&lt;p&gt;The parliaments of Morocco, Côte d'Ivoire, Ghana, Benin and Senegal founded the African Network of Open Parliaments at a parliamentary day of the African Open Government Partnership meetings in Rabat, with its secretariat at the Moroccan House of Representatives. The network is to share practices on openness, the publication of parliamentary data, documentation and digitisation among African parliaments that are members of or candidates to the OGP.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.chambredesrepresentants.ma/ar/AnnonceRAPO6526"&gt;House of Representatives news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

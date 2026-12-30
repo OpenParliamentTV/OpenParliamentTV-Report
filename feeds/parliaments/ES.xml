@@ -65,6 +65,14 @@
 <description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>18 parliaments: AI assistant Fren added to news site Demócrata</title>
+<link>https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</guid>
+<pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-10 · New · 18 parliaments&lt;/p&gt;&lt;p&gt;The news site Demócrata added Fren, an AI assistant of the consultancy Vinces that answers questions about politics and legislation with its sources. It also searches the official records of the sittings of the Congress, the Senate and the regional parliaments.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.democrata.es/en/current-events/fren-arrives-at-democrata-vinces-specialized-ai-assistant-to-understand-politics-laws-and-current-public-affairs/"&gt;Demócrata article&lt;/a&gt;, &lt;a href="https://fren.democrata.es/modulos/diarios-sesiones/"&gt;Fren page on the official records&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Spanish Parliament: Senate open data catalogues listed on datos.gob.es</title>
 <link>https://research.openparliament.tv/updates/#2026-02-03-senate-open-data-catalogues-listed-on-datos-gob-es</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-03-senate-open-data-catalogues-listed-on-datos-gob-es</guid>
@@ -79,14 +87,6 @@
 <pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2025-11-27 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Bureau of the Congress tendered a contract for its television production centre: the upgrade of the video cataloguing system, the video servers and the video storage, and an automatic live subtitling system with its installation, support and maintenance. Telefónica Servicios Audiovisuales won the contract on 2026-03-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/788903-2025"&gt;Congress contract notice on TED&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/345408-2026"&gt;award notice on TED&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Congress of Chile, Spanish Parliament: Parlamento AI offers its transcripts through APIs</title>
-<link>https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</guid>
-<pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2025-09-09 · Changed · National Congress of Chile, Spanish Parliament&lt;/p&gt;&lt;p&gt;The Chilean start-up Parlamento AI (as of 2026-11 Parvel) offered researchers, analysts and developers direct access to its transcripts of parliamentary sessions of Chile and Spain, with metadata on sessions, committees and participants, through REST APIs and as JSON or CSV. Access is set up on request.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/blog/2025-09-09-acceso-directo-datos-parlamentarios"&gt;Parlamento AI blog post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

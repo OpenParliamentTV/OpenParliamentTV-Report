@@ -12,7 +12,9 @@ Every file here is generated or copied from the repository in which the site is 
 | `/report/` | The Integration Feasibility Report: all parliaments on a map and in a table, with filters |
 | `/report/{CODE}/` | The profile of one parliament, e.g. `/report/DE/` |
 | `/findings/national-parliaments/` | Findings: what holds across the national parliaments (`/findings/` leads here) |
-| `/background/` | How Open Parliament TV joins video and proceedings, and the research corpora, standards, projects and communities of parliamentary data, each project with its period and status |
+| `/background/architecture/` | The architecture of Open Parliament TV: how it imports and joins video and proceedings, its data format and the formats it exports, and the standards for parliamentary data (`/background/` leads here) |
+| `/background/related-research/` | Research corpora built on parliamentary data, and earlier research projects |
+| `/background/communities/` | Academic communities, civil society networks and networks of parliaments that work on parliamentary data |
 | `/updates/` | The log of updates, newest first |
 | `/updates/{CODE}/`, `/updates/global/` | The updates concerning one parliament, and those concerning none |
 | `/updates/#{ID}` | One update |

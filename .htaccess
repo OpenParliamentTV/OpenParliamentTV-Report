@@ -12,6 +12,9 @@ ErrorDocument 404 /404.html
 # The Findings are sub pages, each in a folder of its own: /findings/ leads to the first of them. The server keeps the query, the browser the place in the page (?mark=DE, #method). findings/index.html does the same where these settings do not apply
 RedirectMatch 302 ^/findings/?$ /findings/national-parliaments/
 
+# The same for the Background, which was one page at /background/. An address of one of its sections (/background/#corpora) arrives at the first sub page, which sends it on when the section is on another
+RedirectMatch 302 ^/background/?$ /background/architecture/
+
 # A page has one address: /report/index.html is /report/
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -32,7 +35,7 @@ RedirectMatch 302 ^/findings/?$ /findings/national-parliaments/
   <FilesMatch "\.(png|jpg|webp|svg|ico)$">
     Header set Cache-Control "public, max-age=86400"
   </FilesMatch>
-  # The images of updates (media/) are named by their content: another image has another name
+  # The images of updates and projects (media/) are named by their content: another image has another name
   <FilesMatch "^[0-9a-f]{12}\.webp$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>

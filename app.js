@@ -1197,7 +1197,8 @@ function pageBefore() {
   const page = from.href.slice(OPTV.root.length).split(/[?#]/)[0].replace(/index\.html$/, '');
   if (page.startsWith('updates/')) return 'Updates';
   if (page.startsWith('findings/')) return 'Findings';
-  return { '': 'Introduction', 'background/': 'Background' }[page] || null;
+  if (page.startsWith('background/')) return 'Background';
+  return page === '' ? 'Introduction' : null;
 }
 
 // Whether the open profile is the one a link from another page of this site led to

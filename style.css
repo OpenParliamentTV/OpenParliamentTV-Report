@@ -3442,25 +3442,24 @@ html:has(> body > .feeds-dialog[open]) {
   margin-top: -24px;
 }
 
-/* A card, with a line in the colour of its main topic along its upper edge. An entry linked by its #ID stops below the fixed header */
+/* A card, with a border in the colour of its main topic. An entry linked by its #ID stops below the fixed header */
 .update {
   display: flex;
   flex-direction: column;
   min-width: 0;
   padding: 14px 16px;
-  border: 1px solid var(--border-color);
-  border-top: 3px solid var(--topic);
+  border: 1px solid var(--topic);
   border-radius: var(--radius);
   background: var(--primary-bg-color);
   scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
 .update-target {
-  border-color: var(--topic) var(--primary-fg-color) var(--primary-fg-color);
+  border-color: var(--primary-fg-color);
   box-shadow: inset 3px 0 0 var(--primary-fg-color);
 }
 
-/* A search word found in an update (markHits in updates.js), marked like the hits in the search results of the Open Parliament TV platform: on the text colour, in the colour of the ground */
+/* A search word found in an update (markHits in site.js), marked like the hits in the search results of the Open Parliament TV platform: on the text colour, in the colour of the ground */
 mark.hit {
   padding: 0 2px;
   border-radius: 3px;
@@ -3951,7 +3950,8 @@ html.js .updates-months .update:not(.open) .update-text {
   font-size: 12px;
 }
 
-.update-meta time {
+.update-meta time,
+.project-period {
   font-weight: 400;
   font-variant-numeric: tabular-nums;
 }
@@ -3996,6 +3996,15 @@ a.update-code:active {
   color: inherit;
   font-family: inherit;
   cursor: pointer;
+}
+
+/* Without scripts all codes show, since the button that shows the rest does nothing then */
+html:not(.js) .update-more {
+  display: none;
+}
+
+html:not(.js) .update-codes-rest[hidden] {
+  display: contents !important;
 }
 
 .update-parliament {
@@ -5911,7 +5920,7 @@ a.findings-chip.fx-marked {
   letter-spacing: 0;
 }
 
-/* A list of projects on the Background page, written in the page: one entry per project, with the years it ran and its status on the left and its name, what it covers and one sentence on the right. The status has a key like the charts: solid for active, striped for not updated, the neutral track for ended. The lists are sorted by the year a project started */
+/* A list of projects on a page of the Background, written in the page: one entry per project, with the years it ran and its status on the left and its name, what it covers and one sentence on the right. The status has a key like the charts: solid for active, striped for not updated, the neutral track for ended. The lists are sorted by the year a project started */
 .findings-body .fx-projects {
   margin: 0 0 24px;
   padding: 0;
@@ -5977,7 +5986,7 @@ a.findings-chip.fx-marked {
   }
 }
 
-/* The box that ends the Findings page and leads on to the Background page */
+/* The box that ends the Findings page and leads on to the pages of the Background */
 .findings-next {
   margin: 44px 0 0;
 }
@@ -7024,6 +7033,629 @@ a.fx-square:focus-visible {
 
 .findings-body .fx-table-compared > * {
   border-top: 2px solid var(--border-color);
+}
+
+/* ===== Related Projects ===== */
+/* The page of the Background with the projects of others (template scripts/pages/related-projects.html, with its script). Its cards are the cards of the updates (.update) with a picture at their head; the filters, the categories and the counts are those of the Updates page */
+.projects-head h1 {
+  margin-bottom: 8px;
+}
+
+.projects-head p {
+  max-width: 760px;
+  margin: 0;
+}
+
+/* The overview: the chart, and beside it the map of the world with the world regions; below 1400px the map stands under the chart, beside its regions */
+.projects-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 16px;
+}
+
+.projects-chart {
+  min-width: 0;
+  padding: 12px 16px;
+}
+
+/* A row per category: its name, a filter, and a cell per year. The names stay in view while the years are scrolled */
+.projects-lanes {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.projects-lane {
+  display: grid;
+  grid-template-columns: 276px minmax(0, 1fr);
+  min-width: calc(276px + var(--cells));
+  border-top: 1px solid var(--border-color);
+}
+
+.projects-lane-years {
+  gap: 0;
+  margin: 0;
+  border-top: 0;
+}
+
+.projects-lane > :first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--primary-bg-color);
+}
+
+.projects-lane-years > :first-child {
+  padding: 4px 8px;
+}
+
+.projects-lane-name {
+  display: grid;
+  padding: 4px 8px 4px 0;
+}
+
+.projects-lane-name > .facet-row {
+  grid-template-columns: minmax(0, 1fr) 30px;
+}
+
+.projects-cells {
+  display: grid;
+}
+
+/* The squares of a cell stand on its bottom line, four of them above each other before the next column */
+.projects-cell {
+  --mark: 11px;
+  display: flex;
+  flex-flow: column-reverse wrap;
+  align-content: flex-start;
+  gap: 2px;
+  height: calc(4 * var(--mark) + 16px);
+  padding: 5px 4px;
+  border-left: 1px solid var(--border-color);
+}
+
+.projects-lane-years .projects-cell {
+  display: block;
+  height: auto;
+  padding: 4px;
+  white-space: nowrap;
+}
+
+@media (pointer: coarse) {
+  .projects-cell {
+    --mark: 16px;
+  }
+}
+
+/* A project: solid while it is active, striped if it is not updated, an outline if it has ended, in the colour of its category; faint if the filters leave it out */
+.project-mark {
+  flex: none;
+  width: var(--mark);
+  height: var(--mark);
+  border-radius: 2px;
+}
+
+.project-mark,
+.project-bar {
+  background: var(--topic);
+}
+
+.project-mark.stale,
+.project-bar.stale {
+  background: repeating-linear-gradient(135deg, var(--topic) 0 2px, var(--topic-track) 2px 4px);
+}
+
+.project-mark.ended,
+.project-bar.ended {
+  background: var(--topic-track);
+  box-shadow: inset 0 0 0 1px var(--topic);
+}
+
+.project-mark.off {
+  opacity: 0.16;
+}
+
+.project-mark:focus-visible {
+  outline: 2px solid var(--primary-fg-color);
+  outline-offset: 1px;
+}
+
+@media (hover: hover) {
+  .project-mark:hover {
+    opacity: 1;
+    outline: 2px solid var(--primary-fg-color);
+    outline-offset: 1px;
+  }
+}
+
+.projects-legend {
+  margin: 10px 0 0;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+}
+
+.project-status > .fx-key {
+  margin-right: 5px;
+}
+
+.project-status > .fx-tone-none {
+  box-shadow: inset 0 0 0 1px var(--primary-fg-color);
+}
+
+/* The map: the more projects cover the parliaments of a country, the darker it is */
+.projects-where {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 12px 16px;
+}
+
+.projects-map > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.projects-map .land,
+.projects-map .shade-0 {
+  fill: var(--map-land);
+}
+
+.projects-map .shade-1 {
+  --shade: color-mix(in srgb, var(--fx-link-mid) 60%, var(--map-land));
+}
+
+.projects-map .shade-2 {
+  --shade: var(--fx-link-mid);
+}
+
+.projects-map .shade-3 {
+  --shade: var(--fx-link);
+}
+
+.projects-map path[class*="shade-"]:not(.shade-0) {
+  fill: var(--shade);
+  cursor: pointer;
+}
+
+.projects-map .fx-key {
+  background: var(--shade);
+}
+
+.projects-map path.on {
+  stroke: var(--primary-fg-color);
+  stroke-width: 5;
+  paint-order: stroke;
+}
+
+@media (hover: hover) {
+  .projects-map path[class*="shade-"]:not(.shade-0):hover {
+    stroke: var(--primary-fg-color);
+    stroke-width: 3;
+    paint-order: stroke;
+  }
+}
+
+.projects-shades {
+  margin: 8px 0 0;
+}
+
+/* Below the world regions, set apart by a line, the status of the projects */
+.projects-facets > div + div {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+}
+
+/* The popover of a square: the image of the project, its name, period, status and what it covers, and its description */
+.project-tip {
+  width: max-content;
+  max-width: 320px;
+}
+
+.project-tip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 2px 0 8px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  object-fit: cover;
+  aspect-ratio: 2 / 1;
+  object-position: top;
+}
+
+.project-tip .tt-meta:last-child,
+.project-tip .tt-value {
+  margin-bottom: 0;
+}
+
+/* What was chosen in the chart and beside the map stands in a row of its own below the other filters */
+.projects-chosen .type-chip span {
+  opacity: 0.6;
+}
+
+.projects-chosen:not(:has(.type-chip)) {
+  display: none;
+}
+
+.projects-summary {
+  margin-right: auto;
+  white-space: nowrap;
+}
+
+/* The categories, one below the other, with their cards in as many columns as fit */
+.projects-list {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+
+.projects-group > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.projects-group > h2 + p {
+  margin: 0 0 12px;
+}
+
+.projects-list [class*="topic-"] > h2 > .findings-icon,
+.project-image-none .findings-icon {
+  --hue: var(--topic);
+  --hue-tint: var(--topic-track);
+}
+
+/* The cards are narrower than those of the updates: up to five beside each other */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 256px), 1fr));
+  gap: 12px;
+}
+
+.projects-more {
+  margin: 12px auto 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.projects-more:not([hidden]) {
+  display: flex;
+}
+
+/* A project has a picture over the whole width of its card: its image, or the icon of its category in the light step of the colour of the category. All pictures have one shape, so that the cards of a row line up; an image is cut at its foot */
+.project-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: -14px -16px 12px;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  border-bottom: 1px solid var(--topic-track);
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  background: color-mix(in srgb, var(--topic-track) 40%, var(--primary-bg-color));
+  text-decoration: none;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media screen {
+  html.darkmode .project-image img,
+  html.darkmode .project-tip img {
+    filter: brightness(0.82);
+  }
+}
+
+/* The project of the address is marked at its left edge like an update, here over its picture */
+.project.update-target {
+  position: relative;
+}
+
+.project.update-target::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  border-left: 3px solid var(--primary-fg-color);
+  pointer-events: none;
+}
+
+/* The heading above the cards names the category; in the other orders each card does */
+.projects-list:not(.projects-mixed) .project-category,
+.project-open .project-category {
+  display: none;
+}
+
+/* What a project offers: badges in the light step of the colour of its category, each a filter */
+.project-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.project-feature {
+  border-color: transparent;
+  background: var(--topic-track);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s;
+}
+
+@media (hover: hover) {
+  .project-feature:hover {
+    border-color: var(--topic);
+  }
+}
+
+.project-feature:active,
+.project-feature[aria-current] {
+  border-color: var(--primary-fg-color);
+}
+
+/* The updates of a project unfold below its buttons */
+.project-updates {
+  margin: 10px 0 0;
+  padding: 8px 0 0;
+  border-top: 1px solid var(--border-color);
+  list-style: none;
+}
+
+.project-updates > li {
+  flex-wrap: nowrap;
+  align-items: baseline;
+  margin-bottom: 4px;
+}
+
+.project-updates time {
+  flex: none;
+  min-width: 66px;
+}
+
+html.js .project:not(.updates-open) > .project-updates,
+html:not(.js) .project-updates-toggle {
+  display: none;
+}
+
+button.btn-link.project-updates-toggle {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.project-updates-toggle[aria-expanded="true"] {
+  border-color: var(--primary-fg-color);
+}
+
+/* The timeline: a row per project with a bar from its start to its end, whose colour and tone are those of its square. An end or a start that is not known fades out. The years stay in view below the head of the page */
+.projects-timeline {
+  padding-bottom: 8px;
+}
+
+.projects-axis,
+.project-line {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+}
+
+.projects-axis {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 3;
+  margin: 0;
+  gap: 0;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--primary-bg-color);
+}
+
+.project-track {
+  position: relative;
+}
+
+.projects-axis .project-track {
+  height: 34px;
+}
+
+.project-year {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+  padding: 8px 0 0 3px;
+  border-left: 1px solid var(--border-color);
+  white-space: nowrap;
+}
+
+.project-lines i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--border-color);
+  opacity: 0.55;
+}
+
+.projects-line-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 16px 12px 6px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.project-line {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  scroll-margin-top: calc(var(--header-height) + 50px);
+}
+
+@media (hover: hover) {
+  .project-line:hover {
+    background: var(--secondary-bg-color);
+  }
+}
+
+.project-line-name {
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  margin: 0;
+  padding: 4px 12px;
+}
+
+.project-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.project-line-name .type-badge {
+  flex: none;
+}
+
+.project-bar {
+  position: absolute;
+  left: min(var(--from), calc(100% - 8px));
+  top: calc(50% - 4px);
+  min-width: 8px;
+  height: 8px;
+  border-radius: 4px;
+}
+
+.project-bar.open-end {
+  background: linear-gradient(to right, var(--topic), transparent);
+}
+
+.project-bar.open-start {
+  background: linear-gradient(to left, var(--topic), transparent);
+}
+
+.project-open {
+  max-width: 980px;
+  padding: 8px 12px 16px 250px;
+}
+
+/* In an opened row the picture stands at the left of the card */
+@media (min-width: 768px) {
+  .project-open > .project {
+    position: relative;
+    min-height: 162px;
+    padding-left: 272px;
+  }
+
+  .project-open .project-image {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 256px;
+    margin: 0;
+    aspect-ratio: auto;
+    border-right: 1px solid var(--topic-track);
+    border-bottom: 0;
+    border-radius: calc(var(--radius) - 1px) 0 0 calc(var(--radius) - 1px);
+  }
+}
+
+@media (max-width: 1399px) {
+  .projects-overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects-where {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .projects-where {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  /* The name of a category stands above its squares, so that these have the whole width */
+  .projects-chart {
+    padding: 8px 0 10px;
+  }
+
+  .projects-lane {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: var(--cells);
+  }
+
+  .projects-lane-years > :first-child {
+    display: none;
+  }
+
+  .projects-lane-name {
+    width: calc(100vw - 34px);
+    padding: 4px 8px 0;
+  }
+
+  .projects-legend {
+    padding: 0 16px;
+  }
+
+  .projects-summary {
+    display: none;
+  }
+
+  /* The name of a project stands above its bar */
+  .projects-axis,
+  .project-line {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .projects-axis > :first-child {
+    display: none;
+  }
+
+  .project-track {
+    margin: 0 12px;
+  }
+
+  .project-line .project-track {
+    height: 16px;
+    margin-bottom: 4px;
+  }
+
+  .project-open {
+    padding-left: 12px;
+  }
+}
+
+/* Phones: the page has no side padding there, so what is not in a panel keeps its own, as on the Updates page */
+@media (max-width: 639px) {
+  .projects-head,
+  .projects-list {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .projects-lane-name {
+    width: 100vw;
+  }
 }
 
 /* ===== Print: the profile as a PDF ===== */

@@ -17,6 +17,14 @@
 <description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>18 parliaments: AI assistant Fren added to news site Demócrata</title>
+<link>https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</guid>
+<pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-10 · New · 18 parliaments&lt;/p&gt;&lt;p&gt;The news site Demócrata added Fren, an AI assistant of the consultancy Vinces that answers questions about politics and legislation with its sources. It also searches the official records of the sittings of the Congress, the Senate and the regional parliaments.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.democrata.es/en/current-events/fren-arrives-at-democrata-vinces-specialized-ai-assistant-to-understand-politics-laws-and-current-public-affairs/"&gt;Demócrata article&lt;/a&gt;, &lt;a href="https://fren.democrata.es/modulos/diarios-sesiones/"&gt;Fren page on the official records&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Basque Parliament, Spain: TREBE contracted for immediate plenary subtitles</title>
 <link>https://research.openparliament.tv/updates/#2026-01-13-trebe-contracted-for-immediate-plenary-subtitles</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-13-trebe-contracted-for-immediate-plenary-subtitles</guid>
@@ -79,14 +87,6 @@
 <pubDate>Tue, 03 May 2022 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2022-05-03 · New · Basque Parliament, Spain&lt;/p&gt;&lt;p&gt;The first version of BasqueParl, presented on arXiv, is a corpus of transcripts of the Basque Parliament with Basque–Spanish code-switching and metadata on the speakers.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2205.01506"&gt;paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Basque Parliament, Spain: mintzai-ST aligned speech translation corpus released</title>
-<link>https://research.openparliament.tv/updates/#2021-03-24-mintzai-st-aligned-speech-translation-corpus-released</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-03-24-mintzai-st-aligned-speech-translation-corpus-released</guid>
-<pubDate>Wed, 24 Mar 2021 00:00:00 +0000</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2021-03-24 · New · Basque Parliament, Spain&lt;/p&gt;&lt;p&gt;Vicomtech published mintzai-ST, a Basque–Spanish speech translation corpus from Basque Parliament sessions of 2011 to 2018 (CC BY-NC-ND 4.0). It gives audio segments with their transcription and translation, aligned to the recordings with Kaldi.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://vicomtech.org/en/rdi-tangible/publications/publication/mintzaist-corpus-and-baselines-for-basquespanish-speech-translation"&gt;Vicomtech publication page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

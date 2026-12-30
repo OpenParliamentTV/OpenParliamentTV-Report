@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Swedish Riksdag, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Swedish Riksdag: Politikradarn writes Riksdag news with AI</title>
+<link>https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The news service Politikradarn started, whose articles a language model writes from the votes, motions, committee reports and speeches in the open data of the Riksdag. Each article links to its source, and a search in the documents is also open as an API.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://politikradar.se/om"&gt;Politikradarn about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>5 parliaments: MCP servers for records of five parliaments</title>
 <link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
@@ -41,6 +49,14 @@
 <description>&lt;p&gt;2026-03-30 · Discontinued · Swedish Riksdag&lt;/p&gt;&lt;p&gt;SVT announced cost cuts in which SVT Forum, the public broadcaster's live coverage of Riksdag debates, press conferences and seminars, disappears as a brand and merges into SVT Nyheter. Its scheduled Tuesday-to-Friday broadcasts ended in the autumn of 2026.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://omoss.svt.se/arkiv/bloggarkiv/2026-03-30-sa-bidrar-divisionen-for-nyheter-och-sport-till-svts-kostnadssankning.html"&gt;SVT blog post&lt;/a&gt;, &lt;a href="https://www.svt.se/kontakt/svt-forum"&gt;SVT help page on SVT Forum&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Swedish Riksdag: Riksdagsdebatter.se opens speeches since 1867 for search</title>
+<link>https://research.openparliament.tv/updates/#2026-02-05-riksdagsdebatter-se-opens-speeches-since-1867-for-search</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-02-05-riksdagsdebatter-se-opens-speeches-since-1867-for-search</guid>
+<pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-02-05 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;Umeå University and Malmö University presented version 1.0 of riksdagsdebatter.se, a free interface to more than one million speeches given in the Riksdag since 1867. It shows word trends, keywords in context and word sequences, and its users can download the speeches they selected.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://doi.org/10.5617/dhnbpub.13135"&gt;Paper&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Swedish Riksdag: Riksdag &amp; Regering MCP server for open data</title>
 <link>https://research.openparliament.tv/updates/#2025-11-19-riksdag-regering-mcp-server-for-open-data</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-11-19-riksdag-regering-mcp-server-for-open-data</guid>
@@ -71,22 +87,6 @@
 <pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2024-03-13 · New · 11 parliaments&lt;/p&gt;&lt;p&gt;The University of Jyväskylä and the Centre for Digital Humanities at Utrecht University documented People &amp;amp; Parliament (version of 2024-03-13), a Textcavator (formerly I-Analyzer) interface for searching and text-mining the digitised plenary debates of ten national parliaments, most from the 19th century on, and of the European Parliament. The corpora of Canada, the European Parliament, Finland, Germany, Ireland, Sweden and the UK are open; the others are available to research partners on request.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://doi.org/10.17011/jyx/dataset/95451"&gt;JYX repository record&lt;/a&gt;, &lt;a href="https://people-and-parliament.hum.uu.nl/about"&gt;People &amp;amp; Parliament about page&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Swedish Riksdag: Pre-study on subtitling Riksdag broadcasts</title>
-<link>https://research.openparliament.tv/updates/#2024-02-15-pre-study-on-subtitling-riksdag-broadcasts</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-02-15-pre-study-on-subtitling-riksdag-broadcasts</guid>
-<pubDate>Thu, 15 Feb 2024 00:00:00 +0000</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2024-02-15 · Planned · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The Riksdag administration reported a pre-study on subtitling the broadcasts and videos from the Riksdag, with the expected result that by 2026 they meet the subtitling requirements of the Swedish law on accessible digital public services.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riksdagen.se/sv/dokument-och-lagar/dokument/redogorelse/riksdagsforvaltningens-arsredovisning-for_hb04rs1/"&gt;Riksdag administration annual report 2023&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Swedish Riksdag: Open data documentation moves to riksdagen.se</title>
-<link>https://research.openparliament.tv/updates/#2023-09-18-open-data-documentation-moves-to-riksdagen-se</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2023-09-18-open-data-documentation-moves-to-riksdagen-se</guid>
-<pubDate>Mon, 18 Sep 2023 00:00:00 +0000</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2023-09-18 · Changed · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The information and documentation of the Riksdag's open data (API, datasets and reports) moved from data.riksdagen.se into riksdagen.se. Integrations built on the open data keep working.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.riksdagen.se/sv/aktuellt/aktuelltnotiser/2023/sep/18/riksdagens-oppna-data-hittas-nu-via-riksdagen-se_cmsb439c6a7-72a0-48df-933f-d7642f7dcac7sv/"&gt;Riksdag news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

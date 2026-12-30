@@ -49,6 +49,14 @@
 <description>&lt;p&gt;2026-04-06 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The asgard-ai-platform project released mcp-tw-ly (MIT) on PyPI, an MCP server through which AI assistants query the third-party Legislative Yuan API v2 (ly.govapi.tw): legislators, bills, meetings with their IVOD recordings, and interpellations.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://pypi.org/project/mcp-tw-ly/"&gt;PyPI project page&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>Legislative Yuan, Taiwan: The Reporter sorts legislators' speeches by topic</title>
+<link>https://research.openparliament.tv/updates/#2025-09-16-the-reporter-sorts-legislators-speeches-by-topic</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-16-the-reporter-sorts-legislators-speeches-by-topic</guid>
+<pubDate>Tue, 16 Sep 2025 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2025-09-16 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The news organisation The Reporter launched its Lawmaker Observatory (報導者觀測站), which sorts the transcripts of the Legislative Yuan Gazette with AI into more than 450 topics. Readers can look up what a legislator said, or which legislators spoke most on a topic.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.twreporter.org/a/podcast-2025-09-17"&gt;The Reporter podcast page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Legislative Yuan, Taiwan: lymcp server adds gazette and IVOD tools</title>
 <link>https://research.openparliament.tv/updates/#2025-08-09-lymcp-server-adds-gazette-and-ivod-tools</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-09-lymcp-server-adds-gazette-and-ivod-tools</guid>
@@ -79,14 +87,6 @@
 <pubDate>Mon, 22 Jul 2024 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2024-07-22 · New · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The aigrant group published Taiwan Legislator Transcript (Apache 2.0) on Hugging Face, sponsored by a g0v programme for Traditional Chinese AI: the gazette text of each IVOD speech clip of the meetings of the Legislative Yuan, one subset per session period of terms 10 and 11. Each row gives the IVOD ID, the legislator, the meeting and the start and end time of the clip in the full video.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/aigrant/taiwan-legislator-transcript"&gt;aigrant dataset card&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Legislative Yuan, Taiwan: g0v Congressthon hackathons on Legislative Yuan data begin</title>
-<link>https://research.openparliament.tv/updates/#2024-06-01-g0v-congressthon-hackathons-on-legislative-yuan-data-begin</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-06-01-g0v-congressthon-hackathons-on-legislative-yuan-data-begin</guid>
-<pubDate>Sat, 01 Jun 2024 00:00:00 +0000</pubDate>
-<category>Event</category>
-<description>&lt;p&gt;2024-06-01 · Event · Legislative Yuan, Taiwan&lt;/p&gt;&lt;p&gt;The g0v community held its first Congressthon (國會松, numbered zero), a hackathon on the Legislative Yuan and its data. Four further editions followed from 2024-07 to 2024-10.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://g0v.hackmd.io/saSDZK5zSJyWXP2GbZk07A"&gt;g0v Congressthon notes&lt;/a&gt;, &lt;a href="https://g0vcongressthon.substack.com/archive?sort=new"&gt;g0v Congressthon newsletter&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

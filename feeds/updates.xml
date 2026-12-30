@@ -7,7 +7,55 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Tue, 29 Dec 2026 07:37:16 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Swiss Federal Assembly: Watson tool counts words in parliament since 1891</title>
+<link>https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The news site watson published a tool that shows how often any word was said in the two chambers and the United Federal Assembly in each year since 1891, drawn from 47,301 verbatim records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.watson.ch/schweiz/gesellschaft-politik/626088044-von-aufruestung-bis-umweltschutz-darueber-redet-das-parlament-seit-1891"&gt;watson article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Congress of Colombia: Congreso Visible tests chatbot on Congress records</title>
+<link>https://research.openparliament.tv/updates/#2026-11-19-congreso-visible-tests-chatbot-on-congress-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-congreso-visible-tests-chatbot-on-congress-records</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-11-19 · Planned · Congress of Colombia&lt;/p&gt;&lt;p&gt;Congreso Visible, the project of the Universidad de los Andes that documents the Congress, is testing a prototype of a chatbot. It answers questions from its database of members, bills, votes and debates since 1998 and from about 28,000 digitised gazettes of the Congress, and names the source of each answer.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cienciassociales.uniandes.edu.co/noticia/preguntarle-al-congreso/"&gt;Universidad de los Andes article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of India: Torko searches Lok Sabha debates by topic</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The website Torko searches the debates of the Lok Sabha since 1999 by topic, member, party and place, and shows how often a topic is raised over the years. Each of its 173,225 speeches links to its source on sansad.in.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/item?id=50451311"&gt;Hacker News post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: Politikradarn writes Riksdag news with AI</title>
+<link>https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The news service Politikradarn started, whose articles a language model writes from the votes, motions, committee reports and speeches in the open data of the Riksdag. Each article links to its source, and a search in the documents is also open as an API.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://politikradar.se/om"&gt;Politikradarn about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Datos del Congreso follows bills and votes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-04 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Instituto Milenio Fundamentos de los Datos presented Datos del Congreso, a website on the bills since 1990, their votes and the activity of senators and deputies. A connector gives AI assistants access to the data, which include transcripts of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://tropicalisima.cl/2026/10/04/desde-1990-plataforma-con-ia-permite-consultar-actividad-de-legisladores-en-el-congreso-nacional/"&gt;Radio Tropicalísima report&lt;/a&gt;, &lt;a href="https://datoscongreso.cl/asistentes-ia"&gt;Datos del Congreso connector page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>DiPaDA 2026 workshop on historical parliamentary data</title>
+<link>https://research.openparliament.tv/updates/#2026-09-17-dipada-2026-workshop-on-historical-parliamentary-data</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-09-17-dipada-2026-workshop-on-historical-parliamentary-data</guid>
+<pubDate>Wed, 30 Dec 2026 08:53:53 +0100</pubDate>
+<category>Event</category>
+<description>&lt;p&gt;2026-09-17 · Event&lt;/p&gt;&lt;p&gt;The third workshop Digital Parliamentary Data in Action took place in Ljubljana, alongside the conference Language Technologies and Digital Humanities. Its proceedings hold papers on the Belgian parliament from 1880 to 1912, the Carniolan Provincial Assembly from 1861 to 1913 and the Ukrainian parliament from 2002 to 2023.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dipada.org/"&gt;DiPaDA 2026 website&lt;/a&gt;, &lt;a href="https://zenodo.org/records/22250823"&gt;workshop proceedings&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>National Assembly of Serbia: Za ili Protiv places Assembly speeches in recordings</title>
 <link>https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</link>
@@ -359,54 +407,6 @@
 <pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;OpenParlData.ch registered a read-only MCP server at api.openparldata.ch/mcp in the official MCP Registry. Without a login or key, it lets AI assistants search and read the affairs, votes, speeches, meetings and documents of the federal, cantonal and municipal parliaments that OpenParlData harmonises, under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.openparldata.ch/mcp"&gt;OpenParlData.ch MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/ch.openparldata%2Fparliament-data/versions/1.0.0"&gt;MCP Registry record&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of India: OpenIndica Sansad corpus of debates since 1952</title>
-<link>https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</guid>
-<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-09 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The OpenIndica Sansad dataset was published on Hugging Face under CC0: the debates of the Lok Sabha and the Rajya Sabha from 1952 to 2026, those of earlier legislatures from 1854, bills, committee reports and Lok Sabha questions from 2014. The page images of the official PDFs were transcribed with a vision model, because their text layers do not decode reliably. Each document is Markdown and JSON with page marks and the link to its source PDF.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://huggingface.co/datasets/bebhuvan/sansad-debates"&gt;Hugging Face dataset card&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Serbia: Aligned speech corpora of the National Assembly, 2013–2026</title>
-<link>https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-08-aligned-speech-corpora-of-the-national-assembly-2013-2026</guid>
-<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-08 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;CAWN published two datasets of the Assembly's plenary sittings on Hugging Face on 8 and 14 December (CC BY-SA 4.0): 910.7 hours from 2023-02-02 to 2026-11-25, and 2,150.7 hours from the sitting days of 2013–2022 that ParlaSpeech-RS lacks. Both cut the sound of the Assembly's video archive and the text of its stenographic records into pieces of one speaker, with the times of every word and letter, in the columns of ParlaSpeech-RS.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2023-2026-aligned"&gt;Hugging Face dataset card, 2023–2026&lt;/a&gt;, &lt;a href="https://huggingface.co/datasets/datatab/serbian-parliament-2013-2022-aligned"&gt;Hugging Face dataset card, 2013–2022&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
-<link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</guid>
-<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>United States Congress: FirstBranch.ai makes congressional hearing videos searchable</title>
-<link>https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-08-08-firstbranch-ai-makes-congressional-hearing-videos-searchable</guid>
-<pubDate>Mon, 28 Dec 2026 09:16:37 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-08-08 · New · United States Congress&lt;/p&gt;&lt;p&gt;Felix Haba presented FirstBranch.ai, a free web app with the video of about 2,000 committee hearings of the 119th Congress, their transcripts from the captions of the YouTube and Senate players, AI-written summaries that link each statement to a moment in the video, search and a topic map. Each hearing has a page with its full transcript and summary.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.felixhaba.com/writing/firstbranch-conversational-intelligence-for-congress/"&gt;Felix Haba blog post&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Hungary: Only the Office may film plenary sittings</title>
-<link>https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</guid>
-<pubDate>Sun, 27 Dec 2026 21:37:17 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Spanish Parliament: Tender for the Senate image production centre</title>
-<link>https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</guid>
-<pubDate>Sun, 27 Dec 2026 21:28:51 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026-12-23 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate opened a tender for the services of its image production centre (Centro de Producción de Imagen): coverage, production and recording of the institutional signal of its parliamentary activity, distribution of the recordings and first-level maintenance of the audiovisual equipment, for one year with up to four annual extensions. The contract follows the television management service that Mediatem Canales Temáticos runs under a contract of 2022, which ends on 2026-12-31, and widens the audiovisual coverage of the chamber.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/897346-2026"&gt;Senate contract notice on TED&lt;/a&gt;, &lt;a href="https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;amp;DocumentIdParam=OYmJcrSaOFDHzTciIabsFxL8DCYB/s0kMWcrPw2%2Be27ZH4uHo4Q5c3eCGfR7pKqVCef3V1pV6daKPZcRT0ukLsnlvm1%2BwIEgAdN3Yhkmh/GB0nvVKRzfe4rpHcnlPhSZ"&gt;Senate justification report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

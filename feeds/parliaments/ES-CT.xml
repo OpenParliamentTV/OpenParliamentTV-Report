@@ -25,6 +25,14 @@
 <description>&lt;p&gt;2026-05-09 · New · 61 parliaments&lt;/p&gt;&lt;p&gt;ETH Zurich published WorldSpeech (Hugging Face, CC BY-NC 4.0): 65,000 hours in 76 languages from parliaments, broadcasters and audiobooks, cut into segments of 3 to 30 seconds and matched with the transcripts. It holds recordings of more than 70 parliaments, 60 of them national, and each segment has fields for its source recording and its start and end time in it.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://arxiv.org/abs/2605.09167"&gt;ETH Zurich paper on arXiv&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>18 parliaments: AI assistant Fren added to news site Demócrata</title>
+<link>https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</guid>
+<pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-10 · New · 18 parliaments&lt;/p&gt;&lt;p&gt;The news site Demócrata added Fren, an AI assistant of the consultancy Vinces that answers questions about politics and legislation with its sources. It also searches the official records of the sittings of the Congress, the Senate and the regional parliaments.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.democrata.es/en/current-events/fren-arrives-at-democrata-vinces-specialized-ai-assistant-to-understand-politics-laws-and-current-public-affairs/"&gt;Demócrata article&lt;/a&gt;, &lt;a href="https://fren.democrata.es/modulos/diarios-sesiones/"&gt;Fren page on the official records&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Parliament of Catalonia, Spain: LSC-Parlament sign language and speech corpus</title>
 <link>https://research.openparliament.tv/updates/#2026-03-12-lsc-parlament-sign-language-and-speech-corpus</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-03-12-lsc-parlament-sign-language-and-speech-corpus</guid>
@@ -79,14 +87,6 @@
 <pubDate>Thu, 26 Jan 2023 00:00:00 +0000</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2023-01-26 · Planned · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;The Parliament awarded Happy Scribe a minor contract for 400 hours of automatic transcription (from 2023-01-27 to 2023-06-28). The record does not say which recordings were transcribed.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?codi_expedient=PARLC-2023-68"&gt;procurement platform open data record&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of Catalonia, Spain: ParlamentParla 2.0 aligned speech corpus</title>
-<link>https://research.openparliament.tv/updates/#2021-10-05-parlamentparla-2-0-aligned-speech-corpus</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-10-05-parlamentparla-2-0-aligned-speech-corpus</guid>
-<pubDate>Tue, 05 Oct 2021 00:00:00 +0000</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2021-10-05 · New · Parliament of Catalonia, Spain&lt;/p&gt;&lt;p&gt;Col·lectivaT published ParlamentParla 2.0 on Zenodo (CC BY 4.0): 611 hours of Catalan speech from the Parliament of Catalonia plenary sessions of 2007-07 to 2018-07, cut into segments aligned with the transcripts, with a speaker ID per segment.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://zenodo.org/records/5541827"&gt;Zenodo record&lt;/a&gt;, &lt;a href="https://github.com/CollectivaT-dev/ParlamentParla"&gt;Col·lectivaT README&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

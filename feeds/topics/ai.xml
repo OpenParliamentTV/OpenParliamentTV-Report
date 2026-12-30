@@ -7,7 +7,23 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments (topic: AI), as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 22:06:16 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Congress of Colombia: Congreso Visible tests chatbot on Congress records</title>
+<link>https://research.openparliament.tv/updates/#2026-11-19-congreso-visible-tests-chatbot-on-congress-records</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-19-congreso-visible-tests-chatbot-on-congress-records</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>Planned</category>
+<description>&lt;p&gt;2026-11-19 · Planned · Congress of Colombia&lt;/p&gt;&lt;p&gt;Congreso Visible, the project of the Universidad de los Andes that documents the Congress, is testing a prototype of a chatbot. It answers questions from its database of members, bills, votes and debates since 1998 and from about 28,000 digitised gazettes of the Congress, and names the source of each answer.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://cienciassociales.uniandes.edu.co/noticia/preguntarle-al-congreso/"&gt;Universidad de los Andes article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Swedish Riksdag: Politikradarn writes Riksdag news with AI</title>
+<link>https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-politikradarn-writes-riksdag-news-with-ai</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11 · New · Swedish Riksdag&lt;/p&gt;&lt;p&gt;The news service Politikradarn started, whose articles a language model writes from the votes, motions, committee reports and speeches in the open data of the Riksdag. Each article links to its source, and a search in the documents is also open as an API.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://politikradar.se/om"&gt;Politikradarn about page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parliament of Ghana: KNUST prototype searches the Hansard in Ghanaian languages</title>
 <link>https://research.openparliament.tv/updates/#2026-12-22-knust-prototype-searches-the-hansard-in-ghanaian-languages</link>
@@ -391,22 +407,6 @@
 <pubDate>Wed, 16 Dec 2026 23:27:17 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-06 · New · European Parliament, Parliament of France&lt;/p&gt;&lt;p&gt;Dixipolis, a Paris start-up created on 2026-06-01, transcribes the statements of French politicians in media and parliamentary channel videos word for word, with each sentence attributed to its speaker and linked to its second in the video. Its search and AI answers also cover the floor debates of the National Assembly and the Senate since 2017-06 and the French text of the European Parliament's plenary debates since 2021-07, taken from the official records and open data.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://dixipolis.com/en/about"&gt;Dixipolis about page&lt;/a&gt;, &lt;a href="https://www.jaimelesstartups.fr/dixipolis-paroles-politiques-transcription-sourcee/"&gt;J'aime les startups profile&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Austrian Parliament: Austrian Parliament Open Data MCP server released</title>
-<link>https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-05-austrian-parliament-open-data-mcp-server-released</guid>
-<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-11-05 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;The Austrian Parliament Open Data MCP Server (MIT) was published on GitHub in a first stable release. The unofficial server gives AI assistants read-only access to the Parliament's open data without a key: plenary speeches, calls to order, stenographic protocols, agendas, votes, legislation and people.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/austrolink/austrian-parliament-open-data-mcp/releases/tag/v1.0.0"&gt;GitHub release v1.0.0&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Austrian Parliament: parlament-at-mcp server searches Nationalrat and Bundesrat speeches</title>
-<link>https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-29-parlament-at-mcp-server-searches-nationalrat-and-bundesrat-speeches</guid>
-<pubDate>Wed, 16 Dec 2026 23:21:23 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-10-29 · New · Austrian Parliament&lt;/p&gt;&lt;p&gt;parlament-at-mcp (MIT) was published on npm and in the MCP Registry as a beta: an unofficial MCP server with twelve tools that search the full text of the plenary speeches of the Nationalrat and the Bundesrat, return single speeches as numbered paragraphs, and list sittings, votes, bills, inquiries, committees and members. It reads the JSON of the Parliament's website without a key.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://github.com/bernhardbrugger/parlament-at-mcp/releases/tag/v0.5.1"&gt;GitHub release v0.5.1&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

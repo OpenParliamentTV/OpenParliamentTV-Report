@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Congress of Chile, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>National Congress of Chile: Datos del Congreso follows bills and votes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-04 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Instituto Milenio Fundamentos de los Datos presented Datos del Congreso, a website on the bills since 1990, their votes and the activity of senators and deputies. A connector gives AI assistants access to the data, which include transcripts of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://tropicalisima.cl/2026/10/04/desde-1990-plataforma-con-ia-permite-consultar-actividad-de-legisladores-en-el-congreso-nacional/"&gt;Radio Tropicalísima report&lt;/a&gt;, &lt;a href="https://datoscongreso.cl/asistentes-ia"&gt;Datos del Congreso connector page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
 <link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
@@ -79,14 +87,6 @@
 <pubDate>Tue, 31 Dec 2019 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2019 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Chamber of Deputies began to transcribe its sittings automatically in 2019, according to Virginia Carmona, executive secretary of the Chamber's commission on AI policy; the pandemic made the tool more necessary. From 2023 the Chamber built its AI project Caminar on this work.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.laestrella.com.pa/panama/nacional/panama-mira-el-modelo-chileno-del-parlamento-digital-JA17248753"&gt;La Estrella de Panamá article&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Congress of Chile: CDTV and TV Senado start free-to-air digital signals</title>
-<link>https://research.openparliament.tv/updates/#2018-01-12-cdtv-and-tv-senado-start-free-to-air-digital-signals</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2018-01-12-cdtv-and-tv-senado-start-free-to-air-digital-signals</guid>
-<pubDate>Fri, 12 Jan 2018 00:00:00 +0000</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2018-01-12 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The channels of the Chamber of Deputies (CDTV) and of the Senate (TV Senado) started experimental free-to-air digital terrestrial signals in HD, CDTV in Santiago, Valparaíso and Concepción and TV Senado in Santiago, as a step towards permanent digital concessions. Both had broadcast on cable and as streams before.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.camara.cl/cms/2018/01/12/camara-estrena-oficialmente-senal-abierta-en-santiago-valparaiso-y-concepcion/"&gt;Chamber of Deputies news item&lt;/a&gt;, &lt;a href="https://www.senado.cl/comunicaciones/noticias/en-senal-abierta-y-gratuita-tv-senado-da-paso-la-television-digital-en-la"&gt;Senado news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

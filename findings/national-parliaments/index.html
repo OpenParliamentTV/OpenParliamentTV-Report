@@ -97,10 +97,18 @@
             <a class="nav-sublink active" href="../../findings/national-parliaments/" aria-current="page">National Parliaments</a>
           </div>
         </div>
-        <a class="nav-link" href="../../background/">
-          <span class="icon-book-open" aria-hidden="true"></span>
-          <span class="nav-label" data-label="Background">Background</span>
-        </a>
+        <div class="nav-group">
+          <a class="nav-link" href="../../background/architecture/">
+            <span class="icon-book-open" aria-hidden="true"></span>
+            <span class="nav-label" data-label="Background">Background</span>
+            <span class="nav-caret icon-down-open" aria-hidden="true"></span>
+          </a>
+          <div class="nav-sub">
+            <a class="nav-sublink" href="../../background/architecture/">Architecture</a>
+            <a class="nav-sublink" href="../../background/related-research/">Related Research</a>
+            <a class="nav-sublink" href="../../background/communities/">Communities &amp; Institutions</a>
+          </div>
+        </div>
         <a class="nav-link" href="../../updates/">
           <span class="icon-clock-3" aria-hidden="true"></span>
           <span class="nav-label" data-label="Updates">Updates</span>
@@ -158,13 +166,13 @@
         <h3>Parliaments covered</h3>
         <ul>
           <li><b>National parliaments:</b> the findings on this page cover the <span class="fig" data-fig="n">195</span> national parliaments in the report: <span class="fig" data-fig="n" data-in="Africa">54</span> in Africa, <span class="fig" data-fig="n" data-in="Americas">35</span> in the Americas, <span class="fig" data-fig="n" data-in="Asia">49</span> in Asia, <span class="fig" data-fig="n" data-in="Europe">43</span> in Europe and <span class="fig" data-fig="n" data-in="Oceania">14</span> in Oceania. These are the parliaments of all 193 countries in the <a href="https://data.ipu.org/" target="_blank" rel="noopener">Parline</a> database of the <a href="https://www.ipu.org/" target="_blank" rel="noopener">Inter-Parliamentary Union</a>, plus Taiwan and Palestine. </li>
-          <li><b>Regional parliaments and the European Parliament:</b> while the <a class="btn-link btn-inline" href="../../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> also contains profiles of selected regional parliaments and of the European Parliament, these <b>are not included</b> in the findings on this page. We cherry-picked them for evaluation, their data is not representative, and they do not allow general statements about regional parliaments. Only the <a href="../../background/#corpora">list of corpora on the Background page</a> names the regional parliaments a corpus covers, for completeness, and the same page names <a href="../../background/#services">related projects at other levels</a>. </li>
+          <li><b>Regional parliaments and the European Parliament:</b> while the <a class="btn-link btn-inline" href="../../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a> also contains profiles of selected regional parliaments and of the European Parliament, these <b>are not included</b> in the findings on this page. We cherry-picked them for evaluation, their data is not representative, and they do not allow general statements about regional parliaments. Only the <a href="../../background/related-research/#corpora">list of corpora on the Related Research page</a> names the regional parliaments a corpus covers, for completeness. </li>
           <li><b>Chambers and committees:</b> parliaments with two chambers have one profile. It assesses the sources of one chamber, usually the lower house, and notes the differences in the other. Committees are not assessed.</li>
         </ul>
         <h3>Terms</h3>
         <ul>
           <li><b>Proceedings:</b> by proceedings we mean, here and in the profiles, the written record of the plenary debates: a verbatim report (such as Hansard or a stenogram) or minutes that record each contribution. Minutes that record only the business and the decisions of a session do not count, even where they are called proceedings (as in "Votes and Proceedings").</li>
-          <li><b>Session:</b> a session is one meeting of the plenary, from its opening to its close, usually on a single day. This is how the profiles, the Integration Feasibility Report and our data model use the word, as in the field "Per-Session Video" (see <a href="../../background/#model">Structural differences between parliaments</a> on the Background page). In the profiles it is also called a sitting. Many parliaments also use "session" for a longer period of many meetings, such as an ordinary session or a parliamentary year. On this page we call such a period a session period.</li>
+          <li><b>Session:</b> a session is one meeting of the plenary, from its opening to its close, usually on a single day. This is how the profiles, the Integration Feasibility Report and our data model use the word, as in the field "Per-Session Video" (see <a href="../../background/architecture/#model">Structural differences between parliaments</a> on the Architecture page). In the profiles it is also called a sitting. Many parliaments also use "session" for a longer period of many meetings, such as an ordinary session or a parliamentary year. On this page we call such a period a session period.</li>
         </ul>
         <h3>Integration Feasibility Score</h3>
         <ul>
@@ -177,7 +185,7 @@
           <div class="findings-figure-body"></div>
         </figure>
         <h3>Use of AI</h3>
-        <p>When researching parliaments we are using different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered in the research profiles for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a class="btn-link btn-inline" href="../../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a>) and several text sections of the findings on this page and of the <a href="../../background/">background</a> have been drafted using AI. The information in each profile is verified. Whenever information is updated by an automated research workflow, the profile is flagged for re-verification and only published when all information has been verified again.</p>
+        <p>When researching parliaments we are using different LLMs and agentic coding tools to gather information from parliament websites, run automated tests on specific components of parliamentary infrastructure, as well as to refine the research workflow itself. The information we gathered in the research profiles for each parliament has been manually confirmed and evaluated via sample implementations (parsers, output validation) in several validation rounds over a period of 8 months, but there might still be errors in the data. Continuous text in the parliament profiles (see <a class="btn-link btn-inline" href="../../report/"><span class="icon-chart-bar" aria-hidden="true"></span>Integration Feasibility Report</a>) and several text sections of the findings on this page and of the <a href="../../background/architecture/">background</a> have been drafted using AI. The information in each profile is verified. Whenever information is updated by an automated research workflow, the profile is flagged for re-verification and only published when all information has been verified again.</p>
         <h3>Biases</h3>
         <ul>
           <li><b>Data model:</b> the <a href="https://github.com/OpenParliamentTV/OpenParliamentTV-Architecture" target="_blank" rel="noopener">model uses a single speech as its main unit</a> and requires a legislative term, a numbered session and an agenda item for each speech. This is the structure in which the German Bundestag publishes its debates, and we developed the model from it. Parliaments that publish in a similar structure get high scores. Parliaments with a different structure, or with debates that consist of short exchanges, get fewer points even if they publish the same amount of data.</li>
@@ -252,7 +260,7 @@
           <figcaption>All national parliaments by how single speeches can be addressed in their video </figcaption>
           <div class="findings-figure-body"></div>
         </figure>
-        <p>How much work is left depends on the group. If there is a video per speech, the video can be used as it is. If there are speech times, each speech can be addressed as a time range in the recording of the session. The times either come as data or have to be scraped from a web page or PDF. If there are no speech times, the speeches have to be located in the recording first, and there is currently no general tool for this (see <a href="../../background/#joining">Segmentation, matching and alignment</a> on the Background page).</p>
+        <p>How much work is left depends on the group. If there is a video per speech, the video can be used as it is. If there are speech times, each speech can be addressed as a time range in the recording of the session. The times either come as data or have to be scraped from a web page or PDF. If there are no speech times, the speeches have to be located in the recording first, and there is currently no general tool for this (see <a href="../../background/architecture/#joining">Segmentation, matching and alignment</a> on the Architecture page).</p>
         <details class="findings-detail" open>
           <summary>Technical details <span class="icon-down-open" aria-hidden="true"></span></summary>
           <ul>
@@ -333,13 +341,13 @@
         </details>
       </section>
 
-      <div class="findings-box findings-next"><span class="icon-book-open" aria-hidden="true"></span><p>Read more about the Open Parliament TV architecture and related work (research corpora, document standards, related projects and services) on the <a class="btn-link btn-inline" href="../../background/"><span class="icon-book-open" aria-hidden="true"></span>Background</a> page.</p></div>
+      <div class="findings-box findings-next"><span class="icon-book-open" aria-hidden="true"></span><p>Read more about the <a href="../../background/architecture/">Open Parliament TV architecture</a>, <a href="../../background/related-research/">related research</a>, and <a href="../../background/communities/">communities and institutions</a> on the pages of the Background.</p></div>
     </article>
     </div>
   </main>
 
   <footer class="app-footer">
-    <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates belong to their publishers</p>
+    <p>Unless otherwise noted, all content on this site is licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener license">CC BY 4.0</a><span class="app-footer-icons" aria-hidden="true"><span class="icon-cc"></span><span class="icon-cc-by"></span></span> · Images of updates and projects belong to their publishers</p>
     <!-- The RSS feeds of the updates are built by scripts/build_report.py; the link opens the dialog that lists them (data-feeds, site.js). Imprint and data policy are those of openparliament.tv; its data policy describes the Matomo statistics (site.js) and holds the opt-out -->
     <nav class="app-footer-links" aria-label="Feeds and legal">
       <a href="../../feeds/updates.xml" data-feeds>RSS feeds</a>

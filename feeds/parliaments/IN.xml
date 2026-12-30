@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Parliament of India, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 10:07:43 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Parliament of India: Torko searches Lok Sabha debates by topic</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The website Torko searches the debates of the Lok Sabha since 1999 by topic, member, party and place, and shows how often a topic is raised over the years. Each of its 173,225 speeches links to its source on sansad.in.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/item?id=50451311"&gt;Hacker News post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Parliament of India: OpenIndica Sansad corpus of debates since 1952</title>
 <link>https://research.openparliament.tv/updates/#2026-12-09-openindica-sansad-corpus-of-debates-since-1952</link>
@@ -79,14 +87,6 @@
 <pubDate>Mon, 31 Oct 2022 00:00:00 +0000</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2022-10-31 · Planned · Parliament of India&lt;/p&gt;&lt;p&gt;The Lok Sabha Secretariat put out a bid on the GeM procurement portal for digitising its legacy audio and video tapes and creating their metadata: about 1,600 U-matic, 3,450 Betacam, 200 VHS and 3,000 DVC Pro tapes.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://sansad.in/getFile/lsapps/Tender/Module/BID%20on%20GeM%20Portal.pdf?source=lsapps"&gt;Lok Sabha Secretariat bid notice&lt;/a&gt;, &lt;a href="https://sansad.in/getFile/lsapps/Tender/Module/reply_of_Bid_query_tender_16112022.pdf?source=lsapps"&gt;answers to bidders' questions&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of India: Sansad TV replaces the two House channels</title>
-<link>https://research.openparliament.tv/updates/#2021-09-15-sansad-tv-replaces-the-two-house-channels</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2021-09-15-sansad-tv-replaces-the-two-house-channels</guid>
-<pubDate>Wed, 15 Sep 2021 00:00:00 +0000</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2021-09-15 · Changed · Parliament of India&lt;/p&gt;&lt;p&gt;The Vice President, the Prime Minister and the Lok Sabha Speaker launched Sansad TV, the channel that merges Lok Sabha TV and Rajya Sabha TV.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://sansad.in/getFile/dms/fetch/ad0cdf8d-06e4-4b7a-8e7e-399583504720?source=dsp2"&gt;Lok Sabha press release&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

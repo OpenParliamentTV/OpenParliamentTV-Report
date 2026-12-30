@@ -1,8 +1,8 @@
 /* ================================================================
-   Findings page and Background page — findings.js
-   Each of the two pages is one long text, written in findings/national-parliaments/index.html (the first sub page of the Findings) and background/index.html. This script adds four things to it; the Background page has the first three (of the charts only the list of corpora) and no parliament to mark:
+   Findings pages and Background pages — findings.js
+   Each of these pages is one long text: findings/national-parliaments/index.html, the first sub page of the Findings, and the three sub pages of the Background that are written by hand (background/architecture/, related-research/ and communities/). This script adds four things to it. No page of the Background has a parliament to mark; Architecture has only figures in the text, Related Research also the list of corpora, and Communities has neither, so that for it the script builds only the contents list and loads no data:
    1. The contents list, built from the sections: a sidebar on wide screens, a bar under the header on narrow ones that names the current section and opens the list. The current section is found from the scroll position. At the end of each section's heading, a link that copies the address of the section.
-   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which stands on the Background page and names every parliament with a profile that a corpus covers, also the regional ones and the European Parliament. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
+   2. The figures in the text. An element with data-fig="KEY" gets the current count for that key from db/parliaments.json (built by scripts/build_report.py). The page is about the national parliaments only: the regional parliaments and the European Parliament, which the report has profiles of, are hand-picked, so no figure counts them and no chart shows them (the Method section, which leads the page, says so). The one exception is the list of corpora, which stands on the page Related Research of the Background and names every parliament with a profile that a corpus covers, also the regional ones and the European Parliament. data-in names another group (a world region, which again means its national parliaments; all; regional) and data-fmt chooses the form (n: the count, of: "165 of 195", pct: a share, dec: one decimal). A key stands for a set of filters of the Report page (FIGURES below, filters.js), so the count and the Report's list are the same by definition; the few figures the Report has no filter for (COUNTED: video per agenda item, OPTV status, corpora) are counted here and are no links. A number that counts parliaments is itself the link that opens the Report with these filters, in the text and in the charts, and a stat tile is such a link as a whole; means and other values that are not counts stay plain. An element with data-codes="KEY" gets the parliaments behind a count as codes that link to their profiles. The values written in the page are those of the day the text was written and stay when the data cannot be loaded.
    3. The graphics. An element with data-stat="KEY" gets a picture of its share next to its text: a row of squares when the whole is small (up to 60), a ring when it is larger. The charts (data-figure) are drawn as plain elements, and one mark is one parliament wherever the chart allows it: a country of a hexagon map (maps of hexagons on which every national parliament has at least one and a larger country as many as its shape covers; they come with the data, scripts/hexgrid*.txt: the world is a fine map of many small hexagons; buttons zoom it to a world region, which has a map of its own with larger hexagons that carry the country codes, and on a touch screen a tap on the world does the same), a dot of the score histogram, a country code. Such a mark is a link to the profile and has a tooltip. Counts of several parliaments are bars in parts with their counts on them (meter); a count the Report can show is the link. Counts that are parts of each other (the steps to documented interfaces) are a funnel: bars on one scale, with a filled shape that narrows from the end of one to the end of the next.
    4. The marked parliament. The reader can pick one parliament (?mark=DE in the address): its marks are outlined in every chart, and a pointer stands under the part of a bar that counts it.
    Colours: violet for video, magenta for the proceedings, petrol for what joins the two, slate for the rest (--fx-* in style.css). A fill is solid for what is there, striped for what is there in part or with extra work, and a neutral track for what is missing. The colours were chosen away from the score colours, which appear here only where a score is shown (the line under the score histogram, the score in the tooltip).
@@ -943,7 +943,7 @@
         outlineCountry(node, 'mark');
       });
     }
-    // The Background page has no field to choose a parliament in
+    // The Background pages have no field to choose a parliament in
     if (!el('findingsMark')) return;
     const p = parliamentsByCode[marked];
     el('markInput').value = p ? markName(p) : '';
@@ -1073,8 +1073,10 @@
     });
   }
 
+  // The pages of the Background name no day of their data
   function fillDate(updated) {
     const time = el('findingsUpdated');
+    if (!time) return;
     time.dateTime = updated;
     time.textContent = new Date(`${updated}T00:00:00Z`).toLocaleDateString(LOCALE, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   }
@@ -1099,6 +1101,9 @@
     });
   }
 
+  // Whether the page has anything that is filled in from the data (two pages of the Background are text alone)
+  const NEEDS_DATA = '[data-fig], [data-stat], [data-codes], [data-figure]';
+
   async function init() {
     initNavigation();
     const kept = keptState();
@@ -1106,6 +1111,17 @@
       Object.assign(zoomed, kept.zoomed);
       Object.assign(panned, kept.panned || {});
     }
+    if (document.querySelector(NEEDS_DATA)) await drawData();
+    // The charts change the height of the page: go to the place the visitor left, or to the linked place, and find the current section
+    if (kept) window.scrollTo(0, kept.y);
+    else showHashTarget();
+    track();
+    initState();
+    // The page waited for its figures and charts (data-await on .findings-layout), so that the text does not move as they arrive: show it, at its place
+    OPTV.ready();
+  }
+
+  async function drawData() {
     try {
       const data = await loadJSON('parliaments.json');
       hexmap = HEXMAP.unpack(data.hexmap);
@@ -1140,20 +1156,13 @@
       document.fonts?.ready.then(() => fitCounts());
     } catch (error) {
       console.error('Failed to load the data:', error);
-      el('findingsDate').hidden = true;
+      if (el('findingsDate')) el('findingsDate').hidden = true;
       el('findingsError').hidden = false;
       // A chart that was not drawn says so in its place
       document.querySelectorAll('[data-figure] .findings-figure-body').forEach(body => {
         if (!body.children.length) body.innerHTML = `<p class="findings-fallback">${escapeHtml(TEXT.noChart)}</p>`;
       });
     }
-    // The charts change the height of the page: go to the place the visitor left, or to the linked place, and find the current section
-    if (kept) window.scrollTo(0, kept.y);
-    else showHashTarget();
-    track();
-    initState();
-    // The page waited for its figures and charts (data-await on .findings-layout), so that the text does not move as they arrive: show it, at its place
-    OPTV.ready();
   }
 
   // The place in the page is restored here, once the charts are drawn

@@ -67,6 +67,73 @@ window.OPTV = (() => {
     });
   }
 
+  // The parts of text in which the search words are found, as pairs of start and end. The search looks at the folded text (fold), in which a character can be gone or be several, so every character of the folded text knows its place in the text
+  function hitRanges(text, terms) {
+    let folded = '';
+    const at = [];
+    for (let i = 0; i < text.length; i++) {
+      for (const ch of fold(text[i])) {
+        folded += ch;
+        at.push(i);
+      }
+    }
+    const ranges = [];
+    for (const term of terms) {
+      for (let i = folded.indexOf(term); i !== -1; i = folded.indexOf(term, i + term.length)) {
+        let end = at[i + term.length - 1] + 1;
+        while (end < text.length && !fold(text[end])) end++; // an accent that stands alone after its letter
+        ranges.push([at[i], end]);
+      }
+    }
+    ranges.sort((a, b) => a[0] - b[0]);
+    return ranges.reduce((merged, range) => {
+      const last = merged[merged.length - 1];
+      if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
+      else merged.push(range);
+      return merged;
+    }, []);
+  }
+
+  // Mark the search words (terms, folded) in box, on the Updates page and in the Related Projects: in the elements units selects (a card, a row), and there in the elements parts selects. Each unit remembers the words it was marked for (data-hits), so that it is marked once and marked anew when the words change
+  function markHits(box, terms, { units, parts }) {
+    const key = terms.join(' ');
+    if (!key && !box.querySelector('[data-hits]')) return;
+    for (const unit of box.querySelectorAll(units)) {
+      if ((unit.dataset.hits || '') === key) continue;
+      if (unit.dataset.hits) {
+        unit.querySelectorAll('mark.hit').forEach(mark => mark.replaceWith(mark.textContent));
+        unit.normalize();
+      }
+      if (!key) {
+        delete unit.dataset.hits;
+        continue;
+      }
+      unit.dataset.hits = key;
+      for (const part of unit.querySelectorAll(parts)) {
+        const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        for (const node of nodes) {
+          const text = node.data;
+          const ranges = hitRanges(text, terms);
+          if (!ranges.length) continue;
+          const pieces = document.createDocumentFragment();
+          let done = 0;
+          for (const [start, end] of ranges) {
+            pieces.append(text.slice(done, start));
+            const mark = document.createElement('mark');
+            mark.className = 'hit';
+            mark.textContent = text.slice(start, end);
+            pieces.append(mark);
+            done = end;
+          }
+          pieces.append(text.slice(done));
+          node.replaceWith(pieces);
+        }
+      }
+    }
+  }
+
   // The text of a card of the Updates page ends after four lines (style.css). A card whose text is cut gets a button after the text, which shows all of it and cuts it again (initUpdateCards); a card of two columns shows its whole text and gets none. The cards of box that were not looked at yet, or with all every card anew, after the width of the cards has changed. All cards are measured before any is changed, so the page is laid out once
   function cutTexts(box, { all = false } = {}) {
     const cards = [...box.querySelectorAll(all ? '.update' : '.update:not([data-cut])')].map((card) => {
@@ -250,12 +317,15 @@ window.OPTV = (() => {
     return image ? `<a class="update-image" href="${escapeHtml(image.url)}" target="_blank" rel="noopener" title="${escapeHtml(image.label)}" aria-hidden="true" tabindex="-1" draggable="false"><img src="${page}../${image.src}" width="${image.width}" height="${image.height}" alt="" loading="lazy"></a>` : '';
   }
 
-  // The foot of an update: its sources as buttons and, at the bottom right, the link icon that copies the address of the update, /updates/#{ID} (copyUpdateLink). On the cards and in the opened rows of the list. The build writes the same (update_foot in scripts/site_pages.py)
+  // The foot of an update: its sources as buttons, a button for each project the update concerns, which leads to the project on the page Related Projects, and, at the bottom right, the link icon that copies the address of the update, /updates/#{ID} (copyUpdateLink). On the cards and in the opened rows of the list. The build writes the same (update_foot in scripts/site_pages.py)
   function updateFoot(entry, { page = `${root}updates/` } = {}) {
     const sources = entry.sources
       .map(s => `<a class="btn-link update-source" href="${escapeHtml(s.url)}" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">${escapeHtml(s.label)}</span></a>`)
       .join('');
-    return `<div class="update-foot"><div class="update-sources" role="group" aria-label="Sources">${sources}</div><a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
+    const projects = (entry.projects || [])
+      .map(p => `<a class="btn-link update-source" href="${page}../${escapeHtml(p.path)}" title="Open this project in the Related Projects"><span class="icon-cogs" aria-hidden="true"></span><span class="update-source-label">${escapeHtml(p.name)}</span></a>`)
+      .join('');
+    return `<div class="update-foot"><div class="update-sources" role="group" aria-label="${projects ? 'Sources and projects' : 'Sources'}">${sources}${projects}</div><a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
   }
 
   // The topics of an update as labels, each in the colour of its group, the main topic first: on the cards and in the rows of the list. The build writes the same (topic_labels in scripts/site_pages.py)
@@ -263,7 +333,7 @@ window.OPTV = (() => {
     return `<span class="update-topics">${entry.topics.map((topic, i) => `<span class="update-topic topic-${entry.groups[i]}">${escapeHtml(topic)}</span>`).join('')}</span>`;
   }
 
-  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page, a code badge links to the updates of its parliament there. The title is no link. selected is the parliament filter, heading the level of the title. brief leaves out the text, the sources and the image, and its title is a link to the update on the Updates page (Intro). The class of the group of its main topic gives the card its colour, the line along its upper edge
+  // An update as a card, on the pages of the Updates and in the latest updates of the Intro. The build writes the same card into the pages of the Updates (update_card in scripts/site_pages.py; scripts/check_render_parity.py compares the two), so a change here is a change there. page is the address of the Updates page, a code badge links to the updates of its parliament there. The title is no link. selected is the parliament filter, heading the level of the title. brief leaves out the text, the sources and the image, and its title is a link to the update on the Updates page (Intro). The class of the group of its main topic gives the card its colour, that of its border
   function updateCard(entry, parliaments, { page = `${root}updates/`, selected = '', heading = 'h3', brief = false } = {}) {
     let body = '';
     if (!brief) {
@@ -311,6 +381,7 @@ window.OPTV = (() => {
     imageLink,
     updateFoot,
     updateCell,
+    markHits,
     async loadJSON(name) {
       const resp = await fetch(`${root}db/${name}`, { cache: 'no-cache' });
       if (!resp.ok) throw new Error(`${name}: HTTP ${resp.status}`);

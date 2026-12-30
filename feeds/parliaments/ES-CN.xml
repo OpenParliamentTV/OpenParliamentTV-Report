@@ -17,6 +17,14 @@
 <description>&lt;p&gt;2026-10-06 · Changed · 19 parliaments&lt;/p&gt;&lt;p&gt;Accounts of the subscription transcription service Parvel that have API access can create credentials to connect their own applications to its monitoring. AI assistants connect through its MCP server, enabled separately, whose tools search and read the session transcripts, alerts and agendas within the account's coverage.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://parvel.com/p/changelog"&gt;Parvel changelog&lt;/a&gt;, &lt;a href="https://parvel.com/docs/integrations/mcp"&gt;Parvel MCP documentation&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
+<title>18 parliaments: AI assistant Fren added to news site Demócrata</title>
+<link>https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-06-10-ai-assistant-fren-added-to-news-site-democrata</guid>
+<pubDate>Wed, 10 Jun 2026 00:00:00 +0000</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-06-10 · New · 18 parliaments&lt;/p&gt;&lt;p&gt;The news site Demócrata added Fren, an AI assistant of the consultancy Vinces that answers questions about politics and legislation with its sources. It also searches the official records of the sittings of the Congress, the Senate and the regional parliaments.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.democrata.es/en/current-events/fren-arrives-at-democrata-vinces-specialized-ai-assistant-to-understand-politics-laws-and-current-public-affairs/"&gt;Demócrata article&lt;/a&gt;, &lt;a href="https://fren.democrata.es/modulos/diarios-sesiones/"&gt;Fren page on the official records&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
 <title>Parliament of the Canary Islands, Assembly of Extremadura, Parliament of the Balearic Islands: Parvel transcribes Parliament of the Canary Islands sessions</title>
 <link>https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</link>
 <guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-01-07-parvel-transcribes-parliament-of-the-canary-islands-sessions</guid>
@@ -79,14 +87,6 @@
 <pubDate>Tue, 21 Apr 2020 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2020-04-21 · New · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;From 2020-04-21, the sessions of the Standing Committee (Diputación Permanente), which met remotely during the COVID-19 lockdown, are interpreted in sign language.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/noticias/2387/"&gt;Parlamento de Canarias news item&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Parliament of the Canary Islands, Spain: Agreements plan a sign language live stream</title>
-<link>https://research.openparliament.tv/updates/#2017-02-23-agreements-plan-a-sign-language-live-stream</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2017-02-23-agreements-plan-a-sign-language-live-stream</guid>
-<pubDate>Thu, 23 Feb 2017 00:00:00 +0000</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2017-02-23 · Planned · Parliament of the Canary Islands, Spain&lt;/p&gt;&lt;p&gt;The Parliament signed agreements with Funcasor and Fasican, two organisations of deaf people, to promote sign language in parliamentary activity and to add a window to its website that streams all interpreted events live in sign language.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parcan.es/noticias/1932/"&gt;Parlamento de Canarias news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

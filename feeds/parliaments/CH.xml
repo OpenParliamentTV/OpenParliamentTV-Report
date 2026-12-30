@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Swiss Federal Assembly, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 19:47:40 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Swiss Federal Assembly: Watson tool counts words in parliament since 1891</title>
+<link>https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The news site watson published a tool that shows how often any word was said in the two chambers and the United Federal Assembly in each year since 1891, drawn from 47,301 verbatim records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.watson.ch/schweiz/gesellschaft-politik/626088044-von-aufruestung-bis-umweltschutz-darueber-redet-das-parlament-seit-1891"&gt;watson article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>5 parliaments: MCP servers for records of five parliaments</title>
 <link>https://research.openparliament.tv/updates/#2026-10-21-mcp-servers-for-records-of-five-parliaments</link>
@@ -79,14 +87,6 @@
 <pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2025-12 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;From the 2025 winter session, the live streams of the National Council and the Council of States on parlament.ch carry subtitles generated automatically by artificial intelligence, in the original language of each speech and without translation. The Official Bulletin remains the authoritative record of the debates.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="http://web.archive.org/web/20260419171353/https://www.parlament.ch/de/nr/livestream"&gt;Parliamentary Services live stream notice (archived copy)&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Swiss Federal Assembly, Landtag of Liechtenstein: OpenParlData API beta opens for testing</title>
-<link>https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-08-14-openparldata-api-beta-opens-for-testing</guid>
-<pubDate>Thu, 14 Aug 2025 00:00:00 +0000</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2025-08-14 · New · Swiss Federal Assembly, Landtag of Liechtenstein&lt;/p&gt;&lt;p&gt;Opendata.ch opened the beta of the OpenParlData API (api.openparldata.ch) for public testing, with documentation and a minimal preview interface. It imports the data of 74 national, cantonal and municipal parliaments in Switzerland and Liechtenstein, from their APIs or websites, and publishes it cleaned and partly harmonised.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://opendata.ch/news/test-our-open-parl-data-api/"&gt;Opendata.ch news item&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

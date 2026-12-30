@@ -6,7 +6,7 @@
    ================================================================ */
 
 (() => {
-  const { loadJSON, escapeHtml, updateCell, topicLabels, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, parliamentName, parliamentOptions, relativeDates, cutTexts, packUpdates } = OPTV;
+  const { loadJSON, escapeHtml, updateCell, topicLabels, imageLink, updateFoot, root, GLOBAL, codeFolder, fold, parliamentPicker, parliamentName, parliamentOptions, relativeDates, cutTexts, packUpdates, markHits } = OPTV;
 
   // The Updates page and the folder its pages are in
   const UPDATES_ROOT = `${root}updates/`;
@@ -207,75 +207,9 @@
   // The search words, as the search compares them: without case and accents
   const searchTerms = () => fold(state.filters.q).split(/\s+/).filter(Boolean);
 
-  // The parts of text in which the search words are found, as pairs of start and end. The search looks at the folded text (fold), in which a character can be gone or be several, so every character of the folded text knows its place in the text
-  function hitRanges(text, terms) {
-    let folded = '';
-    const at = [];
-    for (let i = 0; i < text.length; i++) {
-      for (const ch of fold(text[i])) {
-        folded += ch;
-        at.push(i);
-      }
-    }
-    const ranges = [];
-    for (const term of terms) {
-      for (let i = folded.indexOf(term); i !== -1; i = folded.indexOf(term, i + term.length)) {
-        let end = at[i + term.length - 1] + 1;
-        while (end < text.length && !fold(text[end])) end++; // an accent that stands alone after its letter
-        ranges.push([at[i], end]);
-      }
-    }
-    ranges.sort((a, b) => a[0] - b[0]);
-    return ranges.reduce((merged, range) => {
-      const last = merged[merged.length - 1];
-      if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
-      else merged.push(range);
-      return merged;
-    }, []);
-  }
-
-  // Mark the search words in the updates of box (cards, rows of the list), where they show: in the title, the text, the names of the sources and the name of the parliament. Each update remembers the words it was marked for (data-hits), so that an update is marked once and marked anew when the words change
-  const HIT_PARTS = '.update-title, .update-text, .update-parliament, .update-source-label, .col-title';
-
-  function markHits(box) {
-    const terms = searchTerms();
-    const key = terms.join(' ');
-    if (!key && !box.querySelector('[data-hits]')) return;
-    for (const unit of box.querySelectorAll('.update, .update-row, .update-row-detail')) {
-      if ((unit.dataset.hits || '') === key) continue;
-      if (unit.dataset.hits) {
-        unit.querySelectorAll('mark.hit').forEach(mark => mark.replaceWith(mark.textContent));
-        unit.normalize();
-      }
-      if (!key) {
-        delete unit.dataset.hits;
-        continue;
-      }
-      unit.dataset.hits = key;
-      for (const part of unit.querySelectorAll(HIT_PARTS)) {
-        const walker = document.createTreeWalker(part, NodeFilter.SHOW_TEXT);
-        const nodes = [];
-        while (walker.nextNode()) nodes.push(walker.currentNode);
-        for (const node of nodes) {
-          const text = node.data;
-          const ranges = hitRanges(text, terms);
-          if (!ranges.length) continue;
-          const pieces = document.createDocumentFragment();
-          let done = 0;
-          for (const [start, end] of ranges) {
-            pieces.append(text.slice(done, start));
-            const mark = document.createElement('mark');
-            mark.className = 'hit';
-            mark.textContent = text.slice(start, end);
-            pieces.append(mark);
-            done = end;
-          }
-          pieces.append(text.slice(done));
-          node.replaceWith(pieces);
-        }
-      }
-    }
-  }
+  // Mark the search words in the updates of box (cards, rows of the list), where they show: in the title, the text, the names of the sources and the name of the parliament (markHits in site.js)
+  const HIT_PARTS = { units: '.update, .update-row, .update-row-detail', parts: '.update-title, .update-text, .update-parliament, .update-source-label, .col-title' };
+  const markSearch = box => markHits(box, searchTerms(), HIT_PARTS);
 
   function activeFilterCount() {
     const f = state.filters;
@@ -330,7 +264,7 @@
   // The cells of the grid are as they stay: the search words marked, the dates of the current month as the time since then, no hole in a row beside a card of two columns, and the button that shows the rest of a text that is cut
   function settleCells() {
     const list = el('updatesList');
-    markHits(list);
+    markSearch(list);
     relativeDates(list);
     packUpdates(list, { done: state.rendered >= state.filtered.length });
     cutTexts(list);
@@ -357,7 +291,7 @@
     state.rendered = end;
     if (state.view === 'list') {
       el('updatesRows').insertAdjacentHTML('beforeend', html);
-      markHits(el('updatesRows'));
+      markSearch(el('updatesRows'));
     } else {
       el('updatesList').insertAdjacentHTML('beforeend', html);
       settleCells();
@@ -421,7 +355,7 @@
       el('listSentinel').hidden = true;
       state.rendered = state.filtered.length;
       el('emptyState').hidden = state.filtered.length > 0;
-      OPTVTimeline.show({ root: el('updatesTimeline'), window: el('yearsWindow'), entries: state.filtered, sort: state.filters.sort, parliaments: state.parliaments, page: UPDATES_ROOT, selected: state.filters.code, period: period(), years: state.years, query: state.filters.q, decorate: markHits });
+      OPTVTimeline.show({ root: el('updatesTimeline'), window: el('yearsWindow'), entries: state.filtered, sort: state.filters.sort, parliaments: state.parliaments, page: UPDATES_ROOT, selected: state.filters.code, period: period(), years: state.years, query: state.filters.q, decorate: markSearch });
       return;
     }
     OPTVTimeline.hide();
@@ -536,7 +470,7 @@
     el('yearsValue').textContent = from === to ? from : `${from} – ${to}`;
   }
 
-  // What the updates come from: the figures of the news scan registry (built by scripts/build_report.py) and the year of the oldest update
+  // What the updates come from: the figures of the news scan registry (built by scripts/build_report.py)
   function renderAbout(m) {
     const about = el('updatesAbout');
     if (!m) {
@@ -544,8 +478,7 @@
       return;
     }
     const n = value => `<strong>${value.toLocaleString('en-GB')}</strong>`;
-    const oldest = state.entries[state.entries.length - 1].date.slice(0, 4);
-    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries in ${n(m.languages)} languages for news about video technology, transcripts and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries. The archive dates back to <strong>${oldest}</strong>.`;
+    about.innerHTML = `We automatically monitor ${n(m.feeds)} feeds, ${n(m.pages)} web pages and ${n(m.searches)} search queries for news about video technology, transcripts and open data of ${n(m.parliaments)} parliaments in ${n(m.countries)} countries.`;
   }
 
   function renderControls() {

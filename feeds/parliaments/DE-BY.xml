@@ -81,12 +81,12 @@
 <description>&lt;p&gt;2024-10-03 · Event · 18 parliaments&lt;/p&gt;&lt;p&gt;The Verband der Parlaments- und Verhandlungsstenografen, the German association of parliamentary stenographers, held its annual conference from 3 to 5 October in Vienna for the first time, at the invitation of the Austrian Parliament's stenographic department. It focused on the reception of parliamentary protocols in research and society.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.parlament.gv.at/aktuelles/pk/jahr_2024/pk0965"&gt;Parlamentskorrespondenz 965/2024&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>16 parliaments: StateParl corpus of Landtag speeches, 2000–2022</title>
-<link>https://research.openparliament.tv/updates/#2024-08-01-stateparl-corpus-of-landtag-speeches-2000-2022</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-01-stateparl-corpus-of-landtag-speeches-2000-2022</guid>
-<pubDate>Thu, 01 Aug 2024 00:00:00 +0000</pubDate>
+<title>16 parliaments: Tagesspiegel searches AfD speeches in all 16 Landtage</title>
+<link>https://research.openparliament.tv/updates/#2024-08-30-tagesspiegel-searches-afd-speeches-in-all-16-landtage</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2024-08-30-tagesspiegel-searches-afd-speeches-in-all-16-landtage</guid>
+<pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
 <category>New</category>
-<description>&lt;p&gt;2024-08-01 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;Eric Beltermann, Antonios Souris, Christoph Nguyen and Sabine Kropp (Freie Universität Berlin) published StateParl in the GESIS data archive: the plenary speeches of all 16 Landtage from 2000 to 2022, split into paragraphs in a uniform machine-readable format, as a beta release. Access needs the consent of the depositors.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.polsoz.fu-berlin.de/en/polwiss/forschung/systeme/polsystem/Aktuelles/_StateParl_-bei-GESIS-erschienen.html"&gt;Freie Universität Berlin news item&lt;/a&gt;, &lt;a href="https://b2find.eudat.eu/dataset/2eade68a-53b7-597f-b627-166bde676cf6"&gt;B2FIND record of version 1.0.0&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2024-08-30 · New · 16 parliaments&lt;/p&gt;&lt;p&gt;The newspaper Tagesspiegel published a database of all speeches given by members of the AfD in the 16 German state parliaments since 2014. Readers can see how often a term was used and read the passages.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://interaktiv.tagesspiegel.de/lab/afd-reden-durchsuchen-so-redet-die-afd-in-den-parlamenten/"&gt;Tagesspiegel database&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -7,7 +7,31 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments (topic: Tools &amp; Services), as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Tue, 29 Dec 2026 07:37:16 +0100</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<item>
+<title>Swiss Federal Assembly: Watson tool counts words in parliament since 1891</title>
+<link>https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;The news site watson published a tool that shows how often any word was said in the two chambers and the United Federal Assembly in each year since 1891, drawn from 47,301 verbatim records.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://www.watson.ch/schweiz/gesellschaft-politik/626088044-von-aufruestung-bis-umweltschutz-darueber-redet-das-parlament-seit-1891"&gt;watson article&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>Parliament of India: Torko searches Lok Sabha debates by topic</title>
+<link>https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-11-11-torko-searches-lok-sabha-debates-by-topic</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-11-11 · New · Parliament of India&lt;/p&gt;&lt;p&gt;The website Torko searches the debates of the Lok Sabha since 1999 by topic, member, party and place, and shows how often a topic is raised over the years. Each of its 173,225 speeches links to its source on sansad.in.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://news.ycombinator.com/item?id=50451311"&gt;Hacker News post&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile: Datos del Congreso follows bills and votes</title>
+<link>https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-10-04-datos-del-congreso-follows-bills-and-votes</guid>
+<pubDate>Wed, 30 Dec 2026 22:32:37 +0100</pubDate>
+<category>New</category>
+<description>&lt;p&gt;2026-10-04 · New · National Congress of Chile&lt;/p&gt;&lt;p&gt;The Instituto Milenio Fundamentos de los Datos presented Datos del Congreso, a website on the bills since 1990, their votes and the activity of senators and deputies. A connector gives AI assistants access to the data, which include transcripts of the sittings.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://tropicalisima.cl/2026/10/04/desde-1990-plataforma-con-ia-permite-consultar-actividad-de-legisladores-en-el-congreso-nacional/"&gt;Radio Tropicalísima report&lt;/a&gt;, &lt;a href="https://datoscongreso.cl/asistentes-ia"&gt;Datos del Congreso connector page&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>National Assembly of Serbia: Za ili Protiv places Assembly speeches in recordings</title>
 <link>https://research.openparliament.tv/updates/#2026-11-18-za-ili-protiv-places-assembly-speeches-in-recordings</link>
