@@ -295,9 +295,18 @@ hr {
   flex-shrink: 0;
 }
 
+/* The mark for the dark mode, the inverted one of the brand, stands beside the light one in every page; one of the two shows */
+.brand-logo-dark {
+  display: none;
+}
+
 @media screen {
   html.darkmode .brand-logo {
-    filter: brightness(2.8);
+    display: none;
+  }
+
+  html.darkmode .brand-logo-dark {
+    display: block;
   }
 }
 
@@ -4010,6 +4019,15 @@ html:not(.js) .update-more {
 
 html:not(.js) .update-codes-rest[hidden] {
   display: contents !important;
+}
+
+/* A word of the search that is found behind "+N more" shows what stands there, as long as it is searched for */
+.update-codes-rest[hidden]:has(mark) {
+  display: contents !important;
+}
+
+.update-more:has(+ .update-codes-rest mark) {
+  display: none;
 }
 
 .update-parliament {
