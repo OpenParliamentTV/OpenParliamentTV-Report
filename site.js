@@ -317,15 +317,15 @@ window.OPTV = (() => {
     return image ? `<a class="update-image" href="${escapeHtml(image.url)}" target="_blank" rel="noopener" title="${escapeHtml(image.label)}" aria-hidden="true" tabindex="-1" draggable="false"><img src="${page}../${image.src}" width="${image.width}" height="${image.height}" alt="" loading="lazy"></a>` : '';
   }
 
-  // The foot of an update: its sources as buttons, a button for each project the update concerns, which leads to the project on the page Related Projects, and, at the bottom right, the link icon that copies the address of the update, /updates/#{ID} (copyUpdateLink). On the cards and in the opened rows of the list. The build writes the same (update_foot in scripts/site_pages.py)
+  // The foot of an update: its sources as buttons and, at the bottom right, a folder icon for each project the update concerns, which leads to the project on the page Related Projects, and the link icon that copies the address of the update, /updates/#{ID} (copyUpdateLink). On the cards and in the opened rows of the list. The build writes the same (update_foot in scripts/site_pages.py)
   function updateFoot(entry, { page = `${root}updates/` } = {}) {
     const sources = entry.sources
       .map(s => `<a class="btn-link update-source" href="${escapeHtml(s.url)}" target="_blank" rel="noopener"><span class="icon-link-ext" aria-hidden="true"></span><span class="update-source-label">${escapeHtml(s.label)}</span></a>`)
       .join('');
     const projects = (entry.projects || [])
-      .map(p => `<a class="btn-link update-source" href="${page}../${escapeHtml(p.path)}" title="Open this project in the Related Projects"><span class="icon-cogs" aria-hidden="true"></span><span class="update-source-label">${escapeHtml(p.name)}</span></a>`)
+      .map(p => `<a class="findings-copy-link update-project-link" href="${page}../${escapeHtml(p.path)}" title="Open this project in the Related Projects: ${escapeHtml(p.name)}" aria-label="Open the project ${escapeHtml(p.name)} in the Related Projects"><span class="icon-folder" aria-hidden="true"></span></a>`)
       .join('');
-    return `<div class="update-foot"><div class="update-sources" role="group" aria-label="${projects ? 'Sources and projects' : 'Sources'}">${sources}${projects}</div><a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
+    return `<div class="update-foot"><div class="update-sources" role="group" aria-label="Sources">${sources}</div>${projects}<a class="findings-copy-link update-copy-link" href="${page}#${encodeURIComponent(entry.id)}" title="Copy link to this update" aria-label="Copy link to the update ${escapeHtml(entry.title)}"><span class="icon-link" aria-hidden="true"></span><span class="findings-copy-done" role="status"></span></a></div>`;
   }
 
   // The topics of an update as labels, each in the colour of its group, the main topic first: on the cards and in the rows of the list. The build writes the same (topic_labels in scripts/site_pages.py)

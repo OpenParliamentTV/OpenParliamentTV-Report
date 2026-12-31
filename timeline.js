@@ -366,10 +366,10 @@ window.OPTVTimeline = (() => {
     window.addEventListener('pointerup', drop);
     window.addEventListener('pointercancel', drop);
 
-    // A card that is chosen comes to the middle. The code badges, "+N more", the link icon and the links of the sources do what they do on a card of the News view (updates.js, site.js)
+    // A card that is chosen comes to the middle. The code badges, "+N more", the icons in the foot and the links of the sources do what they do on a card of the News view (updates.js, site.js)
     scroller.addEventListener('click', e => {
       const card = e.target.closest('.update');
-      if (!card || e.target.closest('a.update-code, .update-more, .update-copy-link, .update-sources a')) return;
+      if (!card || e.target.closest('a.update-code, .update-more, .update-copy-link, .update-project-link, .update-sources a')) return;
       e.preventDefault();
       toCol(L.cols[Number(card.closest('.timeline-col').dataset.col)]);
     });

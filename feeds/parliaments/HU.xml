@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the National Assembly of Hungary, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Mon, 28 Dec 2026 10:07:43 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:36:13 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Hungary: Press banned from filming plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-press-banned-from-filming-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-press-banned-from-filming-plenary-sittings</guid>
+<pubDate>Thu, 31 Dec 2026 07:36:13 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>National Assembly of Hungary: K-Monitor launches Parlamonitor with speech API</title>
 <link>https://research.openparliament.tv/updates/#2026-07-30-k-monitor-launches-parlamonitor-with-speech-api</link>
@@ -15,14 +23,6 @@
 <pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-07-30 · New · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The NGO K-Monitor published Parlamonitor, which replaces its parldata site at parlament.k-monitor.hu. Its public JSON API has one record per plenary speech from 1990 on, with text, speaker, faction and the speech's range in the parliament's day recording; sentences are synchronised with the video using Whisper.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://k.blog.hu/2026/07/30/parlamonitor"&gt;K-Monitor blog post&lt;/a&gt;, &lt;a href="https://parlamonitor.k-monitor.hu/about"&gt;Parlamonitor about page&lt;/a&gt;, &lt;a href="https://github.com/k-monitor/parliamentary_debates_open"&gt;K-Monitor parldata frontend README&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>National Assembly of Hungary: Only the Office may film plenary sittings</title>
-<link>https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-only-the-office-may-film-plenary-sittings</guid>
-<pubDate>Sun, 27 Dec 2026 21:37:17 +0100</pubDate>
-<category>Changed</category>
-<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>National Assembly of Hungary: Parlamonitor adds committee sittings with minutes and video</title>

@@ -7,15 +7,7 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of the Spanish Parliament, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Sun, 27 Dec 2026 21:28:51 +0100</lastBuildDate>
-<item>
-<title>Spanish Parliament: Tender for the Senate image production centre</title>
-<link>https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-23-tender-for-the-senate-image-production-centre</guid>
-<pubDate>Sun, 27 Dec 2026 21:28:51 +0100</pubDate>
-<category>Planned</category>
-<description>&lt;p&gt;2026-12-23 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Senate opened a tender for the services of its image production centre (Centro de Producción de Imagen): coverage, production and recording of the institutional signal of its parliamentary activity, distribution of the recordings and first-level maintenance of the audiovisual equipment, for one year with up to four annual extensions. The contract follows the television management service that Mediatem Canales Temáticos runs under a contract of 2022, which ends on 2026-12-31, and widens the audiovisual coverage of the chamber.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/897346-2026"&gt;Senate contract notice on TED&lt;/a&gt;, &lt;a href="https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&amp;amp;DocumentIdParam=OYmJcrSaOFDHzTciIabsFxL8DCYB/s0kMWcrPw2%2Be27ZH4uHo4Q5c3eCGfR7pKqVCef3V1pV6daKPZcRT0ukLsnlvm1%2BwIEgAdN3Yhkmh/GB0nvVKRzfe4rpHcnlPhSZ"&gt;Senate justification report&lt;/a&gt;&lt;/p&gt;</description>
-</item>
+<lastBuildDate>Wed, 16 Dec 2026 23:27:17 +0100</lastBuildDate>
 <item>
 <title>19 parliaments: Parvel transcripts reachable through API and MCP</title>
 <link>https://research.openparliament.tv/updates/#2026-10-06-parvel-transcripts-reachable-through-api-and-mcp</link>
@@ -87,6 +79,14 @@
 <pubDate>Thu, 27 Nov 2025 00:00:00 +0000</pubDate>
 <category>Planned</category>
 <description>&lt;p&gt;2025-11-27 · Planned · Spanish Parliament&lt;/p&gt;&lt;p&gt;The Bureau of the Congress tendered a contract for its television production centre: the upgrade of the video cataloguing system, the video servers and the video storage, and an automatic live subtitling system with its installation, support and maintenance. Telefónica Servicios Audiovisuales won the contract on 2026-03-24.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://ted.europa.eu/en/notice/-/detail/788903-2025"&gt;Congress contract notice on TED&lt;/a&gt;, &lt;a href="https://ted.europa.eu/en/notice/-/detail/345408-2026"&gt;award notice on TED&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>National Congress of Chile, Spanish Parliament: Parlamento AI offers its transcripts through APIs</title>
+<link>https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2025-09-09-parlamento-ai-offers-its-transcripts-through-apis</guid>
+<pubDate>Tue, 09 Sep 2025 00:00:00 +0000</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2025-09-09 · Changed · National Congress of Chile, Spanish Parliament&lt;/p&gt;&lt;p&gt;The Chilean start-up Parlamento AI (as of 2026-11 Parvel) offered researchers, analysts and developers direct access to its transcripts of parliamentary sessions of Chile and Spain, with metadata on sessions, committees and participants, through REST APIs and as JSON or CSV. Access is set up on request.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://parvel.com/p/blog/2025-09-09-acceso-directo-datos-parlamentarios"&gt;Parlamento AI blog post&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

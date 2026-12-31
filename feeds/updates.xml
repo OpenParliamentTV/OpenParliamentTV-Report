@@ -7,7 +7,15 @@
 <description>Launches, changes, shutdowns, plans and events concerning the video, proceedings and open data of parliaments, as they are added to Open Parliament TV Research.</description>
 <language>en</language>
 <copyright>CC BY 4.0, https://creativecommons.org/licenses/by/4.0/</copyright>
-<lastBuildDate>Wed, 30 Dec 2026 22:32:37 +0100</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:36:13 +0100</lastBuildDate>
+<item>
+<title>National Assembly of Hungary: Press banned from filming plenary sittings</title>
+<link>https://research.openparliament.tv/updates/#2026-12-22-press-banned-from-filming-plenary-sittings</link>
+<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-22-press-banned-from-filming-plenary-sittings</guid>
+<pubDate>Thu, 31 Dec 2026 07:36:13 +0100</pubDate>
+<category>Changed</category>
+<description>&lt;p&gt;2026-12-22 · Changed · National Assembly of Hungary&lt;/p&gt;&lt;p&gt;The National Assembly amended its house rules and the National Assembly Act: only its Office may make video recordings and live broadcasts of plenary sittings, and members and the press may not film in the chamber, the gallery or the press box. Media may still record and broadcast public committee sittings, but when the Office streams one live, they may air only short excerpts of their own recordings. The rules are to take effect on 2027-02-01.&lt;/p&gt;&lt;p&gt;Source: &lt;a href="https://telex.hu/belfold/2026/12/22/orszaggyulesi-torveny-hazszabaly-modositasa-parlament"&gt;Telex report&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>Swiss Federal Assembly: Watson tool counts words in parliament since 1891</title>
 <link>https://research.openparliament.tv/updates/#2026-12-27-watson-tool-counts-words-in-parliament-since-1891</link>
@@ -399,14 +407,6 @@
 <pubDate>Mon, 28 Dec 2026 10:14:17 +0100</pubDate>
 <category>New</category>
 <description>&lt;p&gt;2026-11-25 · New · National Assembly of Serbia&lt;/p&gt;&lt;p&gt;The independent site Skupština live (skupstina.live) splits the recordings of the National Assembly's sittings into single speeches, each with the speaker, start time and length, the text from the stenographic notes and the votes of the sitting; a click on the text starts the video at that point. Until the stenographic notes of a sitting are published, it shows an automatic transcript.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://www.sd.rs/vesti/info/skupstina-srbije-uzivo-snimci-sednica-govori-poslanika-opomene-i-rezultati-glasanja-2026-11-25"&gt;Srbija Danas article&lt;/a&gt;, &lt;a href="https://skupstina.live/"&gt;Skupština live website&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>Swiss Federal Assembly: OpenParlData MCP server for Swiss parliamentary data</title>
-<link>https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</link>
-<guid isPermaLink="true">https://research.openparliament.tv/updates/#2026-12-27-openparldata-mcp-server-for-swiss-parliamentary-data</guid>
-<pubDate>Mon, 28 Dec 2026 10:07:43 +0100</pubDate>
-<category>New</category>
-<description>&lt;p&gt;2026-12-27 · New · Swiss Federal Assembly&lt;/p&gt;&lt;p&gt;OpenParlData.ch registered a read-only MCP server at api.openparldata.ch/mcp in the official MCP Registry. Without a login or key, it lets AI assistants search and read the affairs, votes, speeches, meetings and documents of the federal, cantonal and municipal parliaments that OpenParlData harmonises, under CC BY 4.0.&lt;/p&gt;&lt;p&gt;Sources: &lt;a href="https://api.openparldata.ch/mcp"&gt;OpenParlData.ch MCP page&lt;/a&gt;, &lt;a href="https://registry.modelcontextprotocol.io/v0/servers/ch.openparldata%2Fparliament-data/versions/1.0.0"&gt;MCP Registry record&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
